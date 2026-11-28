@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T15:19:04.812406+00:00",
+  "updated": "2026-11-28T16:22:28.996943+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -106,6 +106,38 @@
       "published": "Thu, 26 Nov 2026 02:44:48 GMT"
     },
     {
+      "category": "Deportes",
+      "source": "EL DEBER",
+      "title": "\"De Bolivia no se pueden burlar\": la selección de talla baja amenaza con no jugar",
+      "summary": "Reynado Medrano, presidente del combinado nacional, agradeció el respaldo recibido durante el Mundial, pero denunció presuntas irregularidades por parte de la organización. Aseguró que Bolivia no se presentará al encuentro por el tercer lugar si no permiten la participación de Jerónimo.",
+      "url": "https://eldeber.com.bo/deportes/bolivia-no-pueden-burlar-seleccion-talla-baja-amenaza-no-jugar_1795882501",
+      "published": "Sat, 28 Nov 2026 16:15:08 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "\"Ni EE.UU. llegó tan lejos\": por qué Costa Rica le impidió la entrada al país a Francesca Albanese, relatora especial de la ONU para los territorios palestinos",
+      "summary": "Albanese había sido invitada al país para recibir este viernes un doctorado honoris causa por la Universidad de Costa Rica, desde donde dijeron que \"lamentan profundamente esta situación\".",
+      "url": "https://www.bbc.com/mundo/articles/cmpqrv8e8n32o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 28 Nov 2026 16:05:13 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Tras reunión con los micreros, la Alcaldía busca desactivar en la ciudad el paro indefinido del lunes",
+      "summary": "Los choferes a nivel nacional convocaron a un paro a partir del lunes 30 de noviembre en rechazo al nuevo incremento del precio del diésel, que, desde el pasado martes, subió de Bs 17,95 a Bs 20,57. En la capital cruceña, los micros tendrán una reunión de emergencia para definir si acatan o no la medida",
+      "url": "https://eldeber.com.bo/santa-cruz/reunion-micreros-alcaldia-busca-desactivar-ciudad-paro-indefinido-lunes_1795880656",
+      "published": "Sat, 28 Nov 2026 15:44:16 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Con 60 millones de bolivianos, el Plan 3000 tendrá por fin su viaducto soñado",
+      "summary": "La Alcaldía y el Gobierno firmaron el convenio de financiamiento y ejecución. Los trabajos de la obra paralizada por mucho tiempo, prevén iniciarse los primeros meses del próximo año",
+      "url": "https://eldeber.com.bo/santa-cruz/60-millones-bolivianos-plan-3000-tendra-fin-viaducto-sonado_1795878277",
+      "published": "Sat, 28 Nov 2026 15:04:37 GMT"
+    },
+    {
       "category": "Bolivia",
       "source": "EL DEBER",
       "title": "Banco FIE transforma la experiencia de su Banca Digital con funcionalidades modernas e intuitivas, una propuesta inspirada en las personas",
@@ -196,8 +228,8 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Sobreviviente del accidente de LaMia: \"Me quedan los recuerdos bonitos y malos, ahora espero la oportunidad para volver a volar\"",
-      "summary": "La azafata de vuelo que sobrevivió a la tragedia de LaMia pasó terapias, atenciones médicas y un proceso largo que le permitieron volver a ser tripulante de cabina, pero hoy está dedicada a su familia y espera una segunda oportunidad para volver a volar",
+      "title": "La azafata sobreviviente del accidente de LaMia: \"Me quedan los recuerdos bonitos y malos, ahora espero la oportunidad para volver a volar\"",
+      "summary": "Ximena Suárez Otterburg sobrevivió a la tragedia de LaMia pasó terapias, atenciones médicas y un proceso largo de recuperación. Hoy está íntegramente dedicada a su familia y espera una segunda oportunidad para volver a volar",
       "url": "https://eldeber.com.bo/pais/sobreviviente-accidente-lamia-me-quedan-recuerdos-bonitos-malos-ahora-espero-oportunidad-volver-volar_1795868169",
       "published": "Sat, 28 Nov 2026 12:16:09 GMT"
     },
@@ -252,14 +284,6 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "España: El voto de los jóvenes se inclina cada vez más hacia la extrema derecha",
-      "summary": "Casi 50 millones de españoles acuden el domingo a las urnas para elegir a su presidente. Los partidos tradicionales han perdido espacio ante fórmulas marcadas por el radicalismo tanto en la izquierda como en la derecha",
-      "url": "https://eldeber.com.bo/rfi/espana-voto-jovenes-inclina-cada-vez-extrema-derecha_1795861282",
-      "published": "Sat, 28 Nov 2026 10:21:22 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
       "title": "Erika Cheung, la joven que creció en la pobreza y terminó exponiendo el fraude multimillonario de Elizabeth Holmes con Theranos",
       "summary": "Theranos prometía revolucionar la medicina con análisis rápidos y económicos para detectar una gran variedad de enfermedades. Su dispositivo Edison supuestamente podía realizar las pruebas con apenas una gota de sangre obtenida mediante un pinchazo en el dedo",
       "url": "https://eldeber.com.bo/bbc/erika-cheung-joven-crecio-pobreza-termino-exponiendo-fraude-multimillonario-elizabeth-holmes-theranos_1795860002",
@@ -298,6 +322,14 @@
       "published": "Sat, 28 Nov 2026 05:46:55 GMT"
     },
     {
+      "category": "Deportes",
+      "source": "EL DEBER",
+      "title": "La injusta observación que golpeó a Bolivia en el Mundial",
+      "summary": "La delegación boliviana denunció que Jerónimo José fue impedido de disputar la semifinal ante Marruecos por una observación sobre su estatura, pese a que había jugado todo el torneo con normalidad.",
+      "url": "https://eldeber.com.bo/deportes/injusta-observacion-golpeo-bolivia-mundial_1795844626",
+      "published": "Sat, 28 Nov 2026 05:43:46 GMT"
+    },
+    {
       "category": "Bolivia",
       "source": "EL DEBER",
       "title": "Guabirá quiere dar pasos agigantados hacia la clasificación a costa de la ‘U’",
@@ -322,14 +354,6 @@
       "published": "Sat, 28 Nov 2026 05:39:15 GMT"
     },
     {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "\"Ni EE.UU. llegó tan lejos\": por qué Costa Rica le impidió la entrada al país a Francesca Albanese, relatora especial de la ONU sobre los territorios palestinos",
-      "summary": "Albanese había sido invitada al país para recibir este viernes un doctorado honoris causa por la Universidad de Costa Rica, desde donde dijeron que \"lamentan profundamente esta situación\".",
-      "url": "https://www.bbc.com/mundo/articles/cmpqrv8e8n32o?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 28 Nov 2026 03:26:47 GMT"
-    },
-    {
       "category": "Bolivia",
       "source": "EL DEBER",
       "title": "El país cuya revolución solar ha sido tan exitosa que su red eléctrica se está desmoronando",
@@ -344,30 +368,6 @@
       "summary": "La instalación de paneles solares por parte de los ciudadanos ha contribuido a aumentar la cuota de energía solar en la electricidad de Pakistán del 1% al 28%. Pero también hay serios problemas.",
       "url": "https://www.bbc.com/mundo/articles/c9y7rgpe5dp8o?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 28 Nov 2026 03:21:41 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Cara a Cara",
-      "summary": "Los estudiantes, por más que pasen de año, no logran gestionar las competencias mínimas requeridas. Los resultados en matemáticas y lectura son más que preocupantes. La enseñanza en Bolivia está reprobada por su falta de resultados evidenciables",
-      "url": "https://eldeber.com.bo/opinion/cara-cara_1795834267",
-      "published": "Sat, 28 Nov 2026 02:51:07 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Fiscalía abre investigación contra Nadia Beller y la relaciona con Marset",
-      "summary": "La investigación se sustenta en la declaración de un venezolano, exintegrante del equipo de seguridad de Marset, quien identificó a Nadia Beller como una presunta intermediaria en contactos con autoridades policiales y judiciales",
-      "url": "https://eldeber.com.bo/pais/fiscalia-abre-investigacion-nadia-beller-relaciona-marset_1795831816",
-      "published": "Sat, 28 Nov 2026 02:10:16 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Combustibles en Bolivia: del ajuste improvisado a una política racional de precios",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/combustibles-bolivia-ajuste-improvisado-politica-racional-precios_1795826408",
-      "published": "Sat, 28 Nov 2026 00:40:08 GMT"
     },
     {
       "category": "Mundo",
