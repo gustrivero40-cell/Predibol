@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T09:51:57.270232+00:00",
+  "updated": "2026-11-29T10:51:25.806727+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -68,14 +68,6 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "Por qué nuestros cerebros no están preparados para hacer varias tareas a la vez (aunque creas que lo haces bien)",
-      "summary": "Nuestro cerebro tiene una capacidad limitada, y por ello intentar realizar varias tareas a la vez puede hacernos más propensos a la distracción, según expertos.",
-      "url": "https://www.bbc.com/mundo/articles/cw808pxm2ndzo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 26 Nov 2026 10:33:47 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
       "title": "La España de los (casi) 50 millones: cómo la inmigración ha transformado el país en la última década y se ha convertido en tema clave de las elecciones",
       "summary": "Con casi 50 millones de habitantes y más muertes que nacimientos, España llega a las elecciones del 29 de noviembre en pleno debate sobre cómo gestionar la inmigración.",
       "url": "https://www.bbc.com/mundo/articles/ckq5vgpwwq76o?at_medium=RSS&at_campaign=rss",
@@ -88,6 +80,14 @@
       "summary": "La superficie del asteroide se transformó después de que una nave espacial se estrellara deliberadamente contra él hace cuatro años.",
       "url": "https://www.bbc.com/mundo/articles/ck1l0j9lg0l7o?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 26 Nov 2026 02:44:48 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "El experimento con el que se intentó crear un superperro (y por qué fracasó)",
+      "summary": "Al terminar la Segunda Guerra Mundial, un grupo de científicos se embarcó en un proyecto inimaginable para la ciencia actual.",
+      "url": "https://www.bbc.com/mundo/articles/ckq6n2yrvvd0o?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 29 Nov 2026 09:59:50 GMT"
     },
     {
       "category": "Mundo",
