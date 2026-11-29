@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T08:49:56.486174+00:00",
+  "updated": "2026-11-29T09:51:57.270232+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -156,10 +156,42 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
+      "title": "Dos puentes estratégicos están bajo amenaza por  las crecidas de los ríos",
+      "summary": "Las crecidas del Río Grande y del Yapacaní mantienen en alerta a municipios. En Okinawa urgen reforzar diques para proteger comunidades y campos, mientras en Yapacaní la erosión avanza hacia una planta de tratamiento de aguas residuales",
+      "url": "https://eldeber.com.bo/santa-cruz/dos-puentes-estrategicos-estan-amenaza-crecidas-rios_1795912643",
+      "published": "Sun, 29 Nov 2026 00:37:23 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Santa Cruz registra 107 nuevos casos de VIH",
+      "summary": "El acumulado es de 20.579 diagnósticos desde 1984. El 80% de las personas que tienen el virus están entre 15 y 39 años",
+      "url": "https://eldeber.com.bo/santa-cruz/santa-cruz-registra-107-nuevos-casos-vih_1795911345",
+      "published": "Sun, 29 Nov 2026 00:15:45 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "En una década, la producción  de las refinerías cayó un 59,4%",
+      "summary": "En medio de la crisis energética, el cambio en la política de subsidios y las dificultades de abastecimiento de combustibles, Bolivia procesa cada vez menos hidrocarburos en sus refinerías. La crisis se acentúa",
+      "url": "https://eldeber.com.bo/economia/decada-produccion-refinerias-cayo-59-4_1795910543",
+      "published": "Sun, 29 Nov 2026 00:02:23 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
       "title": "Piden ayuda urgente para repatriar a una boliviana fallecida en un accidente en EEUU",
       "summary": "Yanine Caballero perdió la vida en un accidente de tránsito ocasionado por una mujer que conducía bajo influencia del alcohol. Su esposo continua hospitalizado y la familia no cuenta con los recursos para cubrir los costos del traslado del cuerpo.",
       "url": "https://eldeber.com.bo/pais/piden-ayuda-urgente-repatriar-boliviana-fallecida-accidente-eeuu_1795910269",
       "published": "Sat, 28 Nov 2026 23:57:49 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Paz suma 11 viajes al exterior entre acuerdos y críticas por sus resultados",
+      "summary": "El mandatario recorrió cerca de 90.000 kilómetros en ocho países y anunció una nueva misión a Uruguay. El Gobierno destaca las gestiones de financiamiento y la integración comercial. La oposición cuestiona los gastos y demanda resultados",
+      "url": "https://eldeber.com.bo/pais/paz-suma-11-viajes-exterior-acuerdos-criticas-resultados_1795909397",
+      "published": "Sat, 28 Nov 2026 23:43:17 GMT"
     },
     {
       "category": "Bolivia",
@@ -176,6 +208,14 @@
       "summary": "Los azucareros perdieron 0-2 ante FC Universitario en el Gilberto Parada y, a falta de tres fechas, Independiente quedó a solo dos puntos en la pelea por el último cupo internacional.",
       "url": "https://eldeber.com.bo/deportes/guabira-tropezo-montero-complico-clasificacion-sudamericana_1795908437",
       "published": "Sat, 28 Nov 2026 23:27:19 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "El Súper Niño amenaza con reeditar las inundaciones y las graves sequías de 1983",
+      "summary": "Bolivia ingresa en los tres meses de mayor riesgo de este fenómeno climatológico, diciembre, enero y febrero con casos extremos. En octubre el Gobierno aprobó un decreto de emergencia nacional",
+      "url": "https://eldeber.com.bo/pais/super-nino-amenaza-reeditar-inundaciones-graves-sequias-1983_1795907945",
+      "published": "Sat, 28 Nov 2026 23:19:05 GMT"
     },
     {
       "category": "Bolivia",
@@ -204,106 +244,66 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Ex director de Felcn niega protección a Marset por $us 500 mil y asegura ser inocente",
-      "summary": "Fiscalía imputó a Ángel Morales por concusión y pide su detención en la cárcel de Palmasola",
-      "url": "https://eldeber.com.bo/pais/ex-director-felcn-niega-proteccion-marset-us-500-mil-asegura-ser-inocente_1795905226",
-      "published": "Sat, 28 Nov 2026 22:33:46 GMT"
-    },
-    {
-      "category": "Deportes",
-      "source": "EL DEBER",
-      "title": "Sorpresa en el Bernabéu: el Alavés derrotó al Real Madrid",
-      "summary": "El conjunto visitante se impuso 1-2 en el Bernabéu, donde los blancos no pudieron remontar y terminaron con diez jugadores por la expulsión de Bellingham.",
-      "url": "https://eldeber.com.bo/deportes/sorpresa-bernabeu-alaves-derroto-real-madrid_1795904854",
-      "published": "Sat, 28 Nov 2026 22:27:36 GMT"
-    },
-    {
-      "category": "Deportes",
-      "source": "EL DEBER",
-      "title": "¡Palmeiras es campeón! Derrotó a Estudiantes y levantó su cuarta Copa Libertadores.",
-      "summary": "El Verdao se impuso por 1-0 en el estadio Centenario de Montevideo, con gol de Ramón Sosa, y volvió a conquistar el título continental.",
-      "url": "https://eldeber.com.bo/deportes/palmeiras-campeon-derroto-estudiantes-levanto-cuarta-copa-libertadores_1795904441",
-      "published": "Sat, 28 Nov 2026 22:20:41 GMT"
+      "title": "Sistema penitenciario en crisis aguda",
+      "summary": "",
+      "url": "https://eldeber.com.bo/opinion/sistema-penitenciario-crisis-aguda_1795898578",
+      "published": "Sat, 28 Nov 2026 20:42:58 GMT"
     },
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Transporte urbano convoca a sus afiliados a una marcha para el lunes en la mañana",
-      "summary": "El alcalde Mamén Saavedra pidió a los micreros que no acaten la medida de presión para no perjudicar a la población. El pliego del transporte cuenta con tres puntos en su demanda",
-      "url": "https://eldeber.com.bo/santa-cruz/transporte-urbano-convoca-afiliados-marcha-lunes-manana_1795904250",
-      "published": "Sat, 28 Nov 2026 22:17:30 GMT"
-    },
-    {
-      "category": "Deportes",
-      "source": "EL DEBER",
-      "title": "¡Final del partido! Palmeiras se consagra campeón de la Libertadores tras vencer a Estudiantes (1-0)",
-      "summary": "Palmeiras y Estudiantes se enfrentan este sábado en la gran final de la Copa Libertadores, que se disputará en el mítico estadio Centenario de Montevideo.",
-      "url": "https://eldeber.com.bo/deportes/alineaciones-confirmadas-palmeiras-estudiantes-alistan-gran-final_1795895351",
-      "published": "Sat, 28 Nov 2026 22:12:18 GMT"
+      "title": "Cara a cara",
+      "summary": "",
+      "url": "https://eldeber.com.bo/opinion/cara-cara_1795898326",
+      "published": "Sat, 28 Nov 2026 20:38:46 GMT"
     },
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "El Manchester United sigue sin levantar cabeza y fue goleado por Brentford",
-      "summary": "El equipo de Mauricio Pochettino cayó 0-4 en Old Trafford y continúa en zona de descenso, con apenas un triunfo en la Premier League.",
-      "url": "https://eldeber.com.bo/deportes/manchester-united-sigue-levantar-cabeza-fue-goleado-brentford_1795902608",
-      "published": "Sat, 28 Nov 2026 21:50:12 GMT"
+      "title": "Energía global: entre la ingenuidad europea y la astucia china",
+      "summary": "",
+      "url": "https://eldeber.com.bo/opinion/energia-global-ingenuidad-europea-astucia-china_1795898044",
+      "published": "Sat, 28 Nov 2026 20:34:04 GMT"
     },
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Real Potosí no falló y dejó con la soga al cuello a GV San José",
-      "summary": "El equipo potosino se impuso por 3-2 este sábado en el estadio Jesús Bermúdez y sumó tres puntos importantes para mantenerse en el cuarto lugar. GV San José, en cambio, volvió a perder y quedó cada vez más comprometido en la lucha por evitar el descenso.",
-      "url": "https://eldeber.com.bo/deportes/real-potosi-no-fallo-dejo-soga-cuello-gv-san-jose_1795901894",
-      "published": "Sat, 28 Nov 2026 21:38:14 GMT"
+      "title": "El déficit estratégico del Gobierno",
+      "summary": "",
+      "url": "https://eldeber.com.bo/opinion/deficit-estrategico-gobierno_1795897702",
+      "published": "Sat, 28 Nov 2026 20:28:22 GMT"
     },
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Raldes negó vínculos políticos y aseguró que nadie ayudó a Oriente",
-      "summary": "El titular refinero afirmó que no recibió apoyo económico ni gestiones de autoridades, recordó situaciones que denunció y pidió que el club no sea utilizado con otras agendas.",
-      "url": "https://eldeber.com.bo/deportes/raldes-nego-vinculos-politicos-aseguro-nadie-ayudo-oriente_1795900996",
-      "published": "Sat, 28 Nov 2026 21:23:16 GMT"
+      "title": "Cuando el poder negocia con la salud de los bolivianos",
+      "summary": "",
+      "url": "https://eldeber.com.bo/opinion/cuando-poder-negocia-salud-bolivianos_1795897522",
+      "published": "Sat, 28 Nov 2026 20:25:22 GMT"
     },
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Brasil conmemora una década de la tragedia del Chapecoense",
-      "summary": "Pese a las investigaciones y a las conclusiones de una comisión parlamentaria brasileña que atribuyó responsabilidades a varias empresas vinculadas al vuelo, diez años después de la catástrofe una parte de los familiares sigue sin recibir compensaciones",
-      "url": "https://eldeber.com.bo/mundo/brasil-conmemora-decada-tragedia-chapecoense_1795900181",
-      "published": "Sat, 28 Nov 2026 21:09:41 GMT"
+      "title": "Una alcancía, un seguro y un token para amortiguar la crisis energética",
+      "summary": "",
+      "url": "https://eldeber.com.bo/opinion/alcancia-seguro-token-amortiguar-crisis-energetica_1795896999",
+      "published": "Sat, 28 Nov 2026 20:16:39 GMT"
     },
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Las elecciones locales en Ecuador enfrentan a Noboa con el correísmo bajo inhabilitación",
-      "summary": "El voto es obligatorio en Ecuador entre los 18 y 64 años, y optativo entre los 16 y 17 años, así como para mayores 65 años, personas con discapacidad, miembros de las Fuerzas Armadas y la Policía Nacional y ecuatorianos en el exterior",
-      "url": "https://eldeber.com.bo/mundo/elecciones-locales-ecuador-enfrentan-noboa-correismo-inhabilitacion_1795899853",
-      "published": "Sat, 28 Nov 2026 21:04:13 GMT"
+      "title": "¿Embajadores del Estado o apoderados del presidente? ¿Qué papel deben cumplir?",
+      "summary": "",
+      "url": "https://eldeber.com.bo/opinion/embajadores-estado-apoderados-presidente-papel-deben-cumplir_1795896685",
+      "published": "Sat, 28 Nov 2026 20:11:25 GMT"
     },
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Guarayos se une para celebrar la XXI versión de la feria de la piña",
-      "summary": "El alcalde en ejercicio de Ascensión de Guarayos estima que en estos días de feria se proyecta la venta de un millón de frutas, lo que representa un movimiento económico que rodea los 5 millones de bolivianos.",
-      "url": "https://eldeber.com.bo/santa-cruz/guarayos-une-celebrar-xxi-version-feria-pina_1795895777",
-      "published": "Sat, 28 Nov 2026 19:56:17 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Al ritmo del tinku, Bolivia se hace presente en el desfile de Acción de Gracias de Chicago",
-      "summary": "La presentación estuvo a cargo de Renacer Boliviano Dance Troupe, el brazo artístico y cultural de Renacer Boliviano, una organización sin fines de lucro integrada por bolivianos en Chicago, Illinois",
-      "url": "https://eldeber.com.bo/pais/ritmo-tinku-bolivia-hace-presente-desfile-accion-gracias-chicago_1795894678",
-      "published": "Sat, 28 Nov 2026 19:37:58 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "\"Estoy aquí para hablar de Palestina, si la noticia soy yo no habré tenido éxito\": la relatora Albanese llega a México tras serle negado el ingreso a Costa Rica",
-      "summary": "Albanese llegó a la capital mexicana desde San José, adonde había viajado el jueves para asistir a un acto en la Universidad de Costa Rica, donde iba a recibir un doctorado honoris causa. No obstante, nunca pudo abandonar el Aeropuerto Internacional Juan Santamaría",
-      "url": "https://eldeber.com.bo/bbc/estoy-aqui-hablar-palestina-si-noticia-soy-yo-no-habre-tenido-exito-relatora-albanese-llega-mexico-serle-negado-ingreso-costa-rica_1795894252",
-      "published": "Sat, 28 Nov 2026 19:30:52 GMT"
+      "title": "El cobarde que llama cobardes",
+      "summary": "",
+      "url": "https://eldeber.com.bo/opinion/cobarde-llama-cobardes_1795895521",
+      "published": "Sat, 28 Nov 2026 19:52:01 GMT"
     },
     {
       "category": "Mundo",
