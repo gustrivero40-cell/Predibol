@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T16:21:20.976540+00:00",
+  "updated": "2026-11-29T17:20:44.824974+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -68,6 +68,54 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
+      "title": "Oficializado: Bolivia recibirá a Perú en Cobija",
+      "summary": "La FBF y la FPF oficializaron el compromiso internacional que se disputará en marzo de 2027 en Cobija, Pando. La fecha y el horario todavía están pendientes de confirmación.",
+      "url": "https://eldeber.com.bo/deportes/oficializado-bolivia-recibira-peru-cobija_1795972482",
+      "published": "Sun, 29 Nov 2026 17:15:27 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Ministro Zamora insiste en el diálogo y convoca al transporte a un encuentro el lunes",
+      "summary": "El encuentro previsto para este domingo fue cancelado. Zamora aseguró que se analizará la fórmula del diésel y que no tiene sentido una medida de presión antes de dialogar",
+      "url": "https://eldeber.com.bo/pais/ministro-zamora-insiste-dialogo-convoca-transporte-encuentro-lunes_1795972287",
+      "published": "Sun, 29 Nov 2026 17:11:27 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Elecciones locales de Ecuador transcurren con normalidad y con todas las mesas instaladas",
+      "summary": "La suspensión de Revolución Ciudadana, a raíz de una investigación de la a Fiscalía por supuesto lavado de dinero en la financiación de la campaña de las elecciones presidenciales de 2023, ha marcado el desarrollo de estos comicios",
+      "url": "https://eldeber.com.bo/mundo/elecciones-locales-ecuador-transcurren-normalidad-todas-mesas-instaladas_1795971512",
+      "published": "Sun, 29 Nov 2026 16:58:32 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "La Policía descarta asesinato de hombre hallado en una bolsa",
+      "summary": "El inusual hallazgo se registró en la capital cruceña y las investigaciones revelaron que el hombre hallado en la vía pública, murió por causas naturales, por una enfermedad. Pero, el caso sigue abierto para establecer responsabilidades en contra de la persona que lo abandonó",
+      "url": "https://eldeber.com.bo/santa-cruz/policias-descarta-asesinato-hombre-hallado-bolsa_1795970487",
+      "published": "Sun, 29 Nov 2026 16:41:27 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Hallan armas de fuego en un vehículo abandonado en la radial 26",
+      "summary": "Efectivos del Departamento de Análisis Criminal e Inteligencia (DACI) y otras unidades especiales de la institución del orden se desplegaron hasta ese sector para recabar evidencias",
+      "url": "https://eldeber.com.bo/santa-cruz/hallan-armas-fuego-vehiculo-abandonado-radial-26_1795969739",
+      "published": "Sun, 29 Nov 2026 16:28:59 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Cabezas celebra 120 años entre reclamos por autonomía y recursos para las provincias cruceñas",
+      "summary": "En Sesión de Honor, la presidente del Legislativo departamental pidió profundizar las autonomías y anunció que la institucionalidad seguirá llegando a las diferentes regiones",
+      "url": "https://eldeber.com.bo/santa-cruz/cabezas-celebra-120-anos-reclamos-autonomia-recursos-provincias-crucenas_1795968777",
+      "published": "Sun, 29 Nov 2026 16:12:57 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
       "title": "Transporte no acude al diálogo con Gobierno e insiste en el paro como medida de presión",
       "summary": "Desde que se eliminó la subvención al diésel, le precio del combustible fluctúa de acuerdo al mercado internacional. La última modificación del precio subió el valor del litro de Bs 17,95 a los Bs 20,57 que rigen actualmente",
       "url": "https://eldeber.com.bo/pais/transporte-no-acude-dialogo-gobierno-insiste-paro-medida-presion_1795967822",
@@ -76,10 +124,26 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
+      "title": "España: Récord histórico de participación en unas elecciones muy polarizadas",
+      "summary": "La mayoría de los sondeos auguran una victoria del Partido Popular (PP) de Alberto Núñez Feijóo, aunque necesitaría previsiblemente el apoyo del partido de extrema derecha Vox para gobernar",
+      "url": "https://eldeber.com.bo/rfi/espana-record-historico-participacion-elecciones-polarizadas_1795967365",
+      "published": "Sun, 29 Nov 2026 15:49:25 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
       "title": "Federico Zeballos vuelve a brillar en Brasil al ganar el Challenger de Florianópolis",
       "summary": "Lo hizo en la modalidad de dobles junto al brasileño Zormann. Se trata del título de parejas número 48 que consigue en el circuito profesional",
       "url": "https://eldeber.com.bo/deportes/federico-zeballos-vuelve-brillar-brasil-ganar-challenger-florianopolis_1795967325",
       "published": "Sun, 29 Nov 2026 15:48:46 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "París: Una barcaza choca contra un puente al pie de la Torre Eiffel",
+      "summary": "Según una fuente policial, un arquitecto observó daños en un pilar del puente, sin que sea afectada su estabilidad. Un procedimiento por fallo de tripulación fue abierto contra el capitán de la barcaza,",
+      "url": "https://eldeber.com.bo/rfi/paris-barcaza-choca-puente-pie-torre-eiffel_1795966601",
+      "published": "Sun, 29 Nov 2026 15:36:41 GMT"
     },
     {
       "category": "Bolivia",
@@ -148,6 +212,14 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
+      "title": "Ecuador celebra elecciones locales en un clima de violencia extrema",
+      "summary": "En Ecuador, las elecciones municipales y regionales de este domingo podrían llevar a un creciente control por parte de grupos criminales que han convertido al país en uno de los más violentos del continente americano",
+      "url": "https://eldeber.com.bo/rfi/ecuador-celebra-elecciones-locales-clima-violencia-extrema_1795961091",
+      "published": "Sun, 29 Nov 2026 14:04:51 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
       "title": "\"No dejemos para mañana lo que podemos amar hoy\": la Iglesia llama a vencer la indiferencia",
       "summary": "El padre Juan Crespo Gutiérrez exhortó a la población a renovar su fe con la fidelidad cotidiana, en el inicio del año litúrgico",
       "url": "https://eldeber.com.bo/santa-cruz/no-dejemos-manana-podemos-amar-hoy-iglesia-llama-vencer-indiferencia_1795959355",
@@ -176,38 +248,6 @@
       "summary": "Desde la incontinencia hasta el dolor crónico, millones de mujeres siguen sufriendo décadas después de dar a luz.",
       "url": "https://www.bbc.com/mundo/articles/cq78219yxeryo?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 29 Nov 2026 11:56:15 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "El líder conservador español Feijóo vota en Madrid con confianza en el sistema electoral",
-      "summary": "Están convocados 38,6 millones de electores, de los que 35,9 millones residen en España. Se elige a los 350 diputados del Congreso y 209 senadores en unos comicios generales anticipados. El nuevo Congreso elegirá, a su vez, al jefe del Ejecutivo para los cuatro años próximos",
-      "url": "https://eldeber.com.bo/mundo/lider-conservador-espanol-feijoo-vota-madrid-confianza-sistema-electoral_1795951978",
-      "published": "Sun, 29 Nov 2026 11:32:58 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Pedro Sánchez vota en Madrid y pide una gran participación \"por el futuro\" de España",
-      "summary": "Están convocados 38,6 millones de electores, de los que 35,9 millones residen en España. Se elige a los 350 diputados del Congreso y 209 senadores en unos comicios generales anticipados",
-      "url": "https://eldeber.com.bo/mundo/pedro-sanchez-vota-madrid-pide-gran-participacion-futuro-espana_1795951782",
-      "published": "Sun, 29 Nov 2026 11:29:42 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Abren los colegios electorales en España para las elecciones generales anticipadas",
-      "summary": "Los últimos sondeos electorales, publicados hace una semana, pronosticaban que la izquierda perdería el poder y gobernarían los conservadores con la colaboración de la extrema derecha",
-      "url": "https://eldeber.com.bo/mundo/abren-colegios-electorales-espana-elecciones-generales-anticipadas_1795951495",
-      "published": "Sun, 29 Nov 2026 11:24:55 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Por qué Hugh Glass, el cazador que fue brutalmente atacado por un oso e inmortalizado en el cine por DiCaprio, fascina a los historiadores",
-      "summary": "Uno de los pocos documentos escritos directamente relacionados con Glass es una carta que envió a los padres de otro trampero, John Gardner, que murió durante un enfrentamiento con los indígenas arikara a lo largo del río Misuri. En ella, Glass describe cómo resultó herido.",
-      "url": "https://eldeber.com.bo/bbc/hugh-glass-cazador-fue-brutalmente-atacado-oso-inmortalizado-cine-dicaprio-fascina-historiadores_1795950239",
-      "published": "Sun, 29 Nov 2026 11:03:59 GMT"
     },
     {
       "category": "Mundo",
@@ -244,14 +284,6 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Las visiones políticas contrapuestas que reflejan la España dividida que acude a las urnas este domingo",
-      "summary": "Una encuesta del CIS realizada en 2025 reveló que aproximadamente uno de cada cinco menores de 25 años tenía una opinión positiva de la dictadura",
-      "url": "https://eldeber.com.bo/bbc/visiones-politicas-contrapuestas-reflejan-espana-dividida-acude-urnas-este-domingo_1795925070",
-      "published": "Sun, 29 Nov 2026 04:04:30 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
       "title": "Santos pone a Miguel Terceros en la lista de posibles ventas para 2027",
       "summary": "El club brasileño proyecta recaudar más de 34 millones de dólares mediante la transferencia de futbolistas para la próxima temporada. Según medios partidarios, el boliviano aparece entre los jugadores que podrían salir debido a su escasa participación en el primer plantel.",
       "url": "https://eldeber.com.bo/deportes/santos-pone-miguel-terceros-lista-posibles-ventas-2027_1795909276",
@@ -264,38 +296,6 @@
       "summary": "Aunque el entrenador argentino tiene contrato vigente hasta finales de 2027, desde la dirigencia celeste aclararon que existe una cláusula de revisión que permitirá analizar su trabajo una vez concluya la temporada. La decisión final estará en manos del directorio.",
       "url": "https://eldeber.com.bo/deportes/continuidad-paulucci-blooming-esta-aire-dirigencia-evaluara_1795908026",
       "published": "Sat, 28 Nov 2026 23:20:26 GMT"
-    },
-    {
-      "category": "Deportes",
-      "source": "EL DEBER",
-      "title": "Bolívar y Always Ready protagonizarán una final anticipada por el título de la Liga",
-      "summary": "Los dos equipos llegan igualados con 60 puntos y se enfrentarán este domingo, desde las 17:15, en el estadio Hernando Siles. A falta de cuatro jornadas para el cierre del campeonato, el ganador dará un paso fundamental en la carrera por la corona.",
-      "url": "https://eldeber.com.bo/deportes/bolivar-always-ready-protagonizaran-final-anticipada-titulo-liga_1795907904",
-      "published": "Sat, 28 Nov 2026 23:18:24 GMT"
-    },
-    {
-      "category": "Deportes",
-      "source": "EL DEBER",
-      "title": "Bolivia va por el bronce ante Argentina y quiere cerrar el Mundial en el podio",
-      "summary": "La selección boliviana de talla baja afrontará este domingo su último compromiso en Marruecos 2026. La Verde se medirá con Argentina por el tercer puesto y buscará despedirse de la competencia con una medalla. El encuentro todavía no tiene horario oficial, aunque se estima que comience a las 12:00 (HB).",
-      "url": "https://eldeber.com.bo/deportes/bolivia-va-bronce-argentina-quiere-cerrar-mundial-podio_1795907815",
-      "published": "Sat, 28 Nov 2026 23:16:55 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Blooming se juega sus últimas cartas ante San Antonio",
-      "summary": "La academia cruceña recibirá este domingo a San Antonio, desde las 19:30, en el estadio Tahuichi Aguilera. Cristian Paulucci recuperó a varios futbolistas habituales titulares y espera que el equipo consiga una victoria que le permita seguir soñando con la clasificación a un torneo internacional.",
-      "url": "https://eldeber.com.bo/deportes/blooming-juega-ultimas-cartas-san-antonio_1795907674",
-      "published": "Sat, 28 Nov 2026 23:14:34 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Alejandra Áñez: “Me gusta pensar que tengo el mejor trabajo del mundo”",
-      "summary": "Entre la maternidad, los recuerdos familiares y el humor que la caracteriza, Alejandra Áñez revela su lado más personal y cuenta detalles de su primer drama teatral",
-      "url": "https://eldeber.com.bo/sociales/alejandra-anez-me-gusta-pensar-tengo-mejor-trabajo-mundo_1795902605",
-      "published": "Sat, 28 Nov 2026 21:50:05 GMT"
     },
     {
       "category": "Mundo",
@@ -436,7 +436,7 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "España vota en unas elecciones en las que se está registrando una participación récord",
+      "title": "España vota en unas elecciones en las que se está registrando la mayor participación de la historia en democracia",
       "summary": "España celebra elecciones generales, en unos comicios anticipados convocados por el presidente. Los principales candidatos son el propio Sánchez (PSOE), Alberto Núñez Feijóo (PP) y Santiago Abascal (Vox).",
       "url": "https://www.bbc.co.uk/mundo/live/ckregnpv7g02t?at_medium=RSS&at_campaign=rss",
       "published": ""
