@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T15:15:32.984059+00:00",
+  "updated": "2026-11-29T16:21:20.976540+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -8,14 +8,6 @@
       "summary": "Jane Collins casi había perdido la esperanza de ver a Michael Donovan y Richard Moore comparecer ante la justicia. Entonces fueron acusados de robar al hermano de un autor de un tiroteo masivo.",
       "url": "https://www.bbc.com/mundo/articles/c6174wy0l54eo?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 25 Nov 2026 23:49:27 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "Las lecciones que el regreso de Jensen Huang a Nvidia le enseña a Xi Jinping sobre cómo tratar a Trump",
-      "summary": "El regreso de Huang al frente de Nvidia no garantiza ningún alivio para Pekín, pero si le da pistas sobre cómo tratar a Trump.",
-      "url": "https://www.bbc.com/mundo/articles/cr930kp5eq12o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 24 Nov 2026 16:48:51 GMT"
     },
     {
       "category": "Mundo",
@@ -76,10 +68,42 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
+      "title": "Transporte no acude al diálogo con Gobierno e insiste en el paro como medida de presión",
+      "summary": "Desde que se eliminó la subvención al diésel, le precio del combustible fluctúa de acuerdo al mercado internacional. La última modificación del precio subió el valor del litro de Bs 17,95 a los Bs 20,57 que rigen actualmente",
+      "url": "https://eldeber.com.bo/pais/transporte-no-acude-dialogo-gobierno-insiste-paro-medida-presion_1795967822",
+      "published": "Sun, 29 Nov 2026 15:57:02 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Federico Zeballos vuelve a brillar en Brasil al ganar el Challenger de Florianópolis",
+      "summary": "Lo hizo en la modalidad de dobles junto al brasileño Zormann. Se trata del título de parejas número 48 que consigue en el circuito profesional",
+      "url": "https://eldeber.com.bo/deportes/federico-zeballos-vuelve-brillar-brasil-ganar-challenger-florianopolis_1795967325",
+      "published": "Sun, 29 Nov 2026 15:48:46 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Guatemala: Detienen a un excoronel por crímenes contra indígenas durante la guerra civil",
+      "summary": "Guatemala vivió por 36 años (1960-1996) un conflicto interno que enfrentó a las fuerzas de seguridad y grupos guerrilleros, con saldo de unos 200.000 muertos y desaparecidos, según Naciones Unidas",
+      "url": "https://eldeber.com.bo/rfi/guatemala-detienen-excoronel-crimenes-indigenas-guerra-civil_1795964672",
+      "published": "Sun, 29 Nov 2026 15:04:32 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
       "title": "Reportan más de 50 muertos en Birmania por bombardeos del Gobierno militar",
       "summary": "Los ataques llegan una semana después de que la Corte Internacional de Justicia (CIJ) declarara a Birmania responsable de genocidio contra la minoría musulmana rohinyá",
       "url": "https://eldeber.com.bo/mundo/reportan-50-muertos-birmania-bombardeos-gobierno-militar_1795963771",
       "published": "Sun, 29 Nov 2026 14:49:31 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "España: El miedo de los migrantes, ante la perspectiva de la extrema derecha en el gobierno",
+      "summary": "Están convocados 38,6 millones de electores, de los que 35,9 millones residen en España. Se elige a los 350 diputados del Congreso y 209 senadores en unos comicios generales anticipados. El nuevo Congreso elegirá, a su vez, al jefe del Ejecutivo para los cuatro años próximos",
+      "url": "https://eldeber.com.bo/rfi/espana-miedo-migrantes-perspectiva-extrema-derecha-gobierno_1795963223",
+      "published": "Sun, 29 Nov 2026 14:40:23 GMT"
     },
     {
       "category": "Bolivia",
@@ -104,6 +128,14 @@
       "summary": "Quedó aprehendido tras abrirse una nueva investigación en su contra. La investigación indaga su relación con los casos 'Roma' y Marset. Este domingo se define su situación legal",
       "url": "https://eldeber.com.bo/santa-cruz/ex-director-general-felcn-comparece-justicia-acusado-concusion_1795962004",
       "published": "Sun, 29 Nov 2026 14:20:04 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Influyentes inicia un nuevo ciclo y renueva la conducción",
+      "summary": "Mauricio Quiroz y Juan Manuel Ijurko asumen la conducción del programa matutino de EL DEBER. Desde su experiencia periodística encararán entrevistas y análisis de la actualidad informativa.",
+      "url": "https://eldeber.com.bo/santa-cruz/influyentes-inicia-nuevo-ciclo-renueva-conduccion_1795961106",
+      "published": "Sun, 29 Nov 2026 14:05:06 GMT"
     },
     {
       "category": "Mundo",
@@ -186,28 +218,12 @@
       "published": "Sun, 29 Nov 2026 11:03:53 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "El experimento con el que se intentó crear un superperro (y por qué fracasó)",
-      "summary": "La Segunda Guerra Mundial acababa de terminar y comenzaba una era dorada para la ciencia, con grandes cantidades de dinero destinadas a la investigación. Los científicos tenían libertad para pensar a lo grande, y pilas de dinero eran entregadas para proyectos sobre los que nadie hacía muchas preguntas",
-      "url": "https://eldeber.com.bo/bbc/experimento-intento-crear-superperro-fracaso_1795946394",
-      "published": "Sun, 29 Nov 2026 09:59:54 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "El experimento con el que se intentó crear un superperro (y por qué fracasó)",
       "summary": "Al terminar la Segunda Guerra Mundial, un grupo de científicos se embarcó en un proyecto inimaginable para la ciencia actual.",
       "url": "https://www.bbc.com/mundo/articles/ckq6n2yrvvd0o?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 29 Nov 2026 09:59:50 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Muere Mike Love, cofundador y cantante de The Beach Boys, a los 85 años",
-      "summary": "Los Beach Boys alcanzaron la fama con su primer álbum, \"Surfin' Safari\", en 1962, seguido un año después por \"Surfin' USA\". Sin embargo, su undécimo álbum de estudio, \"Pet Sounds\", publicado en 1966, es considerado por muchos como su mejor trabajo",
-      "url": "https://eldeber.com.bo/bbc/muere-mike-love-cofundador-cantante-the-beach-boys-85-anos_1795939213",
-      "published": "Sun, 29 Nov 2026 08:00:13 GMT"
     },
     {
       "category": "Mundo",
@@ -232,30 +248,6 @@
       "summary": "Una encuesta del CIS realizada en 2025 reveló que aproximadamente uno de cada cinco menores de 25 años tenía una opinión positiva de la dictadura",
       "url": "https://eldeber.com.bo/bbc/visiones-politicas-contrapuestas-reflejan-espana-dividida-acude-urnas-este-domingo_1795925070",
       "published": "Sun, 29 Nov 2026 04:04:30 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Dos puentes estratégicos están bajo amenaza por  las crecidas de los ríos",
-      "summary": "Las crecidas del Río Grande y del Yapacaní mantienen en alerta a municipios. En Okinawa urgen reforzar diques para proteger comunidades y campos, mientras en Yapacaní la erosión avanza hacia una planta de tratamiento de aguas residuales",
-      "url": "https://eldeber.com.bo/santa-cruz/dos-puentes-estrategicos-estan-amenaza-crecidas-rios_1795912643",
-      "published": "Sun, 29 Nov 2026 00:37:23 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Santa Cruz registra 107 nuevos casos de VIH",
-      "summary": "El acumulado es de 20.579 diagnósticos desde 1984. El 80% de las personas que tienen el virus están entre 15 y 39 años",
-      "url": "https://eldeber.com.bo/santa-cruz/santa-cruz-registra-107-nuevos-casos-vih_1795911345",
-      "published": "Sun, 29 Nov 2026 00:15:45 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "En una década, la producción  de las refinerías cayó un 59,4%",
-      "summary": "En medio de la crisis energética, el cambio en la política de subsidios y las dificultades de abastecimiento de combustibles, Bolivia procesa cada vez menos hidrocarburos en sus refinerías. La crisis se acentúa",
-      "url": "https://eldeber.com.bo/economia/decada-produccion-refinerias-cayo-59-4_1795910543",
-      "published": "Sun, 29 Nov 2026 00:02:23 GMT"
     },
     {
       "category": "Bolivia",
@@ -440,6 +432,14 @@
       "summary": "Analizamos, de cara a las elecciones generales del 29 de noviembre, por qué el crecimiento del PIB y el récord de empleo en España conviven con salarios que han perdido poder adquisitivo y una de las tasas de pobreza infantil más altas de Europa.",
       "url": "https://www.bbc.com/mundo/articles/c3rrgd44kqk2o?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 27 Nov 2026 04:53:27 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "España vota en unas elecciones en las que se está registrando una participación récord",
+      "summary": "España celebra elecciones generales, en unos comicios anticipados convocados por el presidente. Los principales candidatos son el propio Sánchez (PSOE), Alberto Núñez Feijóo (PP) y Santiago Abascal (Vox).",
+      "url": "https://www.bbc.co.uk/mundo/live/ckregnpv7g02t?at_medium=RSS&at_campaign=rss",
+      "published": ""
     }
   ]
 }
