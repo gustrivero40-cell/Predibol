@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T00:16:56.355566+00:00",
+  "updated": "2026-11-29T01:50:54.954183+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -104,6 +104,22 @@
       "summary": "La superficie del asteroide se transformó después de que una nave espacial se estrellara deliberadamente contra él hace cuatro años.",
       "url": "https://www.bbc.com/mundo/articles/ck1l0j9lg0l7o?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 26 Nov 2026 02:44:48 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Nacional Potosí goleó a los juveniles de Oriente Petrolero",
+      "summary": "El equipo refinero perdió 5-0 en la Villa Imperial, en un partido donde sintió el desgaste físico y terminó cediendo ante la contundencia del local.",
+      "url": "https://eldeber.com.bo/deportes/nacional-potosi-goleo-juveniles-oriente-petrolero_1795915790",
+      "published": "Sun, 29 Nov 2026 01:29:52 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Trinidad: policía protagoniza crimen pasional y asesina a dos personas",
+      "summary": "El fiscal departamental de Beni, Orlando Aramayo, ofreció detalles del hecho. El presunto agresor está detenido en espera de los informes y la declaración preliminar",
+      "url": "https://eldeber.com.bo/pais/trinidad-policia-protagoniza-crimen-pasional-asesina-dos-personas_1795913891",
+      "published": "Sun, 29 Nov 2026 00:58:11 GMT"
     },
     {
       "category": "Bolivia",
@@ -266,28 +282,12 @@
       "published": "Sat, 28 Nov 2026 19:30:47 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Paz considera que la protección del lago Titicaca es una oportunidad de cooperación y desarrollo para el país",
-      "summary": "En el marco de los acuerdos alcanzados con Perú, el mandatario destacó el potencial del lago Titicaca como espacio estratégico para la protección de los recursos naturales y la generación de oportunidades de financiamiento internacional",
-      "url": "https://eldeber.com.bo/pais/paz-considera-proteccion-lago-titicaca-oportunidad-cooperacion-desarrollo-pais_1795891791",
-      "published": "Sat, 28 Nov 2026 18:49:51 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "\"Ni EE.UU. llegó tan lejos\": por qué Costa Rica le impidió la entrada al país a Francesca Albanese, relatora especial de la ONU para los territorios palestinos",
       "summary": "Albanese había sido invitada al país para recibir este viernes un doctorado honoris causa por la Universidad de Costa Rica, desde donde dijeron que \"lamentan profundamente esta situación\".",
       "url": "https://www.bbc.com/mundo/articles/cmpqrv8e8n32o?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 28 Nov 2026 16:05:13 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Perú y Ecuador, azotados por inundaciones gigantescas atribuidas a El Niño",
-      "summary": "Perú declaró en emergencia a inicios de mes a 1.380 distritos de los más de 1.800 que tiene el país. Más de 9,3 millones de personas, casi un tercio de la población de Perú, están expuestas a un alto riesgo de inundaciones y deslizamientos de tierras",
-      "url": "https://eldeber.com.bo/rfi/peru-ecuador-azotados-inundaciones-gigantescas-atribuidas-nino_1795880520",
-      "published": "Sat, 28 Nov 2026 15:42:00 GMT"
     },
     {
       "category": "Bolivia",
