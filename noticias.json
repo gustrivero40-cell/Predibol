@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T11:59:10.702553+00:00",
+  "updated": "2026-11-30T13:20:39.754768+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -114,22 +114,6 @@
       "published": "Sun, 29 Nov 2026 21:13:12 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "La educación boliviana rumbo al 2027",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/educacion-boliviana-rumbo-2027_1795986593",
-      "published": "Sun, 29 Nov 2026 21:09:53 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Cuando “diputado que no llora no mama” se vuelve amenaza",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/cuando-diputado-no-llora-no-mama-vuelve-amenaza_1795986381",
-      "published": "Sun, 29 Nov 2026 21:06:21 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "\"Espero que otras mujeres se sientan más empoderadas para defenderse\": las complicaciones del parto que nunca desaparecen",
@@ -152,14 +136,6 @@
       "summary": "Al terminar la Segunda Guerra Mundial, un grupo de científicos se embarcó en un proyecto inimaginable para la ciencia actual.",
       "url": "https://www.bbc.com/mundo/articles/ckq6n2yrvvd0o?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 29 Nov 2026 09:59:50 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "Muere a los 85 años Mike Love, cofundador y cantante de The Beach Boys",
-      "summary": "Era conocido por los éxitos de la banda estadounidense, entre los que se incluyen \"California Girls\", \"Good Vibrations\" y \"I Get Around\".",
-      "url": "https://www.bbc.com/mundo/articles/c68j4m2w8e7xo?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 29 Nov 2026 07:31:01 GMT"
     },
     {
       "category": "Mundo",
@@ -218,12 +194,92 @@
       "published": "Sat, 28 Nov 2026 03:21:41 GMT"
     },
     {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Paulucci reconoce que está bajo evaluación y no asegura su continuidad en Blooming",
+      "summary": "El entrenador de Blooming reconoció que su trabajo está bajo evaluación y evitó asegurar su continuidad para la próxima temporada. Sus declaraciones se dieron después de que un dirigente anunciara que la permanencia del cuerpo técnico será definida al final del torneo.",
+      "url": "https://eldeber.com.bo/deportes/paulucci-reconoce-esta-evaluacion-no-asegura-continuidad-blooming_1796044702",
+      "published": "Mon, 30 Nov 2026 13:18:22 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Manuel Neuer dice que tiene previsto retirarse al final de esta temporada",
+      "summary": "El guardameta internacional alemán Manuel Neuer dijo este domingo que lo más probable es que su carrera como futbolista profesional termine al final de esta temporada.",
+      "url": "https://eldeber.com.bo/deportes/manuel-neuer-dice-tiene-previsto-retirarse-final-esta-temporada_1796044516",
+      "published": "Mon, 30 Nov 2026 13:15:16 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Blooming sigue en carrera y Paulucci apunta al premio internacional",
+      "summary": "El técnico de Blooming valoró el triunfo por 2-0 sobre San Antonio de Bulo Bulo y reconoció que el equipo todavía depende de otros resultados para alcanzar un premio internacional.",
+      "url": "https://eldeber.com.bo/deportes/blooming-sigue-carrera-paulucci-apunta-premio-internacional_1796044507",
+      "published": "Mon, 30 Nov 2026 13:15:07 GMT"
+    },
+    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "Pedro Sánchez renuncia a la jefatura del PSOE luego de perder las elecciones generales en España",
       "summary": "El político, que ha gobernado desde 2018, anunció que también dejará su acta de diputado.",
       "url": "https://www.bbc.com/mundo/articles/c9143p78m07yo?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 30 Nov 2026 11:55:51 GMT"
+      "published": "Mon, 30 Nov 2026 13:13:43 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Ministerio de Trabajo dispone 30 minutos de tolerancia para trabajadores afectados por el paro del transporte",
+      "summary": "La disposición será de cumplimiento obligatorio en los municipios y zonas donde se verifique la reducción del servicio o el bloqueo de vías.",
+      "url": "https://eldeber.com.bo/pais/ministerio-trabajo-dispone-30-minutos-tolerancia-trabajadores-afectados-paro-transporte_1796044286",
+      "published": "Mon, 30 Nov 2026 13:11:26 GMT"
+    },
+    {
+      "category": "Deportes",
+      "source": "EL DEBER",
+      "title": "Esta selección dio la talla",
+      "summary": "El combinado nacional tuvo que pasar una odisea previo al viaje, buscando recursos económicos para trasladarse hasta la sede del Mundial en Rabat, Marruecos",
+      "url": "https://eldeber.com.bo/deportes/esta-seleccion-dio-talla_1796044014",
+      "published": "Mon, 30 Nov 2026 13:06:54 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "El diésel tendrá un nuevo precio cada lunes; Zamora pide al transporte esperar a las variaciones",
+      "summary": "La cotización del combustible podrá subir o bajar semanalmente mediante una fórmula variable. El ministro de Obras Públicas pidió al sector transporte no adelantarse con medidas de presión.",
+      "url": "https://eldeber.com.bo/pais/diesel-tendra-nuevo-precio-cada-lunes-zamora-pide-transporte-esperar-variaciones_1796043304",
+      "published": "Mon, 30 Nov 2026 12:55:04 GMT"
+    },
+    {
+      "category": "Deportes",
+      "source": "BBC Mundo",
+      "title": "Elecciones en España: el conservador Partido Popular logra la victoria y podrá gobernar con el apoyo de la extrema derecha de Vox",
+      "summary": "Tras una jornada de participación histórica, España gira a la derecha. PP y Vox obtienen 184 escaños, superando así con holgura la mayoría que necesitan para gobernar.",
+      "url": "https://www.bbc.com/mundo/articles/cwgklzygd5gno?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 30 Nov 2026 12:54:07 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Los altibajos de la era Óscar Villegas",
+      "summary": "La FBF tomará decisiones sobre  el trabajo de dos años y cuatro meses del técnico al mando de la Verde. El estratega defiende su labor y dice que poner punto final sería un retroceso",
+      "url": "https://eldeber.com.bo/deportes/altibajos-era-oscar-villegas_1796043214",
+      "published": "Mon, 30 Nov 2026 12:53:34 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Ronald Raldes : “Mi segunda gestión fue saboteada”",
+      "summary": "El presidente de Oriente Petrolero rompe el silencio y responde sobre las deudas, las acusaciones, los conflictos dirigenciales y la crisis institucional que atraviesa el club",
+      "url": "https://eldeber.com.bo/deportes/ronald-raldes-segunda-gestion-fue-saboteada_1796042745",
+      "published": "Mon, 30 Nov 2026 12:45:45 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "La creciente moda en Europa de los autos pequeños que no circulan a más de 45km/h",
+      "summary": "Antes considerados coches para personas mayores y residentes de zonas rurales, los coches pequeños están ganando popularidad entre un público más joven.",
+      "url": "https://www.bbc.com/mundo/articles/ckqx52y1r85xo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 30 Nov 2026 12:15:28 GMT"
     },
     {
       "category": "Bolivia",
@@ -242,44 +298,28 @@
       "published": "Mon, 30 Nov 2026 11:22:29 GMT"
     },
     {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Pedro Sánchez renuncia a la jefatura del PSOE luego de perder las elecciones generales en España",
+      "summary": "Durante una reunión del Comité Federal del partido celebrada en la mañana de este lunes, el dirigente también anunció que renunciará a su acta de diputado, por lo que no formará parte del nuevo Congreso que se constituirá en las próximas semanas.",
+      "url": "https://eldeber.com.bo/bbc/pedro-sanchez-renuncia-jefatura-psoe-luego-perder-elecciones-generales-espana_1796036965",
+      "published": "Mon, 30 Nov 2026 11:09:25 GMT"
+    },
+    {
+      "category": "Deportes",
+      "source": "EL DEBER",
+      "title": "El Partido Popular español celebra su victoria electoral, pero ¿logrará llegar a un acuerdo para gobernar con Vox?",
+      "summary": "Tras años de creciente polarización política en España, el líder conservador intentó proyectar una imagen de unidad y presentarse como un dirigente capaz de gobernar para todo el país.",
+      "url": "https://eldeber.com.bo/bbc/partido-popular-espanol-celebra-victoria-electoral-lograra-llegar-acuerdo-gobernar-vox_1796035156",
+      "published": "Mon, 30 Nov 2026 10:39:16 GMT"
+    },
+    {
       "category": "Deportes",
       "source": "BBC Mundo",
-      "title": "Análisis BBC: el Partido Popular español celebra su victoria electoral, pero ¿logrará llegar a un acuerdo para gobernar con Vox?",
-      "summary": "El PP ya colabora con el partido de extrema derecha en cuatro regiones, pero gobernar a nivel nacional sería muy diferente. Análisis.",
+      "title": "Análisis de la BBC: el Partido Popular español celebra su victoria electoral, pero ¿logrará llegar a un acuerdo para gobernar con Vox?",
+      "summary": "El PP ya colabora con el partido de extrema derecha en cuatro regiones, pero gobernar a nivel nacional sería muy diferente.",
       "url": "https://www.bbc.com/mundo/articles/ckz74pl1n50wo?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 30 Nov 2026 10:39:12 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "ANH ajusta a la baja el precio del litro de diésel y lo establece en Bs.18,86",
-      "summary": "En un comunicado de la ANH se informa sobre la reducción del precio del litro de diésel fruto de la mejora en las condiciones de mercado. El sector transporte argumentaba que la subida del carburante motivaba el paro previsto para este lunes",
-      "url": "https://eldeber.com.bo/pais/anh-ajusta-baja-precio-litro-diesel-bs-18-86_1796012795",
-      "published": "Mon, 30 Nov 2026 04:26:35 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Policía acusado de doble homicidio en Trinidad guardará detención en la cárcel de Palmasola",
-      "summary": "La justicia de Beni determinó que el oficial que cometió el doble crimen, sea trasladado al departamento de Santa Cruz, donde cumplirá su detención preventiva",
-      "url": "https://eldeber.com.bo/pais/policia-acusado-doble-homicidio-trinidad-guardara-detencion-carcel-palmasola_1796005130",
-      "published": "Mon, 30 Nov 2026 02:18:50 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Blooming respiró en el final y sumó un triunfo clave ante San Antonio",
-      "summary": "Después de un partido trabado y con pocas ideas en ataque, Menacho y Garcés aparecieron para darle la victoria por 2-0 a la Academia cruceña en la fecha 27.",
-      "url": "https://eldeber.com.bo/deportes/blooming-respiro-final-sumo-triunfo-clave-san-antonio_1796004780",
-      "published": "Mon, 30 Nov 2026 02:13:00 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Canob rechaza que se minimice el abandono del cuerpo de un indígena ayoreo",
-      "summary": "El hombre falleció por causas naturales, según la Policía. Su cuerpo fue abandonado en una bolsa de yute en inmediaciones de la comunidad Degüi",
-      "url": "https://eldeber.com.bo/santa-cruz/canob-rechaza-minimice-abandono-cuerpo-indigena-ayoreo_1796004306",
-      "published": "Mon, 30 Nov 2026 02:05:06 GMT"
     },
     {
       "category": "Bolivia",
@@ -308,42 +348,18 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Paz saluda el triunfo de Núñez Feijóo y expresa su disposición a trabajar con el Gobierno español",
-      "summary": "\"España sabe que tiene en Bolivia un país amigo, con las puertas abiertas y mucho por hacer juntos”, escribió el mandatario boliviano, en sus redes sociales.",
-      "url": "https://eldeber.com.bo/pais/paz-saluda-triunfo-nunez-feijoo-expresa-disposicion-trabajar-gobierno-espanol_1796002505",
-      "published": "Mon, 30 Nov 2026 01:35:05 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
       "title": "Cara a cara",
       "summary": "",
       "url": "https://eldeber.com.bo/opinion/cara-cara_1796002462",
       "published": "Mon, 30 Nov 2026 01:34:22 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "3 claves de la victoria de la derecha en las elecciones en España (y qué puede cambiar si Vox entra en el gobierno)",
-      "summary": "Los dos anteriores presidentes del PP, José María Aznar (1996-2004) y Mariano Rajoy (2011-18), gobernaron siempre en solitario, incluso cuando la aritmética parlamentaria les obligó a pactar con otros partidos",
-      "url": "https://eldeber.com.bo/bbc/3-claves-victoria-derecha-elecciones-espana-puede-cambiar-si-vox-entra-gobierno_1796001983",
-      "published": "Mon, 30 Nov 2026 01:26:23 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "Las claves de la victoria de la derecha en las elecciones en España (y qué puede cambiar si Vox entra en el gobierno)",
+      "title": "Las claves de la victoria de la derecha en las elecciones de España (y qué puede cambiar si Vox entra en el gobierno)",
       "summary": "Tras ocho años de Pedro Sánchez en el poder, el PP de Alberto Núñez Feijóo necesita el apoyo de Vox para gobernar España, y ese pacto podría marcar las políticas del nuevo ejecutivo en inmigración, vivienda e impuestos.",
       "url": "https://www.bbc.com/mundo/articles/cx8dve3p7918o?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 30 Nov 2026 01:22:40 GMT"
-    },
-    {
-      "category": "Deportes",
-      "source": "EL DEBER",
-      "title": "Quién es Santiago Abascal y cómo convirtió a Vox de partido marginal en una fuerza decisiva para que la derecha gobierne en España",
-      "summary": "La infancia de Abascal coincidió con lo que históricamente se conoce como \"los años de plomo\" en España, el periodo marcado por los atentados, secuestros y asesinatos de la banda armada ETA, que abogaba de forma violenta por la independencia del País Vasco",
-      "url": "https://eldeber.com.bo/bbc/quien-santiago-abascal-convirtio-vox-partido-marginal-fuerza-decisiva-derecha-gobierne-espana_1796000418",
-      "published": "Mon, 30 Nov 2026 01:00:18 GMT"
     },
     {
       "category": "Deportes",
@@ -352,14 +368,6 @@
       "summary": "Santiago Abascal creció amenazado por ETA y fundó Vox hace poco más de una década. Ahora tiene la llave para sacar a Pedro Sánchez del gobierno de España.",
       "url": "https://www.bbc.com/mundo/articles/cmpdw2vx67d6o?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 30 Nov 2026 01:00:12 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Líderes de Libre y Unidad celebran la victoria de Feijóo en España",
-      "summary": "Alberto Núñez Feijóo, líder del Partido Popular (PP), se impuso en las elecciones generales de España. El resultado abre la posibilidad de un cambio de Gobierno.",
-      "url": "https://eldeber.com.bo/pais/lideres-libre-unidad-celebran-victoria-feijoo-espana_1796000245",
-      "published": "Mon, 30 Nov 2026 00:57:25 GMT"
     },
     {
       "category": "Mundo",
@@ -376,14 +384,6 @@
       "summary": "La derrota del presidente español en las elecciones muestra los límites de su capacidad de remontada y abre un cambio de ciclo en su país.",
       "url": "https://www.bbc.com/mundo/articles/cqy7rekekpr2o?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 30 Nov 2026 00:13:52 GMT"
-    },
-    {
-      "category": "Deportes",
-      "source": "BBC Mundo",
-      "title": "Elecciones en España: el conservador Partido Popular logra la victoria y podrá gobernar con el apoyo de la extrema derecha de Vox",
-      "summary": "Tras una jornada de participación histórica, España gira a la derecha. PP y Vox obtienen184 escaños, superando así con holgura la mayoría que necesitan para gobernar.",
-      "url": "https://www.bbc.com/mundo/articles/cwgklzygd5gno?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 30 Nov 2026 00:11:26 GMT"
     },
     {
       "category": "Bolivia",
