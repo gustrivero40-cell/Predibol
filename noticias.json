@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T16:00:30.065318+00:00",
+  "updated": "2026-11-30T17:31:59.333910+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -68,22 +68,6 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "\"Estoy aquí para hablar de Palestina, si la noticia soy yo no habré tenido éxito\": Francesca Albanese llega a México tras serle negado el ingreso a Costa Rica",
-      "summary": "La jurista italiana calificó de “asqueroso” el trato recibido de las autoridades del país centroamericano.",
-      "url": "https://www.bbc.com/mundo/articles/cqwy4wwde8l4o?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 28 Nov 2026 19:30:47 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "\"Ni EE.UU. llegó tan lejos\": por qué Costa Rica le impidió la entrada al país a Francesca Albanese, relatora especial de la ONU para los territorios palestinos",
-      "summary": "Albanese había sido invitada al país para recibir este viernes un doctorado honoris causa por la Universidad de Costa Rica, desde donde dijeron que \"lamentan profundamente esta situación\".",
-      "url": "https://www.bbc.com/mundo/articles/cmpqrv8e8n32o?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 28 Nov 2026 16:05:13 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
       "title": "El Tribunal del Mar rechaza el reclamo de Argentina para frenar Sea Lion, el proyecto petrolero británico en las islas Malvinas/Falklands",
       "summary": "El gobierno de Javier Milei ha calificado el proyecto como un \"peligro claro y urgente\" que permitiría afianzar la \"ocupación\" de las islas.",
       "url": "https://www.bbc.com/mundo/articles/ck7v21npjpz5o?at_medium=RSS&at_campaign=rss",
@@ -124,10 +108,106 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
+      "title": "Club de Buceo de la Armada muestra los secretos del Titicaca: registran formaciones rocosas y a la emblemática rana gigante",
+      "summary": "Los buceadores lograron captar a la rana gigante del Titicaca (Telmatobius culeus)",
+      "url": "https://eldeber.com.bo/la-paz/buzos-armada-muestran-secretos-titicaca-registran-formaciones-rocosas-emblematica-rana-gigante_1796058991",
+      "published": "Mon, 30 Nov 2026 17:17:49 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Rodrigo Paz defiende el precio variable del diésel y lo compara con el dólar flexible",
+      "summary": "En medio de las protestas contra el Decreto Supremo 5716, el presidente aseguró que Bolivia debe adecuarse a la economía mundial. \"Las medidas hay que entenderlas de buena manera\", pidió el presidente boliviano.",
+      "url": "https://eldeber.com.bo/pais/rodrigo-paz-defiende-precio-variable-diesel-compara-dolar-flexible_1796058937",
+      "published": "Mon, 30 Nov 2026 17:15:37 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "La Federación de Choferes de Bolivia no acudirá al diálogo propuesto por el Gobierno",
+      "summary": "Este mediodía todavía no se ha tomado una determinación de los choferes que están acatando el paro respecto a cómo se va a actuar el día de mañana, no se ha definido si seguirá el paro, o no.",
+      "url": "https://eldeber.com.bo/pais/federacion-choferes-bolivia-no-acudira-dialogo-propuesto-gobierno_1796058226",
+      "published": "Mon, 30 Nov 2026 17:03:46 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Un terremoto de magnitud 6,8 sacude el sur de México y se siente en la capital",
+      "summary": "El temblor, que de momento no ha causado daños graves, también se sintió en la vecina Guatemala.",
+      "url": "https://www.bbc.com/mundo/articles/cqevr1nykxg7o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 30 Nov 2026 16:53:36 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "“No es un capricho”: diésel podrá subir o bajar según el mercado internacional",
+      "summary": "El ministro de Hidrocarburos, Marcelo Blanco, explicó que el Decreto Supremo 5716 establece ajustes cuando las variaciones internacionales superan el 5%. La autoridad defendió la fórmula de cálculo y señaló que mantener la subvención representa un gasto de $us 200 millones.",
+      "url": "https://eldeber.com.bo/economia/no-capricho-diesel-podra-subir-bajar-mercado-internacional_1796056940",
+      "published": "Mon, 30 Nov 2026 16:42:20 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Quiénes son los grandes ganadores y perdedores de las elecciones en España",
+      "summary": "Alberto Núñez Feijóo es el probable próximo presidente del gobierno español después de que los votantes pusieran fin el domingo a los ocho años de mandato de Pedro Sánchez. Estas son algunas de las figuras que mejor y peor paradas quedaron tras los comicios.",
+      "url": "https://www.bbc.com/mundo/articles/ckjwj99ewqvjo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 30 Nov 2026 16:35:04 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Policía despeja una ruta en Santa Cruz (La Guardia) y activa operativos para liberar las carreteras del país",
+      "summary": "Efectivos policiales lograron liberar el paso en el Km 13, por la Doble Vía a la Guardia (Santa Cruz). También hubo desbloqueos en carreteras de La Paz. Bolivia se encuentra en estado de excepción.",
+      "url": "https://eldeber.com.bo/pais/policia-despeja-ruta-santa-cruz-guardia-activa-operativos-liberar-carreteras-pais_1796055806",
+      "published": "Mon, 30 Nov 2026 16:23:26 GMT"
+    },
+    {
+      "category": "Deportes",
+      "source": "EL DEBER",
+      "title": "El plantel refinero espera el pago o tomará medidas antes del duelo con Bolívar",
+      "summary": "Alejandro Torres y Nahuel Roldán se refirieron a la situación económica del plantel refinero, que recibió el 25% de una cuota pendiente. Los jugadores esperan que el pago se complete entre este lunes y martes, antes del partido ante Bolívar.",
+      "url": "https://eldeber.com.bo/deportes/plantel-refinero-espera-pago-tomara-medidas-antes-duelo-bolivar_1796055650",
+      "published": "Mon, 30 Nov 2026 16:20:50 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "La Policía aprehende a 18 personas y anuncia operativos para levantar los bloqueos",
+      "summary": "El comandante de la Policía Boliviana informó que 18 personas fueron aprehendidas en El Alto y Oruro. La institución desplegó operativos en coordinación con las Fuerzas Armadas y advirtió que no permitirá la interrupción de las carreteras durante la vigencia del estado de excepción.",
+      "url": "https://eldeber.com.bo/pais/policia-aprehende-18-transportistas-anuncia-operativos-levantar-bloqueos_1796055419",
+      "published": "Mon, 30 Nov 2026 16:16:59 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
       "title": "Aprehendieron al ex ministro de Defensa Javier Zavaleta por el 'caso radares'",
       "summary": "La exautoridad ahora aguarda por la audiencia de medidas cautelares",
       "url": "https://eldeber.com.bo/la-paz/aprehendieron-ex-ministro-defensa-javier-zavaleta_1796053623",
       "published": "Mon, 30 Nov 2026 15:48:52 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Villa Montes: investigan como feminicidio la muerte de una mujer de 80 años hallada con signos de violencia",
+      "summary": "Sus familiares la hallaron sin vida y durante la preparación para su velorio, evidenciaron los signos de violencia. El caso fue reportado a las autoridades y la autopsia determinó como causa de muerte, asfixia mecánica por estrangulamiento",
+      "url": "https://eldeber.com.bo/pais/villa-montes-investigan-feminicidio-muerte-mujer-80-anos-hallada-signos-violencia_1796053528",
+      "published": "Mon, 30 Nov 2026 15:45:28 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Tras amenaza en el Palacio de Justicia, la Policía refuerza los controles con más personal y canes",
+      "summary": "El TDJ y la Policía coordinaron implementar más efectivos, tener a disposición bomberos hasta canes adiestrados. Aún investigan en busca de identificar a la persona que dejó un mensaje de advertencia en el edificio judicial de Santa Cruz",
+      "url": "https://eldeber.com.bo/santa-cruz/amenaza-palacio-justicia-policia-refuerza-controles-personal-canes_1796052882",
+      "published": "Mon, 30 Nov 2026 15:34:42 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "La rebaja del diésel no frena las protestas y el transporte mantiene los bloqueos en varias regiones",
+      "summary": "El litro del combustible bajó de Bs 20,57 a Bs 18,86 desde este lunes, pero sigue por encima de los Bs 17,95 que regían anteriormente. El transporte exige la abrogación del Decreto Supremo 5716 y cuestiona la variación semanal del precio",
+      "url": "https://eldeber.com.bo/economia/rebaja-diesel-no-frena-protestas-transporte-mantiene-bloqueos-varias-regiones_1796052411",
+      "published": "Mon, 30 Nov 2026 15:26:51 GMT"
     },
     {
       "category": "Bolivia",
@@ -252,34 +332,10 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Ministerio de Trabajo dispone 30 minutos de tolerancia para trabajadores afectados por el paro del transporte",
-      "summary": "La disposición será de cumplimiento obligatorio en los municipios y zonas donde se verifique la reducción del servicio o el bloqueo de vías.",
-      "url": "https://eldeber.com.bo/pais/ministerio-trabajo-dispone-30-minutos-tolerancia-trabajadores-afectados-paro-transporte_1796044286",
-      "published": "Mon, 30 Nov 2026 13:11:26 GMT"
-    },
-    {
-      "category": "Deportes",
-      "source": "EL DEBER",
-      "title": "Esta selección dio la talla",
-      "summary": "El combinado nacional tuvo que pasar una odisea previo al viaje, buscando recursos económicos para trasladarse hasta la sede del Mundial en Rabat, Marruecos",
-      "url": "https://eldeber.com.bo/deportes/esta-seleccion-dio-talla_1796044014",
-      "published": "Mon, 30 Nov 2026 13:06:54 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
       "title": "San Julián reporta el segundo punto de bloqueo en Santa Cruz",
       "summary": "Transportistas y productores instalaron la medida en la carretera que conecta Santa Cruz con Beni",
       "url": "https://eldeber.com.bo/santa-cruz/san-julian-reporta-segundo-punto-bloqueo-santa-cruz_1796043560",
       "published": "Mon, 30 Nov 2026 12:59:20 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "El diésel tendrá un nuevo precio cada lunes; Zamora pide al transporte esperar a las variaciones",
-      "summary": "La cotización del combustible podrá subir o bajar semanalmente mediante una fórmula variable. El ministro de Obras Públicas pidió al sector transporte no adelantarse con medidas de presión.",
-      "url": "https://eldeber.com.bo/pais/diesel-tendra-nuevo-precio-cada-lunes-zamora-pide-transporte-esperar-variaciones_1796043304",
-      "published": "Mon, 30 Nov 2026 12:55:04 GMT"
     },
     {
       "category": "Deportes",
@@ -290,22 +346,6 @@
       "published": "Mon, 30 Nov 2026 12:54:07 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Los altibajos de la era Óscar Villegas",
-      "summary": "La FBF tomará decisiones sobre  el trabajo de dos años y cuatro meses del técnico al mando de la Verde. El estratega defiende su labor y dice que poner punto final sería un retroceso",
-      "url": "https://eldeber.com.bo/deportes/altibajos-era-oscar-villegas_1796043214",
-      "published": "Mon, 30 Nov 2026 12:53:34 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Ronald Raldes : “Mi segunda gestión fue saboteada”",
-      "summary": "El presidente de Oriente Petrolero rompe el silencio y responde sobre las deudas, las acusaciones, los conflictos dirigenciales y la crisis institucional que atraviesa el club",
-      "url": "https://eldeber.com.bo/deportes/ronald-raldes-segunda-gestion-fue-saboteada_1796042745",
-      "published": "Mon, 30 Nov 2026 12:45:45 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "La creciente moda en Europa de los autos pequeños que no circulan a más de 45km/h",
@@ -314,52 +354,12 @@
       "published": "Mon, 30 Nov 2026 12:15:28 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Las Fuerzas Armadas activan despliegue preventivo ante anuncio de paro y movilizaciones del transporte",
-      "summary": "En coordinación con la Policía, buscan evitar perjuicios a la población ante la medida del sector movilizado. Realizarán el resguardo en puntos críticos e infraestructuras y contribuirán a garantizar la libre circulación",
-      "url": "https://eldeber.com.bo/pais/fuerzas-armadas-activan-despliegue-preventivo-anuncio-paro-movilizaciones-transporte_1796039116",
-      "published": "Mon, 30 Nov 2026 11:45:16 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Baja el precio del diésel, pero Santa Cruz registra un punto de bloqueo en la Doble Vía a La Guardia",
-      "summary": "Aunque el litro del combustible pasó de Bs 20,57 a Bs 18,86, sectores movilizados mantienen sus medidas de presión. En Santa Cruz, ya se instaló un punto de bloqueo.",
-      "url": "https://eldeber.com.bo/santa-cruz/baja-precio-diesel-santa-cruz-registra-punto-bloqueo-doble-via-guardia_1796037749",
-      "published": "Mon, 30 Nov 2026 11:22:29 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Pedro Sánchez renuncia a la jefatura del PSOE luego de perder las elecciones generales en España",
-      "summary": "Durante una reunión del Comité Federal del partido celebrada en la mañana de este lunes, el dirigente también anunció que renunciará a su acta de diputado, por lo que no formará parte del nuevo Congreso que se constituirá en las próximas semanas.",
-      "url": "https://eldeber.com.bo/bbc/pedro-sanchez-renuncia-jefatura-psoe-luego-perder-elecciones-generales-espana_1796036965",
-      "published": "Mon, 30 Nov 2026 11:09:25 GMT"
-    },
-    {
-      "category": "Deportes",
-      "source": "EL DEBER",
-      "title": "El Partido Popular español celebra su victoria electoral, pero ¿logrará llegar a un acuerdo para gobernar con Vox?",
-      "summary": "Tras años de creciente polarización política en España, el líder conservador intentó proyectar una imagen de unidad y presentarse como un dirigente capaz de gobernar para todo el país.",
-      "url": "https://eldeber.com.bo/bbc/partido-popular-espanol-celebra-victoria-electoral-lograra-llegar-acuerdo-gobernar-vox_1796035156",
-      "published": "Mon, 30 Nov 2026 10:39:16 GMT"
-    },
-    {
       "category": "Deportes",
       "source": "BBC Mundo",
       "title": "Análisis de la BBC: el Partido Popular español celebra su victoria electoral, pero ¿logrará llegar a un acuerdo para gobernar con Vox?",
       "summary": "El PP ya colabora con el partido de extrema derecha en cuatro regiones, pero gobernar a nivel nacional sería muy diferente.",
       "url": "https://www.bbc.com/mundo/articles/ckz74pl1n50wo?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 30 Nov 2026 10:39:12 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Santa Cruz cambia el paro por una marcha, mientras el Gobierno insiste en dialogar",
-      "summary": "El transporte urbano cruceño mantendrá sus micros en circulación. Se ratifica el paro nacional y el Gobierno llama a un nuevo encuentro hoy, desde las 14:00",
-      "url": "https://eldeber.com.bo/santa-cruz/santa-cruz-cambia-paro-marcha-mientras-gobierno-insiste-dialogar_1796003846",
-      "published": "Mon, 30 Nov 2026 01:57:26 GMT"
     },
     {
       "category": "Mundo",
