@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T20:20:12.126619+00:00",
+  "updated": "2026-11-30T21:25:48.198960+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -76,14 +76,6 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "De España a Uruguay, la herramienta interactiva que permite ver la crisis global de vivienda país por país (y las posibles soluciones)",
-      "summary": "Analizamos por qué la vivienda se ha vuelto inaccesible para muchos a través de historias de España, Nigeria e India, entrevistas con expertos y datos interactivos.",
-      "url": "https://www.bbc.com/mundo/articles/cjwy5vr4359xo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 28 Nov 2026 12:49:14 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
       "title": "¿Por qué la temperatura corporal de los humanos se ha reducido en los últimos 150 años?",
       "summary": "Al parecer, la temperatura corporal promedio de los seres humanos solía ser más alta que ahora. Los científicos aún investigan la razón exacta.",
       "url": "https://www.bbc.com/mundo/articles/c62kek7gyy3qo?at_medium=RSS&at_campaign=rss",
@@ -104,6 +96,70 @@
       "summary": "La instalación de paneles solares por parte de los ciudadanos ha contribuido a aumentar la cuota de energía solar en la electricidad de Pakistán del 1% al 28%. Pero también hay serios problemas.",
       "url": "https://www.bbc.com/mundo/articles/c9y7rgpe5dp8o?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 28 Nov 2026 03:21:41 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Mineros cambia de técnico a días de jugarse el ascenso ante San Juan",
+      "summary": "Francisco Argüello renunció tras el empate 2-2 en Potosí. Alberto Illanes asumirá la conducción del equipo para la final de vuelta de la Copa Simón Bolívar en el Tahuichi.",
+      "url": "https://eldeber.com.bo/deportes/mineros-cambia-tecnico-dias-jugarse-ascenso-san-juan_1796073576",
+      "published": "Mon, 30 Nov 2026 21:19:38 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Tarija: transportistas acatan paro y la población sufre para movilizarse",
+      "summary": "Camiones y vehículos particulares circularon por las calles y avenidas de la capital tarijeña después del Día del Peatón y el Ciclista que se vivió ayer",
+      "url": "https://eldeber.com.bo/pais/tarija-transportistas-acatan-paro-poblacion-sufre-movilizarse_1796073415",
+      "published": "Mon, 30 Nov 2026 21:16:55 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Transporte pesado cuestiona la fórmula del diésel y dice que se calcula con precios de hace 100 días",
+      "summary": "Marcelo Cruz, dirigente del sector, sostiene que el mecanismo de actualización no refleja la caída de las cotizaciones internacionales y considera que Bolivia está pagando un combustible más caro que el de otros países de la región. El Gobierno defiende el cálculo y asegura que los ajustes responden al comportamiento del mercado externo.",
+      "url": "https://eldeber.com.bo/economia/transporte-pesado-cuestiona-formula-diesel-dice-calcula-precios-hace-100-dias_1796072013",
+      "published": "Mon, 30 Nov 2026 20:53:33 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Diésel: ¿Cuántos y dónde están instalados los puntos de bloqueos en Santa Cruz?",
+      "summary": "La jornada de este lunes arrancó con al menos tres puntos de bloqueos: uno en la carretera hacia La Guardia, el segundo al Norte Integrado, el tercero está en la ruta hacia la Chiquitania y el cuarto, recientemente instalado, en la ruta nueva hacia Cochabamba",
+      "url": "https://eldeber.com.bo/santa-cruz/diesel-cuantos-donde-estan-instalados-puntos-bloqueos-santa-cruz_1796071831",
+      "published": "Mon, 30 Nov 2026 20:50:41 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Ante ausencia de dirigentes, Gobierno insistirá en dialogar con el transporte",
+      "summary": "El ministro de Obras Públicas dice que el paro indefinido no tiene sentido porque el precio del diésel ya bajó.",
+      "url": "https://eldeber.com.bo/pais/ausencia-dirigentes-gobierno-insistira-dialogar-transporte_1796070868",
+      "published": "Mon, 30 Nov 2026 20:34:28 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Fiscalía anuncia que 18 aprehendidos por bloqueos serán puestos ante un juez",
+      "summary": "El fiscal general José Armando Urioste señaló que los aprehendidos serán procesados por presuntos delitos relacionados con la vulneración de derechos fundamentales, entre ellos la libre circulación, la salud y la alimentación",
+      "url": "https://eldeber.com.bo/la-paz/fiscalia-anuncia-18-aprehendidos-bloqueos-seran-puestos-juez_1796070712",
+      "published": "Mon, 30 Nov 2026 20:31:52 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Las claves de la victoria de la derecha en España (y qué puede cambiar si Vox entra en el gobierno)",
+      "summary": "Analizamos las elecciones y qué puede cambiar en España.",
+      "url": "https://www.bbc.com/mundo/watch/c6y80vg1l540o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 30 Nov 2026 20:28:39 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Precio del diésel: \" YPFB debe retirarse\", afirma el gobernador de Santa Cruz",
+      "summary": "Según el gobernador de Santa Cruz, Bolivia necesita una reforma estructural del mercado de combustibles, \"no más improvisación\"",
+      "url": "https://eldeber.com.bo/santa-cruz/precio-diesel-ypfb-debe-retirarse-afirma-gobernador-santa-cruz_1796070267",
+      "published": "Mon, 30 Nov 2026 20:24:27 GMT"
     },
     {
       "category": "Deportes",
@@ -160,6 +216,14 @@
       "summary": "En Santa Cruz, la Policía logró desbloquear el kilómetro 13 de la Doble Vía a La Guardia, mientras que otros contingentes se desplazaron hasta el retén de Los Troncos, cerca de San Julián",
       "url": "https://eldeber.com.bo/santa-cruz/efectivos-policiales-intervienen-bloqueo-ruta-norte-integrado_1796065876",
       "published": "Mon, 30 Nov 2026 19:11:16 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Los 14 atletas franceses detenidos en Chile por la presunta profanación de un sitio arqueológico",
+      "summary": "El gobernador de la región de Tarapacá, José Miguel Carvajal, destacó la importancia del geoglifo: \"No estamos hablando solo de una atracción turística, sino de un patrimonio que conserva parte de nuestra historia y de la de nuestros pueblos originarios\".",
+      "url": "https://eldeber.com.bo/bbc/14-atletas-franceses-detenidos-chile-presunta-profanacion-sitio-arqueologico_1796062688",
+      "published": "Mon, 30 Nov 2026 18:18:08 GMT"
     },
     {
       "category": "Bolivia",
@@ -242,30 +306,6 @@
       "published": "Mon, 30 Nov 2026 16:23:26 GMT"
     },
     {
-      "category": "Deportes",
-      "source": "EL DEBER",
-      "title": "El plantel refinero espera el pago o tomará medidas antes del duelo con Bolívar",
-      "summary": "Alejandro Torres y Nahuel Roldán se refirieron a la situación económica del plantel refinero, que recibió el 25% de una cuota pendiente. Los jugadores esperan que el pago se complete entre este lunes y martes, antes del partido ante Bolívar.",
-      "url": "https://eldeber.com.bo/deportes/plantel-refinero-espera-pago-tomara-medidas-antes-duelo-bolivar_1796055650",
-      "published": "Mon, 30 Nov 2026 16:20:50 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "La Policía aprehende a 18 personas y anuncia operativos para levantar los bloqueos",
-      "summary": "El comandante de la Policía Boliviana informó que 18 personas fueron aprehendidas en El Alto y Oruro. La institución desplegó operativos en coordinación con las Fuerzas Armadas y advirtió que no permitirá la interrupción de las carreteras durante la vigencia del estado de excepción.",
-      "url": "https://eldeber.com.bo/pais/policia-aprehende-18-transportistas-anuncia-operativos-levantar-bloqueos_1796055419",
-      "published": "Mon, 30 Nov 2026 16:16:59 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Aprehendieron al ex ministro de Defensa Javier Zavaleta por el 'caso radares'",
-      "summary": "La exautoridad ahora aguarda por la audiencia de medidas cautelares",
-      "url": "https://eldeber.com.bo/la-paz/aprehendieron-ex-ministro-defensa-javier-zavaleta_1796053623",
-      "published": "Mon, 30 Nov 2026 15:48:52 GMT"
-    },
-    {
       "category": "Bolivia",
       "source": "EL DEBER",
       "title": "Villa Montes: investigan como feminicidio la muerte de una mujer de 80 años hallada con signos de violencia",
@@ -288,46 +328,6 @@
       "summary": "El litro del combustible bajó de Bs 20,57 a Bs 18,86 desde este lunes, pero sigue por encima de los Bs 17,95 que regían anteriormente. El transporte exige la abrogación del Decreto Supremo 5716 y cuestiona la variación semanal del precio",
       "url": "https://eldeber.com.bo/economia/rebaja-diesel-no-frena-protestas-transporte-mantiene-bloqueos-varias-regiones_1796052411",
       "published": "Mon, 30 Nov 2026 15:26:51 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "ABC anuncia cortes temporales en la carretera nueva Cochabamba-Santa Cruz del 2 al 4 de diciembre",
-      "summary": "Los cortes serán desde el miércoles 2 hasta el viernes 4 de diciembre, debido a trabajos de conservación vial que se realizarán en tres sectores de esta ruta. Se aplicarán diariamente entre las 07:00 y las 14:00.",
-      "url": "https://eldeber.com.bo/santa-cruz/abc-anuncia-cortes-temporales-carretera-nueva-cochabamba-santa-cruz-2-4-diciembre_1796052264",
-      "published": "Mon, 30 Nov 2026 15:24:24 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Una pequeña felina sobrevivió a los incendios en San José de Chiquitos y ahora le buscan un nombre",
-      "summary": "En una subasta benéfica, la persona que presente la oferta ganadora tendrá el privilegio de bautizar a la pequeña felina. La convocatoria forma parte del Desafío de Navidad de Big Give y tiene una oferta inicial de 350 libras esterlinas (unos Bs 5.500).",
-      "url": "https://eldeber.com.bo/santa-cruz/pequena-felina-sobrevivio-incendios-san-jose-chiquitos-ahora-le-buscan-nombre_1796051624",
-      "published": "Mon, 30 Nov 2026 15:14:44 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Tres bloqueos complican los viajes desde Santa Cruz y obligan a suspender las salidas de buses",
-      "summary": "La Terminal Bimodal cerró las operaciones interdepartamentales e interprovinciales. Mientras que en las carreteras los pasajeros quedaron varados en los buses y otros optaron por caminar para hacer transbordos.",
-      "url": "https://eldeber.com.bo/santa-cruz/tres-bloqueos-complican-viajes-santa-cruz-obligan-suspender-salidas-buses_1796050989",
-      "published": "Mon, 30 Nov 2026 15:03:09 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "China inspecciona el sistema sanitario boliviano para la exportación de carne bovina",
-      "summary": "Una misión técnica de la Administración General de Aduanas de China (GACC) verifica los controles sanitarios del Senasag y las condiciones operativas de los frigoríficos habilitados y de nuevas plantas que buscan ingresar al mercado asiático.",
-      "url": "https://eldeber.com.bo/economia/china-inspecciona-sistema-sanitario-boliviano-exportacion-carne-bovina_1796050465",
-      "published": "Mon, 30 Nov 2026 14:54:25 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Gobierno descarta retirar el subsidio a la gasolina y anuncia diálogo con sectores",
-      "summary": "El ministro de la Presidencia, Fernando Aramayo, aseguró que el Gobierno no aplicará una eliminación unilateral de la subvención. La revisión prevista para el 12 de enero abrirá un proceso de análisis sobre posibles alternativas",
-      "url": "https://eldeber.com.bo/la-paz/gobierno-descarta-retirar-subsidio-gasolina-anuncia-dialogo-sectores_1796049225",
-      "published": "Mon, 30 Nov 2026 14:33:45 GMT"
     },
     {
       "category": "Mundo",
