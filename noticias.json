@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T10:51:12.113816+00:00",
+  "updated": "2026-11-30T11:59:10.702553+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -40,14 +40,6 @@
       "summary": "La enorme planta que se construye en el noreste de Brasil marca el ascenso de China al liderazgo del mercado automotriz global: Ford ocupó ese mismo predio hasta que cerró sus puertas en 2021.",
       "url": "https://www.bbc.com/mundo/articles/ck1ewnv46x70o?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 26 Nov 2026 12:26:39 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "Las imágenes del asteroide seleccionado para poner a prueba las defensas de la Tierra revelan un cráter del tamaño de un estadio",
-      "summary": "La superficie del asteroide se transformó después de que una nave espacial se estrellara deliberadamente contra él hace cuatro años.",
-      "url": "https://www.bbc.com/mundo/articles/ck1l0j9lg0l7o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 26 Nov 2026 02:44:48 GMT"
     },
     {
       "category": "Bolivia",
@@ -226,6 +218,38 @@
       "published": "Sat, 28 Nov 2026 03:21:41 GMT"
     },
     {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Pedro Sánchez renuncia a la jefatura del PSOE luego de perder las elecciones generales en España",
+      "summary": "El político, que ha gobernado desde 2018, anunció que también dejará su acta de diputado.",
+      "url": "https://www.bbc.com/mundo/articles/c9143p78m07yo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 30 Nov 2026 11:55:51 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Las Fuerzas Armadas activan despliegue preventivo ante anuncio de paro y movilizaciones del transporte",
+      "summary": "En coordinación con la Policía, buscan evitar perjuicios a la población ante la medida del sector movilizado. Realizarán el resguardo en puntos críticos e infraestructuras y contribuirán a garantizar la libre circulación",
+      "url": "https://eldeber.com.bo/pais/fuerzas-armadas-activan-despliegue-preventivo-anuncio-paro-movilizaciones-transporte_1796039116",
+      "published": "Mon, 30 Nov 2026 11:45:16 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Baja el precio del diésel, pero Santa Cruz registra un punto de bloqueo en la Doble Vía a La Guardia",
+      "summary": "Aunque el litro del combustible pasó de Bs 20,57 a Bs 18,86, sectores movilizados mantienen sus medidas de presión. En Santa Cruz, ya se instaló un punto de bloqueo.",
+      "url": "https://eldeber.com.bo/santa-cruz/baja-precio-diesel-santa-cruz-registra-punto-bloqueo-doble-via-guardia_1796037749",
+      "published": "Mon, 30 Nov 2026 11:22:29 GMT"
+    },
+    {
+      "category": "Deportes",
+      "source": "BBC Mundo",
+      "title": "Análisis BBC: el Partido Popular español celebra su victoria electoral, pero ¿logrará llegar a un acuerdo para gobernar con Vox?",
+      "summary": "El PP ya colabora con el partido de extrema derecha en cuatro regiones, pero gobernar a nivel nacional sería muy diferente. Análisis.",
+      "url": "https://www.bbc.com/mundo/articles/ckz74pl1n50wo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 30 Nov 2026 10:39:12 GMT"
+    },
+    {
       "category": "Bolivia",
       "source": "EL DEBER",
       "title": "ANH ajusta a la baja el precio del litro de diésel y lo establece en Bs.18,86",
@@ -308,18 +332,10 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "3 claves de la victoria de la derecha en las elecciones en España (y qué puede cambiar si Vox entra en el gobierno)",
+      "title": "Las claves de la victoria de la derecha en las elecciones en España (y qué puede cambiar si Vox entra en el gobierno)",
       "summary": "Tras ocho años de Pedro Sánchez en el poder, el PP de Alberto Núñez Feijóo necesita el apoyo de Vox para gobernar España, y ese pacto podría marcar las políticas del nuevo ejecutivo en inmigración, vivienda e impuestos.",
       "url": "https://www.bbc.com/mundo/articles/cx8dve3p7918o?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 30 Nov 2026 01:22:40 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "¡Un clima de locos! El pronóstico meteorológico de la semana",
-      "summary": "La tarde del miércoles 2 de diciembre, ingresará un frente sur acompañado de lluvia moderada que evolucionará a fuerte el día jueves",
-      "url": "https://eldeber.com.bo/santa-cruz/clima-locos-pronostico-meteorologico-semana_1796001202",
-      "published": "Mon, 30 Nov 2026 01:13:22 GMT"
     },
     {
       "category": "Deportes",
@@ -352,14 +368,6 @@
       "summary": "Especial en vivo de BBC Mundo dedicado a las elecciones generales en España.",
       "url": "https://www.bbc.com/mundo/watch/c60rkpwjxqxqo?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 30 Nov 2026 00:25:56 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Por qué a Pedro Sánchez no le bastó con su capacidad de resistencia y qué llevó a su derrota tras 8 años de gobierno socialista en España",
-      "summary": "El resultado de las elecciones españolas de este domingo deja al centroderecha del Partido Popular (PP) y la derecha más radical de Vox con la mayoría parlamentaria suficiente para sacarle del gobierno",
-      "url": "https://eldeber.com.bo/bbc/pedro-sanchez-no-le-basto-capacidad-resistencia-llevo-derrota-8-anos-gobierno-socialista-espana_1795997637",
-      "published": "Mon, 30 Nov 2026 00:13:57 GMT"
     },
     {
       "category": "Mundo",
