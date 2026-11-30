@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T22:40:13.855135+00:00",
+  "updated": "2026-11-30T23:57:08.554635+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -92,10 +92,66 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
+      "title": "René Urioste presenta su renuncia a la vicepresidencia de Oriente Petrolero",
+      "summary": "En medio de la crisis institucional del club albiverde, fuentes cercanas al directorio indicaron a DIEZ que la dirigencia no tendría previsto aceptar su dimisión.",
+      "url": "https://eldeber.com.bo/deportes/rene-urioste-presenta-renuncia-vicepresidencia-oriente-petrolero_1796082204",
+      "published": "Mon, 30 Nov 2026 23:51:10 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Choferes de Bolivia definen, vía on line, si continúan o suspenden sus movilizaciones",
+      "summary": "El sector estaba convocado para este lunes a las 14:00, a un encuentro con el gobierno nacional, pero determinaron no acudir",
+      "url": "https://eldeber.com.bo/pais/choferes-bolivia-definen-via-on-line-si-continuan-suspenden-movilizaciones_1796079829",
+      "published": "Mon, 30 Nov 2026 23:03:49 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Deflagración de gas en el penal de San Pedro deja tres internos heridos",
+      "summary": "Los tres heridos fueron trasladados desde el penal paceño a diferentes centros médicos de la ciudad para recibir atención médica",
+      "url": "https://eldeber.com.bo/la-paz/deflagracion-gas-penal-san-pedro-deja-tres-internos-heridos_1796079219",
+      "published": "Mon, 30 Nov 2026 22:53:39 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Justicia envía a la cárcel a director de Régimen Penitenciario por supuestos cobros irregulares",
+      "summary": "La juez Livia Alarcón dispuso este lunes la detención preventiva del director departamental de Régimen Penitenciario de Santa Cruz, imputado por concusión por presuntos cobros ilegales a privados de libertad",
+      "url": "https://eldeber.com.bo/santa-cruz/justicia-envia-carcel-director-regimen-penitenciario-supuestos-cobros-irregulares_1796078991",
+      "published": "Mon, 30 Nov 2026 22:49:51 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Un terremoto de magnitud 6,8 sacude el sur de México y se siente en la capital",
+      "summary": "El temblor, que de momento no ha causado daños graves, también se sintió en la vecina Guatemala.",
+      "url": "https://www.bbc.com/mundo/articles/cqevr1nykxg7o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 30 Nov 2026 22:43:06 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Gobierno ofrece fondo de garantía y crédito productivo a choferes",
+      "summary": "Ambos beneficios tienen tasas de interés del 12% y 6,5% y busca fortalecer la actividad de miles de transportistas.",
+      "url": "https://eldeber.com.bo/bolivia/gobierno-ofrece-fondo-garantia-credito-productivo-choferes_1796077829",
+      "published": "Mon, 30 Nov 2026 22:30:29 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
       "title": "Reportan la conversión de 2.182 vehículos a GNV, la mayoría en Santa Cruz",
       "summary": "Cochabamba registró 751 conversiones, Santa Cruz 743, La Paz y El Alto 499, Oruro 120, Sucre 59 y Potosí 10",
       "url": "https://eldeber.com.bo/economia/reportan-conversion-2-182-vehiculos-gnv-mayoria-santa-cruz_1796077648",
       "published": "Mon, 30 Nov 2026 22:27:28 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Cuándo tendrá España un nuevo presidente y otras fechas clave tras las elecciones generales",
+      "summary": "La instalación del nuevo Parlamento está prevista para el próximo 23 de diciembre. Cumplido ese trámite, \"entra en escena el rey (Felipe VI), porque tiene que convocar la preceptiva ronda de consultas con los líderes de las formaciones parlamentarias\" para proponer a un candidato a la Presidencia del Gobierno",
+      "url": "https://eldeber.com.bo/bbc/cuando-tendra-espana-nuevo-presidente-otras-fechas-clave-elecciones-generales_1796077631",
+      "published": "Mon, 30 Nov 2026 22:27:11 GMT"
     },
     {
       "category": "Mundo",
@@ -252,46 +308,6 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Los Troncos: personal de la Policía llega hasta el punto de bloqueo en la ruta a la Chiquitania",
-      "summary": "Antes del mediodía, la Policía intervino el bloqueo instalado en la carretera que conecta la capital cruceña con el municipio de La Guardia",
-      "url": "https://eldeber.com.bo/santa-cruz/troncos-personal-policia-llega-punto-bloqueo-ruta-chiquitania_1796067999",
-      "published": "Mon, 30 Nov 2026 19:46:39 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "“Siempre he sido inocente”, director de régimen penitenciario niega cobros ilegales",
-      "summary": "El Ministerio Público solicitó 180 días de detención preventiva en la cárcel de Palmasola, al considerar que existen elementos de prueba que vinculan al funcionario con presuntos cobros ilegales realizados a privados de libertad",
-      "url": "https://eldeber.com.bo/santa-cruz/siempre-he-sido-inocente-director-regimen-penitenciario-niega-cobros-ilegales_1796067608",
-      "published": "Mon, 30 Nov 2026 19:40:08 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Embol presenta su segundo Reporte de Sostenibilidad con estándares internacionales y resultados de impacto para Bolivia",
-      "summary": "La compañía repone más de tres veces el agua que utiliza, cuenta con cuatro plantas certificadas Cero Residuos y más de 1.920 paneles solares instalados. Además, entregó  más de 26 mil certificados de capacitación para impulsar pequeños negocios",
-      "url": "https://eldeber.com.bo/sostenibilidad-y-negocios/embol-presenta-segundo-reporte-sostenibilidad-estandares-internacionales-resultados-impacto-bolivia_1796066728",
-      "published": "Mon, 30 Nov 2026 19:25:28 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Tras desbloqueo arrestan a unas 25 personas en el kilómetro 13 de la doble vía a La Guardia",
-      "summary": "La Policía trasladó a los arrestados a la Felcc, en la capital cruceña. La vía se encuentra expedita luego del operativo policial",
-      "url": "https://eldeber.com.bo/santa-cruz/desbloqueo-arrestan-25-personas-kilometro-13-doble-via-guardia_1796066009",
-      "published": "Mon, 30 Nov 2026 19:13:29 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Efectivos policiales intervienen el bloqueo en la ruta al Norte Integrado",
-      "summary": "En Santa Cruz, la Policía logró desbloquear el kilómetro 13 de la Doble Vía a La Guardia, mientras que otros contingentes se desplazaron hasta el retén de Los Troncos, cerca de San Julián",
-      "url": "https://eldeber.com.bo/santa-cruz/efectivos-policiales-intervienen-bloqueo-ruta-norte-integrado_1796065876",
-      "published": "Mon, 30 Nov 2026 19:11:16 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
       "title": "Los 14 atletas franceses detenidos en Chile por la presunta profanación de un sitio arqueológico",
       "summary": "El gobernador de la región de Tarapacá, José Miguel Carvajal, destacó la importancia del geoglifo: \"No estamos hablando solo de una atracción turística, sino de un patrimonio que conserva parte de nuestra historia y de la de nuestros pueblos originarios\".",
       "url": "https://eldeber.com.bo/bbc/14-atletas-franceses-detenidos-chile-presunta-profanacion-sitio-arqueologico_1796062688",
@@ -308,26 +324,10 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "Un terremoto de magnitud 6,8 sacude el sur de México y se siente en la capital",
-      "summary": "El temblor, que de momento no ha causado daños graves, también se sintió en la vecina Guatemala.",
-      "url": "https://www.bbc.com/mundo/articles/cqevr1nykxg7o?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 30 Nov 2026 16:53:36 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
       "title": "Quiénes son los grandes ganadores y perdedores de las elecciones en España",
       "summary": "Alberto Núñez Feijóo es el probable próximo presidente del gobierno español después de que los votantes pusieran fin el domingo a los ocho años de mandato de Pedro Sánchez. Estas son algunas de las figuras que mejor y peor paradas quedaron tras los comicios.",
       "url": "https://www.bbc.com/mundo/articles/ckjwj99ewqvjo?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 30 Nov 2026 16:35:04 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Un terremoto de magnitud 6,8 sacude el sur de México y se siente en la capital",
-      "summary": "Un sismo de magnitud 6,8 sacudió la mañana de este lunes el estado de Chiapas, en el sur de México, informó el Servicio Sismológico Nacional (SSN). El temblor también se sintió en Ciudad de México y en la vecina Guatemala.",
-      "url": "https://eldeber.com.bo/bbc/terremoto-magnitud-6-8-sacude-sur-mexico-siente-capital_1796055968",
-      "published": "Mon, 30 Nov 2026 16:26:08 GMT"
     },
     {
       "category": "Mundo",
