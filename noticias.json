@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T14:45:55.692931+00:00",
+  "updated": "2026-11-30T16:00:30.065318+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -32,22 +32,6 @@
       "summary": "La enorme planta que se construye en el noreste de Brasil marca el ascenso de China al liderazgo del mercado automotriz global: Ford ocupó ese mismo predio hasta que cerró sus puertas en 2021.",
       "url": "https://www.bbc.com/mundo/articles/ck1ewnv46x70o?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 26 Nov 2026 12:26:39 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Informe del Searpi alerta sobre riesgo en Yapacaní",
-      "summary": "Un estudio planteó obras de protección y encauzamiento que, según un activista, todavía no fueron ejecutadas",
-      "url": "https://eldeber.com.bo/santa-cruz/informe-searpi-alerta-riesgo-yapacani_1795996547",
-      "published": "Sun, 29 Nov 2026 23:55:47 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Por plazos cortos, el Senado perfila la elección del fiscal general para enero de 2027",
-      "summary": "Antes del proceso de selección, elección y designación, la Asamblea Legislativa debe definir la continuidad del fiscal interino, Armando Urioste. La autoridad que reemplaza a Róger Mariaca aseguró que no se quedará más del tiempo establecido",
-      "url": "https://eldeber.com.bo/pais/plazos-cortos-senado-perfila-eleccion-fiscal-general-enero-2027_1795996144",
-      "published": "Sun, 29 Nov 2026 23:49:04 GMT"
     },
     {
       "category": "Mundo",
@@ -140,10 +124,58 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
+      "title": "Aprehendieron al ex ministro de Defensa Javier Zavaleta por el 'caso radares'",
+      "summary": "La exautoridad ahora aguarda por la audiencia de medidas cautelares",
+      "url": "https://eldeber.com.bo/la-paz/aprehendieron-ex-ministro-defensa-javier-zavaleta_1796053623",
+      "published": "Mon, 30 Nov 2026 15:48:52 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "ABC anuncia cortes temporales en la carretera nueva Cochabamba-Santa Cruz del 2 al 4 de diciembre",
+      "summary": "Los cortes serán desde el miércoles 2 hasta el viernes 4 de diciembre, debido a trabajos de conservación vial que se realizarán en tres sectores de esta ruta. Se aplicarán diariamente entre las 07:00 y las 14:00.",
+      "url": "https://eldeber.com.bo/santa-cruz/abc-anuncia-cortes-temporales-carretera-nueva-cochabamba-santa-cruz-2-4-diciembre_1796052264",
+      "published": "Mon, 30 Nov 2026 15:24:24 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Una pequeña felina sobrevivió a los incendios en San José de Chiquitos y ahora le buscan un nombre",
+      "summary": "En una subasta benéfica, la persona que presente la oferta ganadora tendrá el privilegio de bautizar a la pequeña felina. La convocatoria forma parte del Desafío de Navidad de Big Give y tiene una oferta inicial de 350 libras esterlinas (unos Bs 5.500).",
+      "url": "https://eldeber.com.bo/santa-cruz/pequena-felina-sobrevivio-incendios-san-jose-chiquitos-ahora-le-buscan-nombre_1796051624",
+      "published": "Mon, 30 Nov 2026 15:14:44 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Tres bloqueos complican los viajes desde Santa Cruz y obligan a suspender las salidas de buses",
+      "summary": "La Terminal Bimodal cerró las operaciones interdepartamentales e interprovinciales. Mientras que en las carreteras los pasajeros quedaron varados en los buses y otros optaron por caminar para hacer transbordos.",
+      "url": "https://eldeber.com.bo/santa-cruz/tres-bloqueos-complican-viajes-santa-cruz-obligan-suspender-salidas-buses_1796050989",
+      "published": "Mon, 30 Nov 2026 15:03:09 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "China inspecciona el sistema sanitario boliviano para la exportación de carne bovina",
+      "summary": "Una misión técnica de la Administración General de Aduanas de China (GACC) verifica los controles sanitarios del Senasag y las condiciones operativas de los frigoríficos habilitados y de nuevas plantas que buscan ingresar al mercado asiático.",
+      "url": "https://eldeber.com.bo/economia/china-inspecciona-sistema-sanitario-boliviano-exportacion-carne-bovina_1796050465",
+      "published": "Mon, 30 Nov 2026 14:54:25 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
       "title": "Luego de una orden de aprehensión y alerta migratoria, aparece Zavaleta",
       "summary": "\"Yo siempre he dicho que estoy aquí y voy a presentarme a cualquiera de los ministerios públicos. Yo soy uno de los más interesados de que esto se aclare\", expresó el ex ministro de Evo Morales",
       "url": "https://eldeber.com.bo/la-paz/luego-orden-aprehension-alerta-migratoria-aparece-zavaleta_1796049377",
       "published": "Mon, 30 Nov 2026 14:36:17 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Gobierno descarta retirar el subsidio a la gasolina y anuncia diálogo con sectores",
+      "summary": "El ministro de la Presidencia, Fernando Aramayo, aseguró que el Gobierno no aplicará una eliminación unilateral de la subvención. La revisión prevista para el 12 de enero abrirá un proceso de análisis sobre posibles alternativas",
+      "url": "https://eldeber.com.bo/la-paz/gobierno-descarta-retirar-subsidio-gasolina-anuncia-dialogo-sectores_1796049225",
+      "published": "Mon, 30 Nov 2026 14:33:45 GMT"
     },
     {
       "category": "Bolivia",
@@ -212,7 +244,7 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "Pedro Sánchez renuncia a la jefatura del PSOE luego de perder las elecciones generales en España",
+      "title": "Pedro Sánchez renuncia al liderazgo del PSOE y a su acta de diputado tras perder las elecciones generales en España",
       "summary": "El político, que ha gobernado desde 2018, anunció que también dejará su acta de diputado.",
       "url": "https://www.bbc.com/mundo/articles/c9143p78m07yo?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 30 Nov 2026 13:13:43 GMT"
@@ -330,30 +362,6 @@
       "published": "Mon, 30 Nov 2026 01:57:26 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "El TSJ investiga daño económico al Estado por viaje de jueces a España",
-      "summary": "La magistrada Miriam Rosell solicitó informes a la Escuela de Jueces del Estado sobre las autorizaciones. Cinco funcionarios judiciales fueron declarados en comisión durante tres meses y con goce de haberes",
-      "url": "https://eldeber.com.bo/pais/tsj-investiga-dano-economico-estado-viaje-jueces-espana_1796003502",
-      "published": "Mon, 30 Nov 2026 01:53:02 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "El país requiere de un nuevo pacto social",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/pais-requiere-nuevo-pacto-social_1796002682",
-      "published": "Mon, 30 Nov 2026 01:38:02 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Cara a cara",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/cara-cara_1796002462",
-      "published": "Mon, 30 Nov 2026 01:34:22 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "Las claves de la victoria de la derecha en las elecciones de España (y qué puede cambiar si Vox entra en el gobierno)",
@@ -384,14 +392,6 @@
       "summary": "La derrota del presidente español en las elecciones muestra los límites de su capacidad de remontada y abre un cambio de ciclo en su país.",
       "url": "https://www.bbc.com/mundo/articles/cqy7rekekpr2o?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 30 Nov 2026 00:13:52 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Sumideros sin rejillas acumulan basura en el centro de la capital cruceña",
-      "summary": "La falta de rejillas y la acumulación de basura representa un problema para el drenaje pluvial de Santa Cruz de la Sierra. La Alcaldía prepara rejillas de hormigón y una nueva ley prevé multas por arrojar residuos en vía pública",
-      "url": "https://eldeber.com.bo/santa-cruz/sumideros-rejillas-acumulan-basura-centro-capital-crucena_1795996989",
-      "published": "Mon, 30 Nov 2026 00:03:09 GMT"
     },
     {
       "category": "Mundo",
