@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T21:25:48.198960+00:00",
+  "updated": "2026-11-30T22:40:13.855135+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -68,14 +68,6 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "El Tribunal del Mar rechaza el reclamo de Argentina para frenar Sea Lion, el proyecto petrolero británico en las islas Malvinas/Falklands",
-      "summary": "El gobierno de Javier Milei ha calificado el proyecto como un \"peligro claro y urgente\" que permitiría afianzar la \"ocupación\" de las islas.",
-      "url": "https://www.bbc.com/mundo/articles/ck7v21npjpz5o?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 28 Nov 2026 13:38:45 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
       "title": "¿Por qué la temperatura corporal de los humanos se ha reducido en los últimos 150 años?",
       "summary": "Al parecer, la temperatura corporal promedio de los seres humanos solía ser más alta que ahora. Los científicos aún investigan la razón exacta.",
       "url": "https://www.bbc.com/mundo/articles/c62kek7gyy3qo?at_medium=RSS&at_campaign=rss",
@@ -100,6 +92,78 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
+      "title": "Reportan la conversión de 2.182 vehículos a GNV, la mayoría en Santa Cruz",
+      "summary": "Cochabamba registró 751 conversiones, Santa Cruz 743, La Paz y El Alto 499, Oruro 120, Sucre 59 y Potosí 10",
+      "url": "https://eldeber.com.bo/economia/reportan-conversion-2-182-vehiculos-gnv-mayoria-santa-cruz_1796077648",
+      "published": "Mon, 30 Nov 2026 22:27:28 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Cuándo tendrá España un nuevo presidente y otras fechas clave tras las elecciones generales",
+      "summary": "La ley no establece una fecha concreta para la elección del presidente del gobierno. Sin embargo, sí fija que el nuevo Congreso debe constituirse en un plazo de 25 días tras las elecciones, dando inicio al proceso de investidura.",
+      "url": "https://www.bbc.com/mundo/articles/ck8794lwld28o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 30 Nov 2026 22:27:06 GMT"
+    },
+    {
+      "category": "Deportes",
+      "source": "EL DEBER",
+      "title": "Bolivia termina sexta en varones y octava en damas en la Copa Los Andes",
+      "summary": "La delegación nacional cerró su participación en el Sudamericano de Golf disputado en Lima. Santa Cruz será sede de la próxima edición en 2027.",
+      "url": "https://eldeber.com.bo/deportes/bolivia-termina-sexta-varones-octava-damas-copa-andes_1796077471",
+      "published": "Mon, 30 Nov 2026 22:24:31 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "El Consejo de Fiscalización de Oriente cuestiona los aportes de Ronald Raldes al club",
+      "summary": "El Consejo de Fiscalización de Oriente Petrolero a la cabeza de Luis Ramírez y César Eduardo Moreno, cuestionaron la gestión administrativa de Ronald Raldes y denunció la falta de documentación que respalde los préstamos realizados al club, además de observar inconsistencias contables detectadas durante las revisiones de los estados financieros.",
+      "url": "https://eldeber.com.bo/deportes/fiscalizacion-oriente-asegura-raldes-no-tiene-documentos-aporte-club_1796076287",
+      "published": "Mon, 30 Nov 2026 22:17:43 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Funcionaria de la Magistratura irá ante el juez por el secuestro de una mujer y sus tres hijos",
+      "summary": "Cuatro personas fueron aprehendidas por este caso. Una de ellas trabaja como personal de apoyo en el Consejo de la Magistratura de Santa Cruz. La Fiscalía amplió la investigación contra estas personas por el delito de tráfico de armas, tras ser vinculados con un vehículo abandonado con armas de fuego",
+      "url": "https://eldeber.com.bo/santa-cruz/funcionaria-magistratura-ira-juez-secuestro-mujer-tres-hijos_1796076700",
+      "published": "Mon, 30 Nov 2026 22:11:40 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Diésel: cerca de 40 arrestados en los desbloqueos de la Doble vía a La Guardia y la ruta al Norte Integrado",
+      "summary": "Según el reporte policial del desbloqueo en la Doble vía a La Guardia, se registraron 25 personas arrestadas; mientras que en la zona norte, otras 15. Aún se espera la intervención en la ruta hacia la Chiquitania",
+      "url": "https://eldeber.com.bo/santa-cruz/diesel-cerca-40-arrestados-desbloqueos-doble-via-guardia-ruta-norte-integrado_1796076412",
+      "published": "Mon, 30 Nov 2026 22:06:52 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Rudolf Knijnenburg, el primer boliviano clasificado a los Panamericanos 2027",
+      "summary": "El deportista cruceño obtuvo el primer boleto nacional a la cita continental tras su participación en el Campeonato de las Américas de Tiro Deportivo.",
+      "url": "https://eldeber.com.bo/deportes/rudolf-knijnenburg-primer-boliviano-clasificado-panamericanos-2027_1796075643",
+      "published": "Mon, 30 Nov 2026 21:54:03 GMT"
+    },
+    {
+      "category": "Deportes",
+      "source": "EL DEBER",
+      "title": "El boliviano Leonardo Martínez se consagra subcampeón mundial de Rally Raid",
+      "summary": "El piloto cruceño terminó segundo en el Abu Dhabi Desert Challenge y aseguró el subcampeonato de la temporada en la categoría Quads.",
+      "url": "https://eldeber.com.bo/deportes/boliviano-leonardo-martinez-consagra-subcampeon-mundial-rally-raid_1796075081",
+      "published": "Mon, 30 Nov 2026 21:44:41 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Diésel: transportistas desafían el estado de excepción con huelga y bloqueos",
+      "summary": "El dirigente de la Asociación del Transporte Libre, Limbert Tancara, dijo a EFE que el hecho de que el precio del diésel varíe no garantiza a los transportistas \"una solución real\" al conflicto.",
+      "url": "https://eldeber.com.bo/pais/diesel-transportistas-desafian-estado-excepcion-huelga-bloqueos_1796074558",
+      "published": "Mon, 30 Nov 2026 21:35:58 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
       "title": "Mineros cambia de técnico a días de jugarse el ascenso ante San Juan",
       "summary": "Francisco Argüello renunció tras el empate 2-2 en Potosí. Alberto Illanes asumirá la conducción del equipo para la final de vuelta de la Copa Simón Bolívar en el Tahuichi.",
       "url": "https://eldeber.com.bo/deportes/mineros-cambia-tecnico-dias-jugarse-ascenso-san-juan_1796073576",
@@ -112,6 +176,14 @@
       "summary": "Camiones y vehículos particulares circularon por las calles y avenidas de la capital tarijeña después del Día del Peatón y el Ciclista que se vivió ayer",
       "url": "https://eldeber.com.bo/pais/tarija-transportistas-acatan-paro-poblacion-sufre-movilizarse_1796073415",
       "published": "Mon, 30 Nov 2026 21:16:55 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Salud: aumentan los casos de obesidad infantil y adolescente en Bolivia",
+      "summary": "En Bolivia, se estima una prevalencia de obesidad del 10,8% entre niños y adolescentes de 5 a 19 años.",
+      "url": "https://eldeber.com.bo/bolivia/salud-aumentan-casos-obesidad-infantil-adolescente-bolivia_1796072985",
+      "published": "Mon, 30 Nov 2026 21:09:45 GMT"
     },
     {
       "category": "Bolivia",
@@ -226,14 +298,6 @@
       "published": "Mon, 30 Nov 2026 18:18:08 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Cristiano Ronaldo y su hijo entrenaron juntos por primera vez en Al Nassr",
-      "summary": "",
-      "url": "https://eldeber.com.bo/deportes/cristiano-ronaldo-hijo-entrenaron-juntos-primera-vez-nassr_1796062399",
-      "published": "Mon, 30 Nov 2026 18:13:19 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "Los 14 atletas franceses detenidos en Chile por la presunta profanación de un sitio arqueológico",
@@ -242,44 +306,12 @@
       "published": "Mon, 30 Nov 2026 17:56:51 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Club de Buceo de la Armada muestra los secretos del Titicaca: registran formaciones rocosas y a la emblemática rana gigante",
-      "summary": "Los buceadores lograron captar a la rana gigante del Titicaca (Telmatobius culeus)",
-      "url": "https://eldeber.com.bo/la-paz/buzos-armada-muestran-secretos-titicaca-registran-formaciones-rocosas-emblematica-rana-gigante_1796058991",
-      "published": "Mon, 30 Nov 2026 17:17:49 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Rodrigo Paz defiende el precio variable del diésel y lo compara con el dólar flexible",
-      "summary": "En medio de las protestas contra el Decreto Supremo 5716, el presidente aseguró que Bolivia debe adecuarse a la economía mundial. \"Las medidas hay que entenderlas de buena manera\", pidió el presidente boliviano.",
-      "url": "https://eldeber.com.bo/pais/rodrigo-paz-defiende-precio-variable-diesel-compara-dolar-flexible_1796058937",
-      "published": "Mon, 30 Nov 2026 17:15:37 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "La Federación de Choferes de Bolivia no acudirá al diálogo propuesto por el Gobierno",
-      "summary": "Este mediodía todavía no se ha tomado una determinación de los choferes que están acatando el paro respecto a cómo se va a actuar el día de mañana, no se ha definido si seguirá el paro, o no.",
-      "url": "https://eldeber.com.bo/pais/federacion-choferes-bolivia-no-acudira-dialogo-propuesto-gobierno_1796058226",
-      "published": "Mon, 30 Nov 2026 17:03:46 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "Un terremoto de magnitud 6,8 sacude el sur de México y se siente en la capital",
       "summary": "El temblor, que de momento no ha causado daños graves, también se sintió en la vecina Guatemala.",
       "url": "https://www.bbc.com/mundo/articles/cqevr1nykxg7o?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 30 Nov 2026 16:53:36 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "“No es un capricho”: diésel podrá subir o bajar según el mercado internacional",
-      "summary": "El ministro de Hidrocarburos, Marcelo Blanco, explicó que el Decreto Supremo 5716 establece ajustes cuando las variaciones internacionales superan el 5%. La autoridad defendió la fórmula de cálculo y señaló que mantener la subvención representa un gasto de $us 200 millones.",
-      "url": "https://eldeber.com.bo/economia/no-capricho-diesel-podra-subir-bajar-mercado-internacional_1796056940",
-      "published": "Mon, 30 Nov 2026 16:42:20 GMT"
     },
     {
       "category": "Mundo",
@@ -296,38 +328,6 @@
       "summary": "Un sismo de magnitud 6,8 sacudió la mañana de este lunes el estado de Chiapas, en el sur de México, informó el Servicio Sismológico Nacional (SSN). El temblor también se sintió en Ciudad de México y en la vecina Guatemala.",
       "url": "https://eldeber.com.bo/bbc/terremoto-magnitud-6-8-sacude-sur-mexico-siente-capital_1796055968",
       "published": "Mon, 30 Nov 2026 16:26:08 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Policía despeja una ruta en Santa Cruz (La Guardia) y activa operativos para liberar las carreteras del país",
-      "summary": "Efectivos policiales lograron liberar el paso en el Km 13, por la Doble Vía a la Guardia (Santa Cruz). También hubo desbloqueos en carreteras de La Paz. Bolivia se encuentra en estado de excepción.",
-      "url": "https://eldeber.com.bo/pais/policia-despeja-ruta-santa-cruz-guardia-activa-operativos-liberar-carreteras-pais_1796055806",
-      "published": "Mon, 30 Nov 2026 16:23:26 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Villa Montes: investigan como feminicidio la muerte de una mujer de 80 años hallada con signos de violencia",
-      "summary": "Sus familiares la hallaron sin vida y durante la preparación para su velorio, evidenciaron los signos de violencia. El caso fue reportado a las autoridades y la autopsia determinó como causa de muerte, asfixia mecánica por estrangulamiento",
-      "url": "https://eldeber.com.bo/pais/villa-montes-investigan-feminicidio-muerte-mujer-80-anos-hallada-signos-violencia_1796053528",
-      "published": "Mon, 30 Nov 2026 15:45:28 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Tras amenaza en el Palacio de Justicia, la Policía refuerza los controles con más personal y canes",
-      "summary": "El TDJ y la Policía coordinaron implementar más efectivos, tener a disposición bomberos hasta canes adiestrados. Aún investigan en busca de identificar a la persona que dejó un mensaje de advertencia en el edificio judicial de Santa Cruz",
-      "url": "https://eldeber.com.bo/santa-cruz/amenaza-palacio-justicia-policia-refuerza-controles-personal-canes_1796052882",
-      "published": "Mon, 30 Nov 2026 15:34:42 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "La rebaja del diésel no frena las protestas y el transporte mantiene los bloqueos en varias regiones",
-      "summary": "El litro del combustible bajó de Bs 20,57 a Bs 18,86 desde este lunes, pero sigue por encima de los Bs 17,95 que regían anteriormente. El transporte exige la abrogación del Decreto Supremo 5716 y cuestiona la variación semanal del precio",
-      "url": "https://eldeber.com.bo/economia/rebaja-diesel-no-frena-protestas-transporte-mantiene-bloqueos-varias-regiones_1796052411",
-      "published": "Mon, 30 Nov 2026 15:26:51 GMT"
     },
     {
       "category": "Mundo",
