@@ -1,29 +1,197 @@
 {
-  "updated": "2026-12-01T21:02:33.202158+00:00",
+  "updated": "2026-12-01T23:12:55.361912+00:00",
   "items": [
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Recuperan espacios públicos del Plan 3000, que estaban tomados por comerciantes",
-      "summary": "Cabe resaltar que estas acciones se replicarán también en los mercados y áreas verdes para garantizar la libre circulación, recuperar los espacios de uso público y brindar mayor seguridad a los vecinos",
-      "url": "https://eldeber.com.bo/santa-cruz/recuperan-espacios-publicos-plan-3000-estaban-tomados-comerciantes_1796156848",
-      "published": "Tue, 01 Dec 2026 20:27:28 GMT"
+      "title": "ABB golea a Real Oruro y da un paso clave hacia la permanencia",
+      "summary": "El conjunto paceño se impuso por 5-1 en condición de visitante, alcanzó los 26 puntos y quedó virtualmente fuera del descenso directo.",
+      "url": "https://eldeber.com.bo/deportes/abb-golea-real-oruro-da-paso-clave-permanencia_1796165572",
+      "published": "Tue, 01 Dec 2026 22:52:54 GMT"
     },
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Diésel: arrestan a 20 personas por bloqueos en La Paz y El Alto",
-      "summary": "El comandante departamental, Ricardo Terrazas, informó que en dos días de paro suman 52 los arrestados y un minibús secuestrado. Los transportistas cumplen su segunda jornada de paro nacional en rechazo al Decreto Supremo 5716.",
-      "url": "https://eldeber.com.bo/pais/diesel-arrestan-20-personas-bloqueos-paz-alto_1796156779",
-      "published": "Tue, 01 Dec 2026 20:26:19 GMT"
+      "title": "Zavaleta es el primer exministro de Defensa del MAS enviado a la cárcel por el caso radares",
+      "summary": "En este caso también son investigados los exministros Reymi Ferreira, Luis Fernando López y Edmundo Novillo, además de otros exfuncionarios y personas vinculadas al proyecto. Novillo recibió detención domiciliaria en octubre",
+      "url": "https://eldeber.com.bo/la-paz/zavaleta-primer-exministro-defensa-enviado-carcel-caso-radares_1796165558",
+      "published": "Tue, 01 Dec 2026 22:52:38 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Las imágenes del macrojuicio que comenzó en El Salvador contra más de 500 presuntos miembros de la mara Barrio 18",
+      "summary": "El proceso reúne a más de 560 acusados, entre ellos varios de los líderes históricos de las dos facciones de Barrio 18, los Sureños y los Revolucionarios. Organizaciones de derechos humanos cuestionan estos procesos colectivos",
+      "url": "https://www.bbc.com/mundo/articles/cxvg21q0yjmyo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 01 Dec 2026 22:52:32 GMT"
     },
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Hospital de Montero es el único en Santa Cruz con equipo de plasmaféresis",
-      "summary": "Pacientes con enfermedades graves que pueden comprometer la vida ya tienen una nueva alternativa de tratamiento en el norte cruceño",
-      "url": "https://eldeber.com.bo/santa-cruz/hospital-montero-unico-santa-cruz-equipo-plasmaferesis_1796156560",
-      "published": "Tue, 01 Dec 2026 20:22:40 GMT"
+      "title": "“El Gobierno debe salir del camino y dejar que las empresas crezcan”",
+      "summary": "Para el presidente del ITIC, Daniel Witt, reactivar la economía de Bolivia requiere simplificar impuestos, reducir la burocracia y atraer capital privado, empezando por transformar la relación entre el Estado y los empresarios Kazajistán, Rusia y Vietnam.",
+      "url": "https://eldeber.com.bo/economia/gobierno-debe-salir-camino-dejar-empresas-crezcan_1796165391",
+      "published": "Tue, 01 Dec 2026 22:49:51 GMT"
+    },
+    {
+      "category": "Deportes",
+      "source": "EL DEBER",
+      "title": "Oriente no le gana a Bolívar en Santa Cruz desde hace cuatro años",
+      "summary": "El conjunto albiverde buscará romper esa racha este miércoles en el Tahuichi, donde necesita sumar al menos un punto para asegurar su clasificación a un torneo internacional en 2027.",
+      "url": "https://eldeber.com.bo/deportes/oriente-no-le-gana-bolivar-santa-cruz-hace-cuatro-anos_1796165326",
+      "published": "Tue, 01 Dec 2026 22:48:46 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Detienen a la exprimera dama de Paraguay por el escándalo del Ueno Bank",
+      "summary": "El procedimiento se llevó a cabo en la residencia familiar del barrio Mbocayaty, hasta donde llegó una comisión de policías y fiscales para ejecutar la orden judicial",
+      "url": "https://eldeber.com.bo/mundo/detienen-exprimera-dama-paraguay-escandalo-ueno-bank_1796165106",
+      "published": "Tue, 01 Dec 2026 22:45:06 GMT"
+    },
+    {
+      "category": "Deportes",
+      "source": "EL DEBER",
+      "title": "Sinchi Wayra lleva agua potable desde  la mina Bolívar a las comunidades de Oruro",
+      "summary": "El agua que emerge del interior de la mina pasa por procesos de tratamiento antes de ser utilizada en la operación o destinada al abastecimiento de las comunidades del municipio de Antequera.",
+      "url": "https://eldeber.com.bo/dinero/sinchi-wayra-lleva-agua-potable-mina-bolivar-comunidades-oruro_1796164747",
+      "published": "Tue, 01 Dec 2026 22:39:07 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Perú incluye en lista de los más buscados al primo del líder de banda criminal Los Pulpos",
+      "summary": "Apodado Jhonsson Pulpo, en septiembre fue capturado en Bolivia y entregado a las autoridades peruanas",
+      "url": "https://eldeber.com.bo/mundo/peru-incluye-lista-buscados-primo-lider-banda-criminal-pulpos_1796164619",
+      "published": "Tue, 01 Dec 2026 22:36:59 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Itacamba presenta su noveno Reporte de Sostenibilidad y destaca sus avances en gestión ambiental, social y económica",
+      "summary": "Con avances en economía circular, más de 20.000 beneficiarios directos de sus proyectos sociales y el reconocimiento SustainAbility® por su gestión de transparencia y rendición de cuentas, la compañía reafirma su compromiso con el desarrollo sostenible de Bolivia",
+      "url": "https://eldeber.com.bo/sostenibilidad-y-negocios/itacamba-presenta-noveno-reporte-sostenibilidad-destaca-avances-gestion-ambiental-social-economica_1796164265",
+      "published": "Tue, 01 Dec 2026 22:31:05 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Diésel: refuerzan el bloqueo instalado en Cuatro Cañadas",
+      "summary": "La medida de presión en esta localidad inició este martes, pero tiene carácter indefinido. Los manifestantes aseguraron que seguirán cerrando la carretera hasta que se abrogue el Decreto Supremo 5716",
+      "url": "https://eldeber.com.bo/santa-cruz/diesel-refuerzan-bloqueo-instalado-cuatro-canadas_1796163945",
+      "published": "Tue, 01 Dec 2026 22:25:45 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "BISA cruza fronteras y abre una puerta a los negocios bolivianos",
+      "summary": "La apertura de la sucursal bancaria en Panamá abre nuevas posibilidades para exportadores, inversionistas y compañías que buscan internacionalizarse",
+      "url": "https://eldeber.com.bo/dinero/bisa-cruza-fronteras-abre-puerta-negocios-bolivianos_1796162981",
+      "published": "Tue, 01 Dec 2026 22:09:41 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "“El daño a mis hijos es irreparable”: la víctima del secuestro exige justicia y garantías de seguridad",
+      "summary": "Cuatro personas fueron aprehendidas por este secuestro. Una de ellas trabaja como personal de apoyo en el Consejo de la Magistratura de Santa Cruz",
+      "url": "https://eldeber.com.bo/santa-cruz/dano-hijos-irreparable-victima-secuestro-exige-justicia-garantias-seguridad_1796162943",
+      "published": "Tue, 01 Dec 2026 22:09:03 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Bolivia gestiona una cumbre con Paraguay y Uruguay para el 14 de diciembre",
+      "summary": "El canciller Héctor Huanca confirmó las negociaciones para reunir a los tres presidentes en territorio boliviano. Paz también prevé viajar a Pando para inaugurar una infraestructura fronteriza.",
+      "url": "https://eldeber.com.bo/pais/bolivia-gestiona-cumbre-paraguay-uruguay-14-diciembre_1796162662",
+      "published": "Tue, 01 Dec 2026 22:04:22 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Gobierno y Jica concretan cooperación para estudio de aguas subterráneas en La Paz",
+      "summary": "El estudio tendrá un financiamiento de hasta $us 12 millones, que irán destinados a diversos aspectos para asegurar la provisión de este elemento en el departamento paceño.",
+      "url": "https://eldeber.com.bo/bolivia/gobierno-jica-concretan-cooperacion-estudio-aguas-subterraneas-paz_1796162367",
+      "published": "Tue, 01 Dec 2026 21:59:27 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Bolivia abre la discusión arancelaria en la ALADI antes de la cumbre del Mercosur",
+      "summary": "El presidente Rodrigo Paz participará este jueves y viernes en el encuentro de mandatarios en Montevideo, Uruguay. El país debe adecuar su normativa comercial a los compromisos asumidos con el bloque.",
+      "url": "https://eldeber.com.bo/pais/bolivia-abre-discusion-arancelaria-aladi-antes-cumbre-mercosur_1796162205",
+      "published": "Tue, 01 Dec 2026 21:56:45 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Diésel: transportistas cruceños y gobierno nacional se dan plazo para \"avanzar\"",
+      "summary": "Entre tanto, aún se mantienen los dos puntos de bloqueos en el departamento cruceño. Uno en Cuatro Cañadas y otro en San Julián",
+      "url": "https://eldeber.com.bo/santa-cruz/diesel-transportistas-crucenos-gobierno-nacional-dan-plazo-avanzar_1796161833",
+      "published": "Tue, 01 Dec 2026 21:50:33 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Canciller Huanca dice que no hay novedades sobre la extradición de Mariaca y espera a enviado de EEUU",
+      "summary": "El subsecretario de Estado para Asuntos del Hemisferio Occidental anunció una gira por Colombia y Bolivia. La cooperación en seguridad y las inversiones forman parte de su agenda.",
+      "url": "https://eldeber.com.bo/pais/canciller-huanca-dice-no-hay-novedades-extradicion-mariaca-espera-enviado-eeuu_1796161794",
+      "published": "Tue, 01 Dec 2026 21:49:54 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Los brasileños hallados con armas en Palmasola son del PCC y tienen antecedentes por delitos graves",
+      "summary": "Los internos fueron identificados con antecedentes por asesinato, narcotráfico y portación de armas. La Policía encontró una pistola, un revólver, proyectiles, celulares y sustancias controladas durante una requisa sorpresa en el PC-4",
+      "url": "https://eldeber.com.bo/santa-cruz/brasilenos-hallados-arma-palmasola-pcc-tienen-antecedentes-delitos-graves_1796160248",
+      "published": "Tue, 01 Dec 2026 21:24:08 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "PDC ve insuficiente el plazo para elegir al fiscal general y plantea ampliar el interinato de Urioste",
+      "summary": "El jefe de bancada del partido en el Senado, Víctor Quispe, considera que se requieren al menos 45 días para completar la selección y designación del nuevo Fiscal General del Estado. El mandato del actual fiscal interino vence el 4 de enero de 2027.",
+      "url": "https://eldeber.com.bo/pais/pdc-ve-insuficiente-plazo-elegir-fiscal-general-plantea-ampliar-interinato-urioste_1796159754",
+      "published": "Tue, 01 Dec 2026 21:15:54 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Blanco defiende eliminar el subsidio al diésel: “Esa subvención maldita no nos permite tener hospitales, escuelas y caminos”",
+      "summary": "El ministro de Hidrocarburos sostuvo que el Gobierno mantendrá el esquema de precios variables y descartó modificar el decreto. Afirmó que el subsidio favorecía el desvío de combustible hacia otros países y explicó que actualmente se utiliza un promedio de siete días para calcular el precio.",
+      "url": "https://eldeber.com.bo/economia/blanco-defiende-eliminar-subsidio-diesel-esa-subvencion-maldita-no-nos-permite-tener-hospitales-escuelas-caminos_1796159652",
+      "published": "Tue, 01 Dec 2026 21:14:12 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Gobernación promueve la marca Tariquía con enfoque de identidad territorial y productivo",
+      "summary": "La gobernadora de Tarija, María René Soruco, promulgó este martes el Decreto Departamental  31/2026  que promueve la identidad territorial",
+      "url": "https://eldeber.com.bo/pais/gobernacion-promueve-marca-tariquia-enfoque-identidad-territorial-productivo_1796159079",
+      "published": "Tue, 01 Dec 2026 21:04:39 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "La Orquesta de Cámara de la Chiquitania llevó el legado musical de las Misiones de Chiquitos a España",
+      "summary": "La orquesta compuesta por cinco músicos provenientes de la Chiquitania, llevaron esta herencia musical de más de 300 años con un repertorio que incluyó música barroca, renacentista, entre otras.",
+      "url": "https://eldeber.com.bo/cultura-y-entretenimiento/orquesta-camara-chiquitania-llevo-legado-musical-misiones-chiquitos-espana_1796159076",
+      "published": "Tue, 01 Dec 2026 21:04:36 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Cívicos iniciarán acciones legales contra expresidente por no entregar llave de inmueble y documentación",
+      "summary": "El titular cívico afirmó a EL DEBER que a través del abogado Fernando Valverde se iniciarán acciones legales contra Gira para que entregue  la llave del inmueble y la documentación.",
+      "url": "https://eldeber.com.bo/pais/civicos-iniciaran-acciones-legales-expresidente-no-entregar-llave-inmueble-documentacion_1796158890",
+      "published": "Tue, 01 Dec 2026 21:01:30 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "MegaNavidad 2026: Santa Claus espera a todas las familias con teatro y regalos infinitos en el Megacentro Avenida Brasil",
+      "summary": "Los fines de semana: 5, 6, 12, 13, 19 y 20 de diciembre, en el Megacentro Comercial Avenida Brasil, Papá Noel esperará a todas las familias en una \"Villa Navideña\" junto con Mamá Noela, quienes recibirán a todos los niños y sus cartas que irán al Polo Norte",
+      "url": "https://eldeber.com.bo/te-puede-interesar/meganavidad-2026-santa-claus-espera-todas-familias-teatro-regalos-infinitos-megacentro-avenida-brasil_1796158614",
+      "published": "Tue, 01 Dec 2026 20:56:54 GMT"
     },
     {
       "category": "Mundo",
@@ -36,106 +204,18 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Franco y Yana son tricampeones de Sky en el Nacional de Carreras por Montaña",
-      "summary": "Ambos quedaron en lo más alto del podio por tercera temporada seguida tras brillar en las diferentes fechas que hubo. Igual se coronó a los vencedores de Ultra Sky y Kilómetros Vertical",
-      "url": "https://eldeber.com.bo/deportes/franco-yana-tricampeones-sky-nacional-carreras-montana_1796155448",
-      "published": "Tue, 01 Dec 2026 20:04:09 GMT"
+      "title": "Tras ruptura del diálogo con el Gobierno, transportistas anuncian ampliado y ratifican el paro indefinido",
+      "summary": "Dirigentes del transporte atribuyen el fracaso de las negociaciones a la falta de voluntad del Ejecutivo para atender sus demandas. Ese sector exige la abrogación del Decreto Supremo 5716 y la anulación del comunicado de la ANH.",
+      "url": "https://eldeber.com.bo/pais/ruptura-dialogo-gobierno-transportistas-anuncian-ampliado-ratifican-paro-indefinido_1796153504",
+      "published": "Tue, 01 Dec 2026 19:31:44 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Santa Cruz recibirá a las promesas del ajedrez con el Sudamericano Sub-20",
-      "summary": "Se desarrollará del 15 al 20 de diciembre. Se trata de un certamen que clasificará a futuros torneos internacionales y entregará títulos y normas",
-      "url": "https://eldeber.com.bo/deportes/santa-cruz-recibira-promesas-ajedrez-sudamericano-sub-20_1796155134",
-      "published": "Tue, 01 Dec 2026 19:58:54 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Alcaldía iniciará procesos administrativos por la tala de 219 árboles en el Cordón Ecológico",
-      "summary": "Durante la gestión 2025 se identificaron cuatro infracciones gravísimas en el sector norte del Cordón Ecológico, provocando daños de alto impacto",
-      "url": "https://eldeber.com.bo/santa-cruz/alcaldia-iniciara-procesos-administrativos-tala-219-arboles-cordon-ecologico_1796154624",
-      "published": "Tue, 01 Dec 2026 19:50:24 GMT"
-    },
-    {
-      "category": "Deportes",
-      "source": "EL DEBER",
-      "title": "Bolívar se juega la punta ante Oriente con bajas y jugadores en duda",
-      "summary": "José Sagredo quedó descartado por acumulación de tarjetas amarillas, mientras que Carlos Melgar y Erwin Saavedra presentan problemas físicos. Jesús Sagredo podría retornar al equipo.",
-      "url": "https://eldeber.com.bo/deportes/bolivar-juega-punta-oriente-bajas-jugadores-duda_1796154217",
-      "published": "Tue, 01 Dec 2026 19:43:39 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Caso radares: dictan cuatro meses de detención preventiva al exministro Zavaleta",
-      "summary": "La Justicia ordenó la reclusión del exministro de Defensa en el penal de San Pedro, mientras avanzan las investigaciones por supuestas irregularidades en la compra e implementación de 13 radares, que habrían ocasionado un perjuicio económico superior a Bs 1.478 millones",
-      "url": "https://eldeber.com.bo/pais/caso-radares-dictan-cuatro-meses-detencion-preventiva-ex-ministro-zavaleta_1796151740",
-      "published": "Tue, 01 Dec 2026 19:02:20 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Un motociclista pierde la vida tras estrellarse contra un tráiler",
-      "summary": "El accidente se registró en la zona del octavo anillo, en la ciudadela de la Villa Primero de Mayo",
-      "url": "https://eldeber.com.bo/santa-cruz/motociclista-pierde-vida-estrellarse-trailer_1796149227",
-      "published": "Tue, 01 Dec 2026 18:20:27 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
+      "category": "Mundo",
+      "source": "BBC Mundo",
       "title": "Jensen Huang dice en el Congreso de EE.UU. que no creía que su amante china fuera una espía y que no le proporcionó información \"sensible\"",
-      "summary": "El director ejecutivo de Nvidia, Jensen Huang, afirmó que no cree haberle facilitado información sobre su empresa a una presunta espía china con la que mantenía una relación extramarital.",
-      "url": "https://eldeber.com.bo/bbc/jensen-huang-dice-congreso-ee-uu-no-creia-amante-china-fuera-espia-no-le-proporciono-informacion-sensible_1796149046",
-      "published": "Tue, 01 Dec 2026 18:17:26 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Muere a los 93 años el actor británico Michael Caine",
-      "summary": "El intérprete participó en unas 160 películas y ganó dos premios Oscar",
-      "url": "https://eldeber.com.bo/cultura-y-entretenimiento/muere-93-anos-actor-britanico-michael-caine_1796148847",
-      "published": "Tue, 01 Dec 2026 18:14:07 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Micros vuelven a circular en Tarija y rompen el paro indefinido del sector",
-      "summary": "",
-      "url": "https://eldeber.com.bo/tarija/micros-vuelven-circular-tarija-rompen-paro-indefinido-sector_1796148819",
-      "published": "Tue, 01 Dec 2026 18:13:39 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "\"Aquí no se ha roto el diálogo\": Gobierno destaca la reunión con el transporte urbano de Santa Cruz",
-      "summary": "El vocero presidencial calificó la reunión con el transporte urbano de Santa Cruz como \"positiva\". Continuarán las mesas técnicas en Santa Cruz. Sin embargo, ante los bloqueos, recordó que Bolivia se encuentra en estado de excepción.",
-      "url": "https://eldeber.com.bo/santa-cruz/aqui-no-ha-roto-dialogo-gobierno-destaca-reunion-transporte-urbano-santa-cruz_1796148758",
-      "published": "Tue, 01 Dec 2026 18:12:38 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Transportistas rompen el diálogo con el Gobierno por precio del diésel",
-      "summary": "El Gobierno dice que es difícil abrogar el Decreto Supremo 5716 porque está vigente desde septiembre",
-      "url": "https://eldeber.com.bo/pais/transportistas-rompen-dialogo-gobierno-precio-diesel_1796146550",
-      "published": "Tue, 01 Dec 2026 17:35:50 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "“No es lo mismo Bolivia que Perú o Brasil”: Zamora atribuye el costo del diésel a las diferencias logísticas",
-      "summary": "El ministro de Obras Públicas sostuvo que las condiciones de abastecimiento del país son distintas a las de sus vecinos con salida al mar. La estructura oficial del precio del combustible incluye Bs 1,62 por litro por transporte hasta Bolivia y otros costos de importación.",
-      "url": "https://eldeber.com.bo/economia/no-mismo-bolivia-peru-brasil-zamora-atribuye-costo-diesel-diferencias-logisticas_1796146148",
-      "published": "Tue, 01 Dec 2026 17:29:08 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "El Gobierno abre la puerta a revisar la fórmula del diésel, pero ve difícil abrogar el decreto",
-      "summary": "El ministro Mauricio Zamora anticipó que el Ejecutivo escuchará propuestas técnicas para modificar el cálculo del combustible. Los transportistas cuestionan las primas de importación, los impuestos y los parámetros de referencia internacional.",
-      "url": "https://eldeber.com.bo/pais/gobierno-abre-puerta-revisar-formula-diesel-ve-dificil-abrogar-decreto_1796145353",
-      "published": "Tue, 01 Dec 2026 17:15:53 GMT"
+      "summary": "El director ejecutivo de Nvidia está respondiendo preguntas de miembros de dos comités del Congreso en el Capitolio.",
+      "url": "https://www.bbc.com/mundo/articles/ckx28d4ex248o?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 01 Dec 2026 18:07:33 GMT"
     },
     {
       "category": "Mundo",
@@ -148,58 +228,10 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Cuatro los hospitales de Santa Cruz ya permiten sacar fichas médicas digitales",
-      "summary": "El último en incorporarse a la digitalización fue el Hospital Japonés. La Gobernación de Santa Cruz también prevé implementar la telemedicina entre diciembre y enero.",
-      "url": "https://eldeber.com.bo/santa-cruz/cuatro-hospitales-santa-cruz-permiten-sacar-fichas-medicas-digitales_1796144872",
-      "published": "Tue, 01 Dec 2026 17:07:52 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Subsecretario de Estado de EEUU anuncia visita a Bolivia y Colombia en medio del acercamiento diplomático con Washington",
-      "summary": "Juan Pablo Segura, subsecretario de Estado de Estados Unidos para Asuntos del Hemisferio Occidental, anunció una visita a Bolivia y Colombia, en momentos en que Washington fortalece sus alianzas regionales en materia de seguridad y avanza en el restablecimiento pleno de las relaciones diplomáticas con el Gobierno boliviano.",
-      "url": "https://eldeber.com.bo/pais/subsecretario-estado-eeuu-anuncia-visita-bolivia-colombia-medio-acercamiento-diplomatico-washington_1796144004",
-      "published": "Tue, 01 Dec 2026 16:53:24 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "¿Cómo se calcula el precio del diésel en Bolivia? La fórmula que explica las subidas y bajadas del combustible",
-      "summary": "El precio regulado combina una cotización internacional del diésel en Houston, el tipo de cambio promedio del Banco Central, los costos de importación y logística, los márgenes comerciales y los impuestos.",
-      "url": "https://eldeber.com.bo/economia/calcula-precio-diesel-bolivia-formula-explica-subidas-bajadas-combustible_1796143635",
-      "published": "Tue, 01 Dec 2026 16:47:15 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "\"Mi familia fue asesinada en Ucrania. Mi madre culpa a las tropas de Zelensky. La verdad es más complicada\"",
-      "summary": "Estoy sentada en mi balcón en Kyiv mirando una foto de un jardín en el pueblo donde crecí en el este de Ucrania. El terreno está cubierto de hierba espesa y hay dos estacas de madera clavadas en la tierra. A pesar del cálido sol, estoy temblando",
-      "url": "https://eldeber.com.bo/bbc/familia-fue-asesinada-ucrania-madre-culpa-tropas-zelensky-verdad-complicada_1796143629",
-      "published": "Tue, 01 Dec 2026 16:47:09 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Comité pro Santa Cruz rechaza la ampliación del estado de excepción en Bolivia",
-      "summary": "El presidente cívico sostuvo que las anteriores declaratorias no alcanzaron sus objetivos y advirtió que una nueva medida podría complicar la llegada de capitales extranjeros.",
-      "url": "https://eldeber.com.bo/santa-cruz/comite-pro-santa-cruz-rechaza-ampliacion-estado-excepcion-bolivia_1796143277",
-      "published": "Tue, 01 Dec 2026 16:41:17 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Gobierno confirma la reunión con los transportistas esta tarde",
-      "summary": "Los transportistas aceptaron la invitación al diálogo convocado por el Gobierno",
-      "url": "https://eldeber.com.bo/la-paz/gobierno-confirma-reunion-transportistas-esta-tarde_1796143089",
-      "published": "Tue, 01 Dec 2026 16:38:09 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "El directorio refinero no aceptará la renuncia de Urioste",
-      "summary": "Integrantes del directorio confirmaron a DIEZ que no aceptarán la renuncia del vicepresidente refinero hasta conocer un informe sobre su gestión en la institución.",
-      "url": "https://eldeber.com.bo/deportes/directorio-refinero-no-aceptara-renuncia-urioste_1796142934",
-      "published": "Tue, 01 Dec 2026 16:35:34 GMT"
+      "title": "Por primera vez en una década, más venezolanos regresan a su país de los que emigran, según la OIM",
+      "summary": "El número de venezolanos que regresan a su país supera por primera vez en una década al de los que emigran, afirmó este lunes la directora general de la Organización Internacional para las Migraciones (OIM), Amy Pope.",
+      "url": "https://eldeber.com.bo/bbc/primera-vez-decada-venezolanos-regresan-pais-emigran-oim_1796143114",
+      "published": "Tue, 01 Dec 2026 16:38:34 GMT"
     },
     {
       "category": "Mundo",
@@ -208,14 +240,6 @@
       "summary": "La periodista de la BBC, Anastasiya Gribanova, investiga quién mató a su padre y a sus abuelos en un pueblo ucraniano ocupado por tropas rusas.",
       "url": "https://www.bbc.com/mundo/articles/cmglrz554z0ko?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 01 Dec 2026 16:35:23 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Tres ecuatorianos y una boliviana son acusados por 4 delitos tras el secuestro de una mujer y sus hijos",
-      "summary": "Los cuatro aprehendidos comparecen ante la Justicia. La fiscalía solicitó la detención preventiva para los cuatro investigados, presuntamente vinculados a la facción criminal del PCC",
-      "url": "https://eldeber.com.bo/santa-cruz/tres-ecuatorianos-boliviana-acusados-4-delitos-secuestro-mujer-hijos_1796142726",
-      "published": "Tue, 01 Dec 2026 16:32:06 GMT"
     },
     {
       "category": "Mundo",
@@ -232,14 +256,6 @@
       "summary": "Quienes alcanzan el \"estado de flujo\" suelen experimentar una mayor sensación de bienestar y una menor depresión.",
       "url": "https://www.bbc.com/mundo/articles/cv2d9r8dg1lwo?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 01 Dec 2026 15:52:00 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Senamhi activa alerta por riesgo de desbordes de ríos en los 9 departamentos",
-      "summary": "La advertencia hidrológica estará vigente del 2 al 6 de diciembre. El aviso contempla alertas amarilla y naranja por posibles crecidas y desbordes de ríos que pueden afectar a poblaciones cercanas a distintas cuencas del país.",
-      "url": "https://eldeber.com.bo/bolivia/senamhi-activa-alerta-riesgo-desbordes-rios-9-departamentos_1796137147",
-      "published": "Tue, 01 Dec 2026 14:59:07 GMT"
     },
     {
       "category": "Mundo",
@@ -396,14 +412,6 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "Pedro Sánchez renuncia al liderazgo del PSOE y a su acta de diputado tras perder las elecciones generales en España",
-      "summary": "El político, que ha gobernado desde 2018, anunció que también dejará su acta de diputado.",
-      "url": "https://www.bbc.com/mundo/articles/c9143p78m07yo?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 30 Nov 2026 13:13:43 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
       "title": "La creciente moda en Europa de los autos pequeños que no circulan a más de 45 km/h",
       "summary": "Antes considerados coches para personas mayores y residentes de zonas rurales, los coches pequeños están ganando popularidad entre un público más joven.",
       "url": "https://www.bbc.com/mundo/articles/ckqx52y1r85xo?at_medium=RSS&at_campaign=rss",
@@ -432,14 +440,6 @@
       "summary": "La derrota del presidente español en las elecciones muestra los límites de su capacidad de remontada y abre un cambio de ciclo en su país.",
       "url": "https://www.bbc.com/mundo/articles/cqy7rekekpr2o?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 30 Nov 2026 00:13:52 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "La científica mexicana que ayudó a descubrir el origen de los murciélagos y por qué son inmunes a los virus que transmiten",
-      "summary": "Hay unas 1.500 especies de murciélagos y uno de los grandes misterios es por qué, si bien son reservorios de virus letales, ellos mismos no se enferman, explicó la bióloga Ariadna Morales a BBC Mundo.",
-      "url": "https://www.bbc.com/mundo/articles/cm62y8017lxpo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 27 Nov 2026 11:38:10 GMT"
     }
   ]
 }
