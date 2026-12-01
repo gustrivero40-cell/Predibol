@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T01:39:08.675295+00:00",
+  "updated": "2026-12-01T03:56:46.188891+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -12,10 +12,98 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
+      "title": "Tres alternativas para elección de Fiscal General: la ampliación del interinato es la preferida",
+      "summary": "El presidente de la comisión de Justicia de la Cámara de Diputados reconoce que los tiempos para una elección de Fiscal en el plazo previsto es muy compleja. La extensión del mandato de Urioste es una alternativa que goza de respalda entre los legisladores",
+      "url": "https://eldeber.com.bo/pais/tres-alternativas-eleccion-fiscal-general-ampliacion-interinato-preferida_1796094765",
+      "published": "Tue, 01 Dec 2026 03:12:45 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Anuncian bloqueo en Cuatro Cañadas a partir de las cero horas de este martes",
+      "summary": "La Federación de Comunidades y productores agropecuarios de Cuatro Cañadas convocaron a productores, transportistas, comerciantes y población en general a sumarse a la medida de protesta contra el incremento del combustible y la situación económica del país",
+      "url": "https://eldeber.com.bo/santa-cruz/anuncian-bloqueo-cuatro-canadas-partir-cero-horas-este-martes_1796092926",
+      "published": "Tue, 01 Dec 2026 02:42:06 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Bloqueos amenazan llegada de marca brasileña Osklen a Riberalta para comprar cuero de paiche",
+      "summary": "La comitiva de la firma internacional, reconocida por fabricar artículos de lujo con piel de paiche, tiene previsto llegar en dos días al norte amazónico boliviano. La misión comercial busca evaluar la compra de cuero, pero los cortes de rutas ponen en riesgo el viaje",
+      "url": "https://eldeber.com.bo/beni/bloqueos-amenazan-llegada-marca-brasilena-osklen-riberalta-comprar-cuero-paiche_1796092532",
+      "published": "Tue, 01 Dec 2026 02:35:32 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Gobierno de Perú se mantiene en contra de ampliar el plazo para regularización de mineros",
+      "summary": "Este martes, una sesión extraordinaria de la Comisión de Energía y Minas del Congreso peruano, que preside Yenifer Paredes, la cuñada del expresidente Pedro Castillo (2021-2022), debatirá si amplía de nuevo el Registro Integral de Formalización Minera (Reinfo).",
+      "url": "https://eldeber.com.bo/mundo/gobierno-peru-mantiene-ampliar-plazo-regularizacion-mineros_1796092391",
+      "published": "Tue, 01 Dec 2026 02:33:11 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "EEUU vuelve a exigir a Nicaragua que libere allegados de líder indígena muerto en custodia",
+      "summary": "\"Hoy se cumplen seis meses desde que la dictadura Murillo-Ortega provocó la desaparición forzada de Alda López Bryan y de varios familiares y miembros de la comunidad\", señaló en un mensaje en redes sociales el subsecretario de Estado para Asuntos del Hemisferio Occidental de EE.UU., Juan Pablo Segura",
+      "url": "https://eldeber.com.bo/mundo/eeuu-vuelve-exigir-nicaragua-libere-allegados-lider-indigena-muerto-custodia_1796092200",
+      "published": "Tue, 01 Dec 2026 02:30:00 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Los bancos en Perú quedan obligados a reportar ciberataques, como el robo de información",
+      "summary": "A través de una serie de resoluciones publicadas en el boletín de normas del diario oficial El Peruano, la SBS ha actualizado el reglamento de infracciones y sanciones (RIS) para incorporar nuevas faltas graves vinculadas a temas relevantes como la seguridad de la información, ciberseguridad, continuidad del negocio y gobierno corporativo de las empresas supervisadas",
+      "url": "https://eldeber.com.bo/mundo/bancos-peru-quedan-obligados-reportar-ciberataques-robo-informacion_1796091969",
+      "published": "Tue, 01 Dec 2026 02:26:09 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "La carretera nueva desde Santa Cruz a Cochabamba está expedita",
+      "summary": "Inicialmente, los movilizados tenían previsto instalar el bloqueo en el puente Yapacaní; sin embargo, ante la presencia policial, se trasladaron hacia otro sector del ingreso al área urbana",
+      "url": "https://eldeber.com.bo/santa-cruz/carretera-nueva-santa-cruz-cochabamba-esta-expedita_1796091653",
+      "published": "Tue, 01 Dec 2026 02:20:53 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Beni: interceptan dos vehículos y aprehenden a tres personas con armas y droga",
+      "summary": "El operativo ejecutado en la comunidad El Triángulo dejó tres personas aprehendidas, dos vehículos secuestrados y equipos de comunicación en poder de los investigados",
+      "url": "https://eldeber.com.bo/beni/beni-interceptan-dos-vehiculos-aprehenden-tres-personas-armas-droga_1796091326",
+      "published": "Tue, 01 Dec 2026 02:15:26 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Bolivia vuelve a sufrir una goleada ante Uruguay en el Tahuichi",
+      "summary": "La selección boliviana femenina cayó por 5-0 en su segundo amistoso de la fecha FIFA, tras haber perdido por 8-0 el pasado sábado ante el mismo rival.",
+      "url": "https://eldeber.com.bo/deportes/bolivia-vuelve-sufrir-goleada-uruguay-tahuichi_1796090087",
+      "published": "Tue, 01 Dec 2026 01:54:47 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "\"He estado en terapia durante la mayor parte de mi vida adulta\": Pedro Pascal habla sobre el duelo por la muerte de su madre",
+      "summary": "El actor chileno nacionalizado estadounidense describió cómo ha lidiado con la pérdida de su madre prácticamente durante toda su vida.",
+      "url": "https://www.bbc.com/mundo/articles/c6jd70gm8xg8o?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 01 Dec 2026 01:49:00 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
       "title": "Transporte urbano de Santa Cruz se distancia del paro y trabajará este martes",
       "summary": "Se reunirán en horas de la mañana. Mario Guerrero lamenta que los dirigentes nacionales reúsen al diálogo con el Gobierno ya que se pierden oportunidades para resolver el problema del precio del diésel",
       "url": "https://eldeber.com.bo/santa-cruz/transporte-urbano-santa-cruz-distancia-paro-trabajara-este-martes_1796087547",
       "published": "Tue, 01 Dec 2026 01:12:27 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "La maravilla de la naturaleza creada por el impacto de un meteorito gigante en Canadá",
+      "summary": "Antes de que se construyeran las carreteras, los innu recorrían estas tierras a pie o en canoa y volvían cada año a sus campamentos estacionales de caza y pesca.",
+      "url": "https://eldeber.com.bo/bbc/maravilla-naturaleza-creada-impacto-meteorito-gigante-canada_1796086456",
+      "published": "Tue, 01 Dec 2026 00:54:16 GMT"
     },
     {
       "category": "Mundo",
@@ -220,90 +308,10 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "El Consejo de Fiscalización de Oriente cuestiona los aportes de Ronald Raldes al club",
-      "summary": "El Consejo de Fiscalización de Oriente Petrolero a la cabeza de Luis Ramírez y César Eduardo Moreno, cuestionaron la gestión administrativa de Ronald Raldes y denunció la falta de documentación que respalde los préstamos realizados al club, además de observar inconsistencias contables detectadas durante las revisiones de los estados financieros.",
-      "url": "https://eldeber.com.bo/deportes/fiscalizacion-oriente-asegura-raldes-no-tiene-documentos-aporte-club_1796076287",
-      "published": "Mon, 30 Nov 2026 22:17:43 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
       "title": "Funcionaria de la Magistratura irá ante el juez por el secuestro de una mujer y sus tres hijos",
       "summary": "Cuatro personas fueron aprehendidas por este caso. Una de ellas trabaja como personal de apoyo en el Consejo de la Magistratura de Santa Cruz. La Fiscalía amplió la investigación contra estas personas por el delito de tráfico de armas, tras ser vinculados con un vehículo abandonado con armas de fuego",
       "url": "https://eldeber.com.bo/santa-cruz/funcionaria-magistratura-ira-juez-secuestro-mujer-tres-hijos_1796076700",
       "published": "Mon, 30 Nov 2026 22:11:40 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Diésel: cerca de 40 arrestados en los desbloqueos de la Doble vía a La Guardia y la ruta al Norte Integrado",
-      "summary": "Según el reporte policial del desbloqueo en la Doble vía a La Guardia, se registraron 25 personas arrestadas; mientras que en la zona norte, otras 15. Aún se espera la intervención en la ruta hacia la Chiquitania",
-      "url": "https://eldeber.com.bo/santa-cruz/diesel-cerca-40-arrestados-desbloqueos-doble-via-guardia-ruta-norte-integrado_1796076412",
-      "published": "Mon, 30 Nov 2026 22:06:52 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Rudolf Knijnenburg, el primer boliviano clasificado a los Panamericanos 2027",
-      "summary": "El deportista cruceño obtuvo el primer boleto nacional a la cita continental tras su participación en el Campeonato de las Américas de Tiro Deportivo.",
-      "url": "https://eldeber.com.bo/deportes/rudolf-knijnenburg-primer-boliviano-clasificado-panamericanos-2027_1796075643",
-      "published": "Mon, 30 Nov 2026 21:54:03 GMT"
-    },
-    {
-      "category": "Deportes",
-      "source": "EL DEBER",
-      "title": "El boliviano Leonardo Martínez se consagra subcampeón mundial de Rally Raid",
-      "summary": "El piloto cruceño terminó segundo en el Abu Dhabi Desert Challenge y aseguró el subcampeonato de la temporada en la categoría Quads.",
-      "url": "https://eldeber.com.bo/deportes/boliviano-leonardo-martinez-consagra-subcampeon-mundial-rally-raid_1796075081",
-      "published": "Mon, 30 Nov 2026 21:44:41 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Diésel: transportistas desafían el estado de excepción con huelga y bloqueos",
-      "summary": "El dirigente de la Asociación del Transporte Libre, Limbert Tancara, dijo a EFE que el hecho de que el precio del diésel varíe no garantiza a los transportistas \"una solución real\" al conflicto.",
-      "url": "https://eldeber.com.bo/pais/diesel-transportistas-desafian-estado-excepcion-huelga-bloqueos_1796074558",
-      "published": "Mon, 30 Nov 2026 21:35:58 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Mineros cambia de técnico a días de jugarse el ascenso ante San Juan",
-      "summary": "Francisco Argüello renunció tras el empate 2-2 en Potosí. Alberto Illanes asumirá la conducción del equipo para la final de vuelta de la Copa Simón Bolívar en el Tahuichi.",
-      "url": "https://eldeber.com.bo/deportes/mineros-cambia-tecnico-dias-jugarse-ascenso-san-juan_1796073576",
-      "published": "Mon, 30 Nov 2026 21:19:38 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Tarija: transportistas acatan paro y la población sufre para movilizarse",
-      "summary": "Camiones y vehículos particulares circularon por las calles y avenidas de la capital tarijeña después del Día del Peatón y el Ciclista que se vivió ayer",
-      "url": "https://eldeber.com.bo/pais/tarija-transportistas-acatan-paro-poblacion-sufre-movilizarse_1796073415",
-      "published": "Mon, 30 Nov 2026 21:16:55 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Salud: aumentan los casos de obesidad infantil y adolescente en Bolivia",
-      "summary": "En Bolivia, se estima una prevalencia de obesidad del 10,8% entre niños y adolescentes de 5 a 19 años.",
-      "url": "https://eldeber.com.bo/bolivia/salud-aumentan-casos-obesidad-infantil-adolescente-bolivia_1796072985",
-      "published": "Mon, 30 Nov 2026 21:09:45 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Transporte pesado cuestiona la fórmula del diésel y dice que se calcula con precios de hace 100 días",
-      "summary": "Marcelo Cruz, dirigente del sector, sostiene que el mecanismo de actualización no refleja la caída de las cotizaciones internacionales y considera que Bolivia está pagando un combustible más caro que el de otros países de la región. El Gobierno defiende el cálculo y asegura que los ajustes responden al comportamiento del mercado externo.",
-      "url": "https://eldeber.com.bo/economia/transporte-pesado-cuestiona-formula-diesel-dice-calcula-precios-hace-100-dias_1796072013",
-      "published": "Mon, 30 Nov 2026 20:53:33 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Fiscalía anuncia que 18 aprehendidos por bloqueos serán puestos ante un juez",
-      "summary": "El fiscal general José Armando Urioste señaló que los aprehendidos serán procesados por presuntos delitos relacionados con la vulneración de derechos fundamentales, entre ellos la libre circulación, la salud y la alimentación",
-      "url": "https://eldeber.com.bo/la-paz/fiscalia-anuncia-18-aprehendidos-bloqueos-seran-puestos-juez_1796070712",
-      "published": "Mon, 30 Nov 2026 20:31:52 GMT"
     },
     {
       "category": "Mundo",
@@ -314,20 +322,20 @@
       "published": "Mon, 30 Nov 2026 20:28:39 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Precio del diésel: \" YPFB debe retirarse\", afirma el gobernador de Santa Cruz",
-      "summary": "Según el gobernador de Santa Cruz, Bolivia necesita una reforma estructural del mercado de combustibles, \"no más improvisación\"",
-      "url": "https://eldeber.com.bo/santa-cruz/precio-diesel-ypfb-debe-retirarse-afirma-gobernador-santa-cruz_1796070267",
-      "published": "Mon, 30 Nov 2026 20:24:27 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "Los 14 atletas franceses detenidos en Chile por la presunta profanación de un sitio arqueológico",
       "summary": "Se cree que el Gigante de Tarapacá, que se encuentra en un área protegida del desierto de Atacama, tiene entre 600 y 1.000 años de antigüedad.",
       "url": "https://www.bbc.com/mundo/articles/cmgj3dnw3zyjo?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 30 Nov 2026 17:56:51 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Quiénes son los grandes ganadores y perdedores de las elecciones en España",
+      "summary": "Los votantes españoles acudieron a las urnas el domingo en unas elecciones anticipadas en las que el líder del Partido Popular (PP), Alberto Núñez Feijóo, se alzó con la victoria, abriendo así la puerta a que la extrema derecha acceda al poder por primera vez en más de medio siglo",
+      "url": "https://eldeber.com.bo/bbc/quienes-grandes-ganadores-perdedores-elecciones-espana_1796056840",
+      "published": "Mon, 30 Nov 2026 16:40:40 GMT"
     },
     {
       "category": "Mundo",
@@ -432,14 +440,6 @@
       "summary": "Hay unas 1.500 especies de murciélagos y uno de los grandes misterios es por qué, si bien son reservorios de virus letales, ellos mismos no se enferman, explicó la bióloga Ariadna Morales a BBC Mundo.",
       "url": "https://www.bbc.com/mundo/articles/cm62y8017lxpo?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 27 Nov 2026 11:38:10 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "Así fue nuestra cobertura en vivo: el conservador PP gana las elecciones en España y Feijóo dice que gobernará \"sin miedos y sin excusas\"",
-      "summary": "España celebró este domingo unas elecciones generales con una altísima participación en las que se impuso el conservador Partido Popular, cuyo candidato, Alberto Nuñez Feijóo, podrá ser investido presidente con los votos de Vox.",
-      "url": "https://www.bbc.co.uk/mundo/live/ckregnpv7g02t?at_medium=RSS&at_campaign=rss",
-      "published": ""
     }
   ]
 }
