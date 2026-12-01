@@ -1,6 +1,118 @@
 {
-  "updated": "2026-12-01T14:03:09.040259+00:00",
+  "updated": "2026-12-01T16:29:52.517645+00:00",
   "items": [
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Por primera vez en una década, más venezolanos regresan a su país de los que emigran, según la OIM",
+      "summary": "La directora general de la OIM, Amy Pope, fue recibida en Venezuela por la presidenta encargada Delcy Rodríguez y aseguró que la dinámica de la migración venezolana está cambiando.",
+      "url": "https://www.bbc.com/mundo/articles/c95y1j5jn415o?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 01 Dec 2026 16:21:21 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Justiniano impulsa acceso de mujeres militares a altos cargos y mandos",
+      "summary": "El ministro Ernesto Justiniano pidió revisar los reglamentos, los ascensos y los planes de carrera en las Fuerzas Armadas. También exigió propuestas concretas, responsables y plazos para eliminar las barreras que limitan el desarrollo profesional de las uniformadas.",
+      "url": "https://eldeber.com.bo/pais/justiniano-impulsa-acceso-mujeres-militares-altos-cargos-mandos_1796141517",
+      "published": "Tue, 01 Dec 2026 16:11:57 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Bloqueos exponen la vulnerabilidad logística del país y amenazan con nuevas pérdidas millonarias",
+      "summary": "Cuatro puntos de bloqueo en Santa Cruz, Oruro y Potosí interrumpen la circulación en rutas estratégicas durante el segundo día del paro del transporte. En conflictos anteriores, Bolivia acumuló pérdidas estimadas en más de $us 5.000 millones entre 2022 y 2025, mientras los industriales advierten que la conflictividad puede generar daños superiores a $us 60 millones por jornada.",
+      "url": "https://eldeber.com.bo/economia/bloqueos-exponen-vulnerabilidad-logistica-pais-amenazan-nuevas-perdidas-millonarias_1796141084",
+      "published": "Tue, 01 Dec 2026 16:04:44 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Por qué el \"estado de flujo\" podría ser la clave de la felicidad (y cómo conseguirlo)",
+      "summary": "Quienes alcanzan el \"estado de flujo\" suelen experimentar una mayor sensación de bienestar y una menor depresión.",
+      "url": "https://www.bbc.com/mundo/articles/cv2d9r8dg1lwo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 01 Dec 2026 15:52:00 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "¿Qué gestiones busca concretar Paola Aguirre con el Gobierno para Santa Cruz?",
+      "summary": "La vicegobernadora cruceña viajará a La Paz para reunirse con autoridades nacionales. Abordará \"asuntos pendientes\" para el sector salud y acciones de prevención ante el Fenómeno de El Niño.",
+      "url": "https://eldeber.com.bo/santa-cruz/gestiones-busca-concretar-paola-aguirre-gobierno-santa-cruz_1796139842",
+      "published": "Tue, 01 Dec 2026 15:44:02 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Transporte urbano cruceño y Gobierno buscan acuerdos sobre el diésel y créditos",
+      "summary": "La reunión se desarrolla en la Casa Ejecutiva de YPFB, en Las Palmas. También se abordan la dotación de cilindros y kits para la conversión de vehículos a GNV y el acceso a créditos productivos.",
+      "url": "https://eldeber.com.bo/economia/transporte-urbano-gobierno-buscan-acuerdos-diesel-creditos-santa-cruz_1796137685",
+      "published": "Tue, 01 Dec 2026 15:08:05 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "La Policía se mantiene en vigilia y alista operativo de desbloqueo en Santa Cruz",
+      "summary": "Cuatro Cañadas y San Julián registran bloqueos en el departamento cruceño, a convocatoria del sector transporte en rechazo al incremento del precio del diésel",
+      "url": "https://eldeber.com.bo/santa-cruz/policia-mantiene-vigilia-alista-operativo-desbloqueo-santa-cruz_1796137476",
+      "published": "Tue, 01 Dec 2026 15:04:36 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Reprograman para el viernes la audiencia de Cerimedo tras frustrarse su traslado por el paro",
+      "summary": "El estratega argentino participará de manera virtual desde el penal de Chonchocoro. Los abogados de las partes confirmaron que la audiencia se realizará a las 09:00 del 4 de diciembre. La defensa de Nadia Beller denuncia retrasos en la investigación.",
+      "url": "https://eldeber.com.bo/pais/reprograman-viernes-audiencia-cerimedo-frustrarse-traslado-paro_1796137249",
+      "published": "Tue, 01 Dec 2026 15:00:49 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Gobierno y transportistas instalarán el diálogo a las 13:00 en La Paz",
+      "summary": "Los transportistas cuestionan el Decreto Supremo 5716, que establece un mecanismo de actualización del precio del combustible en función de las cotizaciones internacionales.",
+      "url": "https://eldeber.com.bo/pais/gobierno-transportistas-instalaran-dialogo-13-00-paz_1796136636",
+      "published": "Tue, 01 Dec 2026 14:50:36 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "JP propone que diésel a Bs 14,90 eliminando temporalmente impuestos y apertura del mercado",
+      "summary": "El gobernador de Santa Cruz plantea retirar a YPFB del negocio de importación y comercialización de combustibles, permitir el ingreso de proveedores privados y alquilar al sector privado la infraestructura estatal. También propone un subsidio directo al transporte público para evitar un impacto en las tarifas.",
+      "url": "https://eldeber.com.bo/economia/jp-propone-diesel-bs-14-90-eliminando-temporalmente-impuestos-apertura-mercado_1796136409",
+      "published": "Tue, 01 Dec 2026 14:46:49 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "La cruda realidad de Oriente: un grande que entrena en canchas de barrio",
+      "summary": "El equipo refinero no cuenta con un escenario en condiciones adecuadas para trabajar. La cancha de su sede, en San Antonio, está descuidada y el plantel debe buscar otros espacios para cumplir con sus entrenamientos.",
+      "url": "https://eldeber.com.bo/deportes/cruda-realidad-oriente-grande-entrena-canchas-barrio_1796135101",
+      "published": "Tue, 01 Dec 2026 14:25:01 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "El paro del transporte dejó 45 arrestados y por segundo día altera la movilidad de la población",
+      "summary": "La Defensoría del Pueblo no reportó heridos ni fallecidos durante la primera jornada de protestas. Los choferes cuestionan el mecanismo de fijación del precio del diésel, mientras el Gobierno advierte que no permitirá bloqueos.",
+      "url": "https://eldeber.com.bo/pais/paro-transporte-dejo-45-arrestados-segundo-dia-altera-movilidad-poblacion_1796134896",
+      "published": "Tue, 01 Dec 2026 14:21:36 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "\"YPFB debe salir de la ecuación\": JP Velasco propone importación privada para que el diésel cueste menos",
+      "summary": "\"La solución está sobre la mesa\", señaló el gobernador de Santa Cruz. Plantea permitir importación privada para que el diésel cueste Bs 14,90 por litro. Además, que YPFB deje de importar y comercializar combustibles terminados.",
+      "url": "https://eldeber.com.bo/santa-cruz/ypfb-debe-salir-ecuacion-jp-velasco-propone-importacion-privada-diesel-cueste-menos_1796133900",
+      "published": "Tue, 01 Dec 2026 14:05:00 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "¿Qué le responde Áñez a Paz luego que este dijera que en su gestión hubo \"hipercorrupción\"?",
+      "summary": "La expresidenta defendió las decisiones que asumió durante su gobierno por el caso respiradores y afirmó que no encubrió a los responsables. También pidió que las denuncias de corrupción sean investigadas sin distinciones políticas.",
+      "url": "https://eldeber.com.bo/politica/le-responde-anez-paz-luego-este-dijera-gestion-hubo-hipercorrupcion_1796133631",
+      "published": "Tue, 01 Dec 2026 14:00:31 GMT"
+    },
     {
       "category": "Bolivia",
       "source": "EL DEBER",
@@ -20,7 +132,7 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "Negarle la entrada a Albanese a Costa Rica \"es una barbaridad y un  reflejo de la intolerancia que caracteriza  al gobierno\": Laura Chinchilla",
+      "title": "\"Negarle la entrada a Francesca Albanese rompe de manera radical con la tradición de acogida que ha tenido Costa Rica\": Laura Chinchilla",
       "summary": "La exmandataria sostiene en una entrevista que el veto gubernamental al ingreso al país de una relatora de la ONU es parte de una actitud “de intolerancia y de un tratamiento soez hacia las personas”.",
       "url": "https://www.bbc.com/mundo/articles/cke8967ddjdeo?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 01 Dec 2026 13:39:25 GMT"
@@ -100,10 +212,18 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "¿Europa gira a la derecha?: cómo el resultado de las elecciones en España podría tener un efecto en el continente",
+      "title": "¿Qué consecuencias puede tener en el resto de Europa el resultado de las elecciones en España?",
       "summary": "El resultado de estos comicios confirma el giro ideológico que atraviesa el Viejo Continente.",
       "url": "https://www.bbc.com/mundo/articles/cm1dvz7qk7k4o?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 01 Dec 2026 12:52:35 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "\"Fue aterrador, no sabía si mis hijos estaban heridos\": la cantante Rihanna habla por primera vez sobre el ataque a tiros contra su casa en Los Ángeles",
+      "summary": "Rihanna y su pareja, el rapero A$AP Rocky, se encontraban en la casa con sus hijos y la madre de la cantante en el momento del tiroteo.",
+      "url": "https://eldeber.com.bo/bbc/fue-aterrador-no-sabia-si-hijos-estaban-heridos-cantante-rihanna-habla-primera-vez-ataque-tiros-casa-angeles_1796127756",
+      "published": "Tue, 01 Dec 2026 12:22:36 GMT"
     },
     {
       "category": "Mundo",
@@ -122,68 +242,12 @@
       "published": "Tue, 01 Dec 2026 11:54:10 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "\"Pensamos que el VIH es una epidemia del pasado y por eso bajamos la guardia\": las nuevas infecciones aumentan",
-      "summary": "Según el Programa Conjunto de las Naciones Unidas sobre el VIH/SIDA, en América Latina las nuevas infecciones por VIH aumentaron 25% desde 2010.",
-      "url": "https://eldeber.com.bo/bbc/pensamos-vih-epidemia-pasado-eso-bajamos-guardia-nuevas-infecciones-virus-aumentan-america-latina_1796125048",
-      "published": "Tue, 01 Dec 2026 11:37:28 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "El secuestro de una madre y sus hijos destapa nexos de acusados con el PCC",
-      "summary": "Tres ecuatorianos y una boliviana fueron imputados por cuatro delitos. La Policía vincula a los sospechosos con un arsenal abandonado en la Radial 26 e investiga una posible relación del caso con el narcotráfico",
-      "url": "https://eldeber.com.bo/santa-cruz/secuestro-madre-hijos-destapa-nexos-acusados-pcc_1796124440",
-      "published": "Tue, 01 Dec 2026 11:27:20 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "\"Pensamos que el VIH es una epidemia del pasado y por eso bajamos la guardia\": las nuevas infecciones por el virus aumentan en América Latina",
+      "title": "\"Pensamos que el VIH es una epidemia del pasado y por eso bajamos la guardia\": por qué aumentan las nuevas infecciones del virus en América Latina",
       "summary": "Para el Día Mundial del Sida, BBC Mundo conversó con dos personas que viven con VIH y con expertos sobre la situación en América Latina, donde entre 2010 y 2025 las nuevas infecciones aumentaron 25%.",
       "url": "https://www.bbc.com/mundo/articles/ck987ley4vd0o?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 01 Dec 2026 11:27:14 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Zavaleta es acusado de favorecer a firma sin patrimonio en caso radares",
-      "summary": "El exministro de Defensa de la última gestión de Evo Morales asegura que él no firmó el contrato original y no recibió los radares. Zavaleta espera su audiencia de medidas cautelares sobre su situación jurídica",
-      "url": "https://eldeber.com.bo/pais/zavaleta-acusado-favorecer-firma-patrimonio-caso-radares_1796124109",
-      "published": "Tue, 01 Dec 2026 11:21:49 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "‘Perdonazo’ municipal abre más horas ante alta demanda",
-      "summary": "La atención es continua, de 8:00 a 18:00, desde ayer lunes 30 de noviembre hasta el miércoles 9 de diciembre, fecha en que debe concluir el beneficio tributario",
-      "url": "https://eldeber.com.bo/santa-cruz/perdonazo-municipal-abre-horas-alta-demanda_1796123877",
-      "published": "Tue, 01 Dec 2026 11:17:57 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Lanzan talleres gratuitos para escolares en bibliotecas y centros culturales",
-      "summary": "El programa ‘Vacaciones Útiles’ se desarrolla desde el 30 de noviembre al 11 de diciembre. La iniciativa está dirigida principalmente a niños de entre 5 y 12 años",
-      "url": "https://eldeber.com.bo/santa-cruz/lanzan-talleres-gratuitos-escolares-bibliotecas-centros-culturales_1796123517",
-      "published": "Tue, 01 Dec 2026 11:11:57 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Verifican el sistema sanitario para subir exportación de carne a China",
-      "summary": "Una misión técnica de la Administración General de Aduanas de China (GACC) analiza las condiciones operativas de los frigoríficos habilitados y de nuevas plantas que buscan ingresar al mercado asiático",
-      "url": "https://eldeber.com.bo/economia/verifican-sistema-sanitario-subir-exportacion-carne-china_1796123199",
-      "published": "Tue, 01 Dec 2026 11:06:39 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Gobierno descarta eliminar el subsidio a la gasolina en enero pese a su costo fiscal",
-      "summary": "Bolivia importa el 60% de la gasolina que consume y enfrenta tensiones por el precio del diésel que ya no tiene subvención. El Presupuesto General del Estado (PGE) 2027 asigna Bs 11.000 millones a la subvención de los combustibles.",
-      "url": "https://eldeber.com.bo/pais/gobierno-descarta-eliminar-subsidio-gasolina-enero-pese-costo-fiscal_1796122581",
-      "published": "Tue, 01 Dec 2026 10:56:21 GMT"
     },
     {
       "category": "Mundo",
@@ -192,30 +256,6 @@
       "summary": "Debido a la afección que padece Aiza, su piel se ha vuelto tan flácida y arrugada que muchas personas la comparan con una persona de 70 u 80 años.",
       "url": "https://www.bbc.com/mundo/articles/c9gklzpy4ygmo?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 01 Dec 2026 10:49:37 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Fernando Cerimedo no fue trasladado a Santa Cruz para su audiencia de este martes",
-      "summary": "El ex asesor político argentino debía llegar, bajo custodia policial, a Viru Viru a las 5:50. Debía asistir a una audiencia en la que su defensa buscaría revertir la detención preventiva por el caso de tentativa de feminicidio contra Nadia Beller.",
-      "url": "https://eldeber.com.bo/santa-cruz/fernando-cerimedo-no-fue-trasladado-santa-cruz-audiencia-este-martes_1796121990",
-      "published": "Tue, 01 Dec 2026 10:48:52 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Transporte ratifica el paro indefinido, pero Santa Cruz garantiza servicio de micros",
-      "summary": "La dirigencia nacional mantuvo las medidas de presión pese a la rebaja del diésel de Bs 20,57 a Bs 18,86 por litro. El Gobierno insistirá en el diálogo. Policías y militares fueron desplazados a las carreteras en el marco del estado de excepción",
-      "url": "https://eldeber.com.bo/pais/transporte-ratifica-paro-indefinido-santa-cruz-garantiza-servicio-micros_1796121471",
-      "published": "Tue, 01 Dec 2026 10:37:51 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Qué es la remigración, la polémica propuesta de Vox en España que gana terreno en Europa y que plantea la expulsión de millones de personas",
-      "summary": "\"Facilitar el retorno a sus países de los extranjeros que no contribuyan o vivan de subsidios públicos que no alcanzan a los españoles\". Así define Vox una de las propuestas de su programa electoral",
-      "url": "https://eldeber.com.bo/bbc/remigracion-polemica-propuesta-vox-espana-gana-terreno-europa-plantea-expulsion-millones-personas_1796103599",
-      "published": "Tue, 01 Dec 2026 05:39:59 GMT"
     },
     {
       "category": "Mundo",
@@ -228,26 +268,10 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "\"He estado en terapia durante la mayor parte de mi vida adulta\": Pedro Pascal habla sobre el duelo por la muerte de su madre",
-      "summary": "El actor chileno nacionalizado estadounidense describió cómo ha lidiado con la pérdida de su madre prácticamente durante toda su vida.",
-      "url": "https://www.bbc.com/mundo/articles/c6jd70gm8xg8o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 01 Dec 2026 01:49:00 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
       "title": "La maravilla de la naturaleza creada por el impacto de un meteorito gigante en Canadá",
       "summary": "En Quebec, un anillo de agua rodea las montañas del cráter de Manicouagan y dibuja un \"ojo\" visible desde el espacio.",
       "url": "https://www.bbc.com/mundo/articles/cwvg27rm3ez8o?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 01 Dec 2026 00:54:11 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Nuevo rumbo en la relación con España",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/nuevo-rumbo-relacion-espana_1796083711",
-      "published": "Tue, 01 Dec 2026 00:08:31 GMT"
     },
     {
       "category": "Mundo",
@@ -320,30 +344,6 @@
       "summary": "La instalación de paneles solares por parte de los ciudadanos ha contribuido a aumentar la cuota de energía solar en la electricidad de Pakistán del 1% al 28%. Pero también hay serios problemas.",
       "url": "https://www.bbc.com/mundo/articles/c9y7rgpe5dp8o?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 28 Nov 2026 03:21:41 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Cara a cara",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/cara-cara_1796083172",
-      "published": "Mon, 30 Nov 2026 23:59:32 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "La escuela en la universidad",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/escuela-universidad_1796082957",
-      "published": "Mon, 30 Nov 2026 23:55:57 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "Un terremoto de magnitud 6,8 sacude el sur de México y se siente en la capital",
-      "summary": "El temblor, que de momento no ha causado daños graves, también se sintió en la vecina Guatemala.",
-      "url": "https://www.bbc.com/mundo/articles/cqevr1nykxg7o?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 30 Nov 2026 22:43:06 GMT"
     },
     {
       "category": "Mundo",
