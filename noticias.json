@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T09:03:59.164390+00:00",
+  "updated": "2026-12-01T11:45:24.329061+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -8,6 +8,86 @@
       "summary": "Jane Collins casi había perdido la esperanza de ver a Michael Donovan y Richard Moore comparecer ante la justicia. Entonces fueron acusados de robar al hermano de un autor de un tiroteo masivo.",
       "url": "https://www.bbc.com/mundo/articles/c6174wy0l54eo?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 25 Nov 2026 23:49:27 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "El secuestro de una madre y sus hijos destapa nexos de acusados con el PCC",
+      "summary": "Tres ecuatorianos y una boliviana fueron imputados por cuatro delitos. La Policía vincula a los sospechosos con un arsenal abandonado en la Radial 26 e investiga una posible relación del caso con el narcotráfico",
+      "url": "https://eldeber.com.bo/santa-cruz/secuestro-madre-hijos-destapa-nexos-acusados-pcc_1796124440",
+      "published": "Tue, 01 Dec 2026 11:27:20 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "\"Pensamos que el VIH es una epidemia del pasado y por eso bajamos la guardia\": las nuevas infecciones por el virus aumentan en América Latina",
+      "summary": "Para el Día Mundial del Sida, BBC Mundo conversó con dos personas que viven con VIH y con expertos sobre la situación en América Latina, donde entre 2010 y 2025 las nuevas infecciones aumentaron 25%.",
+      "url": "https://www.bbc.com/mundo/articles/ck987ley4vd0o?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 01 Dec 2026 11:27:14 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Zavaleta es acusado de favorecer a firma sin patrimonio en caso radares",
+      "summary": "El exministro de Defensa de la última gestión de Evo Morales asegura que él no firmó el contrato original y no recibió los radares. Zavaleta espera su audiencia de medidas cautelares sobre su situación jurídica",
+      "url": "https://eldeber.com.bo/pais/zavaleta-acusado-favorecer-firma-patrimonio-caso-radares_1796124109",
+      "published": "Tue, 01 Dec 2026 11:21:49 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "‘Perdonazo’ municipal abre más horas ante alta demanda",
+      "summary": "La atención es continua, de 8:00 a 18:00, desde ayer lunes 30 de noviembre hasta el miércoles 9 de diciembre, fecha en que debe concluir el beneficio tributario",
+      "url": "https://eldeber.com.bo/santa-cruz/perdonazo-municipal-abre-horas-alta-demanda_1796123877",
+      "published": "Tue, 01 Dec 2026 11:17:57 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Lanzan talleres gratuitos para escolares en bibliotecas y centros culturales",
+      "summary": "El programa ‘Vacaciones Útiles’ se desarrolla desde el 30 de noviembre al 11 de diciembre. La iniciativa está dirigida principalmente a niños de entre 5 y 12 años",
+      "url": "https://eldeber.com.bo/santa-cruz/lanzan-talleres-gratuitos-escolares-bibliotecas-centros-culturales_1796123517",
+      "published": "Tue, 01 Dec 2026 11:11:57 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Verifican el sistema sanitario para subir exportación de carne a China",
+      "summary": "Una misión técnica de la Administración General de Aduanas de China (GACC) analiza las condiciones operativas de los frigoríficos habilitados y de nuevas plantas que buscan ingresar al mercado asiático",
+      "url": "https://eldeber.com.bo/economia/verifican-sistema-sanitario-subir-exportacion-carne-china_1796123199",
+      "published": "Tue, 01 Dec 2026 11:06:39 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Gobierno descarta eliminar el subsidio a la gasolina en enero pese a su costo fiscal",
+      "summary": "Bolivia importa el 60% de la gasolina que consume y enfrenta tensiones por el precio del diésel que ya no tiene subvención. El Presupuesto General del Estado (PGE) 2027 asigna Bs 11.000 millones a la subvención de los combustibles.",
+      "url": "https://eldeber.com.bo/pais/gobierno-descarta-eliminar-subsidio-gasolina-enero-pese-costo-fiscal_1796122581",
+      "published": "Tue, 01 Dec 2026 10:56:21 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "La niña de 6 años que parece una anciana de 80 y sueña con ser médica",
+      "summary": "Debido a la afección que padece Aiza, su piel se ha vuelto tan flácida y arrugada que muchas personas la comparan con una persona de 70 u 80 años.",
+      "url": "https://www.bbc.com/mundo/articles/c9gklzpy4ygmo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 01 Dec 2026 10:49:37 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Fernando Cerimedo no fue trasladado a Santa Cruz para su audiencia de este martes",
+      "summary": "El ex asesor político argentino debía llegar, bajo custodia policial, a Viru Viru a las 5:50. Debía asistir a una audiencia en la que su defensa buscaría revertir la detención preventiva por el caso de tentativa de feminicidio contra Nadia Beller.",
+      "url": "https://eldeber.com.bo/santa-cruz/fernando-cerimedo-no-fue-trasladado-santa-cruz-audiencia-este-martes_1796121990",
+      "published": "Tue, 01 Dec 2026 10:48:52 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Transporte ratifica el paro indefinido, pero Santa Cruz garantiza servicio de micros",
+      "summary": "La dirigencia nacional mantuvo las medidas de presión pese a la rebaja del diésel de Bs 20,57 a Bs 18,86 por litro. El Gobierno insistirá en el diálogo. Policías y militares fueron desplazados a las carreteras en el marco del estado de excepción",
+      "url": "https://eldeber.com.bo/pais/transporte-ratifica-paro-indefinido-santa-cruz-garantiza-servicio-micros_1796121471",
+      "published": "Tue, 01 Dec 2026 10:37:51 GMT"
     },
     {
       "category": "Mundo",
@@ -82,14 +162,6 @@
       "published": "Tue, 01 Dec 2026 02:15:26 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Bolivia vuelve a sufrir una goleada ante Uruguay en el Tahuichi",
-      "summary": "La selección boliviana femenina cayó por 5-0 en su segundo amistoso de la fecha FIFA, tras haber perdido por 8-0 el pasado sábado ante el mismo rival.",
-      "url": "https://eldeber.com.bo/deportes/bolivia-vuelve-sufrir-goleada-uruguay-tahuichi_1796090087",
-      "published": "Tue, 01 Dec 2026 01:54:47 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "\"He estado en terapia durante la mayor parte de mi vida adulta\": Pedro Pascal habla sobre el duelo por la muerte de su madre",
@@ -98,52 +170,12 @@
       "published": "Tue, 01 Dec 2026 01:49:00 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Transporte urbano de Santa Cruz se distancia del paro y trabajará este martes",
-      "summary": "Se reunirán en horas de la mañana. Mario Guerrero lamenta que los dirigentes nacionales reúsen al diálogo con el Gobierno ya que se pierden oportunidades para resolver el problema del precio del diésel",
-      "url": "https://eldeber.com.bo/santa-cruz/transporte-urbano-santa-cruz-distancia-paro-trabajara-este-martes_1796087547",
-      "published": "Tue, 01 Dec 2026 01:12:27 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "La maravilla de la naturaleza creada por el impacto de un meteorito gigante en Canadá",
-      "summary": "Antes de que se construyeran las carreteras, los innu recorrían estas tierras a pie o en canoa y volvían cada año a sus campamentos estacionales de caza y pesca.",
-      "url": "https://eldeber.com.bo/bbc/maravilla-naturaleza-creada-impacto-meteorito-gigante-canada_1796086456",
-      "published": "Tue, 01 Dec 2026 00:54:16 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "La maravilla de la naturaleza creada por el impacto de un meteorito gigante en Canadá",
       "summary": "En Quebec, un anillo de agua rodea las montañas del cráter de Manicouagan y dibuja un \"ojo\" visible desde el espacio.",
       "url": "https://www.bbc.com/mundo/articles/cwvg27rm3ez8o?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 01 Dec 2026 00:54:11 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Transporte ratifica el paro indefinido por el precio del diésel",
-      "summary": "Después de un ampliado, reiteraron sus demandas y condicionan la participación en el diálogo",
-      "url": "https://eldeber.com.bo/pais/transporte-ratifica-paro-indefinido-precio-diesel_1796086279",
-      "published": "Tue, 01 Dec 2026 00:51:19 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "El clásico cruceño deja seis suspendidos y multas para Blooming y Oriente",
-      "summary": "El clásico cruceño deja seis suspendidos y multas para Blooming y Oriente. El Tribunal de Disciplina de la FBF sancionó con dos partidos de suspensión a tres jugadores de Blooming y tres del refinero. Ambos clubes también recibieron multas económicas.",
-      "url": "https://eldeber.com.bo/deportes/clasico-cruceno-deja-seis-suspendidos-multas-blooming-oriente_1796085113",
-      "published": "Tue, 01 Dec 2026 00:31:53 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Capturan en Pando a brasileño de 19 años con condena de 55 años",
-      "summary": "El joven extranjero fue localizado en Puerto Consuelo durante patrullajes policiales. Posteriormente, fue entregado a la Policía Federal de Brasil, informó el subcomandante departamental Erick Revollo",
-      "url": "https://eldeber.com.bo/pais/capturan-pando-brasileno-19-anos-condena-55-anos_1796084842",
-      "published": "Tue, 01 Dec 2026 00:27:22 GMT"
     },
     {
       "category": "Bolivia",
@@ -260,26 +292,10 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "René Urioste presenta su renuncia a la vicepresidencia de Oriente Petrolero",
-      "summary": "En medio de la crisis institucional del club albiverde, fuentes cercanas al directorio indicaron a DIEZ que la dirigencia no tendría previsto aceptar su dimisión.",
-      "url": "https://eldeber.com.bo/deportes/rene-urioste-presenta-renuncia-vicepresidencia-oriente-petrolero_1796082204",
-      "published": "Mon, 30 Nov 2026 23:51:55 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
       "title": "Artilugios, mentiras y postverdad",
       "summary": "",
       "url": "https://eldeber.com.bo/opinion/artilugios-mentiras-postverdad_1796082549",
       "published": "Mon, 30 Nov 2026 23:49:09 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Cerimedo será trasladado a Santa Cruz para asistir a su audiencia de este martes",
-      "summary": "El asesor político arribará a Viru Viru a las 5:50 de este martes para asistir a una audiencia de cesación a la detención preventiva por el caso de tentativa de feminicidio, según su abogada Margarita Arce",
-      "url": "https://eldeber.com.bo/pais/cerimedo-sera-trasladado-santa-cruz-asistir-audiencia-este-martes_1796082376",
-      "published": "Mon, 30 Nov 2026 23:46:16 GMT"
     },
     {
       "category": "Bolivia",
@@ -404,14 +420,6 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "VIDEO: Así te contamos las elecciones en España en BBC Mundo",
-      "summary": "Especial en vivo de BBC Mundo dedicado a las elecciones generales en España.",
-      "url": "https://www.bbc.com/mundo/watch/c60rkpwjxqxqo?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 30 Nov 2026 00:25:56 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
       "title": "Por qué a Pedro Sánchez no le bastó con su capacidad de resistencia y qué llevó a su derrota tras 8 años de gobierno socialista en España",
       "summary": "La derrota del presidente español en las elecciones muestra los límites de su capacidad de remontada y abre un cambio de ciclo en su país.",
       "url": "https://www.bbc.com/mundo/articles/cqy7rekekpr2o?at_medium=RSS&at_campaign=rss",
@@ -424,14 +432,6 @@
       "summary": "Ganaron millones de dólares a costa de migrantes detenidos y eludieron los intentos de desmantelar su negocio.",
       "url": "https://www.bbc.com/mundo/articles/c6gm3jxzy3dro?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 27 Nov 2026 16:18:26 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "Los campesinos en Colombia que no dejan de recibir amenazas por un terreno que les devolvió el gobierno hace 6 meses",
-      "summary": "Campesinos a los que les fueron cerca de 400 hectáreas en Colombia están recibiendo amenazas para que abandonen estos terrenos.",
-      "url": "https://www.bbc.com/mundo/articles/cqevrxnk1p8po?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 27 Nov 2026 12:18:35 GMT"
     },
     {
       "category": "Mundo",
