@@ -1,6 +1,134 @@
 {
-  "updated": "2026-12-01T16:29:52.517645+00:00",
+  "updated": "2026-12-01T18:30:49.322638+00:00",
   "items": [
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Un motociclista pierde la vida tras estrellarse contra un tráiler",
+      "summary": "El accidente se registró en la zona del octavo anillo, en la ciudadela de la Villa Primero de Mayo",
+      "url": "https://eldeber.com.bo/santa-cruz/motociclista-pierde-vida-estrellarse-trailer_1796149227",
+      "published": "Tue, 01 Dec 2026 18:20:27 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Muere a los 93 años el actor británico Michael Caine",
+      "summary": "El intérprete participó en unas 160 películas y ganó dos premios Oscar",
+      "url": "https://eldeber.com.bo/cultura-y-entretenimiento/muere-93-anos-actor-britanico-michael-caine_1796148847",
+      "published": "Tue, 01 Dec 2026 18:14:07 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Micros vuelven a circular en Tarija y rompen el paro indefinido del sector",
+      "summary": "",
+      "url": "https://eldeber.com.bo/tarija/micros-vuelven-circular-tarija-rompen-paro-indefinido-sector_1796148819",
+      "published": "Tue, 01 Dec 2026 18:13:39 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "\"Aquí no se ha roto el diálogo\": Gobierno destaca la reunión con el transporte urbano de Santa Cruz",
+      "summary": "El vocero presidencial calificó la reunión con el transporte urbano de Santa Cruz como \"positiva\". Continuarán las mesas técnicas en Santa Cruz. Sin embargo, ante los bloqueos, recordó que Bolivia se encuentra en estado de excepción.",
+      "url": "https://eldeber.com.bo/santa-cruz/aqui-no-ha-roto-dialogo-gobierno-destaca-reunion-transporte-urbano-santa-cruz_1796148758",
+      "published": "Tue, 01 Dec 2026 18:12:38 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Transportistas rompen el diálogo con el Gobierno por precio del diésel",
+      "summary": "El Gobierno dice que es difícil abrogar el Decreto Supremo 5716 porque está vigente desde septiembre",
+      "url": "https://eldeber.com.bo/pais/transportistas-rompen-dialogo-gobierno-precio-diesel_1796146550",
+      "published": "Tue, 01 Dec 2026 17:35:50 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Muere el legendario actor Michael Caine a los 93 años",
+      "summary": "Durante su amplia carrera, Caine se convirtió en un ícono del cine británico y participó en más de 100 películas.",
+      "url": "https://www.bbc.com/mundo/articles/c6kgvzxddj7zo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 01 Dec 2026 17:34:19 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "El Gobierno abre la puerta a revisar la fórmula del diésel, pero ve difícil abrogar el decreto",
+      "summary": "El ministro Mauricio Zamora anticipó que el Ejecutivo escuchará propuestas técnicas para modificar el cálculo del combustible. Los transportistas cuestionan las primas de importación, los impuestos y los parámetros de referencia internacional.",
+      "url": "https://eldeber.com.bo/pais/gobierno-abre-puerta-revisar-formula-diesel-ve-dificil-abrogar-decreto_1796145353",
+      "published": "Tue, 01 Dec 2026 17:15:53 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Extremistas israelíes incendian dos iglesias cristianas en Cisjordania mientras el embajador de EE.UU. califica los actos como \"repugnantes\"",
+      "summary": "Dos iglesias resultaron dañadas, una de ellas gravemente, y los atacantes dejaron grafitis con las inscripciones de \"venganza\" y \"guerra santa\".",
+      "url": "https://www.bbc.com/mundo/articles/c6pw4krlpylpo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 01 Dec 2026 17:10:56 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Cuatro los hospitales de Santa Cruz ya permiten sacar fichas médicas digitales",
+      "summary": "El último en incorporarse a la digitalización fue el Hospital Japonés. La Gobernación de Santa Cruz también prevé implementar la telemedicina entre diciembre y enero.",
+      "url": "https://eldeber.com.bo/santa-cruz/cuatro-hospitales-santa-cruz-permiten-sacar-fichas-medicas-digitales_1796144872",
+      "published": "Tue, 01 Dec 2026 17:07:52 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Subsecretario de Estado de EEUU anuncia visita a Bolivia y Colombia en medio del acercamiento diplomático con Washington",
+      "summary": "Juan Pablo Segura, subsecretario de Estado de Estados Unidos para Asuntos del Hemisferio Occidental, anunció una visita a Bolivia y Colombia, en momentos en que Washington fortalece sus alianzas regionales en materia de seguridad y avanza en el restablecimiento pleno de las relaciones diplomáticas con el Gobierno boliviano.",
+      "url": "https://eldeber.com.bo/pais/subsecretario-estado-eeuu-anuncia-visita-bolivia-colombia-medio-acercamiento-diplomatico-washington_1796144004",
+      "published": "Tue, 01 Dec 2026 16:53:24 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "¿Cómo se calcula el precio del diésel en Bolivia? La fórmula que explica las subidas y bajadas del combustible",
+      "summary": "El precio regulado combina una cotización internacional del diésel en Houston, el tipo de cambio promedio del Banco Central, los costos de importación y logística, los márgenes comerciales y los impuestos.",
+      "url": "https://eldeber.com.bo/economia/calcula-precio-diesel-bolivia-formula-explica-subidas-bajadas-combustible_1796143635",
+      "published": "Tue, 01 Dec 2026 16:47:15 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Comité pro Santa Cruz rechaza la ampliación del estado de excepción en Bolivia",
+      "summary": "El presidente cívico sostuvo que las anteriores declaratorias no alcanzaron sus objetivos y advirtió que una nueva medida podría complicar la llegada de capitales extranjeros.",
+      "url": "https://eldeber.com.bo/santa-cruz/comite-pro-santa-cruz-rechaza-ampliacion-estado-excepcion-bolivia_1796143277",
+      "published": "Tue, 01 Dec 2026 16:41:17 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Gobierno confirma la reunión con los transportistas esta tarde",
+      "summary": "Los transportistas aceptaron la invitación al diálogo convocado por el Gobierno",
+      "url": "https://eldeber.com.bo/la-paz/gobierno-confirma-reunion-transportistas-esta-tarde_1796143089",
+      "published": "Tue, 01 Dec 2026 16:38:09 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "El directorio refinero no aceptará la renuncia de Urioste",
+      "summary": "Integrantes del directorio confirmaron a DIEZ que no aceptarán la renuncia del vicepresidente refinero hasta conocer un informe sobre su gestión en la institución.",
+      "url": "https://eldeber.com.bo/deportes/directorio-refinero-no-aceptara-renuncia-urioste_1796142934",
+      "published": "Tue, 01 Dec 2026 16:35:34 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "\"Mi familia fue asesinada en Ucrania. Mi madre culpa a las tropas de Zelensky. La verdad es más complicada\"",
+      "summary": "La periodista de la BBC, Anastasiya Gribanova, investiga quién mató a su padre y a sus abuelos en un pueblo ucraniano ocupado por tropas rusas.",
+      "url": "https://www.bbc.com/mundo/articles/cmglrz554z0ko?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 01 Dec 2026 16:35:23 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Tres ecuatorianos y una boliviana son acusados por 4 delitos tras el secuestro de una mujer y sus hijos",
+      "summary": "Los cuatro aprehendidos comparecen ante la Justicia. La fiscalía solicitó la detención preventiva para los cuatro investigados, presuntamente vinculados a la facción criminal del PCC",
+      "url": "https://eldeber.com.bo/santa-cruz/tres-ecuatorianos-boliviana-acusados-4-delitos-secuestro-mujer-hijos_1796142726",
+      "published": "Tue, 01 Dec 2026 16:32:06 GMT"
+    },
     {
       "category": "Mundo",
       "source": "BBC Mundo",
@@ -8,6 +136,14 @@
       "summary": "La directora general de la OIM, Amy Pope, fue recibida en Venezuela por la presidenta encargada Delcy Rodríguez y aseguró que la dinámica de la migración venezolana está cambiando.",
       "url": "https://www.bbc.com/mundo/articles/c95y1j5jn415o?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 01 Dec 2026 16:21:21 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Escalan los bloqueos en Bolivia: hay 6 cortes de ruta en rechazo al precio del diésel",
+      "summary": "Hasta el mediodía, la ABC reportó seis puntos de conflicto, dos más que en el primer reporte de la jornada. La reunión entre el Gobierno y los transportistas está prevista para las 13:00.",
+      "url": "https://eldeber.com.bo/pais/escalan-bloqueos-bolivia-hay-6-cortes-ruta-rechazo-precio-diesel_1796141954",
+      "published": "Tue, 01 Dec 2026 16:19:14 GMT"
     },
     {
       "category": "Bolivia",
@@ -68,6 +204,14 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
+      "title": "Senamhi activa alerta por riesgo de desbordes de ríos en los 9 departamentos",
+      "summary": "La advertencia hidrológica estará vigente del 2 al 6 de diciembre. El aviso contempla alertas amarilla y naranja por posibles crecidas y desbordes de ríos que pueden afectar a poblaciones cercanas a distintas cuencas del país.",
+      "url": "https://eldeber.com.bo/bolivia/senamhi-activa-alerta-riesgo-desbordes-rios-9-departamentos_1796137147",
+      "published": "Tue, 01 Dec 2026 14:59:07 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
       "title": "Gobierno y transportistas instalarán el diálogo a las 13:00 en La Paz",
       "summary": "Los transportistas cuestionan el Decreto Supremo 5716, que establece un mecanismo de actualización del precio del combustible en función de las cotizaciones internacionales.",
       "url": "https://eldeber.com.bo/pais/gobierno-transportistas-instalaran-dialogo-13-00-paz_1796136636",
@@ -84,50 +228,10 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "La cruda realidad de Oriente: un grande que entrena en canchas de barrio",
-      "summary": "El equipo refinero no cuenta con un escenario en condiciones adecuadas para trabajar. La cancha de su sede, en San Antonio, está descuidada y el plantel debe buscar otros espacios para cumplir con sus entrenamientos.",
-      "url": "https://eldeber.com.bo/deportes/cruda-realidad-oriente-grande-entrena-canchas-barrio_1796135101",
-      "published": "Tue, 01 Dec 2026 14:25:01 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "El paro del transporte dejó 45 arrestados y por segundo día altera la movilidad de la población",
-      "summary": "La Defensoría del Pueblo no reportó heridos ni fallecidos durante la primera jornada de protestas. Los choferes cuestionan el mecanismo de fijación del precio del diésel, mientras el Gobierno advierte que no permitirá bloqueos.",
-      "url": "https://eldeber.com.bo/pais/paro-transporte-dejo-45-arrestados-segundo-dia-altera-movilidad-poblacion_1796134896",
-      "published": "Tue, 01 Dec 2026 14:21:36 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
       "title": "\"YPFB debe salir de la ecuación\": JP Velasco propone importación privada para que el diésel cueste menos",
       "summary": "\"La solución está sobre la mesa\", señaló el gobernador de Santa Cruz. Plantea permitir importación privada para que el diésel cueste Bs 14,90 por litro. Además, que YPFB deje de importar y comercializar combustibles terminados.",
       "url": "https://eldeber.com.bo/santa-cruz/ypfb-debe-salir-ecuacion-jp-velasco-propone-importacion-privada-diesel-cueste-menos_1796133900",
       "published": "Tue, 01 Dec 2026 14:05:00 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "¿Qué le responde Áñez a Paz luego que este dijera que en su gestión hubo \"hipercorrupción\"?",
-      "summary": "La expresidenta defendió las decisiones que asumió durante su gobierno por el caso respiradores y afirmó que no encubrió a los responsables. También pidió que las denuncias de corrupción sean investigadas sin distinciones políticas.",
-      "url": "https://eldeber.com.bo/politica/le-responde-anez-paz-luego-este-dijera-gestion-hubo-hipercorrupcion_1796133631",
-      "published": "Tue, 01 Dec 2026 14:00:31 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Hamacas FC logró un triunfo ante Vasco da Gama y definirá su clasificación en la última fecha",
-      "summary": "El representante boliviano igualó 4-4 ante el pentacampeón de la Copa Libertadores de Fútbol Playa y se impuso por 5-3 en la tanda de penales. Ahora buscará el pase a los Cuartos de Final frente a Jocay Central.",
-      "url": "https://eldeber.com.bo/deportes/hamacas-fc-logro-triunfo-vasco-da-gama-definira-clasificacion-ultima-fecha_1796132780",
-      "published": "Tue, 01 Dec 2026 13:46:20 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Blooming no podrá contar con Vila, González y Spenhay ante Always Ready",
-      "summary": "El Tribunal de Disciplina de la FBF sancionó con dos partidos de suspensión a Julio Vila, Juan González y Richard Spenhay por sus expulsiones en el clásico cruceño. Los tres ya cumplieron uno y deberán completar el castigo este miércoles.",
-      "url": "https://eldeber.com.bo/deportes/blooming-no-podra-contar-vila-gonzalez-spenhay-always-ready_1796132541",
-      "published": "Tue, 01 Dec 2026 13:42:33 GMT"
     },
     {
       "category": "Mundo",
@@ -146,70 +250,6 @@
       "published": "Tue, 01 Dec 2026 13:30:29 GMT"
     },
     {
-      "category": "Deportes",
-      "source": "EL DEBER",
-      "title": "Boca Juniors va por su tercer título del año ante Platense en la Copa Argentina",
-      "summary": "El Xeneize buscará cerrar el año con una nueva consagración, mientras que el Calamar intentará dar el golpe y quedarse con el boleto a la próxima Copa Libertadores.",
-      "url": "https://eldeber.com.bo/deportes/boca-juniors-va-tercer-titulo-ano-platense-copa-argentina_1796131550",
-      "published": "Tue, 01 Dec 2026 13:25:50 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Sedes: \"El VIH no es un delito, lo riesgoso es no hacer tratamiento y arriesgar a los demás\"",
-      "summary": "Santa Cruz, el departamento con más casos, cierra cada año con aproximadamente 1.200 nuevos contagios. Y desde el caso cero, aquí se han detectado más de 20 mil hasta la fecha.",
-      "url": "https://eldeber.com.bo/salud-y-bienestar/sedes-vih-no-delito-riesgoso-no-hacer-tratamiento-arriesgar-demas_1796131274",
-      "published": "Tue, 01 Dec 2026 13:21:14 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Hallan dos armas de fuego, proyectiles y celulares en el PC-4 en Palmasola; cuatro brasileños fueron aislados",
-      "summary": "c",
-      "url": "https://eldeber.com.bo/santa-cruz/hallan-dos-armas-fuego-proyectiles-celulares-pc-4-palmasola-cuatro-brasilenos-fueron-aislados_1796131200",
-      "published": "Tue, 01 Dec 2026 13:20:00 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Tras cuestionamientos, exfiscal del 'caso terrorismo' renunció a su cargo en la Procuraduría",
-      "summary": "El Director General de Litigio y Control de la Procuraduría General del Estado renunció a ese cargo para no perjudicar la gestión del actual procurador.",
-      "url": "https://eldeber.com.bo/pais/cuestionamientos-exfiscal-caso-terrorismo-renuncio-cargo-procuraduria_1796130553",
-      "published": "Tue, 01 Dec 2026 13:09:13 GMT"
-    },
-    {
-      "category": "Deportes",
-      "source": "EL DEBER",
-      "title": "Oriente y el día D: los jugadores esperan el pago para jugar ante Bolívar",
-      "summary": "El plantel refinero retomó los entrenamientos tras recibir un porcentaje de una cuota salarial, pero espera que la dirigencia cumpla este martes con el compromiso de completar el pago. De lo contrario, los jugadores podrían volver a parar y no presentarse ante Bolívar.",
-      "url": "https://eldeber.com.bo/deportes/oriente-dia-d-jugadores-esperan-pago-jugar-bolivar_1796130493",
-      "published": "Tue, 01 Dec 2026 13:08:13 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "ABB se juega mucho en Oruro; Real Potosí quiere acercarse a la Libertadores",
-      "summary": "La fecha 28 del torneo todos contra todos se pondrá en marcha este martes con dos partidos: ABB visitará a Real Oruro en un duelo clave por la permanencia, mientras que Real Potosí recibirá a Universitario con la mirada puesta en la clasificación a la Copa Libertadores.",
-      "url": "https://eldeber.com.bo/deportes/abb-juega-mucho-oruro-real-potosi-quiere-acercarse-libertadores_1796130325",
-      "published": "Tue, 01 Dec 2026 13:05:44 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Guabirá no quiere ceder terreno y visita a un Tomayapo urgido",
-      "summary": "El azucarero necesita sumar para mantenerse en zona de clasificación internacional, mientras que el conjunto tarijeño afronta otro partido clave en su lucha por evitar el descenso.",
-      "url": "https://eldeber.com.bo/deportes/guabira-no-quiere-ceder-terreno-visita-tomayapo-urgido_1796130136",
-      "published": "Tue, 01 Dec 2026 13:02:16 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Blooming solo le ganó dos veces  de visitante a Always Ready",
-      "summary": "Esos triunfos se registraron en 1980 y en 1981. Desde 2019, cuando la banda roja trasladó su localía a Villa Ingenio, el conjunto cruceño solo pudo empatar una vez, en 2023 fue 1-1",
-      "url": "https://eldeber.com.bo/deportes/blooming-solo-le-gano-dos-veces-visitante-always-ready_1796129873",
-      "published": "Tue, 01 Dec 2026 12:58:04 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "¿Qué consecuencias puede tener en el resto de Europa el resultado de las elecciones en España?",
@@ -224,22 +264,6 @@
       "summary": "Rihanna y su pareja, el rapero A$AP Rocky, se encontraban en la casa con sus hijos y la madre de la cantante en el momento del tiroteo.",
       "url": "https://eldeber.com.bo/bbc/fue-aterrador-no-sabia-si-hijos-estaban-heridos-cantante-rihanna-habla-primera-vez-ataque-tiros-casa-angeles_1796127756",
       "published": "Tue, 01 Dec 2026 12:22:36 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "\"Fue aterrador, no sabía si mis hijos estaban heridos\": la cantante Rihanna habla por primera vez sobre el ataque a tiros contra su casa en Los Ángeles",
-      "summary": "Una mujer de 36 años ha sido acusada de intento de asesinato por el tiroteo ocurrido en marzo.",
-      "url": "https://www.bbc.com/mundo/articles/ck4gn5l77q52o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 01 Dec 2026 12:22:30 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "El rechazo al diésel no cede: Santa Cruz y Potosí reportan cuatro puntos de bloqueo en total",
-      "summary": "San Julián, Cuatro Cañadas, Atocha y Llallagua registran interrupciones en sus carreteras. La ABC reporta cuatro bloqueos, pero el rechazo al nuevo mecanismo del diésel continúa, especialmente en transportistas y productores.",
-      "url": "https://eldeber.com.bo/pais/rechazo-diesel-no-cede-santa-cruz-potosi-reportan-cuatro-puntos-bloqueo-total_1796126050",
-      "published": "Tue, 01 Dec 2026 11:54:10 GMT"
     },
     {
       "category": "Mundo",
@@ -292,14 +316,6 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "Alberto Núñez Feijóo, el político moderado que ganó las elecciones en España y necesita a la ultraderecha de Vox para ser presidente del gobierno",
-      "summary": "Feijóo se ha presentado toda su carrera como un gestor moderado, pero para obtener los votos suficientes en el Congreso de los Diputados para ser investido presidente tendrá que pactar con la ultraderecha de Vox.",
-      "url": "https://www.bbc.com/mundo/articles/cw772z4vde0yo?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 29 Nov 2026 22:50:15 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
       "title": "Las complicaciones del parto que nunca desaparecen y pueden afectar a las mujeres durante décadas",
       "summary": "Desde la incontinencia hasta el dolor crónico, millones de mujeres siguen sufriendo décadas después de dar a luz.",
       "url": "https://www.bbc.com/mundo/articles/cq78219yxeryo?at_medium=RSS&at_campaign=rss",
@@ -308,10 +324,10 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "El experimento con el que se intentó crear un superperro (y por qué fracasó)",
-      "summary": "Al terminar la Segunda Guerra Mundial, un grupo de científicos se embarcó en un proyecto inimaginable para la ciencia actual.",
-      "url": "https://www.bbc.com/mundo/articles/ckq6n2yrvvd0o?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 29 Nov 2026 09:59:50 GMT"
+      "title": "Por qué Hugh Glass, el cazador que fue brutalmente atacado por un oso e inmortalizado en el cine por DiCaprio, fascina a los historiadores",
+      "summary": "Hugh Glass sobrevivió a un brutal ataque de oso y continuó su labor como cazador en los inicios de la historia de Estados Unidos. Su aventura de supervivencia quedó documentada hace 10 años en la película \"The Revenant\", protagonizada por Leonardo DiCaprio, y sigue fascinando a los historiadores.",
+      "url": "https://www.bbc.com/mundo/articles/c0jy9ywewxdo?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 29 Nov 2026 11:03:53 GMT"
     },
     {
       "category": "Mundo",
@@ -362,14 +378,6 @@
       "published": "Mon, 30 Nov 2026 17:56:51 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Firmas bolivianas ganan protagonismo en rankings jurídicos de América Latina",
-      "summary": "Valor. Chambers Latin America 2027 y The Legal 500 destacan a estudios y abogados del país por su experiencia en banca, negocios, energía, litigios, propiedad intelectual y otras áreas del derecho. Moreno Baldivieso lidera las firmas legales en Bolivia",
-      "url": "https://eldeber.com.bo/dinero/firmas-bolivianas-ganan-protagonismo-rankings-juridicos-america-latina_1796060778",
-      "published": "Mon, 30 Nov 2026 17:46:18 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "Quiénes son los grandes ganadores y los perdedores de las elecciones en España",
@@ -416,14 +424,6 @@
       "summary": "Tras ocho años de Pedro Sánchez en el poder, el PP de Alberto Núñez Feijóo necesita el apoyo de Vox para gobernar España, y ese pacto podría marcar las políticas del nuevo ejecutivo en inmigración, vivienda e impuestos.",
       "url": "https://www.bbc.com/mundo/articles/cx8dve3p7918o?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 30 Nov 2026 01:22:40 GMT"
-    },
-    {
-      "category": "Deportes",
-      "source": "BBC Mundo",
-      "title": "Quién es Santiago Abascal y cómo transformó a Vox de partido marginal a una fuerza decisiva para que la derecha gobierne en España",
-      "summary": "Santiago Abascal creció amenazado por ETA y fundó Vox hace poco más de una década. Ahora tiene la llave para sacar a Pedro Sánchez del gobierno de España.",
-      "url": "https://www.bbc.com/mundo/articles/cmpdw2vx67d6o?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 30 Nov 2026 01:00:12 GMT"
     },
     {
       "category": "Mundo",
