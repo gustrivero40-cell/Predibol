@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T06:16:06.754367+00:00",
+  "updated": "2026-12-01T09:03:59.164390+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -146,6 +146,14 @@
       "published": "Tue, 01 Dec 2026 00:27:22 GMT"
     },
     {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Nuevo rumbo en la relación con España",
+      "summary": "",
+      "url": "https://eldeber.com.bo/opinion/nuevo-rumbo-relacion-espana_1796083711",
+      "published": "Tue, 01 Dec 2026 00:08:31 GMT"
+    },
+    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "Los desesperados mensajes de mujeres que están en el corredor de la muerte en Irán por participar en protestas contra el gobierno",
@@ -204,6 +212,14 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
+      "title": "¿Por qué la temperatura corporal de los humanos se ha reducido en los últimos 150 años?",
+      "summary": "Al parecer, la temperatura corporal promedio de los seres humanos solía ser más alta que ahora. Los científicos aún investigan la razón exacta.",
+      "url": "https://www.bbc.com/mundo/articles/c62kek7gyy3qo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 28 Nov 2026 11:33:29 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
       "title": "Erika Cheung, la joven que creció en la pobreza y terminó exponiendo el fraude multimillonario de Elizabeth Holmes con Theranos",
       "summary": "Recién graduada, empezó a trabajar en una pujante empresa tecnológica que prometía revolucionar la atención médica. Pero descubrió algo oscuro y se atrevió a denunciarlo.",
       "url": "https://www.bbc.com/mundo/articles/c60qjwen98jdo?at_medium=RSS&at_campaign=rss",
@@ -220,10 +236,42 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
+      "title": "Cara a cara",
+      "summary": "",
+      "url": "https://eldeber.com.bo/opinion/cara-cara_1796083172",
+      "published": "Mon, 30 Nov 2026 23:59:32 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "La escuela en la universidad",
+      "summary": "",
+      "url": "https://eldeber.com.bo/opinion/escuela-universidad_1796082957",
+      "published": "Mon, 30 Nov 2026 23:55:57 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "El pacto que falta",
+      "summary": "",
+      "url": "https://eldeber.com.bo/opinion/pacto-falta_1796082737",
+      "published": "Mon, 30 Nov 2026 23:52:17 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
       "title": "René Urioste presenta su renuncia a la vicepresidencia de Oriente Petrolero",
       "summary": "En medio de la crisis institucional del club albiverde, fuentes cercanas al directorio indicaron a DIEZ que la dirigencia no tendría previsto aceptar su dimisión.",
       "url": "https://eldeber.com.bo/deportes/rene-urioste-presenta-renuncia-vicepresidencia-oriente-petrolero_1796082204",
       "published": "Mon, 30 Nov 2026 23:51:55 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Artilugios, mentiras y postverdad",
+      "summary": "",
+      "url": "https://eldeber.com.bo/opinion/artilugios-mentiras-postverdad_1796082549",
+      "published": "Mon, 30 Nov 2026 23:49:09 GMT"
     },
     {
       "category": "Bolivia",
@@ -236,26 +284,26 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Choferes de Bolivia definen, vía on line, si continúan o suspenden sus movilizaciones",
-      "summary": "El sector estaba convocado para este lunes a las 14:00, a un encuentro con el gobierno nacional, pero determinaron no acudir",
-      "url": "https://eldeber.com.bo/pais/choferes-bolivia-definen-via-on-line-si-continuan-suspenden-movilizaciones_1796079829",
-      "published": "Mon, 30 Nov 2026 23:03:49 GMT"
+      "title": "Una estrategia contra el miedo",
+      "summary": "",
+      "url": "https://eldeber.com.bo/opinion/estrategia-miedo_1796082322",
+      "published": "Mon, 30 Nov 2026 23:45:22 GMT"
     },
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Deflagración de gas en el penal de San Pedro deja tres internos heridos",
-      "summary": "Los tres heridos fueron trasladados desde el penal paceño a diferentes centros médicos de la ciudad para recibir atención médica",
-      "url": "https://eldeber.com.bo/la-paz/deflagracion-gas-penal-san-pedro-deja-tres-internos-heridos_1796079219",
-      "published": "Mon, 30 Nov 2026 22:53:39 GMT"
+      "title": "Quien gobierna para sobrevivir no deja legado",
+      "summary": "",
+      "url": "https://eldeber.com.bo/opinion/quien-gobierna-sobrevivir-no-deja-legado_1796082026",
+      "published": "Mon, 30 Nov 2026 23:40:26 GMT"
     },
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Justicia envía a la cárcel a director de Régimen Penitenciario por supuestos cobros irregulares",
-      "summary": "La juez Livia Alarcón dispuso este lunes la detención preventiva del director departamental de Régimen Penitenciario de Santa Cruz, imputado por concusión por presuntos cobros ilegales a privados de libertad",
-      "url": "https://eldeber.com.bo/santa-cruz/justicia-envia-carcel-director-regimen-penitenciario-supuestos-cobros-irregulares_1796078991",
-      "published": "Mon, 30 Nov 2026 22:49:51 GMT"
+      "title": "Capitalización popular: propiedad para (casi) todos",
+      "summary": "",
+      "url": "https://eldeber.com.bo/opinion/capitalizacion-popular-propiedad-casi-todos_1796081761",
+      "published": "Mon, 30 Nov 2026 23:36:01 GMT"
     },
     {
       "category": "Mundo",
@@ -266,60 +314,12 @@
       "published": "Mon, 30 Nov 2026 22:43:06 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Gobierno ofrece fondo de garantía y crédito productivo a choferes",
-      "summary": "Ambos beneficios tienen tasas de interés del 12% y 6,5% y busca fortalecer la actividad de miles de transportistas.",
-      "url": "https://eldeber.com.bo/bolivia/gobierno-ofrece-fondo-garantia-credito-productivo-choferes_1796077829",
-      "published": "Mon, 30 Nov 2026 22:30:29 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Reportan la conversión de 2.182 vehículos a GNV, la mayoría en Santa Cruz",
-      "summary": "Cochabamba registró 751 conversiones, Santa Cruz 743, La Paz y El Alto 499, Oruro 120, Sucre 59 y Potosí 10",
-      "url": "https://eldeber.com.bo/economia/reportan-conversion-2-182-vehiculos-gnv-mayoria-santa-cruz_1796077648",
-      "published": "Mon, 30 Nov 2026 22:27:28 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Cuándo tendrá España un nuevo presidente y otras fechas clave tras las elecciones generales",
-      "summary": "La instalación del nuevo Parlamento está prevista para el próximo 23 de diciembre. Cumplido ese trámite, \"entra en escena el rey (Felipe VI), porque tiene que convocar la preceptiva ronda de consultas con los líderes de las formaciones parlamentarias\" para proponer a un candidato a la Presidencia del Gobierno",
-      "url": "https://eldeber.com.bo/bbc/cuando-tendra-espana-nuevo-presidente-otras-fechas-clave-elecciones-generales_1796077631",
-      "published": "Mon, 30 Nov 2026 22:27:11 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "Cuándo tendrá España un nuevo presidente y otras fechas clave tras las elecciones generales",
       "summary": "La ley no establece una fecha concreta para la elección del presidente del gobierno. Sin embargo, sí fija que el nuevo Congreso debe constituirse en un plazo de 25 días tras las elecciones, dando inicio al proceso de investidura.",
       "url": "https://www.bbc.com/mundo/articles/ck8794lwld28o?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 30 Nov 2026 22:27:06 GMT"
-    },
-    {
-      "category": "Deportes",
-      "source": "EL DEBER",
-      "title": "Bolivia termina sexta en varones y octava en damas en la Copa Los Andes",
-      "summary": "La delegación nacional cerró su participación en el Sudamericano de Golf disputado en Lima. Santa Cruz será sede de la próxima edición en 2027.",
-      "url": "https://eldeber.com.bo/deportes/bolivia-termina-sexta-varones-octava-damas-copa-andes_1796077471",
-      "published": "Mon, 30 Nov 2026 22:24:31 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Funcionaria de la Magistratura irá ante el juez por el secuestro de una mujer y sus tres hijos",
-      "summary": "Cuatro personas fueron aprehendidas por este caso. Una de ellas trabaja como personal de apoyo en el Consejo de la Magistratura de Santa Cruz. La Fiscalía amplió la investigación contra estas personas por el delito de tráfico de armas, tras ser vinculados con un vehículo abandonado con armas de fuego",
-      "url": "https://eldeber.com.bo/santa-cruz/funcionaria-magistratura-ira-juez-secuestro-mujer-tres-hijos_1796076700",
-      "published": "Mon, 30 Nov 2026 22:11:40 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "Las claves de la victoria de la derecha en España (y qué puede cambiar si Vox entra en el gobierno)",
-      "summary": "Analizamos las elecciones y qué puede cambiar en España.",
-      "url": "https://www.bbc.com/mundo/watch/c6y80vg1l540o?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 30 Nov 2026 20:28:39 GMT"
     },
     {
       "category": "Mundo",
