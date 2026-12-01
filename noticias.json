@@ -1,6 +1,78 @@
 {
-  "updated": "2026-12-01T18:30:49.322638+00:00",
+  "updated": "2026-12-01T21:02:33.202158+00:00",
   "items": [
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Recuperan espacios públicos del Plan 3000, que estaban tomados por comerciantes",
+      "summary": "Cabe resaltar que estas acciones se replicarán también en los mercados y áreas verdes para garantizar la libre circulación, recuperar los espacios de uso público y brindar mayor seguridad a los vecinos",
+      "url": "https://eldeber.com.bo/santa-cruz/recuperan-espacios-publicos-plan-3000-estaban-tomados-comerciantes_1796156848",
+      "published": "Tue, 01 Dec 2026 20:27:28 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Diésel: arrestan a 20 personas por bloqueos en La Paz y El Alto",
+      "summary": "El comandante departamental, Ricardo Terrazas, informó que en dos días de paro suman 52 los arrestados y un minibús secuestrado. Los transportistas cumplen su segunda jornada de paro nacional en rechazo al Decreto Supremo 5716.",
+      "url": "https://eldeber.com.bo/pais/diesel-arrestan-20-personas-bloqueos-paz-alto_1796156779",
+      "published": "Tue, 01 Dec 2026 20:26:19 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Hospital de Montero es el único en Santa Cruz con equipo de plasmaféresis",
+      "summary": "Pacientes con enfermedades graves que pueden comprometer la vida ya tienen una nueva alternativa de tratamiento en el norte cruceño",
+      "url": "https://eldeber.com.bo/santa-cruz/hospital-montero-unico-santa-cruz-equipo-plasmaferesis_1796156560",
+      "published": "Tue, 01 Dec 2026 20:22:40 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Muere el legendario actor Michael Caine a los 93 años",
+      "summary": "Durante su amplia carrera, Caine se convirtió en un ícono del cine británico y participó en más de 100 películas.",
+      "url": "https://www.bbc.com/mundo/articles/c6kgvzxddj7zo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 01 Dec 2026 20:13:33 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Franco y Yana son tricampeones de Sky en el Nacional de Carreras por Montaña",
+      "summary": "Ambos quedaron en lo más alto del podio por tercera temporada seguida tras brillar en las diferentes fechas que hubo. Igual se coronó a los vencedores de Ultra Sky y Kilómetros Vertical",
+      "url": "https://eldeber.com.bo/deportes/franco-yana-tricampeones-sky-nacional-carreras-montana_1796155448",
+      "published": "Tue, 01 Dec 2026 20:04:09 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Santa Cruz recibirá a las promesas del ajedrez con el Sudamericano Sub-20",
+      "summary": "Se desarrollará del 15 al 20 de diciembre. Se trata de un certamen que clasificará a futuros torneos internacionales y entregará títulos y normas",
+      "url": "https://eldeber.com.bo/deportes/santa-cruz-recibira-promesas-ajedrez-sudamericano-sub-20_1796155134",
+      "published": "Tue, 01 Dec 2026 19:58:54 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Alcaldía iniciará procesos administrativos por la tala de 219 árboles en el Cordón Ecológico",
+      "summary": "Durante la gestión 2025 se identificaron cuatro infracciones gravísimas en el sector norte del Cordón Ecológico, provocando daños de alto impacto",
+      "url": "https://eldeber.com.bo/santa-cruz/alcaldia-iniciara-procesos-administrativos-tala-219-arboles-cordon-ecologico_1796154624",
+      "published": "Tue, 01 Dec 2026 19:50:24 GMT"
+    },
+    {
+      "category": "Deportes",
+      "source": "EL DEBER",
+      "title": "Bolívar se juega la punta ante Oriente con bajas y jugadores en duda",
+      "summary": "José Sagredo quedó descartado por acumulación de tarjetas amarillas, mientras que Carlos Melgar y Erwin Saavedra presentan problemas físicos. Jesús Sagredo podría retornar al equipo.",
+      "url": "https://eldeber.com.bo/deportes/bolivar-juega-punta-oriente-bajas-jugadores-duda_1796154217",
+      "published": "Tue, 01 Dec 2026 19:43:39 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Caso radares: dictan cuatro meses de detención preventiva al exministro Zavaleta",
+      "summary": "La Justicia ordenó la reclusión del exministro de Defensa en el penal de San Pedro, mientras avanzan las investigaciones por supuestas irregularidades en la compra e implementación de 13 radares, que habrían ocasionado un perjuicio económico superior a Bs 1.478 millones",
+      "url": "https://eldeber.com.bo/pais/caso-radares-dictan-cuatro-meses-detencion-preventiva-ex-ministro-zavaleta_1796151740",
+      "published": "Tue, 01 Dec 2026 19:02:20 GMT"
+    },
     {
       "category": "Bolivia",
       "source": "EL DEBER",
@@ -8,6 +80,14 @@
       "summary": "El accidente se registró en la zona del octavo anillo, en la ciudadela de la Villa Primero de Mayo",
       "url": "https://eldeber.com.bo/santa-cruz/motociclista-pierde-vida-estrellarse-trailer_1796149227",
       "published": "Tue, 01 Dec 2026 18:20:27 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Jensen Huang dice en el Congreso de EE.UU. que no creía que su amante china fuera una espía y que no le proporcionó información \"sensible\"",
+      "summary": "El director ejecutivo de Nvidia, Jensen Huang, afirmó que no cree haberle facilitado información sobre su empresa a una presunta espía china con la que mantenía una relación extramarital.",
+      "url": "https://eldeber.com.bo/bbc/jensen-huang-dice-congreso-ee-uu-no-creia-amante-china-fuera-espia-no-le-proporciono-informacion-sensible_1796149046",
+      "published": "Tue, 01 Dec 2026 18:17:26 GMT"
     },
     {
       "category": "Bolivia",
@@ -42,12 +122,12 @@
       "published": "Tue, 01 Dec 2026 17:35:50 GMT"
     },
     {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "Muere el legendario actor Michael Caine a los 93 años",
-      "summary": "Durante su amplia carrera, Caine se convirtió en un ícono del cine británico y participó en más de 100 películas.",
-      "url": "https://www.bbc.com/mundo/articles/c6kgvzxddj7zo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 01 Dec 2026 17:34:19 GMT"
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "“No es lo mismo Bolivia que Perú o Brasil”: Zamora atribuye el costo del diésel a las diferencias logísticas",
+      "summary": "El ministro de Obras Públicas sostuvo que las condiciones de abastecimiento del país son distintas a las de sus vecinos con salida al mar. La estructura oficial del precio del combustible incluye Bs 1,62 por litro por transporte hasta Bolivia y otros costos de importación.",
+      "url": "https://eldeber.com.bo/economia/no-mismo-bolivia-peru-brasil-zamora-atribuye-costo-diesel-diferencias-logisticas_1796146148",
+      "published": "Tue, 01 Dec 2026 17:29:08 GMT"
     },
     {
       "category": "Bolivia",
@@ -60,7 +140,7 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "Extremistas israelíes incendian dos iglesias cristianas en Cisjordania mientras el embajador de EE.UU. califica los actos como \"repugnantes\"",
+      "title": "Extremistas israelíes incendian dos iglesias cristianas en Cisjordania, según testigos de lo ocurrido",
       "summary": "Dos iglesias resultaron dañadas, una de ellas gravemente, y los atacantes dejaron grafitis con las inscripciones de \"venganza\" y \"guerra santa\".",
       "url": "https://www.bbc.com/mundo/articles/c6pw4krlpylpo?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 01 Dec 2026 17:10:56 GMT"
@@ -88,6 +168,14 @@
       "summary": "El precio regulado combina una cotización internacional del diésel en Houston, el tipo de cambio promedio del Banco Central, los costos de importación y logística, los márgenes comerciales y los impuestos.",
       "url": "https://eldeber.com.bo/economia/calcula-precio-diesel-bolivia-formula-explica-subidas-bajadas-combustible_1796143635",
       "published": "Tue, 01 Dec 2026 16:47:15 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "\"Mi familia fue asesinada en Ucrania. Mi madre culpa a las tropas de Zelensky. La verdad es más complicada\"",
+      "summary": "Estoy sentada en mi balcón en Kyiv mirando una foto de un jardín en el pueblo donde crecí en el este de Ucrania. El terreno está cubierto de hierba espesa y hay dos estacas de madera clavadas en la tierra. A pesar del cálido sol, estoy temblando",
+      "url": "https://eldeber.com.bo/bbc/familia-fue-asesinada-ucrania-madre-culpa-tropas-zelensky-verdad-complicada_1796143629",
+      "published": "Tue, 01 Dec 2026 16:47:09 GMT"
     },
     {
       "category": "Bolivia",
@@ -138,30 +226,6 @@
       "published": "Tue, 01 Dec 2026 16:21:21 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Escalan los bloqueos en Bolivia: hay 6 cortes de ruta en rechazo al precio del diésel",
-      "summary": "Hasta el mediodía, la ABC reportó seis puntos de conflicto, dos más que en el primer reporte de la jornada. La reunión entre el Gobierno y los transportistas está prevista para las 13:00.",
-      "url": "https://eldeber.com.bo/pais/escalan-bloqueos-bolivia-hay-6-cortes-ruta-rechazo-precio-diesel_1796141954",
-      "published": "Tue, 01 Dec 2026 16:19:14 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Justiniano impulsa acceso de mujeres militares a altos cargos y mandos",
-      "summary": "El ministro Ernesto Justiniano pidió revisar los reglamentos, los ascensos y los planes de carrera en las Fuerzas Armadas. También exigió propuestas concretas, responsables y plazos para eliminar las barreras que limitan el desarrollo profesional de las uniformadas.",
-      "url": "https://eldeber.com.bo/pais/justiniano-impulsa-acceso-mujeres-militares-altos-cargos-mandos_1796141517",
-      "published": "Tue, 01 Dec 2026 16:11:57 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Bloqueos exponen la vulnerabilidad logística del país y amenazan con nuevas pérdidas millonarias",
-      "summary": "Cuatro puntos de bloqueo en Santa Cruz, Oruro y Potosí interrumpen la circulación en rutas estratégicas durante el segundo día del paro del transporte. En conflictos anteriores, Bolivia acumuló pérdidas estimadas en más de $us 5.000 millones entre 2022 y 2025, mientras los industriales advierten que la conflictividad puede generar daños superiores a $us 60 millones por jornada.",
-      "url": "https://eldeber.com.bo/economia/bloqueos-exponen-vulnerabilidad-logistica-pais-amenazan-nuevas-perdidas-millonarias_1796141084",
-      "published": "Tue, 01 Dec 2026 16:04:44 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "Por qué el \"estado de flujo\" podría ser la clave de la felicidad (y cómo conseguirlo)",
@@ -172,66 +236,10 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "¿Qué gestiones busca concretar Paola Aguirre con el Gobierno para Santa Cruz?",
-      "summary": "La vicegobernadora cruceña viajará a La Paz para reunirse con autoridades nacionales. Abordará \"asuntos pendientes\" para el sector salud y acciones de prevención ante el Fenómeno de El Niño.",
-      "url": "https://eldeber.com.bo/santa-cruz/gestiones-busca-concretar-paola-aguirre-gobierno-santa-cruz_1796139842",
-      "published": "Tue, 01 Dec 2026 15:44:02 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Transporte urbano cruceño y Gobierno buscan acuerdos sobre el diésel y créditos",
-      "summary": "La reunión se desarrolla en la Casa Ejecutiva de YPFB, en Las Palmas. También se abordan la dotación de cilindros y kits para la conversión de vehículos a GNV y el acceso a créditos productivos.",
-      "url": "https://eldeber.com.bo/economia/transporte-urbano-gobierno-buscan-acuerdos-diesel-creditos-santa-cruz_1796137685",
-      "published": "Tue, 01 Dec 2026 15:08:05 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "La Policía se mantiene en vigilia y alista operativo de desbloqueo en Santa Cruz",
-      "summary": "Cuatro Cañadas y San Julián registran bloqueos en el departamento cruceño, a convocatoria del sector transporte en rechazo al incremento del precio del diésel",
-      "url": "https://eldeber.com.bo/santa-cruz/policia-mantiene-vigilia-alista-operativo-desbloqueo-santa-cruz_1796137476",
-      "published": "Tue, 01 Dec 2026 15:04:36 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Reprograman para el viernes la audiencia de Cerimedo tras frustrarse su traslado por el paro",
-      "summary": "El estratega argentino participará de manera virtual desde el penal de Chonchocoro. Los abogados de las partes confirmaron que la audiencia se realizará a las 09:00 del 4 de diciembre. La defensa de Nadia Beller denuncia retrasos en la investigación.",
-      "url": "https://eldeber.com.bo/pais/reprograman-viernes-audiencia-cerimedo-frustrarse-traslado-paro_1796137249",
-      "published": "Tue, 01 Dec 2026 15:00:49 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
       "title": "Senamhi activa alerta por riesgo de desbordes de ríos en los 9 departamentos",
       "summary": "La advertencia hidrológica estará vigente del 2 al 6 de diciembre. El aviso contempla alertas amarilla y naranja por posibles crecidas y desbordes de ríos que pueden afectar a poblaciones cercanas a distintas cuencas del país.",
       "url": "https://eldeber.com.bo/bolivia/senamhi-activa-alerta-riesgo-desbordes-rios-9-departamentos_1796137147",
       "published": "Tue, 01 Dec 2026 14:59:07 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Gobierno y transportistas instalarán el diálogo a las 13:00 en La Paz",
-      "summary": "Los transportistas cuestionan el Decreto Supremo 5716, que establece un mecanismo de actualización del precio del combustible en función de las cotizaciones internacionales.",
-      "url": "https://eldeber.com.bo/pais/gobierno-transportistas-instalaran-dialogo-13-00-paz_1796136636",
-      "published": "Tue, 01 Dec 2026 14:50:36 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "JP propone que diésel a Bs 14,90 eliminando temporalmente impuestos y apertura del mercado",
-      "summary": "El gobernador de Santa Cruz plantea retirar a YPFB del negocio de importación y comercialización de combustibles, permitir el ingreso de proveedores privados y alquilar al sector privado la infraestructura estatal. También propone un subsidio directo al transporte público para evitar un impacto en las tarifas.",
-      "url": "https://eldeber.com.bo/economia/jp-propone-diesel-bs-14-90-eliminando-temporalmente-impuestos-apertura-mercado_1796136409",
-      "published": "Tue, 01 Dec 2026 14:46:49 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "\"YPFB debe salir de la ecuación\": JP Velasco propone importación privada para que el diésel cueste menos",
-      "summary": "\"La solución está sobre la mesa\", señaló el gobernador de Santa Cruz. Plantea permitir importación privada para que el diésel cueste Bs 14,90 por litro. Además, que YPFB deje de importar y comercializar combustibles terminados.",
-      "url": "https://eldeber.com.bo/santa-cruz/ypfb-debe-salir-ecuacion-jp-velasco-propone-importacion-privada-diesel-cueste-menos_1796133900",
-      "published": "Tue, 01 Dec 2026 14:05:00 GMT"
     },
     {
       "category": "Mundo",
@@ -256,14 +264,6 @@
       "summary": "El resultado de estos comicios confirma el giro ideológico que atraviesa el Viejo Continente.",
       "url": "https://www.bbc.com/mundo/articles/cm1dvz7qk7k4o?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 01 Dec 2026 12:52:35 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "\"Fue aterrador, no sabía si mis hijos estaban heridos\": la cantante Rihanna habla por primera vez sobre el ataque a tiros contra su casa en Los Ángeles",
-      "summary": "Rihanna y su pareja, el rapero A$AP Rocky, se encontraban en la casa con sus hijos y la madre de la cantante en el momento del tiroteo.",
-      "url": "https://eldeber.com.bo/bbc/fue-aterrador-no-sabia-si-hijos-estaban-heridos-cantante-rihanna-habla-primera-vez-ataque-tiros-casa-angeles_1796127756",
-      "published": "Tue, 01 Dec 2026 12:22:36 GMT"
     },
     {
       "category": "Mundo",
