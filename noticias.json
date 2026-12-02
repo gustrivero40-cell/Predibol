@@ -1,77 +1,213 @@
 {
-  "updated": "2026-12-02T14:05:47.765341+00:00",
+  "updated": "2026-12-02T16:41:02.543574+00:00",
   "items": [
     {
-      "category": "Deportes",
-      "source": "EL DEBER",
-      "title": "Horas clave en Oriente: el plantel espera el pago para jugar ante Bolívar",
-      "summary": "La dirigencia albiverde se comprometió a cancelar el 75% restante de una cuota salarial antes del partido ante Bolívar. El plantel, que reclama hasta cuatro meses de deuda, advirtió que no se presentará si no recibe el pago dentro del plazo establecido.",
-      "url": "https://eldeber.com.bo/futbol/horas-clave-oriente-plantel-espera-pago-jugar-bolivar_1796218171",
-      "published": "Wed, 02 Dec 2026 13:29:31 GMT"
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "De enfrentarse a Trump a denunciar la situación en Gaza: el vacío que la salida de Pedro Sánchez del poder en España deja en la escena internacional",
+      "summary": "El mandatario español Pedro Sánchez se convirtió durante los últimos años en un referente de la política socialdemócrata y progresista en el mundo. Ante su salida del poder no parece haber un claro sucesor en la izquierda europea o global.",
+      "url": "https://www.bbc.com/mundo/articles/c3rrgk725yy8o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 02 Dec 2026 16:34:43 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "La denuncia de abusos sexuales de la escritora Ximena Santaolalla contra su poderoso padrastro que genera indignación en México",
+      "summary": "El caso ha sacado a la luz un drama que, solo en el país norteamericano, afecta a más de 5,4 millones de niños al año, según datos de la OCDE.",
+      "url": "https://www.bbc.com/mundo/articles/ckzd9g23m053o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 02 Dec 2026 16:31:44 GMT"
     },
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "¿Es Bolivia un país difícil de entender?",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/bolivia-pais-dificil-entender_1796217413",
-      "published": "Wed, 02 Dec 2026 13:16:53 GMT"
+      "title": "Policía frena marcha de transportistas y desbloquea vías en La Paz",
+      "summary": "Los transportistas se congregaron en varios puntos de la ciudad para concentrarse en la plaza de San Francisco para rechazar el Decreto Supremo 5716.",
+      "url": "https://eldeber.com.bo/pais/policia-frena-marcha-transportistas-desbloquea-vias-paz_1796228737",
+      "published": "Wed, 02 Dec 2026 16:25:37 GMT"
     },
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Franz González sufrió una infección tras su operación y permanece internado, pero estable",
-      "summary": "El mediocampista de Oriente Petrolero presentó una complicación luego de la intervención quirúrgica a la que fue sometido en Argentina. Según informaron desde el club a DIEZ, la infección fue controlada a tiempo y el futbolista evoluciona favorablemente.",
-      "url": "https://eldeber.com.bo/deportes/franz-gonzalez-sufrio-infeccion-operacion-permanece-internado-estable_1796216991",
-      "published": "Wed, 02 Dec 2026 13:09:51 GMT"
-    },
-    {
-      "category": "Deportes",
-      "source": "EL DEBER",
-      "title": "Barcelona pone a prueba su liderato ante un Atlético que llega en racha",
-      "summary": "El conjunto azulgrana busca ampliar a ocho puntos su ventaja en el liderato, mientras que el equipo de Diego Simeone llega al Camp Nou con seis triunfos consecutivos como visitante y la intención de recortar distancias.",
-      "url": "https://eldeber.com.bo/deportes/barcelona-pone-prueba-liderato-atletico-llega-racha_1796216805",
-      "published": "Wed, 02 Dec 2026 13:06:45 GMT"
+      "title": "Nuevo HONOR 600 Elite: el regalo de HONOR esta Navidad, resistente al agua y a las caídas",
+      "summary": "HONOR presentó en Bolivia su regalo de esta Navidad: un smartphone con protección certificada contra caídas y agua, batería de 8.100 mAh, cámara de 108 MP y botón IA dedicado, que además se podrá poner a prueba en activaciones en distintas ciudades del país",
+      "url": "https://eldeber.com.bo/te-puede-interesar/nuevo-honor-600-elite-regalo-honor-esta-navidad-resistente-agua-caidas_1796228237",
+      "published": "Wed, 02 Dec 2026 16:17:18 GMT"
     },
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Colisión de vehículo de transporte de valores y un camión deja al menos tres heridos",
-      "summary": "El accidente se registró a primeras horas de este martes, en la ruta a Samaipata. Los heridos fueron evacuados a un hospital cercano",
-      "url": "https://eldeber.com.bo/santa-cruz/colision-vehiculo-transporte-valores-camion-deja-menos-tres-heridos_1796216709",
-      "published": "Wed, 02 Dec 2026 13:05:09 GMT"
+      "title": "Expulsan de Bolivia a dos sicarios que planificaban rescatar al líder de la facción criminal que brindaba seguridad a Marset",
+      "summary": "Los sicarios profesionales arribaron a Santa Cruz, Bolivia, donde pretendían liberar al jefe de la organización criminal Amigos do Estado, quien se encuentra internado tras ser herido de bala en Concepción y con una orden de detención en el país. Por la peligrosidad de los sicarios fueron trasladados en un avión de la Policía Federal",
+      "url": "https://eldeber.com.bo/santa-cruz/expulsan-bolivia-dos-sicarios-planificaban-rescatar-lider-faccion-criminal-brindaba-seguridad-marset_1796227379",
+      "published": "Wed, 02 Dec 2026 16:02:59 GMT"
     },
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "\"Ambos nos llevamos tareas\": Gobierno resalta el diálogo con el transporte urbano de Santa Cruz",
-      "summary": "El Gobierno logró acercamientos con el transporte urbano de Santa Cruz; a nivel nacional, el diálogo entre el Ejecutivo y los choferes se rompió.",
-      "url": "https://eldeber.com.bo/santa-cruz/ambos-nos-llevamos-tareas-gobierno-resalta-dialogo-transporte-urbano-santa-cruz_1796216261",
-      "published": "Wed, 02 Dec 2026 12:57:41 GMT"
+      "title": "Exportación de hidrocarburos cae un 10% y pierde peso frente a la minería y las manufacturas",
+      "summary": "Las ventas externas del sector alcanzaron $us 92,8 millones en octubre, frente a los $us 714,1 millones de la industria manufacturera y los $us 488 millones de la extracción de minerales. Los hidrocarburos representan menos del 7% de las exportaciones del país.",
+      "url": "https://eldeber.com.bo/economia/exportacion-hidrocarburos-cae-10-pierde-peso-frente-mineria-manufacturas_1796227010",
+      "published": "Wed, 02 Dec 2026 15:56:50 GMT"
     },
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Neymar revela que su amistad con Mbappé terminó marcada por discusiones",
-      "summary": "",
-      "url": "https://eldeber.com.bo/deportes/neymar-revela-amistad-mbappe-termino-marcada-discusiones_1796215807",
-      "published": "Wed, 02 Dec 2026 12:55:54 GMT"
+      "title": "Santa Cruz tendrá dos días de lluvias intensas y está bajo alerta por riesgo de desbordes de ríos",
+      "summary": "Un frente frío ingresará este miércoles por la noche y provocará precipitaciones fuertes hasta la mañana del jueves.",
+      "url": "https://eldeber.com.bo/santa-cruz/santa-cruz-tendra-dos-dias-lluvias-intensas-esta-alerta-riesgo-desbordes-rios_1796226746",
+      "published": "Wed, 02 Dec 2026 15:52:26 GMT"
     },
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Blooming, con bajas, visita a Always Ready que quiere seguir en lo más alto",
-      "summary": "La academia cruceña visita este miércoles a Always Ready, desde las 15:00, en el estadio Municipal de Villa Ingenio de El Alto. Los celestes llegan con tres bajas por suspensión y necesitan sumar para mantener sus posibilidades de clasificación a un torneo internacional.",
-      "url": "https://eldeber.com.bo/deportes/blooming-bajas-visita-always-ready-quiere-seguir-alto_1796216063",
-      "published": "Wed, 02 Dec 2026 12:54:23 GMT"
+      "title": "Se intensifica el conflicto y transportistas se movilizan contra el decreto del precio del diésel",
+      "summary": "Tras la ruptura del diálogo con el Gobierno, los miembros de diferentes sindicatos y organizaciones de transportistas se movilizaron desde primeras horas de este miércoles en distintos puntos del país.",
+      "url": "https://eldeber.com.bo/pais/intensifica-conflicto-transportistas-movilizan-decreto-precio-diesel_1796226621",
+      "published": "Wed, 02 Dec 2026 15:50:21 GMT"
     },
     {
-      "category": "Deportes",
+      "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Oriente ante Bolívar: la incertidumbre por la presencia del primer plantel",
-      "summary": "El equipo refinero debe recibir a Bolívar este miércoles, desde las 20:30, en el estadio Ramón Tahuichi Aguilera. Sin embargo, los jugadores mantienen su postura de no presentarse si la dirigencia no cancela el total de una cuota salarial hasta el mediodía.",
-      "url": "https://eldeber.com.bo/deportes/oriente-bolivar-incertidumbre-presencia-primer-plantel_1796215094",
-      "published": "Wed, 02 Dec 2026 12:38:14 GMT"
+      "title": "Jorginho dio positivo en dos pruebas y se expone a cuatro años de suspensión",
+      "summary": "El brasileño deberá comparecer la próxima semana ante el tribunal disciplinario de la Conmebol, mientras Flamengo prepara su defensa para evitar una posible sanción que podría alcanzar los cuatro años.",
+      "url": "https://eldeber.com.bo/deportes/jorginho-dio-positivo-dos-pruebas-expone-cuatro-anos-suspension_1796225428",
+      "published": "Wed, 02 Dec 2026 15:30:28 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "El superávit comercial de Bolivia cae un 42% en octubre por el repunte de las importaciones",
+      "summary": "Las compras externas crecieron un 9,9% respecto a septiembre, mientras que las exportaciones aumentaron un 3,2%. Pese a la reducción mensual, el país mantiene un saldo comercial positivo de $us 99 millones.",
+      "url": "https://eldeber.com.bo/economia/superavit-comercial-bolivia-cae-42-octubre-repunte-importaciones_1796224818",
+      "published": "Wed, 02 Dec 2026 15:20:18 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "A tres días de paro por el decreto del diésel, militarizan siete puntos en La Paz",
+      "summary": "Ese operativo se desarrolla en el marco del estado de excepción y busca mantener expedita la carretera La Paz-Oruro. El despliegue se produce en medio del paro indefinido del transporte, que continúa tras el fracaso del diálogo con el Gobierno por el Decreto Supremo 5716.",
+      "url": "https://eldeber.com.bo/la-paz/tres-dias-paro-decreto-diesel-militarizan-siete-puntos-paz_1796224528",
+      "published": "Wed, 02 Dec 2026 15:15:28 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "La Feria Barrio Lindo atenderá todos los días desde el 12 de diciembre, ¿cómo quedó luego del incendio?",
+      "summary": "Los comerciantes anunciaron descuentos especiales de hasta el 50% en diferentes productos. La atención al público será desde la madrugada hasta las 22:00 horas.",
+      "url": "https://eldeber.com.bo/santa-cruz/feria-barrio-lindo-atendera-todos-dias-12-diciembre-quedo-luego-incendio_1796224267",
+      "published": "Wed, 02 Dec 2026 15:11:07 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "San Juan se entrena en el Tahuichi con la ilusión de lograr el ascenso",
+      "summary": "El equipo cruceño se prepara para recibir este sábado a Mineros de Potosí, en la revancha de la Copa Simón Bolívar 2026. Tras el empate 2-2 en la ida, buscará quedarse con el boleto directo a la División Profesional.",
+      "url": "https://eldeber.com.bo/deportes/san-juan-entrena-tahuichi-ilusion-lograr-ascenso_1796224034",
+      "published": "Wed, 02 Dec 2026 15:07:14 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Defensa Civil alerta sobre posibles desbordes de ríos en 158 municipios",
+      "summary": "El Senamhi activó dos alertas hidrológicas que estarán vigentes hasta el domingo. El Gobierno gestiona recursos internacionales y proyecta disponer de ocho helicópteros para atender las emergencias.",
+      "url": "https://eldeber.com.bo/pais/defensa-civil-alerta-posibles-desbordes-rios-158-municipios_1796224032",
+      "published": "Wed, 02 Dec 2026 15:07:12 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Cómo el fallecido magnate Warren Buffett se convirtió en el \"inversor más exitoso del mundo\" (y por qué donó parte de su fortuna)",
+      "summary": "Sin duda, fue uno de los inversores más exitosos de todos los tiempos y una de las personas más ricas del planeta.",
+      "url": "https://eldeber.com.bo/bbc/fallecido-magnate-warren-buffett-convirtio-inversor-exitoso-mundo-dono-parte-fortuna_1796223682",
+      "published": "Wed, 02 Dec 2026 15:01:22 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Cómo el fallecido magnate Warren Buffett se convirtió en el \"inversor más exitoso del mundo\"",
+      "summary": "El filántropo estadounidense apodado el \"Sabio de Omaha\", por su perspicacia en las inversiones, instó a sus colegas multimillonarios a donar gran parte de su fortuna.",
+      "url": "https://www.bbc.com/mundo/articles/cm0rk94lpqv2o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 02 Dec 2026 14:49:39 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Gobierno inicia el trámite para cerrar 6 empresas estatales por improductividad",
+      "summary": "Entre las compañías observadas están B-Agro, Yacana, IBAE, IBQ, LIFAB y Kokabol. El Ejecutivo cuestiona su dependencia de recursos públicos y sus bajos niveles de producción",
+      "url": "https://eldeber.com.bo/economia/gobierno-inicia-tramite-cerrar-6-empresas-estatales-improductividad_1796222538",
+      "published": "Wed, 02 Dec 2026 14:42:18 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "¡Atención viajeros! Anuncian cortes en la ruta a los Valles cruceños hasta el 11 de diciembre",
+      "summary": "La ABC realizará trabajos de retiro de rocas en el sector de Petacas, entre Bermejo y La Angostura, del 2 al 11 de diciembre. Habrá restricciones vehiculares en dos horarios.",
+      "url": "https://eldeber.com.bo/santa-cruz/atencion-viajeros-anuncian-cortes-ruta-valles-crucenos-11-diciembre_1796222226",
+      "published": "Wed, 02 Dec 2026 14:37:06 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Gálvez le cobra a Velasco su promesa de inundar Santa Cruz con diésel y Schrupp acusa al centralismo de “robar”",
+      "summary": "El vocero presidencial cuestionó la propuesta del gobernador de reducir el litro de diésel a Bs 14,90 mediante la eliminación temporal del IVA y advirtió sobre sus efectos en la coparticipación tributaria. El portavoz de la Gobernación respondió con acusaciones contra el centralismo y el estatismo.",
+      "url": "https://eldeber.com.bo/economia/galvez-le-cobra-velasco-promesa-inundar-santa-cruz-diesel-schrupp-acusa-centralismo-robar_1796221692",
+      "published": "Wed, 02 Dec 2026 14:28:12 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "'Caso gases lacrimógenos': \"Yo jamás he comprado ningún arma y ningún gas\"; Arturo Murillo exige a la fiscalía pruebas en su contra",
+      "summary": "En audiencia de juicio oral, el ex ministro de Gobierno pidió al juez solicitar las pruebas en su contra que demuestren que compró y firmó contratos para adquirir los gases lacrimógenos: \"Me ha acusado de muchas cosas que no tienen ni pie ni cabeza, ni tienen prueba\", protestó",
+      "url": "https://eldeber.com.bo/pais/caso-gases-lacrimogenos-yo-jamas-he-comprado-ningun-arma-ningun-gas-arturo-murillo-exige-fiscalia-pruebas_1796221253",
+      "published": "Wed, 02 Dec 2026 14:20:53 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Gálvez sobre despejar bloqueos: \"El uso de la fuerza constitucional, cuando corresponde, hay que hacerlo\"",
+      "summary": "En medio de las protestas contra el mecanismo de fijación del precio del diésel, el vocero presidencial defendió el estado de excepción y pidió a los movilizados liberar las carreteras.",
+      "url": "https://eldeber.com.bo/pais/galvez-despejar-bloqueos-uso-fuerza-constitucional-cuando-corresponde-hay-hacerlo_1796220627",
+      "published": "Wed, 02 Dec 2026 14:10:27 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "La Verde de talla baja tiene hora de llegada a Santa Cruz tras su aventura mundialista",
+      "summary": "La Verde, que consiguió el cuarto lugar del certamen, arribará al aeropuerto de Viru Viru a las 15:50. La delegación llegó anoche a São Paulo y aguarda su vuelo de retorno a Bolivia.",
+      "url": "https://eldeber.com.bo/deportes/verde-talla-baja-tiene-hora-llegada-santa-cruz-aventura-mundialista_1796220510",
+      "published": "Wed, 02 Dec 2026 14:08:30 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Fiscal General, Contralor y PGE 2027 en la mira de legisladores antes del receso",
+      "summary": "El Vicepresidente anunció siete acuerdos con los jefes de bancada, que incluyen el rechazo a una nueva ampliación del estado de excepción y el impulso a la ley de inversiones. Desde Libre plantean institucionalizar también la ASFI y el Banco Central.",
+      "url": "https://eldeber.com.bo/pais/fiscal-general-contralor-pge-2027-mira-legisladores-antes-receso_1796220354",
+      "published": "Wed, 02 Dec 2026 14:05:54 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Searpi pide tomar precauciones ante crecida de ríos en el departamento",
+      "summary": "Se prevé que las lluvias se presenten durante este miércoles  y jueves afecten zonas como Vallegrande, La Junta y Camiri.",
+      "url": "https://eldeber.com.bo/santa-cruz/searpi-pide-tomar-precauciones-crecida-rios-departamento_1796219928",
+      "published": "Wed, 02 Dec 2026 13:58:48 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Transportistas de Beni buscan importar diésel de Brasil a Bs 15,40 para abaratar costos",
+      "summary": "La iniciativa, impulsada desde Guayaramerín, contempla una primera compra de 105.000 litros en Porto Velho. Los dirigentes gestionan permisos ante YPFB y la ANH y proyectan abastecer a Beni y Pando, en medio de los cuestionamientos por el precio del combustible en el mercado nacional.",
+      "url": "https://eldeber.com.bo/economia/transportistas-beni-buscan-importar-diesel-brasil-bs-15-40-abaratar-costos_1796219432",
+      "published": "Wed, 02 Dec 2026 13:50:32 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "De \"Digger\" a \"Supergirl\": 10 de los mayores fracasos cinematográficos de 2026",
+      "summary": "En octubre, Digger, la excéntrica sátira ecológica protagonizada por Tom Cruise llegó a los cines y se convirtió en uno de los mayores fracasos de la historia de Hollywood. Según una publicación especializada, la cinta podría haber perdido hasta US$250 millones.",
+      "url": "https://eldeber.com.bo/bbc/digger-supergirl-10-mayores-fracasos-cinematograficos-2026_1796213391",
+      "published": "Wed, 02 Dec 2026 12:09:51 GMT"
     },
     {
       "category": "Mundo",
@@ -82,52 +218,12 @@
       "published": "Wed, 02 Dec 2026 12:09:46 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Bolivia amanece con 6 puntos de bloqueo en cuatro departamentos por el conflicto del diésel",
-      "summary": "Las negociaciones entre transportistas y Gobierno siguen sin resultados definitivos. En Santa Cruz se reporta la mayor cantidad de bloqueos.",
-      "url": "https://eldeber.com.bo/pais/bolivia-amanece-6-puntos-bloqueo-cuatro-departamentos-conflicto-diesel_1796212986",
-      "published": "Wed, 02 Dec 2026 12:03:06 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "\"Vinieron en manada, decididos a cazar\": el miedo de las mujeres trans en Argentina tras un brutal ataque contra ellas en Buenos Aires",
+      "title": "\"Vinieron en manada, decididos a cazar\": el persistente miedo de las mujeres trans en Argentina tras un brutal ataque contra ellas en Buenos Aires",
       "summary": "El violento ataque contra trabajadoras sexuales en Buenos Aires se da en un momento de creciente agresión a las personas trans en Argentina.",
       "url": "https://www.bbc.com/mundo/articles/c6wy4p8v34ygo?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 02 Dec 2026 12:01:44 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Ficha digital llega al Japonés y apuntan a eliminar las filas por consultas en Santa Cruz",
-      "summary": "La Gobernación prevé completar la implementación en los hospitales de tercer nivel antes de 2027. El Oncológico y la Maternidad son los siguientes en el cronograma. En el San Juan de Dios el 87% de los registros ya son digitales",
-      "url": "https://eldeber.com.bo/santa-cruz/ficha-digital-llega-japones-apuntan-eliminar-filas-consultas-santa-cruz_1796212423",
-      "published": "Wed, 02 Dec 2026 11:53:43 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "A dos meses de la caída de Mariaca, la Fiscalía confisca siete inmuebles Santa Cruz",
-      "summary": "Comisión de fiscales antinarcóticos junto con agentes de la Felcn llegaron a siete inmuebles en Santa Cruz vinculados al ex fiscal general que está detenido en Cantumarca  y procedieron con la incautación",
-      "url": "https://eldeber.com.bo/santa-cruz/dos-meses-caida-mariaca-fiscalia-confisca-siete-inmuebles-santa-cruz_1796209309",
-      "published": "Wed, 02 Dec 2026 11:01:49 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Zavaleta va a prisión y amplía la lista de exministros del MAS que están procesados",
-      "summary": "La Justicia ordenó cuatro meses de detención preventiva en San Pedro. Una auditoría estableció un presunto daño económico al Estado de Bs 1.478 millones por las irregularidades detectadas en la puesta en operaciones de estos equipos",
-      "url": "https://eldeber.com.bo/pais/zavaleta-va-prision-amplia-lista-exministros-estan-procesados_1796208820",
-      "published": "Wed, 02 Dec 2026 10:53:40 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Hay diálogo en Santa Cruz, pero persisten bloqueos en tres regiones",
-      "summary": "El transporte urbano cruceño mantiene sus operaciones, pero los viajes interdepartamentales siguen suspendidos. La segunda jornada de protesta estuvo marcada terminales cerradas y control policial",
-      "url": "https://eldeber.com.bo/santa-cruz/hay-dialogo-santa-cruz-persisten-bloqueos-tres-regiones_1796208581",
-      "published": "Wed, 02 Dec 2026 10:49:41 GMT"
     },
     {
       "category": "Mundo",
@@ -138,52 +234,12 @@
       "published": "Wed, 02 Dec 2026 10:45:52 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Fracasa el diálogo entre el Gobierno y los choferes; se prolonga el paro nacional",
-      "summary": "Los transportistas condicionan cualquier acuerdo a la abrogación del DS 5716, que establece precios variables para el diésel, pero el Ejecutivo descarta eliminar la norma. El gobernador de Santa Cruz y la CNC plantean alternativas para bajar el costo",
-      "url": "https://eldeber.com.bo/economia/fracasa-dialogo-gobierno-choferes-prolonga-paro-nacional_1796208194",
-      "published": "Wed, 02 Dec 2026 10:43:31 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Hace 67 años arma un gran pesebre para las fiestas",
-      "summary": "Eduardo Medrano inició este hobby cuando tenía 12 años. Actualmente es una tradición que no puede faltar",
-      "url": "https://eldeber.com.bo/santa-cruz/hace-67-anos-arma-gran-pesebre-fiestas_1796207806",
-      "published": "Wed, 02 Dec 2026 10:36:46 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Es diciembre y Santa Cruz se viste  de rojo para celebrar la Navidad",
-      "summary": "El mes navideño comenzó y con él llegó la época más esperada: Santa Cruz ya vive la festividad entre luces y colores",
-      "url": "https://eldeber.com.bo/santa-cruz/diciembre-santa-cruz-viste-rojo-celebrar-navidad_1796207638",
-      "published": "Wed, 02 Dec 2026 10:33:58 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Luces, colores y el espíritu navideño toman la plaza 24 de Septiembre",
-      "summary": "Un árbol de 11 metros, decorado con esferas rojas y dos ángeles, marca el inicio de las festividades navideñas en Santa Cruz de la Sierra. La programación municipal contempla conciertos y proyecciones",
-      "url": "https://eldeber.com.bo/santa-cruz/luces-colores-espiritu-navideno-toman-plaza-24-septiembre_1796206958",
-      "published": "Wed, 02 Dec 2026 10:22:38 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "Por primera vez en una década, más venezolanos regresan a su país de los que emigran, según la OIM",
       "summary": "La directora general de la OIM, Amy Pope, fue recibida en Venezuela por la presidenta encargada Delcy Rodríguez y aseguró que la dinámica de la migración venezolana está cambiando.",
       "url": "https://www.bbc.com/mundo/articles/c95y1j5jn415o?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 02 Dec 2026 08:06:43 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "El vacío que la salida de Pedro Sánchez en España deja dentro de la izquierda en la escena internacional",
-      "summary": "El mandatario español Pedro Sánchez se convirtió durante los últimos años en un referente de la política socialdemócrata y progresista en el mundo. Ante su salida del poder no parece haber un claro sucesor en la izquierda europea o global.",
-      "url": "https://www.bbc.com/mundo/articles/c3rrgk725yy8o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 02 Dec 2026 04:59:27 GMT"
     },
     {
       "category": "Mundo",
@@ -224,54 +280,6 @@
       "summary": "Objetivo: Está estructurado para evaluar el dominio conceptual y las habilidades de cálculo en una tienda en el sector de moda y retail. Así finalizamos el curso junto a las lectoras y emprendedoras de Para Ellas",
       "url": "https://eldeber.com.bo/para-ellas/curso-clientes-moda-trabajo-practico-evaluativo_1796165020",
       "published": "Tue, 01 Dec 2026 22:43:40 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Acciones desgastadas y desacreditadas",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/acciones-desgastadas-desacreditadas_1796164996",
-      "published": "Tue, 01 Dec 2026 22:43:16 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Despedida y cierre del curso ‘Primeros Auxilios en Casa’",
-      "summary": "La entrega de certificados a las lectoras de Para Ellas tuvo lugar en el Aula Magna de la Upsa",
-      "url": "https://eldeber.com.bo/para-ellas/despedida-cierre-curso-primeros-auxilios-casa_1796163421",
-      "published": "Tue, 01 Dec 2026 22:17:01 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Tiempo de Navidad: Galletas con especias, ricas para disfrutar en familia",
-      "summary": "La chef Nicole Wille Arzabe enseña a hacer sus galletas preferidas, un legado de su abuelita alemana que son perfectas para regalar en frascos o cajitas navideñas.",
-      "url": "https://eldeber.com.bo/para-ellas/tiempo-navidad-galletas-especias-ricas-disfrutar-familia_1796161839",
-      "published": "Tue, 01 Dec 2026 21:50:39 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Navidad: La nueva Colección de Gotita Roja lleva solidaridad y esperanza a los niños",
-      "summary": "Inspiradas en la temática navideña, ellas también confeccionan caminos de mesa, servilletas, mochilas, delantales, estuches y otros artículos personalizados a pedido para los regalos de empresas. Además de varios detalles para cumpleaños y baby showers.",
-      "url": "https://eldeber.com.bo/para-ellas/navidad-nueva-coleccion-gotita-roja-lleva-solidaridad-esperanza-ninos_1796160433",
-      "published": "Tue, 01 Dec 2026 21:27:13 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Gotita Roja Bolivia transforma el dolor en esperanza, aprendizaje y oportunidades",
-      "summary": "Las voluntarias de Gotita Roja conforman una asociación para apoyar a pacientes con cáncer.",
-      "url": "https://eldeber.com.bo/para-ellas/gotita-roja-bolivia-transforma-dolor-esperanza-aprendizaje-oportunidades_1796159551",
-      "published": "Tue, 01 Dec 2026 21:12:31 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Colección de Índigo, una celebración de la feminidad",
-      "summary": "“Una invitación a celebrar, sentir y vestir momentos inolvidables”",
-      "url": "https://eldeber.com.bo/para-ellas/coleccion-indigo-celebracion-feminidad_1796158391",
-      "published": "Tue, 01 Dec 2026 20:53:11 GMT"
     },
     {
       "category": "Mundo",
@@ -370,20 +378,12 @@
       "published": "Sun, 29 Nov 2026 11:56:15 GMT"
     },
     {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "Por qué Hugh Glass, el cazador que fue brutalmente atacado por un oso e inmortalizado en el cine por DiCaprio, fascina a los historiadores",
-      "summary": "Hugh Glass sobrevivió a un brutal ataque de oso y continuó su labor como cazador en los inicios de la historia de Estados Unidos. Su aventura de supervivencia quedó documentada hace 10 años en la película \"The Revenant\", protagonizada por Leonardo DiCaprio, y sigue fascinando a los historiadores.",
-      "url": "https://www.bbc.com/mundo/articles/c0jy9ywewxdo?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 29 Nov 2026 11:03:53 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "¿Por qué la temperatura corporal de los humanos se ha reducido en los últimos 150 años?",
-      "summary": "Al parecer, la temperatura corporal promedio de los seres humanos solía ser más alta que ahora. Los científicos aún investigan la razón exacta.",
-      "url": "https://www.bbc.com/mundo/articles/c62kek7gyy3qo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 28 Nov 2026 11:33:29 GMT"
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "VIAGGIO marca un nuevo hito en su expansión con la inauguración de su showroom en Ventura Sur para GAC",
+      "summary": "La apertura de este nuevo espacio comercial refleja el crecimiento de GAC en el mercado boliviano y la apuesta de VIAGGIO y Grupo Roda por seguir impulsando su presencia en el país",
+      "url": "https://eldeber.com.bo/te-puede-interesar/viaggio-marca-nuevo-hito-expansion-inauguracion-showroom-ventura-sur-gac_1795878219",
+      "published": "Sat, 28 Nov 2026 15:03:39 GMT"
     },
     {
       "category": "Mundo",
