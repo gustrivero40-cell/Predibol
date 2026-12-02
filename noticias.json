@@ -1,6 +1,70 @@
 {
-  "updated": "2026-12-02T09:03:19.415494+00:00",
+  "updated": "2026-12-02T11:48:13.938811+00:00",
   "items": [
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "A dos meses de la caída de Mariaca, la Fiscalía confisca siete inmuebles Santa Cruz",
+      "summary": "Comisión de fiscales antinarcóticos junto con agentes de la Felcn llegaron a siete inmuebles en Santa Cruz vinculados al ex fiscal general que está detenido en Cantumarca  y procedieron con la incautación",
+      "url": "https://eldeber.com.bo/santa-cruz/dos-meses-caida-mariaca-fiscalia-confisca-siete-inmuebles-santa-cruz_1796209309",
+      "published": "Wed, 02 Dec 2026 11:01:49 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Zavaleta va a prisión y amplía la lista de exministros del MAS que están procesados",
+      "summary": "La Justicia ordenó cuatro meses de detención preventiva en San Pedro. Una auditoría estableció un presunto daño económico al Estado de Bs 1.478 millones por las irregularidades detectadas en la puesta en operaciones de estos equipos",
+      "url": "https://eldeber.com.bo/pais/zavaleta-va-prision-amplia-lista-exministros-estan-procesados_1796208820",
+      "published": "Wed, 02 Dec 2026 10:53:40 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Hay diálogo en Santa Cruz, pero persisten bloqueos en tres regiones",
+      "summary": "El transporte urbano cruceño mantiene sus operaciones, pero los viajes interdepartamentales siguen suspendidos. La segunda jornada de protesta estuvo marcada terminales cerradas y control policial",
+      "url": "https://eldeber.com.bo/santa-cruz/hay-dialogo-santa-cruz-persisten-bloqueos-tres-regiones_1796208581",
+      "published": "Wed, 02 Dec 2026 10:49:41 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "La controvertida clínica pública en Suecia que reevalúa diagnósticos de autismo y déficit de atención",
+      "summary": "Si bien muchos encuentran reconfortante un diagnóstico de TDAH o autismo, una clínica financiada por el gobierno en Suecia está reevaluando a aquellos que sienten que ese diagnóstico no los representa.",
+      "url": "https://www.bbc.com/mundo/articles/cqx2x7xzdeero?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 02 Dec 2026 10:45:52 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Fracasa el diálogo entre el Gobierno y los choferes; se prolonga el paro nacional",
+      "summary": "Los transportistas condicionan cualquier acuerdo a la abrogación del DS 5716, que establece precios variables para el diésel, pero el Ejecutivo descarta eliminar la norma. El gobernador de Santa Cruz y la CNC plantean alternativas para bajar el costo",
+      "url": "https://eldeber.com.bo/economia/fracasa-dialogo-gobierno-choferes-prolonga-paro-nacional_1796208194",
+      "published": "Wed, 02 Dec 2026 10:43:31 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Hace 67 años arma un gran pesebre para las fiestas",
+      "summary": "Eduardo Medrano inició este hobby cuando tenía 12 años. Actualmente es una tradición que no puede faltar",
+      "url": "https://eldeber.com.bo/santa-cruz/hace-67-anos-arma-gran-pesebre-fiestas_1796207806",
+      "published": "Wed, 02 Dec 2026 10:36:46 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Es diciembre y Santa Cruz se viste  de rojo para celebrar la Navidad",
+      "summary": "El mes navideño comenzó y con él llegó la época más esperada: Santa Cruz ya vive la festividad entre luces y colores",
+      "url": "https://eldeber.com.bo/santa-cruz/diciembre-santa-cruz-viste-rojo-celebrar-navidad_1796207638",
+      "published": "Wed, 02 Dec 2026 10:33:58 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Luces, colores y el espíritu navideño toman la plaza 24 de Septiembre",
+      "summary": "Un árbol de 11 metros, decorado con esferas rojas y dos ángeles, marca el inicio de las festividades navideñas en Santa Cruz de la Sierra. La programación municipal contempla conciertos y proyecciones",
+      "url": "https://eldeber.com.bo/santa-cruz/luces-colores-espiritu-navideno-toman-plaza-24-septiembre_1796206958",
+      "published": "Wed, 02 Dec 2026 10:22:38 GMT"
+    },
     {
       "category": "Mundo",
       "source": "BBC Mundo",
@@ -12,7 +76,7 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "El vacío que deja la salida de Pedro Sánchez dentro de la izquierda en la escena internacional",
+      "title": "El vacío que la salida de Pedro Sánchez en España deja dentro de la izquierda en la escena internacional",
       "summary": "El mandatario español Pedro Sánchez se convirtió durante los últimos años en un referente de la política socialdemócrata y progresista en el mundo. Ante su salida del poder no parece haber un claro sucesor en la izquierda europea o global.",
       "url": "https://www.bbc.com/mundo/articles/c3rrgk725yy8o?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 02 Dec 2026 04:59:27 GMT"
@@ -116,38 +180,6 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Bolivia destaca 40 años de cooperación con España y sus aportes al desarrollo",
-      "summary": "La cooperación fue destacada en un acto en el Ministerio de Exteriores, en La Paz, con la participación del canciller, Héctor Huanca; la ministra boliviana de Salud, Marcela Flores; el embajador de España en Bolivia, Fernando García Casas, y el coordinador de la Agencia Española de Cooperación Internacional para el Desarrollo (Aecid), Rafael García Fernández",
-      "url": "https://eldeber.com.bo/pais/bolivia-destaca-40-anos-cooperacion-espana-aportes-desarrollo_1796169383",
-      "published": "Tue, 01 Dec 2026 23:56:23 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Citan en calidad de denunciado a Danilo Drakic y José Luis Ortiz, por el trabajo en Motacucito",
-      "summary": "El mes pasado se reveló el hallazgo de fósiles en una cueva de la comunidad Motacucito, ubicada a aproximadamente 10 kilómetros de Puerto Suárez, cuya antigüedad se estima entre 540 y 650 millones de años",
-      "url": "https://eldeber.com.bo/santa-cruz/citan-calidad-denunciado-danilo-drakic-jose-luis-ortiz-trabajo-motacucito_1796168874",
-      "published": "Tue, 01 Dec 2026 23:47:54 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "El reloj demográfico corre y Bolivia puede perder su mejor oportunidad en el campo laboral",
-      "summary": "La población en edad de trabajar crecerá hasta 2039. El país tiene una década para generar empleos atraer inversiones y elevar la productividad antes de que el envejecimiento cambie las reglas del crecimiento.",
-      "url": "https://eldeber.com.bo/economia/reloj-demografico-corre-bolivia-puede-perder-mejor-oportunidad-campo-laboral_1796168437",
-      "published": "Tue, 01 Dec 2026 23:40:37 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Guabirá y Tomayapo se perjudicaron con un empate (0-0)",
-      "summary": "El Azucarero empató sin goles ante Real Tomayapo este martes en el estadio IV Centenario. El resultado mantiene a Guabirá en zona de clasificación internacional, aunque bajo presión, mientras que el conjunto tarijeño continúa comprometido en la lucha por evitar el descenso indirecto.",
-      "url": "https://eldeber.com.bo/deportes/guabira-tomayapo-perjudicaron-empate-0-0_1796168189",
-      "published": "Tue, 01 Dec 2026 23:36:29 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
       "title": "Muere el reconocido inversor y filántropo estadounidense Warren Buffett a los 96 años",
       "summary": "Buffett se convirtió en una leyenda en el mundo de las inversiones, habiendo amasado una fortuna de casi US$160.000 millones a través de inversiones en empresas como Coca Cola e IBM",
       "url": "https://eldeber.com.bo/bbc/muere-reconocido-inversor-filantropo-estadounidense-warren-buffett-96-anos_1796168062",
@@ -170,30 +202,6 @@
       "published": "Tue, 01 Dec 2026 23:30:44 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Envían a cárceles distintas a cuatro acusados de secuestrar a una madre y sus hijos",
-      "summary": "La Fiscalía mantiene abierta una segunda investigación contra los detenidos por tráfico de armas y las autoridades indagan sus presuntos vínculos con el PCC",
-      "url": "https://eldeber.com.bo/santa-cruz/envian-carceles-distintas-cuatro-acusados-secuestrar-madre-hijos_1796167571",
-      "published": "Tue, 01 Dec 2026 23:26:11 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "ABB golea a Real Oruro y da un paso clave hacia la permanencia",
-      "summary": "El conjunto paceño se impuso por 5-1 en condición de visitante, alcanzó los 26 puntos y quedó virtualmente fuera del descenso directo.",
-      "url": "https://eldeber.com.bo/deportes/abb-golea-real-oruro-da-paso-clave-permanencia_1796165572",
-      "published": "Tue, 01 Dec 2026 22:52:54 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Zavaleta es el primer exministro de Defensa del MAS enviado a la cárcel por el caso radares",
-      "summary": "En este caso también son investigados los exministros Reymi Ferreira, Luis Fernando López y Edmundo Novillo, además de otros exfuncionarios y personas vinculadas al proyecto. Novillo recibió detención domiciliaria en octubre",
-      "url": "https://eldeber.com.bo/la-paz/zavaleta-primer-exministro-defensa-enviado-carcel-caso-radares_1796165558",
-      "published": "Tue, 01 Dec 2026 22:52:38 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "Las imágenes del macrojuicio que comenzó en El Salvador contra más de 500 presuntos miembros de la mara Barrio 18",
@@ -204,42 +212,50 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "“El Gobierno debe salir del camino y dejar que las empresas crezcan”",
-      "summary": "Para el presidente del ITIC, Daniel Witt, reactivar la economía de Bolivia requiere simplificar impuestos, reducir la burocracia y atraer capital privado, empezando por transformar la relación entre el Estado y los empresarios Kazajistán, Rusia y Vietnam.",
-      "url": "https://eldeber.com.bo/dinero/gobierno-debe-salir-camino-dejar-empresas-crezcan_1796165391",
-      "published": "Tue, 01 Dec 2026 22:49:51 GMT"
-    },
-    {
-      "category": "Deportes",
-      "source": "EL DEBER",
-      "title": "Oriente no le gana a Bolívar en Santa Cruz desde hace cuatro años",
-      "summary": "El conjunto albiverde buscará romper esa racha este miércoles en el Tahuichi, donde necesita sumar al menos un punto para asegurar su clasificación a un torneo internacional en 2027.",
-      "url": "https://eldeber.com.bo/deportes/oriente-no-le-gana-bolivar-santa-cruz-hace-cuatro-anos_1796165326",
-      "published": "Tue, 01 Dec 2026 22:48:46 GMT"
+      "title": "Acciones desgastadas y desacreditadas",
+      "summary": "",
+      "url": "https://eldeber.com.bo/opinion/acciones-desgastadas-desacreditadas_1796164996",
+      "published": "Tue, 01 Dec 2026 22:43:16 GMT"
     },
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Detienen a la exprimera dama de Paraguay por el escándalo del Ueno Bank",
-      "summary": "El procedimiento se llevó a cabo en la residencia familiar del barrio Mbocayaty, hasta donde llegó una comisión de policías y fiscales para ejecutar la orden judicial",
-      "url": "https://eldeber.com.bo/mundo/detienen-exprimera-dama-paraguay-escandalo-ueno-bank_1796165106",
-      "published": "Tue, 01 Dec 2026 22:45:06 GMT"
-    },
-    {
-      "category": "Deportes",
-      "source": "EL DEBER",
-      "title": "Sinchi Wayra lleva agua potable desde  la mina Bolívar a las comunidades de Oruro",
-      "summary": "El agua que emerge del interior de la mina pasa por procesos de tratamiento antes de ser utilizada en la operación o destinada al abastecimiento de las comunidades del municipio de Antequera.",
-      "url": "https://eldeber.com.bo/dinero/sinchi-wayra-lleva-agua-potable-mina-bolivar-comunidades-oruro_1796164747",
-      "published": "Tue, 01 Dec 2026 22:39:07 GMT"
+      "title": "Cara a cara",
+      "summary": "",
+      "url": "https://eldeber.com.bo/opinion/cara-cara_1796164801",
+      "published": "Tue, 01 Dec 2026 22:40:01 GMT"
     },
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Perú incluye en lista de los más buscados al primo del líder de banda criminal Los Pulpos",
-      "summary": "Apodado Jhonsson Pulpo, en septiembre fue capturado en Bolivia y entregado a las autoridades peruanas",
-      "url": "https://eldeber.com.bo/mundo/peru-incluye-lista-buscados-primo-lider-banda-criminal-pulpos_1796164619",
-      "published": "Tue, 01 Dec 2026 22:36:59 GMT"
+      "title": "La violencia digital, una cuestión de democracia",
+      "summary": "",
+      "url": "https://eldeber.com.bo/opinion/violencia-digital-cuestion-democracia_1796164441",
+      "published": "Tue, 01 Dec 2026 22:34:01 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Bolivia y la crisis de ideas",
+      "summary": "",
+      "url": "https://eldeber.com.bo/opinion/bolivia-crisis-ideas_1796163959",
+      "published": "Tue, 01 Dec 2026 22:25:59 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "El nuevo desafío del exitoso Modelo de Desarrollo Cruceño",
+      "summary": "",
+      "url": "https://eldeber.com.bo/opinion/nuevo-desafio-exitoso-modelo-desarrollo-cruceno_1796163657",
+      "published": "Tue, 01 Dec 2026 22:20:57 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "¿Sigue siendo tuya tu atención?",
+      "summary": "",
+      "url": "https://eldeber.com.bo/opinion/sigue-siendo-tuya-atencion_1796163401",
+      "published": "Tue, 01 Dec 2026 22:16:41 GMT"
     },
     {
       "category": "Mundo",
@@ -256,14 +272,6 @@
       "summary": "Dos iglesias resultaron dañadas, una de ellas gravemente, y los atacantes dejaron grafitis con las inscripciones de \"venganza\" y \"guerra santa\".",
       "url": "https://www.bbc.com/mundo/articles/c6pw4krlpylpo?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 01 Dec 2026 17:10:56 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Por primera vez en una década, más venezolanos regresan a su país de los que emigran, según la OIM",
-      "summary": "El número de venezolanos que regresan a su país supera por primera vez en una década al de los que emigran, afirmó este lunes la directora general de la Organización Internacional para las Migraciones (OIM), Amy Pope.",
-      "url": "https://eldeber.com.bo/bbc/primera-vez-decada-venezolanos-regresan-pais-emigran-oim_1796143114",
-      "published": "Tue, 01 Dec 2026 16:38:34 GMT"
     },
     {
       "category": "Mundo",
@@ -432,14 +440,6 @@
       "summary": "Tras ocho años de Pedro Sánchez en el poder, el PP de Alberto Núñez Feijóo necesita el apoyo de Vox para gobernar España, y ese pacto podría marcar las políticas del nuevo ejecutivo en inmigración, vivienda e impuestos.",
       "url": "https://www.bbc.com/mundo/articles/cx8dve3p7918o?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 30 Nov 2026 01:22:40 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "Por qué a Pedro Sánchez no le bastó con su capacidad de resistencia y qué llevó a su derrota tras 8 años de gobierno socialista en España",
-      "summary": "La derrota del presidente español en las elecciones muestra los límites de su capacidad de remontada y abre un cambio de ciclo en su país.",
-      "url": "https://www.bbc.com/mundo/articles/cqy7rekekpr2o?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 30 Nov 2026 00:13:52 GMT"
     }
   ]
 }
