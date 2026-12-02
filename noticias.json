@@ -1,6 +1,214 @@
 {
-  "updated": "2026-12-02T21:01:24.168342+00:00",
+  "updated": "2026-12-02T23:22:07.362346+00:00",
   "items": [
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Rodrigo Paz gestionará fondos de infraestructura y acuerdos comerciales en Mercosur",
+      "summary": "El mandatario participará este jueves y viernes en reuniones en Montevideo, donde buscará financiamiento del Focem, abordará políticas arancelarias y sostendrá encuentros bilaterales con autoridades de Paraguay y Uruguay",
+      "url": "https://eldeber.com.bo/pais/rodrigo-paz-gestionara-fondos-infraestructura-acuerdos-comerciales-mercosur_1796252853",
+      "published": "Wed, 02 Dec 2026 23:07:33 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Decomisan mercadería de contrabando en el mercado La Ramada",
+      "summary": "El secretario municipal de Seguridad Ciudadana, Paulo Viruez, informó que estos productos eran almacenados y distribuidos en diferentes mercados y tiendas de la ciudad y el departamento",
+      "url": "https://eldeber.com.bo/santa-cruz/decomisan-mercaderia-contrabando-mercado-ramada_1796252843",
+      "published": "Wed, 02 Dec 2026 23:07:23 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Por qué un condado en California aprobó quitarle el nombre del actor John Wayne a un aeropuerto (y cuál fue la reacción de Trump)",
+      "summary": "Las autoridades de California votaron a favor de retirar el nombre del fallecido astro de un aeropuerto del condado de Orange debido a comentarios racistas que hizo en 1971.",
+      "url": "https://www.bbc.com/mundo/articles/cm62pdvwp1x8o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 02 Dec 2026 23:06:21 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "El presidente Paz se reúne con el Centro Stimson de EEUU y abre agenda de cooperación en seguridad y desarrollo",
+      "summary": "A través de una publicación en sus redes sociales, el mandatario informó que el encuentro permitió abordar cinco áreas estratégicas: gobernanza democrática, seguridad regional, desarrollo sostenible, transición energética y transformación digital.",
+      "url": "https://eldeber.com.bo/pais/presidente-paz-reune-centro-stimson-eeuu-abre-agenda-cooperacion-seguridad-desarrollo_1796252769",
+      "published": "Wed, 02 Dec 2026 23:06:09 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Detienen a la esposa del expresidente de Paraguay Santiago Peña e imputan a ambos por lavado de dinero y enriquecimiento ilícito",
+      "summary": "Los fiscales investigan siete pagos en efectivo por un total de unos US$350.000 que el matrimonio habría hecho para decorar y amueblar su casa de verano.",
+      "url": "https://www.bbc.com/mundo/articles/c6y4jx8m4mj0o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 02 Dec 2026 22:54:30 GMT"
+    },
+    {
+      "category": "Deportes",
+      "source": "EL DEBER",
+      "title": "Barcelona vence al Atlético de Madrid y se afianza en el liderato de LaLiga",
+      "summary": "Con goles de Raphinha y Lamine Yamal, el conjunto azulgrana se impuso por 2-1 y amplió su ventaja sobre Real Madrid y el equipo colchonero.",
+      "url": "https://eldeber.com.bo/deportes/barcelona-vence-atletico-madrid-afianza-liderato-laliga_1796251855",
+      "published": "Wed, 02 Dec 2026 22:50:55 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Manchester United en caída libre: otra derrota y cada vez más complicado con el descenso",
+      "summary": "Los dirigidos por Mauricio Pochettino perdieron por 2-1 ante Newcastle y permanecen en el penúltimo lugar de la Premier League.",
+      "url": "https://eldeber.com.bo/deportes/manchester-united-caida-libre-otra-derrota-cada-vez-complicado-descenso_1796251437",
+      "published": "Wed, 02 Dec 2026 22:43:59 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Buscan a otros miembros del PCC implicados en el secuestro de una madre y sus tres hijos",
+      "summary": "La fiscal, Marcela Terceros, confirmó que los informes policiales apuntan a la participación de otras personas en el secuestro. Los cuatro imputados cumplieron 180 días de detención preventiva y fueron trasladados a cárceles de Tarija y Cochabamba",
+      "url": "https://eldeber.com.bo/santa-cruz/buscan-otros-miembros-pcc-implicados-secuestro-madre-tres-hijos_1796251187",
+      "published": "Wed, 02 Dec 2026 22:39:47 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Arsenal vuelve a tropezar y se enciende la lucha por la Premier League",
+      "summary": "Los dirigidos por Mikel Arteta igualaron 1-1 ante Brentford y vieron reducida su ventaja a cuatro puntos sobre Manchester City y cinco sobre Liverpool.",
+      "url": "https://eldeber.com.bo/deportes/arsenal-vuelve-tropezar-enciende-lucha-premier-league_1796251102",
+      "published": "Wed, 02 Dec 2026 22:38:22 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Motacucito: \"Seguí firme, Danilo. Acá estamos para respaldarte\", afirma el gobernador, tras conocer la denuncia contra el arqueólogo",
+      "summary": "Danilo Drakic y José Luis Ortiz, los dos investigadores responsables del hallazgo de fósiles con casi 600 millones de años enfrentan un proceso abierto por la Alcaldía de Puerto Suárez",
+      "url": "https://eldeber.com.bo/santa-cruz/motacucito-segui-firme-danilo-aca-estamos-respaldarte-afirma-gobernador-conocer-denuncia-arqueologo_1796251100",
+      "published": "Wed, 02 Dec 2026 22:38:20 GMT"
+    },
+    {
+      "category": "Deportes",
+      "source": "EL DEBER",
+      "title": "¡Bienvenidos a casa! Bolivia de talla baja retorna tras su gran Mundial",
+      "summary": "La delegación nacional regresó al país luego de ubicarse entre las cuatro mejores selecciones del mundo. Su capitán, Reynaldo Medrano, agradeció el respaldo de la población.",
+      "url": "https://eldeber.com.bo/deportes/bienvenidos-casa-bolivia-talla-baja-retorna-gran-mundial_1796250654",
+      "published": "Wed, 02 Dec 2026 22:30:55 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Declaran alerta naranja en La Guardia, por posible crecida del río Piraí",
+      "summary": "Desde la comuna, recomiendan a la población mantenerse alejada de las zonas vulnerables, evitar actividades próximas al río y acatar las disposiciones de las autoridades",
+      "url": "https://eldeber.com.bo/santa-cruz/declaran-alerta-naranja-guardia-posible-crecida-rio-pirai_1796250366",
+      "published": "Wed, 02 Dec 2026 22:26:06 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Caso radares: Zavaleta ya está en San Pedro y la investigación alcanza a otros tres exministros más",
+      "summary": "El exministro de Defensa debe cumplir cuatro meses de detención preventiva por presuntas irregularidades en la adquisición e instalación de 13 radares franceses. La auditoría identificó un posible daño económico de Bs 1.478 millones.",
+      "url": "https://eldeber.com.bo/pais/caso-radares-zavaleta-esta-san-pedro-investigacion-alcanza-otros-tres-exministros_1796250265",
+      "published": "Wed, 02 Dec 2026 22:24:25 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Manchester City vence al Leeds y mete presión al Arsenal en la Premier League",
+      "summary": "Con goles de Enzo Fernández y Erling Haaland, el conjunto dirigido por Enzo Maresca se impuso por 2-0 y volvió a la pelea por el liderato.",
+      "url": "https://eldeber.com.bo/deportes/manchester-city-vence-leeds-mete-presion-arsenal-premier-league_1796248080",
+      "published": "Wed, 02 Dec 2026 21:48:00 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Fer découpé: el arte forjado en barriles reciclados que la Unesco busca proteger de la destrucción de las pandillas en Haití",
+      "summary": "La Unesco incluyó a los artesanos del \"fer découpé\" de un programa para evitar que su arte desaparezca.",
+      "url": "https://www.bbc.com/mundo/articles/crx205eegg90o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 02 Dec 2026 21:44:37 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Clasi: presentan en Bruselas los resultados de la lucha regional contra el crimen organizado",
+      "summary": "El encuentro reúne a autoridades de los Estados miembros, representantes de la Unión Europea y organismos internacionales de seguridad",
+      "url": "https://eldeber.com.bo/pais/clasi-presentan-bruselas-resultados-lucha-regional-crimen-organizado_1796247781",
+      "published": "Wed, 02 Dec 2026 21:43:01 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Caso radares: citan a Reymi Ferreira y advierten que se puede ordenar su aprehensión",
+      "summary": "El ex ministro de Defensa debe declarar ante la Fiscalía, en calidad de investigado. La advertencia se conoce un día después de la orden de detención preventiva contra Javier Zavaleta, por la misma investigación",
+      "url": "https://eldeber.com.bo/pais/caso-radares-citan-reymi-ferreira-advierten-puede-ordenar-aprehension_1796247772",
+      "published": "Wed, 02 Dec 2026 21:42:52 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Agónico triunfo del Liverpool ante Sunderland en Anfield",
+      "summary": "Los Reds vencieron por 2-1 al Sunderland gracias a un tanto de Bradley Barcola en el minuto 95, tras un encuentro marcado por la falta de efectividad.",
+      "url": "https://eldeber.com.bo/deportes/agonico-triunfo-liverpool-sunderland-anfield_1796247502",
+      "published": "Wed, 02 Dec 2026 21:38:24 GMT"
+    },
+    {
+      "category": "Deportes",
+      "source": "EL DEBER",
+      "title": "Real Madrid firma una contundente goleada ante la Real Sociedad",
+      "summary": "El conjunto blanco resolvió el encuentro en el complemento y se impuso por 4-0 con Arda Güler como principal protagonista.",
+      "url": "https://eldeber.com.bo/deportes/real-madrid-firma-contundente-goleada-real-sociedad_1796246379",
+      "published": "Wed, 02 Dec 2026 21:19:39 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Multan con US$50.000 y salida \"inmediata\" a los 14 atletas franceses detenidos en Chile por dañar un sitio arqueológico",
+      "summary": "Se cree que el Gigante de Tarapacá, que se encuentra en un área protegida del desierto de Atacama, tiene entre 600 y 1.000 años de antigüedad.",
+      "url": "https://www.bbc.com/mundo/articles/cmgj3dnw3zyjo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 02 Dec 2026 21:18:32 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "En menos de tres meses, atracan y hieren al mismo librecambista",
+      "summary": "La víctima recibió al menos dos impactos de bala en las piernas durante un nuevo atraco registrado este miércoles. En agosto sufrió otro asalto en el mismo sector, cuando un proyectil le rozó el cuello y el rostro",
+      "url": "https://eldeber.com.bo/santa-cruz/menos-tres-meses-atracan-hieren-librecambista_1796246175",
+      "published": "Wed, 02 Dec 2026 21:16:15 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Aguirre asegura que el Gobierno asumirá el pago de bono de vacunación y prediario",
+      "summary": "",
+      "url": "https://eldeber.com.bo/santa-cruz/aguirre-asegura-gobierno-asumira-pago-bono-vacunacion-prediario_1796246116",
+      "published": "Wed, 02 Dec 2026 21:15:16 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Cifabol plantea que el Estado deje de competir con los laboratorios privados",
+      "summary": "Tras el anuncio del proceso de cierre de Lifab, el sector farmacéutico propone evitar la duplicación de inversiones públicas y aprovechar la capacidad instalada de las empresas nacionales. Plantea que el Estado concentre sus recursos en medicamentos de alta complejidad",
+      "url": "https://eldeber.com.bo/economia/cifabol-plantea-estado-deje-competir-laboratorios-privados_1796245932",
+      "published": "Wed, 02 Dec 2026 21:12:12 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Pesadilla en El Alto: Blooming cae por 6-0 ante Always Ready y se aleja de la Sudamericana",
+      "summary": "La Academia cruceña sufrió una dura goleada en Villa Ingenio y ahora deberá ganar sus dos últimos partidos, ante Real Potosí y Aurora, además de esperar resultados favorables de sus rivales directos. Always metió presión a Bolívar en la lucha por el título nacional.",
+      "url": "https://eldeber.com.bo/deportes/pesadilla-alto-blooming-cae-6-0-always-ready-aleja-sudamericana_1796245831",
+      "published": "Wed, 02 Dec 2026 21:10:32 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Anuncian acciones legales por los robos de bienes públicos en parques y alcantarillas",
+      "summary": "El director de Transparencia, Alberto Vaca, advirtió que los responsables serán denunciados penalmente y que los establecimientos que recepten estos materiales serán clausurados de manera definitiva",
+      "url": "https://eldeber.com.bo/santa-cruz/anuncian-acciones-legales-robos-bienes-publicos-parques-alcantarillas_1796245690",
+      "published": "Wed, 02 Dec 2026 21:08:10 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Fiscalía General del Estado: las comisiones legislativas de justicia proponen ampliar el interinato de Urioste",
+      "summary": "Las comisiones de justicia de Diputados y Senadores preparan un proyecto de ley para extender el mandato de la autoridad interina. La convocatoria para seleccionar al titular del Ministerio Público se prevé para enero, después del receso legislativo.",
+      "url": "https://eldeber.com.bo/pais/fiscalia-general-estado-comisiones-legislativas-justicia-proponen-ampliar-interinato-urioste_1796245476",
+      "published": "Wed, 02 Dec 2026 21:04:36 GMT"
+    },
     {
       "category": "Bolivia",
       "source": "EL DEBER",
@@ -18,188 +226,12 @@
       "published": "Wed, 02 Dec 2026 20:36:34 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "YPFB y Enarsa firmaron acuerdo de interconexión para exportar gas argentino al mercado brasileño",
-      "summary": "El presidente de YPFB, Sebastián Daroca, confirmó a EL DEBER la suscripción del acuerdo de interconexión entre la empresa estatal y Energía Argentina Sociedad Anónima (Enarsa)",
-      "url": "https://eldeber.com.bo/economia/ypfb-enarsa-firmaron-acuerdo-interconexion-exportar-gas-argentino-mercado-brasileno_1796243607",
-      "published": "Wed, 02 Dec 2026 20:33:46 GMT"
-    },
-    {
-      "category": "Deportes",
-      "source": "EL DEBER",
-      "title": "“Ya nos depositaron”: Oriente jugará con su primer plantel ante Bolívar",
-      "summary": "La dirigencia albiverde hizo efectivo alrededor de las 16:00 de este miércoles el pago del 75% restante de una cuota salarial. Los jugadores confirmaron a DIEZ que recibieron el dinero y que se presentarán al partido ante Bolívar.",
-      "url": "https://eldeber.com.bo/deportes/nos-depositaron-oriente-jugara-primer-plantel-bolivar_1796242801",
-      "published": "Wed, 02 Dec 2026 20:20:01 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "¿Para qué viajará este jueves el presidente Paz hacia Uruguay?",
-      "summary": "La participación de Paz en la reunión de presidentes permitirá abordar estos asuntos en el espacio de diálogo del bloque (Mercosur), además de otros temas de interés regional",
-      "url": "https://eldeber.com.bo/pais/viajara-este-jueves-presidente-paz-uruguay_1796242739",
-      "published": "Wed, 02 Dec 2026 20:18:59 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Advierten que los micros que no hayan cambiado su radicatoria serán sacados de circulación, desde este jueves",
-      "summary": "Se estima que alrededor de seis mil unidades del transporte urbano no realizaron el cambio de radicatoria respectivo. El plaza de regularización vence hoy.",
-      "url": "https://eldeber.com.bo/santa-cruz/micros-no-hayan-cambiado-radicatoria-municipio-cruceno-seran-sacados-circulacion-este-jueves_1796242621",
-      "published": "Wed, 02 Dec 2026 20:17:01 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Librecambista es herido de bala por atracadores en motocicleta en el segundo anillo y avenida Piraí",
-      "summary": "La víctima recibió al menos dos impactos de bala en los miembros inferiores, al intentar evitar que le robaran el dinero que llevaba. Los delincuentes llegaron encapuchados y escaparon en una motocicleta",
-      "url": "https://eldeber.com.bo/santa-cruz/librecambista-herido-bala-atracadores-motocicleta-segundo-anillo-avenida-pirai_1796242010",
-      "published": "Wed, 02 Dec 2026 20:06:50 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Los trabajos en la carretera nueva Cochabamba - Santa Cruz se extenderán hasta el viernes",
-      "summary": "Para resguardar la seguridad de los usuarios y facilitar la operación del personal y la maquinaria pesada, rige una restricción temporal de circulación entre las 07:00 y las 14:00",
-      "url": "https://eldeber.com.bo/pais/trabajos-carretera-nueva-cochabamba-santa-cruz-extenderan-viernes_1796241736",
-      "published": "Wed, 02 Dec 2026 20:02:16 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Uruguay pasa el testigo del Mercosur a Argentina en una cumbre con Lula y Milei",
-      "summary": "El jueves, en el marco de la Reunión Ordinaria del Consejo del Mercado Común, los cancilleres se encontrarán con autoridades de la Unión Europea para analizar los primeros meses del acuerdo que entró en vigor de manera provisional el pasado 1 de mayo",
-      "url": "https://eldeber.com.bo/mundo/uruguay-pasa-testigo-mercosur-argentina-cumbre-lula-milei_1796241533",
-      "published": "Wed, 02 Dec 2026 19:58:53 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Franz Gonzales tenía cerrado su fichaje por Universidad Católica de Ecuador",
-      "summary": "Silvio Fontana, representante del jugador, confirmó que existía un acuerdo para la incorporación del futbolista boliviano, pero la rotura de ligamentos cruzados cambió sus planes.",
-      "url": "https://eldeber.com.bo/deportes/franz-gonzales-tenia-cerrado-fichaje-universidad-catolica-ecuador_1796241479",
-      "published": "Wed, 02 Dec 2026 19:58:00 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Diésel: Choferes de Bolivia confirman su asistencia a la reunión con el Gobierno, en Santa Cruz",
-      "summary": "Los transportistas exigen la abrogación del Decreto Supremo 5716, que establece la fluctuación del precio del diésel acorde a los costos internacionales",
-      "url": "https://eldeber.com.bo/pais/diesel-choferes-bolivia-confirman-asistencia-reunion-gobierno-santa-cruz_1796240938",
-      "published": "Wed, 02 Dec 2026 19:48:58 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Caso radares: el gobierno cuestiona siete modificaciones a un contrato de 191 millones de euros",
-      "summary": "El ministro de Defensa, Ernesto Justiniano, observó que el proyecto Sidacta, contratado bajo la modalidad llave en mano para ser entregado en 31 meses, amplió su ejecución hasta los 82 meses. Las modificaciones fueron suscritas durante cuatro gestiones ministeriales.",
-      "url": "https://eldeber.com.bo/pais/caso-radares-gobierno-cuestiona-siete-modificaciones-contrato-191-millones-euros_1796239788",
-      "published": "Wed, 02 Dec 2026 19:29:48 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Secuestran armas de fuego en el inmueble vinculado al jefe de la organización Amigos do Estado",
-      "summary": "El líder de la banda se encuentra internado, pero las investigaciones llevaron a la Policía y Fiscalía intervenir un inmueble, ubicado en la zona norte de la capital cruceña. Además de las armas de fuego, cartuchos y municiones, fueron capturados dos sicarios profesionales que, según informes preliminares, pretendían rescatar al jefe de su organización",
-      "url": "https://eldeber.com.bo/santa-cruz/secuestran-armas-fuego-inmueble-vinculado-jefe-organizacion-amigos-do-estado_1796237858",
-      "published": "Wed, 02 Dec 2026 18:57:38 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "EEUU dona equipos de rescate a Santa Cruz para enfrentar El Niño y los incendios forestales",
-      "summary": "La cooperación estadounidense incluye indumentaria resistente al fuego y equipos especializados para operaciones de rescate acuático, en altura y en zonas selváticas. La Gobernación busca fortalecer su capacidad de respuesta ante los desastres naturales.",
-      "url": "https://eldeber.com.bo/santa-cruz/eeuu-dona-equipos-rescate-santa-cruz-enfrentar-nino-incendios-forestales_1796237153",
-      "published": "Wed, 02 Dec 2026 18:45:53 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "El Senado observa la designación de Ortuño para EEUU y avala a Áñez ante la OEA",
-      "summary": "Ortuño fue el último postulante en ser considerado. Su nominación ya había requerido una reconsideración en la comisión, a solicitud del Ejecutivo, debido a que el empresario no pudo asistir a la primera convocatoria.",
-      "url": "https://eldeber.com.bo/pais/senado-observa-designacion-ortuno-eeuu-avala-anez-oea_1796235996",
-      "published": "Wed, 02 Dec 2026 18:26:36 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "\"No creo que podamos seguir coexistiendo con los multimillonarios\": Naomi Klein",
-      "summary": "El capitalismo está fracasando en su tarea de satisfacer las necesidades básicas de la humanidad. En lugar de ello, nos está conduciendo a un precipicio, con sociedades completamente volcadas a la búsqueda incesante de lucro.",
-      "url": "https://eldeber.com.bo/bbc/no-creo-podamos-seguir-coexistiendo-multimillonarios-naomi-klein_1796235848",
-      "published": "Wed, 02 Dec 2026 18:24:08 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "\"No creo que podamos seguir coexistiendo con los multimillonarios\": Naomi Klein",
       "summary": "La escritora y activista canadiense crítica del capitalismo cree que el mundo necesita una economía \"que vaya mucho más allá de la búsqueda de ganancias y que comience por satisfacer las necesidades más básicas de las personas\".",
       "url": "https://www.bbc.com/mundo/articles/cmglrg80p7rro?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 02 Dec 2026 18:24:02 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Sin buses ni viajes a provincias: las protestas del transporte afectan a pasajeros en Santa Cruz",
-      "summary": "Las operadoras mantienen sus puertas cerradas y los pasajeros llegan en busca de pasajes, pero no encuentran opciones para viajar.",
-      "url": "https://eldeber.com.bo/santa-cruz/buses-viajes-provincias-protestas-transporte-afectan-pasajeros-santa-cruz_1796234971",
-      "published": "Wed, 02 Dec 2026 18:09:31 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "El BMSC y FEDEPLE renuevan su compromiso con el desarrollo productivo de Santa Cruz",
-      "summary": "En una conferencia de prensa realizada este miércoles 02 de diciembre, a las 09:00 am, en la Torre Mercantil Santa Cruz, se realizó la renovación de la firma del convenio institucional entre el Banco Mercantil Santa Cruz y la Federación Departamental de Productores de Leche (FEDEPLE), reafirmando el apoyo al sector productivo",
-      "url": "https://eldeber.com.bo/te-puede-interesar/bmsc-fedeple-renuevan-compromiso-desarrollo-productivo-santa-cruz_1796234240",
-      "published": "Wed, 02 Dec 2026 17:57:20 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Fuertes lluvias y tormentas eléctricas ponen en alerta a 7 departamentos de Bolivia",
-      "summary": "El aviso estará vigente hasta la madrugada del viernes 4 de diciembre. Se pronostican precipitaciones acumuladas de hasta 90 milímetros.",
-      "url": "https://eldeber.com.bo/pais/fuertes-lluvias-tormentas-electricas-ponen-alerta-7-departamentos-bolivia_1796233574",
-      "published": "Wed, 02 Dec 2026 17:46:14 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Dura sanción del Tribunal de Disciplina a Maxi Núñez, un año de suspensión",
-      "summary": "El futbolista de Nacional Potosí protagonizó un incidente en el partido de ida de semifinales por Copa Bolivia con Real Potosí. Fue expulsado por protestar y aplaudir decisiones arbitrales y hacer gestos con sus manos contra el rival, el árbitro y el público.",
-      "url": "https://eldeber.com.bo/futbol/dura-sancion-tribunal-disciplina-maxi-nunez-ano-suspension_1796232811",
-      "published": "Wed, 02 Dec 2026 17:33:31 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Gobierno convoca a nueva reunión a la Confederación de Choferes, esta vez en Santa Cruz",
-      "summary": "“Repudiamos a los (choferes de los) departamentos de Cochabamba y Santa Cruz que fueron los primeros en incitar el paro y ahora se dan la vuelta\", dijo a su vez el ejecutivo de la Federación Chuquiago Marka de La Paz, Santos Escalante.",
-      "url": "https://eldeber.com.bo/pais/gobierno-convoca-nueva-reunion-confederacion-choferes-esta-vez-santa-cruz_1796232037",
-      "published": "Wed, 02 Dec 2026 17:20:37 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Apuestan por rescatar 5 industrias estatales tras años de problemas operativos",
-      "summary": "Quipus, Emapa, Cartonbol, Ecebol y Envibol entrarán en un proceso de reingeniería para mejorar su desempeño y recuperar su capacidad productiva. La medida llega después de que informes oficiales identificaran plantas paralizadas, baja utilización de infraestructura, dificultades financieras y caída de ingresos en varias de estas compañías.",
-      "url": "https://eldeber.com.bo/economia/apuestan-rescatar-5-industrias-estatales-anos-problemas-operativos_1796231971",
-      "published": "Wed, 02 Dec 2026 17:19:31 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "\"Democracia, desarrollo y seguridad\": los temas que abordó Rodrigo Paz con una delegación de EEUU",
-      "summary": "El mandatario recibió en La Paz a representantes del Programa para América Latina del Centro Stimson, con sede en Washington D. C.",
-      "url": "https://eldeber.com.bo/pais/democracia-desarrollo-seguridad-temas-abordo-rodrigo-paz-delegacion-eeuu_1796230668",
-      "published": "Wed, 02 Dec 2026 16:57:48 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "“YPFB debe salir del negocio”: JP desafía a Galvez, plantea diésel a Bs 15,80 y cuestiona importación estatal",
-      "summary": "El gobernador de Santa Cruz presentó una estructura de costos que sitúa la importación del combustible en Bs 14,90 por litro, frente a los Bs 18,86 reportados por el Gobierno. Cuestiona el premio comercial pagado a los proveedores, la concentración de compras en un solo proveedor y propone suspender el IVA durante 12 meses.",
-      "url": "https://eldeber.com.bo/economia/ypfb-debe-salir-negocio-jp-desafia-galvez-plantea-diesel-bs-15-80-cuestiona-importacion-estatal_1796230059",
-      "published": "Wed, 02 Dec 2026 16:47:39 GMT"
     },
     {
       "category": "Mundo",
@@ -210,20 +242,20 @@
       "published": "Wed, 02 Dec 2026 16:34:43 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "La denuncia de abusos sexuales de la escritora Ximena Santaolalla contra su poderoso padrastro que genera indignación en México",
-      "summary": "Según Santaolalla, los hechos habrían ocurrido cuando ella tenía entre 5 y 14 años, entre 1988 y 1997, según relató recientemente al diario español El País.",
-      "url": "https://eldeber.com.bo/bbc/denuncia-abusos-sexuales-escritora-ximena-santaolalla-poderoso-padrastro-genera-indignacion-mexico_1796229108",
-      "published": "Wed, 02 Dec 2026 16:31:48 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "La denuncia de abusos sexuales de la escritora Ximena Santaolalla contra su poderoso padrastro que genera indignación en México",
       "summary": "El caso ha sacado a la luz un drama que, solo en el país norteamericano, afecta a más de 5,4 millones de niños al año, según datos de la OCDE.",
       "url": "https://www.bbc.com/mundo/articles/ckzd9g23m053o?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 02 Dec 2026 16:31:44 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Nuevo HONOR 600 Elite: el regalo de HONOR esta Navidad, resistente al agua y a las caídas",
+      "summary": "HONOR presentó en Bolivia su regalo de esta navidad: un smartphone con protección certificada contra caídas y agua, batería de 8.100 mAh, cámara de 108 MP y botón IA dedicado, que además se podrá poner a prueba en activaciones en distintas ciudades del país",
+      "url": "https://eldeber.com.bo/te-puede-interesar/nuevo-honor-600-elite-regalo-honor-esta-navidad-resistente-agua-caidas_1796228237",
+      "published": "Wed, 02 Dec 2026 16:17:18 GMT"
     },
     {
       "category": "Mundo",
@@ -276,14 +308,6 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "Detienen a la esposa del expresidente de Paraguay Santiago Peña, investigada por presunta corrupción",
-      "summary": "Leticia Ocampos comparecerá este miércoles para conocer los cargos que se le imputan.",
-      "url": "https://www.bbc.com/mundo/articles/c6y4jx8m4mj0o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 02 Dec 2026 01:45:35 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
       "title": "Muere el reconocido inversor y filántropo estadounidense Warren Buffett a los 96 años",
       "summary": "Apodado el \"Oráculo de Omaha\", el creador de Berkshire Hathaway falleció \"en calma\" a los 96 años de edad.",
       "url": "https://www.bbc.com/mundo/articles/crgqxz33pqy0o?at_medium=RSS&at_campaign=rss",
@@ -296,14 +320,6 @@
       "summary": "El proceso reúne a más de 560 acusados, entre ellos varios de los líderes históricos de las dos facciones de Barrio 18, los Sureños y los Revolucionarios. Organizaciones de derechos humanos cuestionan estos procesos colectivos",
       "url": "https://www.bbc.com/mundo/articles/cxvg21q0yjmyo?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 01 Dec 2026 22:52:32 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "Muere el legendario actor Michael Caine a los 93 años",
-      "summary": "Durante su amplia carrera, Caine se convirtió en un ícono del cine británico y participó en más de 100 películas.",
-      "url": "https://www.bbc.com/mundo/articles/c6kgvzxddj7zo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 01 Dec 2026 20:13:33 GMT"
     },
     {
       "category": "Mundo",
@@ -364,14 +380,6 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "La niña de 6 años que parece una anciana de 80 y sueña con ser médica",
-      "summary": "Debido a la afección que padece Aiza, su piel se ha vuelto tan flácida y arrugada que muchas personas la comparan con una persona de 70 u 80 años.",
-      "url": "https://www.bbc.com/mundo/articles/c9gklzpy4ygmo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 01 Dec 2026 10:49:37 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
       "title": "Qué es la remigración, la polémica propuesta de Vox en España que gana terreno en Europa y que plantea la expulsión de millones de personas",
       "summary": "Vox incorporó la \"remigración\" a su programa electoral, un concepto que gana terreno entre los movimientos de extrema derecha europeos. ¿Qué significa?",
       "url": "https://www.bbc.com/mundo/articles/cq23j17yg820o?at_medium=RSS&at_campaign=rss",
@@ -408,14 +416,6 @@
       "summary": "La instalación de paneles solares por parte de los ciudadanos ha contribuido a aumentar la cuota de energía solar en la electricidad de Pakistán del 1% al 28%. Pero también hay serios problemas.",
       "url": "https://www.bbc.com/mundo/articles/c9y7rgpe5dp8o?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 28 Nov 2026 03:21:41 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "Los 14 atletas franceses detenidos en Chile por la presunta profanación de un sitio arqueológico",
-      "summary": "Se cree que el Gigante de Tarapacá, que se encuentra en un área protegida del desierto de Atacama, tiene entre 600 y 1.000 años de antigüedad.",
-      "url": "https://www.bbc.com/mundo/articles/cmgj3dnw3zyjo?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 30 Nov 2026 17:56:51 GMT"
     },
     {
       "category": "Mundo",
