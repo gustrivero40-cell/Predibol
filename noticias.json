@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T04:10:39.721481+00:00",
+  "updated": "2026-12-03T07:00:40.894974+00:00",
   "items": [
     {
       "category": "Bolivia",
@@ -290,6 +290,14 @@
       "published": "Tue, 01 Dec 2026 00:54:11 GMT"
     },
     {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "\"Papá, tengo miedo\": cómo se vive en Arabia Saudita la intensificación de los ataques de los hutíes con drones y misiles",
+      "summary": "A pesar de los ataques, los mercados y restaurantes de Riad siguen concurridos, ya que los residentes afirman confiar en que el gobierno los protegerá.",
+      "url": "https://www.bbc.com/mundo/articles/cq1k9z1j9ryzo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 03 Dec 2026 04:53:38 GMT"
+    },
+    {
       "category": "Bolivia",
       "source": "EL DEBER",
       "title": "Bolivia tendrá un 2027 complicado y recién comenzaría a recuperarse en 2028, advierte economista",
@@ -400,14 +408,6 @@
       "summary": "Hasta el final de la tarde, desde la ABC informaron que debido a las intensas precipitaciones pluviales registradas en las últimas horas, se encuentra interrumpida la transitabilidad en la ruta a Camiri",
       "url": "https://eldeber.com.bo/santa-cruz/lluvias-piden-transitar-precaucion-carretera-santa-cruz-sierra-camiri_1796256160",
       "published": "Thu, 03 Dec 2026 00:02:40 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "Las complicaciones del parto que nunca desaparecen y pueden afectar a las mujeres durante décadas",
-      "summary": "Desde la incontinencia hasta el dolor crónico, millones de mujeres siguen sufriendo décadas después de dar a luz.",
-      "url": "https://www.bbc.com/mundo/articles/cq78219yxeryo?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 29 Nov 2026 11:56:15 GMT"
     },
     {
       "category": "Mundo",
