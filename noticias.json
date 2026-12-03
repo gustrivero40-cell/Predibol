@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T17:33:33.932258+00:00",
+  "updated": "2026-12-03T19:53:50.008788+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -16,14 +16,6 @@
       "summary": "Los fiscales investigan siete pagos en efectivo por un total de unos US$350.000 que el matrimonio habría hecho para decorar y amueblar su casa de verano.",
       "url": "https://www.bbc.com/mundo/articles/c6y4jx8m4mj0o?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 02 Dec 2026 22:54:30 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "Fer découpé: el arte forjado en barriles reciclados que la Unesco busca proteger de la destrucción de las pandillas en Haití",
-      "summary": "La Unesco incluyó a los artesanos del \"fer découpé\" de un programa para evitar que su arte desaparezca.",
-      "url": "https://www.bbc.com/mundo/articles/crx205eegg90o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 02 Dec 2026 21:44:37 GMT"
     },
     {
       "category": "Mundo",
@@ -116,14 +108,6 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "\"Pensamos que el VIH es una epidemia del pasado y por eso bajamos la guardia\": por qué aumentan las nuevas infecciones del virus en América Latina",
-      "summary": "Para el Día Mundial del Sida, BBC Mundo conversó con dos personas que viven con VIH y con expertos sobre la situación en América Latina, donde entre 2010 y 2025 las nuevas infecciones aumentaron 25%.",
-      "url": "https://www.bbc.com/mundo/articles/ck987ley4vd0o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 01 Dec 2026 11:27:14 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
       "title": "Qué es la remigración, la polémica propuesta de Vox en España que gana terreno en Europa y que plantea la expulsión de millones de personas",
       "summary": "Vox incorporó la \"remigración\" a su programa electoral, un concepto que gana terreno entre los movimientos de extrema derecha europeos. ¿Qué significa?",
       "url": "https://www.bbc.com/mundo/articles/cq23j17yg820o?at_medium=RSS&at_campaign=rss",
@@ -136,6 +120,86 @@
       "summary": "En Quebec, un anillo de agua rodea las montañas del cráter de Manicouagan y dibuja un \"ojo\" visible desde el espacio.",
       "url": "https://www.bbc.com/mundo/articles/cwvg27rm3ez8o?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 01 Dec 2026 00:54:11 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Dos camiones sufren accidente en Yapacaní: la Policía lo atribuye a fallas humanas",
+      "summary": "Uno de los camiones impactó contra las barandas metálicas de protección de la vía y se embarrancó unos siete metros, el segundo accidente se produjo tras la colisión de dos camiones",
+      "url": "https://eldeber.com.bo/santa-cruz/dos-camiones-sufren-accidente-yapacani-policia-atribuye-fallas-humanas_1796324490",
+      "published": "Thu, 03 Dec 2026 19:01:30 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Sin convocatoria y con dos propuestas en disputa, Legislativo busca salida para elegir al nuevo Fiscal General",
+      "summary": "A un mes de que concluya el interinato de José Armando Urioste, el Legislativo no activa el proceso de selección de una nueva autoridad. APB Súmate plantea elegir al titular hasta el 15 de enero, mientras las comisiones de Justicia impulsan una ley para mantener al actual fiscal hasta que se designe a su sucesor.",
+      "url": "https://eldeber.com.bo/pais/convocatoria-dos-propuestas-disputa-legislativo-busca-salida-elegir-nuevo-fiscal-general_1796323801",
+      "published": "Thu, 03 Dec 2026 18:50:01 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Las tecnológicas piden con urgencia que se adopte una seguridad avanzada online ante la amenaza de la computación cuántica y la IA",
+      "summary": "Los expertos explican cómo los avances en inteligencia artificial y computación cuántica podrían afectar a los sistemas de seguridad digital y qué medidas se están tomando para adaptarlos a las nuevas tecnologías.",
+      "url": "https://www.bbc.com/mundo/articles/crz9dvy4kv4vo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 03 Dec 2026 18:44:41 GMT"
+    },
+    {
+      "category": "Deportes",
+      "source": "BBC Mundo",
+      "title": "Qué es la \"remigración\" que propone el partido Vox en España",
+      "summary": "Te contamos en este video de dónde surge esta idea y por qué genera tanta controversia.",
+      "url": "https://www.bbc.com/mundo/watch/c8wy5rq1wqdpo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 03 Dec 2026 18:13:54 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Bolivia busca apoyo de la UE para blindar la justicia y las cárceles frente al crimen organizado",
+      "summary": "El ministro de Gobierno, Marco Antonio Oviedo, se reunió en Bruselas con el comisario europeo de Asuntos del Interior y Migración. La agenda también contempla beneficios comerciales para las exportaciones bolivianas.",
+      "url": "https://eldeber.com.bo/pais/bolivia-busca-apoyo-ue-blindar-justicia-carceles-frente-crimen-organizado_1796321490",
+      "published": "Thu, 03 Dec 2026 18:11:38 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Policía desplegará drones para reforzar la seguridad ciudadana durante la Navidad",
+      "summary": "El comandante Adrián Álvarez anunció que los \"dispositivos no tripulados\" apoyarán las tareas de prevención y vigilancia ciudadana en el marco del plan “200 años protegiendo tu Navidad”, presentado por el bicentenario de esa institución.",
+      "url": "https://eldeber.com.bo/pais/policia-desplegara-drones-reforzar-seguridad-ciudadana-navidad_1796321259",
+      "published": "Thu, 03 Dec 2026 18:07:39 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Aumentan a 6 los bloqueos en Bolivia; Santa Cruz concentra 4 puntos de protesta",
+      "summary": "Tres Cruces es el nuevo punto de protesta en Santa Cruz. Las medidas de presión se mantienen mientras el transporte espera una nueva reunión con el Gobierno.",
+      "url": "https://eldeber.com.bo/pais/aumentan-6-bloqueos-bolivia-santa-cruz-concentra-4-puntos-protesta_1796321009",
+      "published": "Thu, 03 Dec 2026 18:03:29 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Hincha del Santos murió tras un enfrentamiento con aficionados del Botafogo",
+      "summary": "La pelea se produjo en una autopista de São Paulo, después de la goleada por 4-0 que condenó al Botafogo al descenso. Otro seguidor del Santos resultó herido.",
+      "url": "https://eldeber.com.bo/deportes/hincha-santos-murio-enfrentamiento-aficionados-botafogo_1796320847",
+      "published": "Thu, 03 Dec 2026 18:00:47 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "\"Nos hemos quedado sin superlativos para describirlo\": el fenómeno de El Niño de 2026 se convierte en el más fuerte desde que existen registros, según la ONU",
+      "summary": "Según la agencia meteorológica y climática de la ONU, el fenómeno de El Niño de este año es el más intenso desde que se tienen registros.",
+      "url": "https://www.bbc.com/mundo/articles/c6m25jee3xgxo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 03 Dec 2026 17:55:02 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Paz y Segura perfilan una nueva alianza entre Bolivia y EEUU con énfasis en inversiones",
+      "summary": "El enviado de Washington se reunió con el mandatario boliviano en Santa Cruz de la Sierra. Destacó el potencial de la inversión estadounidense y ratificó la cooperación en salud, seguridad alimentaria y lucha contra el crimen.",
+      "url": "https://eldeber.com.bo/pais/paz-segura-perfilan-nueva-alianza-bolivia-eeuu-enfasis-inversiones_1796319659",
+      "published": "Thu, 03 Dec 2026 17:40:59 GMT"
     },
     {
       "category": "Bolivia",
@@ -314,38 +378,6 @@
       "published": "Thu, 03 Dec 2026 14:37:42 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Blooming, sin respuestas y con el futuro internacional en peligro",
-      "summary": "La academia sufrió una estrepitosa derrota por 6-0 ante Always Ready en El Alto y complicó seriamente sus posibilidades de conseguir un premio internacional. El equipo de Cristian Paulucci atraviesa un momento preocupante: en 12 partidos bajo su dirección técnica apenas consiguió dos victorias.",
-      "url": "https://eldeber.com.bo/deportes/blooming-respuestas-futuro-internacional-peligro_1796306885",
-      "published": "Thu, 03 Dec 2026 14:08:05 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Las Brisas celebra la Navidad con el encendido de luces, espectáculos y experiencias para toda la familia durante el mes de diciembre",
-      "summary": "Además del espectáculo central de encendido, con presentaciones en vivo y la llegada de personajes navideños, el público podrá disfrutar de La Fábrica de Juguetes de los Elfos, del 3 al 25 de diciembre; los talleres dominicales de decoración de galletas junto a Yayoi; el Desfile de Personajes Navideños y un desfile navideño de beagles",
-      "url": "https://eldeber.com.bo/te-puede-interesar/brisas-celebra-navidad-encendido-luces-espectaculos-experiencias-toda-familia-mes-diciembre_1796306765",
-      "published": "Thu, 03 Dec 2026 14:06:05 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Exministro Reymi Ferreira se presenta ante la Fiscalía a declarar por el 'caso radares'",
-      "summary": "La comparecencia se produce después de que la fiscal departamental de La Paz, Gabriel Quiroga, advirtió que podría emitirse una orden de aprehensión contra Ferreira si no se presentaba a la convocatoria ni justificaba previamente su ausencia mediante un memorial.",
-      "url": "https://eldeber.com.bo/pais/exministro-reymi-ferreira-presenta-fiscalia-declarar-caso-radares_1796306483",
-      "published": "Thu, 03 Dec 2026 14:01:23 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "\"No voy a regresar a Europa, casi muero en el camino\": cómo es el peligroso viaje de miles de migrantes africanos que intentan llegar por mar a las islas Canarias",
-      "summary": "Según la Organización Internacional para las Migraciones, en los últimos años han muerto cerca de 1.000 personas al año intentando llegar a las Canarias, aunque resulta imposible determinar la cifra exacta.",
-      "url": "https://eldeber.com.bo/bbc/no-voy-regresar-europa-casi-muero-camino-peligroso-viaje-miles-migrantes-africanos-intentan-llegar-mar-islas-canarias_1796302458",
-      "published": "Thu, 03 Dec 2026 12:54:18 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "\"No voy a regresar a Europa, casi muero en el camino\": cómo es el peligroso viaje de miles de migrantes africanos  que intentan llegar por mar a las islas Canarias",
@@ -354,28 +386,12 @@
       "published": "Thu, 03 Dec 2026 12:43:36 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "\"Las empresas no están preparadas\": cómo la menopausia lleva a mujeres latinoamericanas a dejar sus empleos en la cima de sus carreras",
-      "summary": "Según una guía del sistema público de salud británico, la transición menopáusica puede causar hasta 40 síntomas diferentes y cada mujer los experimenta de manera distinta.",
-      "url": "https://eldeber.com.bo/bbc/empresas-no-estan-preparadas-menopausia-lleva-mujeres-latinoamericanas-dejar-empleos-cima-carreras_1796301743",
-      "published": "Thu, 03 Dec 2026 12:42:23 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "\"Las empresas no están preparadas\": cómo la menopausia lleva a mujeres latinoamericanas a dejar sus empleos en la cima de sus carreras",
       "summary": "\"No es el embarazo sino la menopausia donde las mujeres dejan de trabajar\", nos dice una trabajadora. Y la realidad es que ignorar la menopausia tiene un costo económico.",
       "url": "https://www.bbc.com/mundo/articles/cm930n75gjgzo?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 03 Dec 2026 12:12:26 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Dónde irá a parar la herencia de más de $us 150.000 millones que deja Warren Buffett",
-      "summary": "Warren Buffett, fallecido este martes a los 96 años, ha dejado una fortuna estimada en $us 157.000 millones",
-      "url": "https://eldeber.com.bo/bbc/donde-ira-parar-herencia-us-150-000-millones-deja-warren-buffett_1796299123",
-      "published": "Thu, 03 Dec 2026 11:58:43 GMT"
     },
     {
       "category": "Mundo",
@@ -394,14 +410,6 @@
       "published": "Thu, 03 Dec 2026 10:42:53 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Paraguay: Imputan a la ex primera dama por el escándalo del Ueno Bank",
-      "summary": "Ella pagó 350.000 dólares a una empresa que estaba arreglando su casa en una ciudad balneario y la facturación no se hizo a nombre de ella, sino a nombre de un alto funcionario de Ueno Bank",
-      "url": "https://eldeber.com.bo/rfi/paraguay-imputan-ex-primera-dama-escandalo-ueno-bank_1796291897",
-      "published": "Thu, 03 Dec 2026 09:58:17 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "La sorpresiva y polémica destitución del presidente del comité noruego que otorga el premio Nobel de la Paz",
@@ -416,14 +424,6 @@
       "summary": "A pesar de los ataques, los mercados y restaurantes de Riad siguen concurridos, ya que los residentes afirman confiar en que el gobierno los protegerá.",
       "url": "https://www.bbc.com/mundo/articles/cq1k9z1j9ryzo?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 03 Dec 2026 04:53:38 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "Las complicaciones del parto que nunca desaparecen y pueden afectar a las mujeres durante décadas",
-      "summary": "Desde la incontinencia hasta el dolor crónico, millones de mujeres siguen sufriendo décadas después de dar a luz.",
-      "url": "https://www.bbc.com/mundo/articles/cq78219yxeryo?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 29 Nov 2026 11:56:15 GMT"
     },
     {
       "category": "Mundo",
