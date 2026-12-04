@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T10:08:15.212967+00:00",
+  "updated": "2026-12-04T11:29:54.432042+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -104,14 +104,6 @@
       "summary": "En Quebec, un anillo de agua rodea las montañas del cráter de Manicouagan y dibuja un \"ojo\" visible desde el espacio.",
       "url": "https://www.bbc.com/mundo/articles/cwvg27rm3ez8o?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 01 Dec 2026 00:54:11 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Segura califica los bloqueos de “tragedia humanitaria” y anuncia respaldo de EE.UU. para evitar que se repitan",
-      "summary": "El subsecretario de Estado de los Estados Unidos afirmó que las movilizaciones de 53 días respondieron a un movimiento político que, según dijo, buscaba debilitar la democracia y las instituciones. También señaló que Washington entregó más de $us 72 millones en asistencia a Bolivia durante los últimos cinco o seis meses",
-      "url": "https://eldeber.com.bo/bolivia/segura-califica-bloqueos-tragedia-humanitaria-anuncia-respaldo-ee-uu-evitar-repitan_1796341188",
-      "published": "Thu, 03 Dec 2026 23:39:48 GMT"
     },
     {
       "category": "Bolivia",
@@ -252,18 +244,66 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "El país cuya revolución solar ha sido tan exitosa que su red eléctrica se está desmoronando",
-      "summary": "La instalación de paneles solares por parte de los ciudadanos ha contribuido a aumentar la cuota de energía solar en la electricidad de Pakistán del 1% al 28%. Pero también hay serios problemas.",
-      "url": "https://www.bbc.com/mundo/articles/c9y7rgpe5dp8o?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 28 Nov 2026 03:21:41 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
       "title": "La creciente moda en Europa de los autos pequeños que no circulan a más de 45 km/h",
       "summary": "Antes considerados coches para personas mayores y residentes de zonas rurales, los coches pequeños están ganando popularidad entre un público más joven.",
       "url": "https://www.bbc.com/mundo/articles/ckqx52y1r85xo?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 30 Nov 2026 12:15:28 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "CAF aporta $us 150.000 para diseñar la política ferroviaria y fijar las normas del sector",
+      "summary": "Ayer se presentó la Hoja de Ruta para el Transporte Ferroviario 2026–2037, que identifica 16 proyectos para integrar las redes Oriental y Andina y mejorar la conexión logística del país, que demandan una inversión estimada de $us 14.160 millones.",
+      "url": "https://eldeber.com.bo/economia/caf-aporta-us-150-000-disenar-politica-ferroviaria-fijar-normas-sector_1796383492",
+      "published": "Fri, 04 Dec 2026 11:24:52 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Cinco sectores  presentan números rojos tras cuatro días de paro del transporte",
+      "summary": "Industria, agencias de viaje, el agro, comercio y exportadores ya reportan pérdidas económicas. Las medidas de presión interrumpen las cadenas de suministro, retrasan embarques y encarecen la distribución de productos e insumos",
+      "url": "https://eldeber.com.bo/economia/cinco-sectores-presentan-numeros-rojos-cuatro-dias-paro-transporte_1796383205",
+      "published": "Fri, 04 Dec 2026 11:20:05 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Bolivia busca apoyo europeo para cárceles",
+      "summary": "El ministro de Gobierno, Marco Antonio Oviedo, gestiona cooperación para modernizar el sistema penitenciario combatir el crimen organizado. En las cárceles bolivianas se registraron 19 muertes violentas este año.",
+      "url": "https://eldeber.com.bo/pais/bolivia-busca-apoyo-europeo-carceles_1796382897",
+      "published": "Fri, 04 Dec 2026 11:14:57 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Washington apuesta por Paz con una agenda de inversiones y seguridad",
+      "summary": "El subsecretario Segura concentró en Santa Cruz una intensa agenda política y empresarial. Cuestionó los bloqueos, defendió las reformas del Gobierno y pidió que se ejerza presión contra grupos criminales y contra los narcoterroristas",
+      "url": "https://eldeber.com.bo/pais/washington-apuesta-paz-agenda-inversiones-seguridad_1796382631",
+      "published": "Fri, 04 Dec 2026 11:10:31 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Cara a cara",
+      "summary": "",
+      "url": "https://eldeber.com.bo/opinion/cara-cara_1796382248",
+      "published": "Fri, 04 Dec 2026 11:05:21 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Operar con el paciente despierto: la revolucionaria técnica quirúrgica que protege las áreas del cerebro responsables del lenguaje",
+      "summary": "La cirugía cerebral en pacientes multilingües mientras están despiertos está transformando nuestra comprensión de cómo se codifica el lenguaje en el cerebro.",
+      "url": "https://www.bbc.com/mundo/articles/crz9d4qnned4o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 04 Dec 2026 10:55:32 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "El diésel baja a Bs 18,55 por litro: la actualización llega antes del diálogo entre el Gobierno y los choferes",
+      "summary": "La ANH anunció una nueva actualización del precio del carburante. La rebaja se conoce antes de la reunión que sostendrán hoy los choferes y el Gobierno en Santa Cruz.",
+      "url": "https://eldeber.com.bo/pais/diesel-baja-bs-18-55-litro-actualizacion-llega-antes-dialogo-gobierno-choferes_1796381242",
+      "published": "Fri, 04 Dec 2026 10:47:22 GMT"
     },
     {
       "category": "Mundo",
@@ -394,52 +434,12 @@
       "published": "Fri, 04 Dec 2026 00:54:22 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Pueblos indígenas de cinco países de América forman alianza frente a la crisis climática",
-      "summary": "La iniciativa lleva por título 'Construyendo Resiliencia Climática desde Perspectivas Indígenas' (BCRIP, por su sigla en inglés) y congrega a pueblos originarios de Canadá y América Latina, cuenta con el respaldo de la organización no gubernamental Save the Children y el financiamiento de Global Affairs Canada",
-      "url": "https://eldeber.com.bo/pais/pueblos-indigenas-cinco-paises-america-forman-alianza-frente-crisis-climatica_1796345507",
-      "published": "Fri, 04 Dec 2026 00:51:47 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "CRE hace parte de la remodelación de la plaza de Cotoca",
-      "summary": "El acuerdo institucional establece que CRE cubrirá la inversión destinada a las refacciones y al embellecimiento de la plaza principal de ‘la capital de la jalea’",
-      "url": "https://eldeber.com.bo/santa-cruz/cre-hace-parte-remodelacion-plaza-cotoca_1796345139",
-      "published": "Fri, 04 Dec 2026 00:45:39 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "Jensen Huang reconoce ante el Senado de EE.UU. que chips de IA de Nvidia podrían haber entrado de contrabando en China",
       "summary": "El director de Nvidia se enfrentó a un intenso interrogatorio por parte de los legisladores estadounidenses sobre el contrabando de chips de IA, su relación extramatrimonial con una supuesta espía china y las preocupaciones en materia de seguridad nacional.",
       "url": "https://www.bbc.com/mundo/articles/cmn4k27e0322o?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 04 Dec 2026 00:31:36 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Una plataforma digital busca acercar a los padres de familia a la vida escolar de sus hijos",
-      "summary": "Un estudiante de la carrera de Ingeniería de Sistemas y profesor de la Unidad Educativa Juana Azurduy de Padilla, en Warnes, desarrolló una plataforma digital que permite controlar la asistencia, consultar calificaciones y mantener informados a los padres de familia. La herramienta se encuentra en fase piloto en tres unidades educativas",
-      "url": "https://eldeber.com.bo/santa-cruz/plataforma-digital-busca-acercar-padres-familia-vida-escolar-hijos_1796344107",
-      "published": "Fri, 04 Dec 2026 00:28:27 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Lluvias golpean los Valles cruceños: derrumbes aíslan comunidades y ponen en riesgo varias rutas",
-      "summary": "El deslizamiento en Los Churcos cortó la conexión entre Postrervalle y Mosquera, mientras que en Masicurí reportan árboles caídos y hundimientos. En otras zonas, las precipitaciones provocaron la caída de un poste eléctrico y elevaron el riesgo de riadas",
-      "url": "https://eldeber.com.bo/santa-cruz/lluvias-golpean-valles-crucenos-derrumbes-aislan-comunidades-ponen-riesgo-varias-rutas_1796343776",
-      "published": "Fri, 04 Dec 2026 00:22:56 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Vallegrande moviliza brigadas especializadas y canes para encontrar a menor de 6 años",
-      "summary": "El menor está desaparecido desde el pasado lunes en la comunidad Los Pinos. Equipos de rescate, bomberos, policías y vecinos participan en el operativo de búsqueda, que se reforzó con la llegada de personal especializado desde Santa Cruz",
-      "url": "https://eldeber.com.bo/santa-cruz/vallegrande-moviliza-brigadas-especializadas-canes-encontrar-menor-6-anos_1796342819",
-      "published": "Fri, 04 Dec 2026 00:06:59 GMT"
     }
   ]
 }
