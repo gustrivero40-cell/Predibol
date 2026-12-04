@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T14:18:11.305073+00:00",
+  "updated": "2026-12-04T15:37:52.187007+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -90,52 +90,12 @@
       "published": "Tue, 01 Dec 2026 00:54:11 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "BoA y el costo de una crisis anunciada",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/boa-costo-crisis-anunciada_1796330577",
-      "published": "Thu, 03 Dec 2026 20:42:57 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Observar, comprender y controlar la corrupción",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/observar-comprender-controlar-corrupcion_1796330388",
-      "published": "Thu, 03 Dec 2026 20:39:48 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "La educación en Bolivia",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/educacion-bolivia_1796330218",
-      "published": "Thu, 03 Dec 2026 20:36:58 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "La sorpresiva y polémica destitución del presidente del comité noruego que otorga el premio Nobel de la Paz",
       "summary": "Los defensores del Premio Nobel de la Paz creen que la salida de Jørgen Watne Frydnes podría poner en entredicho la independencia del comité.",
       "url": "https://www.bbc.com/mundo/articles/cq074x9x357po?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 03 Dec 2026 20:35:32 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "El Gobierno de las tres incógnitas: fórmulas, audios y un CV",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/gobierno-tres-incognitas-formulas-audios-cv_1796330010",
-      "published": "Thu, 03 Dec 2026 20:33:30 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Educación: la primera prioridad de un buen gobierno",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/educacion-primera-prioridad-buen-gobierno_1796329864",
-      "published": "Thu, 03 Dec 2026 20:31:04 GMT"
     },
     {
       "category": "Mundo",
@@ -186,6 +146,14 @@
       "published": "Thu, 03 Dec 2026 14:56:59 GMT"
     },
     {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Experiencias, asesoramiento y variedad marcan el nuevo concepto de tienda best. en Bolivia",
+      "summary": "La marca boliviana inauguró su nueva tienda en Mall Ventura Sur, un espacio que integra siete categorías de belleza, asesoramiento especializado y experiencias interactivas que ponen al cliente en el centro",
+      "url": "https://eldeber.com.bo/dinero/experiencias-asesoramiento-variedad-marcan-nuevo-concepto-tienda-best-bolivia_1796308662",
+      "published": "Thu, 03 Dec 2026 14:37:42 GMT"
+    },
+    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "\"No voy a regresar a Europa, casi muero en el camino\": cómo es el peligroso viaje de miles de migrantes africanos  que intentan llegar por mar a las islas Canarias",
@@ -228,6 +196,62 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
+      "title": "Sin pase copero, Paulucci se va al final de temporada",
+      "summary": "La Academia cruceña ya analiza alternativas para ocupar el banquillo de cara a la próxima temporada, mientras el balance de Paulucci quedó marcado por ocho derrotas en 12 encuentros al frente del equipo.",
+      "url": "https://eldeber.com.bo/deportes/paulucci-va-final-temporada_1796396957",
+      "published": "Fri, 04 Dec 2026 15:12:22 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "'JP' exige destituir a Bascopé: “La misoginia no puede tener cabida en la administración pública\"",
+      "summary": "El gobernador cruceño exigió la destitución del ministro William Bascopé tras sus declaraciones sobre las mujeres. \"Nunca jamás des poder a una mujer\", fue una de las frases que dijo el ministro.",
+      "url": "https://eldeber.com.bo/pais/jp-exige-destituir-bascope-misoginia-no-pueden-tener-cabida-administracion-publica_1796396859",
+      "published": "Fri, 04 Dec 2026 15:07:39 GMT"
+    },
+    {
+      "category": "Deportes",
+      "source": "EL DEBER",
+      "title": "Fede Valverde amplía su contrato con el Real Madrid hasta 2031",
+      "summary": "El acuerdo extiende el vínculo del mediocampista uruguayo por dos temporadas más, ya que su contrato anterior finalizaba en junio de 2029. Valverde suma 391 partidos, 45 goles y 14 títulos desde su llegada al club español.",
+      "url": "https://eldeber.com.bo/deportes/fede-valverde-amplia-contrato-real-madrid-2031_1796396129",
+      "published": "Fri, 04 Dec 2026 14:55:29 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Cae un hombre requerido por EEUU durante operativo por el caso Marset",
+      "summary": "El sospechoso fue aprehendido en un inmueble de la zona norte de Santa Cruz, donde se encontraron armas y municiones. La intervención se ejecutó en el marco de una investigación por legitimación de ganancias ilícitas.",
+      "url": "https://eldeber.com.bo/pais/cae-hombre-requerido-eeuu-operativo-caso-marset_1796395526",
+      "published": "Fri, 04 Dec 2026 14:45:26 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "\"En 15 días modificaron 3 veces el precio del diésel. Es inaudito\": choferes sostienen anular el DS 5716",
+      "summary": "Lucio Gómez confirmó que el sector transporte asistirá a la reunión convocada por el Gobierno para las 14:00 en Santa Cruz. Exigirá explicaciones por los cambios en el precio del diésel.",
+      "url": "https://eldeber.com.bo/pais/15-dias-modificaron-3-veces-precio-diesel-inaudito-choferes-sostienen-anular-ds-5716_1796395453",
+      "published": "Fri, 04 Dec 2026 14:44:13 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Paz llega a la reunión del Mercosur y busca ‘abrir caminos’ para Bolivia",
+      "summary": "Uno de los temas de interés para el Presidente es el avance de los acuerdos relacionados con Urupabol.",
+      "url": "https://eldeber.com.bo/pais/paz-llega-reunion-mercosur-busca-abrir-caminos-bolivia_1796394041",
+      "published": "Fri, 04 Dec 2026 14:20:41 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Santa Cruz encara la recta final para aprobar su Carta Orgánica",
+      "summary": "“Al final del día, quienes tienen la última palabra para aprobar esta carta son los ciudadanos de Santa Cruz de la Sierra”, enfatizó la presidenta del Concejo de Santa Cruz",
+      "url": "https://eldeber.com.bo/santa-cruz/santa-cruz-encara-recta-final-aprobar-carta-organica_1796393708",
+      "published": "Fri, 04 Dec 2026 14:15:08 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
       "title": "Riadas y mazamorra golpean a Sucre: Hay 56 familias afectadas y más de 10 hectáreas de cultivos dañadas",
       "summary": "Las comunidades del Distrito 8 enfrentan las consecuencias de las riadas y los derrumbes. El desastre dejó 56 familias damnificadas y otras 50 afectadas indirectamente.",
       "url": "https://eldeber.com.bo/pais/riadas-mazamorra-golpean-sucre-hay-56-familias-afectadas-10-hectareas-cultivos-danadas_1796393144",
@@ -256,6 +280,22 @@
       "summary": "El expediente de 49 cuerpos pasó a otro juzgado tras la recusación de la jueza que conocía la causa. Nuevas declaraciones vinculan al expresidente del TSJ con el traslado de droga desde Estados Unidos.",
       "url": "https://eldeber.com.bo/pais/fiscalia-imputa-saucedo-pide-180-dias-prision-caso-maletas_1796392511",
       "published": "Fri, 04 Dec 2026 13:55:11 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Cinco puntos de bloqueo afectan las carreteras del país este viernes; Santa Cruz concentra la mayoría",
+      "summary": "La ABC reporta cuatro cortes de ruta en Santa Cruz y uno en Potosí, en el quinto día del paro de transporte que exige la abrogación del DS 5716.",
+      "url": "https://eldeber.com.bo/pais/cinco-puntos-bloqueo-afectan-carreteras-pais-este-viernes-santa-cruz-concentra-mayoria_1796392413",
+      "published": "Fri, 04 Dec 2026 13:53:33 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Cambian al 90% de los custodios policiales del penal de El Abra",
+      "summary": "Régimen Penitenciario de Cochabamba confirmó que, después del atentado que sufrió el ex fiscal Alberto Zeballos, se cambió paulatinamente a los policías. Además, se anunció que incrementarán la cantidad de efectivos para el recinto carcelario",
+      "url": "https://eldeber.com.bo/pais/cambian-90-custodios-policiales-penal-abra_1796392292",
+      "published": "Fri, 04 Dec 2026 13:51:32 GMT"
     },
     {
       "category": "Bolivia",
@@ -362,52 +402,12 @@
       "published": "Fri, 04 Dec 2026 11:24:52 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Cinco sectores  presentan números rojos tras cuatro días de paro del transporte",
-      "summary": "Industria, agencias de viaje, el agro, comercio y exportadores ya reportan pérdidas económicas. Las medidas de presión interrumpen las cadenas de suministro, retrasan embarques y encarecen la distribución de productos e insumos",
-      "url": "https://eldeber.com.bo/economia/cinco-sectores-presentan-numeros-rojos-cuatro-dias-paro-transporte_1796383205",
-      "published": "Fri, 04 Dec 2026 11:20:05 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Bolivia busca apoyo europeo para cárceles",
-      "summary": "El ministro de Gobierno, Marco Antonio Oviedo, gestiona cooperación para modernizar el sistema penitenciario combatir el crimen organizado. En las cárceles bolivianas se registraron 19 muertes violentas este año.",
-      "url": "https://eldeber.com.bo/pais/bolivia-busca-apoyo-europeo-carceles_1796382897",
-      "published": "Fri, 04 Dec 2026 11:14:57 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Washington apuesta por Paz con una agenda de inversiones y seguridad",
-      "summary": "El subsecretario Segura concentró en Santa Cruz una intensa agenda política y empresarial. Cuestionó los bloqueos, defendió las reformas del Gobierno y pidió que se ejerza presión contra grupos criminales y contra los narcoterroristas",
-      "url": "https://eldeber.com.bo/pais/washington-apuesta-paz-agenda-inversiones-seguridad_1796382631",
-      "published": "Fri, 04 Dec 2026 11:10:31 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Cara a cara",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/cara-cara_1796382248",
-      "published": "Fri, 04 Dec 2026 11:05:21 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "Operar con el paciente despierto: la revolucionaria técnica quirúrgica que protege las áreas del cerebro responsables del lenguaje",
       "summary": "La cirugía cerebral en pacientes multilingües mientras están despiertos está transformando nuestra comprensión de cómo se codifica el lenguaje en el cerebro.",
       "url": "https://www.bbc.com/mundo/articles/crz9d4qnned4o?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 04 Dec 2026 10:55:32 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "El diésel baja a Bs 18,55 por litro: la actualización llega antes del diálogo entre el Gobierno y los choferes",
-      "summary": "La ANH anunció una nueva actualización del precio del carburante. La rebaja se conoce antes de la reunión que sostendrán hoy los choferes y el Gobierno en Santa Cruz.",
-      "url": "https://eldeber.com.bo/pais/diesel-baja-bs-18-55-litro-actualizacion-llega-antes-dialogo-gobierno-choferes_1796381242",
-      "published": "Fri, 04 Dec 2026 10:47:22 GMT"
     },
     {
       "category": "Bolivia",
