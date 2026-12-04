@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T16:59:53.389901+00:00",
+  "updated": "2026-12-04T18:02:07.533176+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -64,14 +64,6 @@
       "summary": "El proceso reúne a más de 560 acusados, entre ellos varios de los líderes históricos de las dos facciones de Barrio 18, los Sureños y los Revolucionarios. Organizaciones de derechos humanos cuestionan estos procesos colectivos",
       "url": "https://www.bbc.com/mundo/articles/cxvg21q0yjmyo?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 01 Dec 2026 22:52:32 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "Por qué el \"estado de flujo\" podría ser la clave de la felicidad (y cómo conseguirlo)",
-      "summary": "Quienes alcanzan el \"estado de flujo\" suelen experimentar una mayor sensación de bienestar y una menor depresión.",
-      "url": "https://www.bbc.com/mundo/articles/cv2d9r8dg1lwo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 01 Dec 2026 15:52:00 GMT"
     },
     {
       "category": "Mundo",
@@ -184,6 +176,30 @@
       "summary": "A pesar de los ataques, los mercados y restaurantes de Riad siguen concurridos, ya que los residentes afirman confiar en que el gobierno los protegerá.",
       "url": "https://www.bbc.com/mundo/articles/cq1k9z1j9ryzo?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 03 Dec 2026 04:53:38 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Paz anuncia acuerdos con Paraguay y Uruguay para impulsar la hidrovía y corredores regionales",
+      "summary": "El mandatario anunció acuerdos con Paraguay y Uruguay para impulsar la hidrovía y avanzar en corredores de integración que conecten a Bolivia con mercados regionales.",
+      "url": "https://eldeber.com.bo/pais/paz-anuncia-acuerdos-paraguay-uruguay-impulsar-hidrovia-corredores-regionales_1796404978",
+      "published": "Fri, 04 Dec 2026 17:22:58 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Al menos 5 personas mueren en una explosión en el principal centro nuclear de Rusia, según las autoridades",
+      "summary": "El incidente ocurrió en la ciudad de la Sarov. Representantes del centro señalaron que se tomaron todas las medidas de seguridad para evitar riesgos de radiación.",
+      "url": "https://www.bbc.com/mundo/articles/c6lym134g48ro?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 04 Dec 2026 16:56:14 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "¿Qué sectores del transporte asisten al diálogo con el Gobierno y cuáles se bajan de la reunión?",
+      "summary": "El encuentro está previsto para las 14:00 en Santa Cruz, en medio del paro indefinido y los bloqueos. Algunos sectores confirmaron que no asistirán y mantienen su exigencia de abrogar el DS 5716.",
+      "url": "https://eldeber.com.bo/pais/sectores-transporte-asisten-dialogo-gobierno-cuales-bajan-reunion_1796402806",
+      "published": "Fri, 04 Dec 2026 16:46:46 GMT"
     },
     {
       "category": "Bolivia",
@@ -338,28 +354,20 @@
       "published": "Fri, 04 Dec 2026 14:05:44 GMT"
     },
     {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Por qué la cifra de multimillonarios alcanzó un récord en 2026, mientras aumenta la pobreza global",
+      "summary": "Un nuevo informe revela que el número de multimillonarios en todo el mundo ha alcanzado un máximo histórico, impulsado por el creciente valor de las empresas de inteligencia artificial (IA) y las grandes ventas de acciones en bolsa.",
+      "url": "https://eldeber.com.bo/bbc/cifra-multimillonarios-alcanzo-record-2026-mientras-aumenta-pobreza-global_1796392826",
+      "published": "Fri, 04 Dec 2026 14:00:26 GMT"
+    },
+    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "Por qué la cifra de multimillonarios alcanzó un récord en 2026, mientras aumenta la pobreza global",
       "summary": "Según el banco suizo UBS, la riqueza combinada de los multimillonarios del mundo asciende actualmente a casi 20 billones de dólares. Al tiempo, la cifra de \"pobreza multidimensional\" alcanza ahora los 1.200 millones de personas.",
       "url": "https://www.bbc.com/mundo/articles/c862pr1y5143o?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 04 Dec 2026 14:00:22 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "La audiencia de Cerimedo se posterga para el 9 de diciembre",
-      "summary": "La víctima y el acusado no se presentaron a audiencia virtual, prevista para este viernes. El caso pasó a otro juzgado. Es el sexto intento fallido para llevar adelante esa vista judicial.",
-      "url": "https://eldeber.com.bo/pais/audiencia-cerimedo-posterga-9-diciembre_1796392734",
-      "published": "Fri, 04 Dec 2026 13:58:54 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "La Fiscalía imputa a Saucedo y pide 180 días de prisión por el caso Maletas",
-      "summary": "El expediente de 49 cuerpos pasó a otro juzgado tras la recusación de la jueza que conocía la causa. Nuevas declaraciones vinculan al expresidente del TSJ con el traslado de droga desde Estados Unidos.",
-      "url": "https://eldeber.com.bo/pais/fiscalia-imputa-saucedo-pide-180-dias-prision-caso-maletas_1796392511",
-      "published": "Fri, 04 Dec 2026 13:55:11 GMT"
     },
     {
       "category": "Bolivia",
@@ -384,14 +392,6 @@
       "summary": "Una polémica surgió de la declaración en un acto de reconocimiento a empresas comprometidas con una vida libre de violencia contra las mujeres.",
       "url": "https://eldeber.com.bo/pais/cual-polemica-declaracion-hizo-bascope-mujeres_1796392175",
       "published": "Fri, 04 Dec 2026 13:49:35 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "La carrera por los últimos boletos internacionales entra en su recta final",
-      "summary": "A dos fechas del cierre del torneo, varios clubes mantienen posibilidades de conseguir una plaza para la Copa Libertadores o la Sudamericana 2027. Blooming, Guabirá, Independiente y Nacional Potosí protagonizan la pelea por los últimos premios.",
-      "url": "https://eldeber.com.bo/deportes/carrera-ultimos-boletos-internacionales-entra-recta-final_1796391999",
-      "published": "Fri, 04 Dec 2026 13:46:39 GMT"
     },
     {
       "category": "Mundo",
