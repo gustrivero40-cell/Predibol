@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T11:29:54.432042+00:00",
+  "updated": "2026-12-04T12:42:37.046259+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -72,14 +72,6 @@
       "summary": "Dos iglesias resultaron dañadas, una de ellas gravemente, y los atacantes dejaron grafitis con las inscripciones de \"venganza\" y \"guerra santa\".",
       "url": "https://www.bbc.com/mundo/articles/c6pw4krlpylpo?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 01 Dec 2026 17:10:56 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "\"Mi familia fue asesinada en Ucrania. Mi madre culpa a las tropas de Zelensky. La verdad es más complicada\"",
-      "summary": "La periodista de la BBC, Anastasiya Gribanova, investiga quién mató a su padre y a sus abuelos en un pueblo ucraniano ocupado por tropas rusas.",
-      "url": "https://www.bbc.com/mundo/articles/cmglrz554z0ko?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 01 Dec 2026 16:35:23 GMT"
     },
     {
       "category": "Mundo",
@@ -242,12 +234,52 @@
       "published": "Thu, 03 Dec 2026 04:53:38 GMT"
     },
     {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "El Gobierno busca frenar el paro del transporte y pide a los choferes llegar al diálogo con propuestas",
+      "summary": "El ministro de Obras Públicas, Mauricio Zamora, confirmó que la reunión será este viernes a las 14:00 en Santa Cruz. Señaló que el precio del diésel volvió a bajar y espera alcanzar una solución definitiva al conflicto.",
+      "url": "https://eldeber.com.bo/santa-cruz/gobierno-busca-frenar-paro-transporte-pide-choferes-llegar-dialogo-propuestas_1796387550",
+      "published": "Fri, 04 Dec 2026 12:32:30 GMT"
+    },
+    {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "La creciente moda en Europa de los autos pequeños que no circulan a más de 45 km/h",
-      "summary": "Antes considerados coches para personas mayores y residentes de zonas rurales, los coches pequeños están ganando popularidad entre un público más joven.",
-      "url": "https://www.bbc.com/mundo/articles/ckqx52y1r85xo?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 30 Nov 2026 12:15:28 GMT"
+      "title": "Inés Santos, la mujer que convirtió su casa en un refugio contra la violencia en una de las zonas más peligrosas de Ecuador",
+      "summary": "\"No podemos dejar que el miedo nos limite\", dice la líder comunitaria premiada por ACNUR en una entrevista con BBC Mundo. Santos recibe en su casa a niños y adolescentes que están expuestos a un ambiente de violencia.",
+      "url": "https://www.bbc.com/mundo/articles/cq33gpld6lgno?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 04 Dec 2026 12:21:10 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Aprehenden a Reymi Ferreira por contratos lesivos en caso 'radares'",
+      "summary": "La Fiscalía alista imputación contra el exministro de Defensa de Evo Morales por cuatro delitos. Una auditoría estableció que solo dos de los 13 radares adquiridos a la empresa francesa Thales operaban sin observación",
+      "url": "https://eldeber.com.bo/pais/aprehenden-reymi-ferreira-contratos-lesivos-caso-radares_1796384460",
+      "published": "Fri, 04 Dec 2026 11:41:00 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Bloqueos suspenden la audiencia de Drakic y Ortiz por los fósiles de Motacucito",
+      "summary": "Danilo Drakic y José Luis Ortiz no pudieron acudir a Puerto Suárez por los bloqueos en las carreteras",
+      "url": "https://eldeber.com.bo/santa-cruz/quedo-suspendida-audiencia-drakic-ortiz-fosiles-motacucito_1796384110",
+      "published": "Fri, 04 Dec 2026 11:35:10 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Alcaldía usa hormigón para frenar robo de tapas y rejillas",
+      "summary": "Mientras se acercan las lluvias de El Niño, la ciudad cambia el metal por hormigón y empieza a tapar, uno a uno, los huecos que la delincuencia deja en sus calles",
+      "url": "https://eldeber.com.bo/santa-cruz/alcaldia-usa-hormigon-frenar-robo-tapas-rejillas_1796383896",
+      "published": "Fri, 04 Dec 2026 11:31:36 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "\"¿Podemos estar de acuerdo en que no se debe masacrar a niños?\": Francesca Albanese, relatora de la ONU para los territorios palestinos ocupados en entrevista con BBC Mundo",
+      "summary": "Francesca Albanese, relatora especial de la ONU para los territorios palestinos ocupados, llegó a México esta semana después de que Costa Rica no le permitiera la entrada por “motivos de seguridad”. BBC Mundo habló con ella.",
+      "url": "https://www.bbc.com/mundo/articles/cm4gn4pqxx45o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 04 Dec 2026 11:28:33 GMT"
     },
     {
       "category": "Bolivia",
@@ -304,6 +336,14 @@
       "summary": "La ANH anunció una nueva actualización del precio del carburante. La rebaja se conoce antes de la reunión que sostendrán hoy los choferes y el Gobierno en Santa Cruz.",
       "url": "https://eldeber.com.bo/pais/diesel-baja-bs-18-55-litro-actualizacion-llega-antes-dialogo-gobierno-choferes_1796381242",
       "published": "Fri, 04 Dec 2026 10:47:22 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Qué puede cambiar para los inmigrantes en España tras la victoria de PP y Vox en las elecciones",
+      "summary": "El conservador Partido Popular (PP) ganó las elecciones generales del pasado domingo en España y para gobernar deberá pactar con Vox. Fue una jornada con una participación histórica y un resultado –que conlleva el posible regreso de la extrema derecha al gobierno de Madrid, la primera vez que lo logra desde la reinstauración de la democracia hace cinco décadas– también históric",
+      "url": "https://eldeber.com.bo/bbc/puede-cambiar-inmigrantes-espana-victoria-pp-vox-elecciones_1796360475",
+      "published": "Fri, 04 Dec 2026 05:01:15 GMT"
     },
     {
       "category": "Mundo",
@@ -392,46 +432,6 @@
       "summary": "El club celeste deberá cancelar la deuda con el delantero colombiano para levantar la prohibición de registrar nuevos futbolistas.",
       "url": "https://eldeber.com.bo/deportes/blooming-sancionado-fifa-demanda-antony-vasquez_1796348406",
       "published": "Fri, 04 Dec 2026 01:40:06 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Encuentro Aladi: Rodrigo Paz posicionó a Bolivia como potencial para exportar recursos",
-      "summary": "",
-      "url": "https://eldeber.com.bo/politica/encuentro-aladi-rodrigo-paz-posiciono-bolivia-potencial-exportar-recursos_1796346707",
-      "published": "Fri, 04 Dec 2026 01:11:47 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Gobierno argentino anuncia sanciones a cuatro nuevas firmas por operar en islas Malvinas",
-      "summary": "Las cuentas de redes sociales oficiales de la Presidencia argentina informaron que \"se iniciarán procedimientos administrativos sancionatorios\" contra la empresa Subses, supuesta proveedora de infraestructura submarina en la cuenca norte de las Malvinas, y a los fondos Ayalim Mutual Funds Ltd., Tamir Fishunan Mutual Funds Ltd. y More Mutual Funds por su rol como accionistas de ",
-      "url": "https://eldeber.com.bo/mundo/gobierno-argentino-anuncia-sanciones-cuatro-nuevas-firmas-operar-islas-malvinas_1796346062",
-      "published": "Fri, 04 Dec 2026 01:01:02 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "La visita a Machu Picchu costará 163 soles (48,61 dólares) a turistas extranjeros en 2027",
-      "summary": "El incremento de 11 soles (3,16 dólares) para los visitantes extranjeros y de 5 soles (1,44 dólares) para los visitantes nacionales corresponde a la aplicación en las entradas de una tasa para la mejora de servicios y mantenimiento tanto del complejo de Machu Picchu como del Camino Inca, correspondiente al Servicio Nacional de Áreas Naturales Protegidas (Sernanp)",
-      "url": "https://eldeber.com.bo/mundo/visita-machu-picchu-costara-163-soles-48-61-dolares-turistas-extranjeros-2027_1796345927",
-      "published": "Fri, 04 Dec 2026 00:58:47 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Trump indulta a 63 personas entre ellas condenadas por delitos relacionados con drogas",
-      "summary": "Los nueve beneficiarios condenados por infracciones ambientales recibieron indultos, al igual que dos de las personas condenadas por delitos de drogas, que ya habían cumplido sus penas de prisión, de acuerdo con medios locales",
-      "url": "https://eldeber.com.bo/mundo/trump-indulta-63-personas-ellas-condenadas-delitos-relacionados-drogas_1796345759",
-      "published": "Fri, 04 Dec 2026 00:55:59 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Banco Central paraguayo destaca calma del sistema financiero tras un mes de caída de Ueno",
-      "summary": "El pasado 3 de noviembre, el BCP comunicó la intervención de Ueno bank mediante un proceso de resolución al detectar que el ratio de solvencia de la entidad había caído por debajo del 50 % requerido, lo que se cree ocurrió, en parte, por los préstamos irregulares hechos a empresas vinculadas al grupo empresarial que controlaba el banco",
-      "url": "https://eldeber.com.bo/mundo/banco-central-paraguayo-destaca-calma-sistema-financiero-mes-caida-ueno_1796345662",
-      "published": "Fri, 04 Dec 2026 00:54:22 GMT"
     },
     {
       "category": "Mundo",
