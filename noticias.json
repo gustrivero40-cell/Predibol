@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T22:52:42.367604+00:00",
+  "updated": "2026-12-04T23:53:16.685644+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -156,6 +156,38 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
+      "title": "\"No hemos quedado en nada\", dice Lucio Gómez y da plazo al gobierno nacional hasta el lunes",
+      "summary": "Entre tanto, las medidas de presión se mantienen, tanto los bloqueos como el paro indefinido, según informaron.",
+      "url": "https://eldeber.com.bo/pais/no-hemos-quedado-nada-dice-lucio-gomez-da-plazo-gobierno-nacional-lunes_1796427497",
+      "published": "Fri, 04 Dec 2026 23:38:17 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Lanzan la segunda campaña gratuita para detectar cáncer de cavidad oral, en Montero",
+      "summary": "La atención se extenderá hasta el 11 de diciembre, de 7:00 a 17:00, será completamente gratuita en el marco del Sistema Único de Salud (SUS) y estará abierta a la población",
+      "url": "https://eldeber.com.bo/santa-cruz/lanzan-segunda-campana-gratuita-detectar-cancer-cavidad-oral-montero_1796426314",
+      "published": "Fri, 04 Dec 2026 23:18:34 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "El refugio de Achacollo en Brasil complica su extradición a Bolivia",
+      "summary": "La aprehensión de la ex ministra de Desarrollo Rural y Tierras, Nemesia Achacollo, en Brasil no significa que su retorno sea inmediato. Su eventual extradición dependerá de las gestiones diplomáticas y judiciales que realice el Estado de Bolivia",
+      "url": "https://eldeber.com.bo/pais/refugio-achacollo-brasil-complica-extradicion-bolivia_1796425613",
+      "published": "Fri, 04 Dec 2026 23:06:53 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Edwin Almendras, el nuevo presidente del Tribunal Agroambiental y asumirá en enero de 2027",
+      "summary": "De esa forma, las tres instituciones del Órgano Judicial: el Tribunal Supremo de Justicia, Tribunal Agroambiental y Consejo de la Magistratura ya tienen nuevos presidentes",
+      "url": "https://eldeber.com.bo/pais/edwin-almendras-nuevo-presidente-tribunal-agroambiental-asumira-enero-2027_1796425426",
+      "published": "Fri, 04 Dec 2026 23:03:46 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
       "title": "Diésel: dirigentes del transporte federado y la Confederación de Chóferes retoman el diálogo con el gobierno",
       "summary": "La cita se desarrolla este viernes, en instalaciones de YPFB, de la capital cruceña y busca una solución al problema del precio del diésel",
       "url": "https://eldeber.com.bo/santa-cruz/diesel-dirigentes-transporte-federado-confederacion-choferes-retoman-dialogo_1796424235",
@@ -300,58 +332,10 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Cívicos de Tarija se disputan por el edificio del Comité Pro Intereses",
-      "summary": "El electo presidente de esa institución, Aníbal Aldana, dijo que lograron ingresar este viernes en la mañana para comenzar a trabajar desde la Casa Cívica.",
-      "url": "https://eldeber.com.bo/pais/civicos-tarija-disputan-edificio-comite-pro-intereses_1796416028",
-      "published": "Fri, 04 Dec 2026 20:27:08 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Diésel: se instala la mesa de diálogo entre transportistas y gobierno nacional",
-      "summary": "El encuentro se desarrolla en Santa Cruz, en medio del paro indefinido y los bloqueos",
-      "url": "https://eldeber.com.bo/pais/diesel-instala-mesa-dialogo-transportistas-gobierno-nacional_1796415645",
-      "published": "Fri, 04 Dec 2026 20:20:45 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "¿Para qué llegarán los presidente de Paraguay y Uruguay a Bolivia el 14 de diciembre?",
-      "summary": "El ministro de Relaciones Exteriores, Héctor Huanca, confirmó que esos mandatarios estarán en Tarija, Bolivia, el 14 de este mes. Tal es la relevancia de ese encuentro que también arribará al país el ministro de Transporte del Brasil, George Santoro",
-      "url": "https://eldeber.com.bo/pais/llegaran-presidente-paraguay-uruguay-bolivia-14-diciembre_1796414697",
-      "published": "Fri, 04 Dec 2026 20:04:57 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Justicia argentina ordena investigación patrimonial sobre jefe de los árbitros de AFA",
-      "summary": "La Justicia ordenó 19 medidas de prueba para determinar si los bienes y activos del director nacional de Arbitraje de la AFA se corresponden con sus ingresos declarados. La investigación incluye el levantamiento del secreto bancario e impositivo.",
-      "url": "https://eldeber.com.bo/deportes/justicia-argentina-ordena-investigacion-patrimonial-jefe-arbitros-afa_1796414261",
-      "published": "Fri, 04 Dec 2026 19:57:41 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Dictan detención domiciliaria para Reymi Ferreira por el caso radares",
-      "summary": "La Justicia rechazó el pedido de la Fiscalía, que había solicitado seis meses de detención preventiva en la cárcel de San Pedro. El exministro deberá presentar cuatro garantes personales y cumplir con el arraigo",
-      "url": "https://eldeber.com.bo/la-paz/reymi-ferreira-recibe-detencion-domiciliaria-arraigo-caso-radares_1796414210",
-      "published": "Fri, 04 Dec 2026 19:56:50 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Binance y OKX llegarán a Santa Cruz para capacitar sobre criptomonedas en la Criptoconferencia 2026",
-      "summary": "El encuentro reunirá a 30 expositores nacionales e internacionales el próximo 12 de diciembre en Fexpocruz. Se prevé la participación de más de 1.500 personas y habrá talleres prácticos sobre Bitcoin, USDT, intercambios P2P, trading y soluciones financieras digitales",
-      "url": "https://eldeber.com.bo/te-puede-interesar/binance-okx-llegaran-santa-cruz-capacitar-criptomonedas-criptoconferencia-2026_1796414134",
-      "published": "Fri, 04 Dec 2026 19:55:34 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Oriente Petrolero rompe una espera de tres años y vuelve al plano internacional",
-      "summary": "El empate entre Aurora e Independiente le permitió al equipo refinero asegurar matemáticamente su clasificación a un torneo internacional para 2027. La última vez que disputó la Copa Sudamericana fue en 2023.",
-      "url": "https://eldeber.com.bo/deportes/oriente-petrolero-rompe-espera-tres-anos-vuelve-plano-internacional_1796413771",
-      "published": "Fri, 04 Dec 2026 19:49:31 GMT"
+      "title": "Una avioneta sobrevuela La Habana y lanza panfletos contra el gobierno cubano, que lo califica como \"una clara provocación contrarrevolucionaria\"",
+      "summary": "Una avioneta sobrevoló este viernes a baja altura el centro de La Habana y lanzó panfletos con mensajes contra el régimen cubano cerca del Capitolio, en un suceso sin precedentes en los últimos 25 años.",
+      "url": "https://eldeber.com.bo/bbc/avioneta-sobrevuela-habana-lanza-panfletos-gobierno-cubano-califica-clara-provocacion-contrarrevolucionaria_1796410251",
+      "published": "Fri, 04 Dec 2026 18:50:51 GMT"
     },
     {
       "category": "Mundo",
@@ -368,6 +352,14 @@
       "summary": "El incidente ocurrió en la ciudad de la Sarov. Representantes del centro señalaron que se tomaron todas las medidas de seguridad para evitar riesgos de radiación.",
       "url": "https://www.bbc.com/mundo/articles/c6lym134g48ro?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 04 Dec 2026 16:56:14 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Las increíbles imágenes de los océanos de Cristina Mittermeier, la fotógrafa mexicana ganadora del premio Campeones de la Tierra de la ONU",
+      "summary": "La primera vez que la mexicana Cristina Mittermeier se llevó una cámara bajo el agua, ni siquiera era suya.",
+      "url": "https://eldeber.com.bo/bbc/increibles-imagenes-oceanos-cristina-mittermeier-fotografa-mexicana-ganadora-premio-campeones-tierra-onu_1796400419",
+      "published": "Fri, 04 Dec 2026 16:06:59 GMT"
     },
     {
       "category": "Mundo",
@@ -392,6 +384,14 @@
       "summary": "La exposición fotográfica impulsada por la Fundación Amigos de la Naturaleza (FAN) se encuentra en Manzana 1 Espacio de Arte (Santa Cruz de la Sierra) hasta el 29 de diciembre",
       "url": "https://eldeber.com.bo/sostenibilidad-y-negocios/detras-cada-plato-hay-bosque-sabores-raiz-retrata-viaje-frutos-chiquitanos-territorio-alta-cocina_1796392699",
       "published": "Fri, 04 Dec 2026 13:58:19 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Inés Santos, la mujer que convirtió su casa en un refugio contra la violencia en una de las zonas más peligrosas de Ecuador",
+      "summary": "En el sur de Guayaquil, una de las ciudades más violentas de Ecuador y del mundo, Inés Santos convirtió su casa del barrio Isla Trinitaria en un refugio al que llegan niños y jóvenes en busca de un lugar seguro",
+      "url": "https://eldeber.com.bo/bbc/ines-santos-mujer-convirtio-casa-refugio-violencia-zonas-peligrosas-ecuador_1796386936",
+      "published": "Fri, 04 Dec 2026 12:22:16 GMT"
     },
     {
       "category": "Mundo",
