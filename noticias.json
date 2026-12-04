@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T23:44:12.029896+00:00",
+  "updated": "2026-12-04T02:11:42.930924+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -124,6 +124,14 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
+      "title": "Segura califica los bloqueos de “tragedia humanitaria” y anuncia respaldo de EE.UU. para evitar que se repitan",
+      "summary": "El subsecretario de Estado de los Estados Unidos afirmó que las movilizaciones de 53 días respondieron a un movimiento político que, según dijo, buscaba debilitar la democracia y las instituciones. También señaló que Washington entregó más de $us 72 millones en asistencia a Bolivia durante los últimos cinco o seis meses",
+      "url": "https://eldeber.com.bo/bolivia/segura-califica-bloqueos-tragedia-humanitaria-anuncia-respaldo-ee-uu-evitar-repitan_1796341188",
+      "published": "Thu, 03 Dec 2026 23:39:48 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
       "title": "Declaran como prioridad la construcción de la carretera San Rafael–Ascensión de la Frontera",
       "summary": "La presidente Maria Rene Alvarez destacó que esta carretera constituye una infraestructura estratégica para conectar provincias, facilitar el transporte de la producción y generar nuevas oportunidades para las familias de la región",
       "url": "https://eldeber.com.bo/santa-cruz/declaran-prioridad-construccion-carretera-san-rafael-ascension-frontera_1796341047",
@@ -156,7 +164,7 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Aprehenden al ex fiscal departamental del Beni, Alexander Mendoza",
+      "title": "¿Por qué aprehendieron al exfiscal Alexander Mendoza?",
       "summary": "La exautoridad salió de las instalaciones de la Fiscalía con esposas y bajo custodia policial. Ante las consultas de los medios de comunicación, se declaró inocente del proceso por prevaricato por el que se lo acusa",
       "url": "https://eldeber.com.bo/beni/aprehenden-ex-fiscal-departamental-beni-alexander-mendoza_1796337915",
       "published": "Thu, 03 Dec 2026 22:45:15 GMT"
@@ -210,116 +218,12 @@
       "published": "Thu, 03 Dec 2026 22:11:21 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Personal de la ABC interviene el tramo entre Santa Cruz - Camiri",
-      "summary": "El miércoles se cortó el tránsito vehicular, ante el desborde del río que alcanzó la calzada de la carretera",
-      "url": "https://eldeber.com.bo/santa-cruz/personal-abc-interviene-tramo-santa-cruz-camiri_1796335500",
-      "published": "Thu, 03 Dec 2026 22:05:00 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "San Antonio vence y deja a GV San José con un pie fuera de la División Profesional",
-      "summary": "El conjunto orureño cayó por 2-1 en Cochabamba, encadenó su quinta derrota consecutiva y quedó al borde del descenso directo, cuando restan apenas dos fechas para el cierre del campeonato.",
-      "url": "https://eldeber.com.bo/deportes/san-antonio-vence-deja-gv-san-jose-pie-fuera-division-profesional_1796334734",
-      "published": "Thu, 03 Dec 2026 21:52:14 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Diésel: Lucio Gómez llega a Santa Cruz para reunirse con el Gobierno",
-      "summary": "El máximo directo de la Confederación de Choferes de Bolivia llegó a la capital cruceña la tarde de este jueves, para el encuentro que sostendrá con el Gobierno este viernes en la casa ejecutiva de YPFB",
-      "url": "https://eldeber.com.bo/santa-cruz/diesel-lucio-gomez-llega-santa-cruz-reunirse-gobierno_1796334269",
-      "published": "Thu, 03 Dec 2026 21:44:29 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Potosí: reportan rotura de dique de colas mineras que genera daños ambientales",
-      "summary": "Los comunarios de Ollerías denunciaron la rotura del dique de colas del Ingenio Minero WOKC-SILVER, ubicado a aproximadamente 15 kilómetros de la ciudad de Potosí",
-      "url": "https://eldeber.com.bo/pais/potosi-reportan-rotura-dique-colas-mineras-genera-danos-ambientales_1796333862",
-      "published": "Thu, 03 Dec 2026 21:37:42 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Cochabamba: entregan calles pavimentadas en Tiquipaya",
-      "summary": "El proyecto generó movimiento y oportunidades laborales para albañiles, trabajadores del rubro del cemento, jornaleros y operadores de maquinaria pesada",
-      "url": "https://eldeber.com.bo/pais/cochabamba-entregan-calles-pavimentadas-tiquipaya_1796332625",
-      "published": "Thu, 03 Dec 2026 21:17:05 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Ortuño respeta la decisión del Senado, pero rechaza cuestionamientos a su trayectoria empresarial",
-      "summary": "El expresidente de la Confederación de Empresarios Privados de Bolivia reveló que recibió una invitación directa de Rodrigo Paz en octubre y aseguró que no realizó gestiones para conseguir respaldo partidario a su nominación.",
-      "url": "https://eldeber.com.bo/pais/ortuno-respeta-decision-senado-rechaza-cuestionamientos-trayectoria-empresarial_1796332018",
-      "published": "Thu, 03 Dec 2026 21:06:58 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Senado vuelve a cerrar el paso a Ortuño en plena visita del enviado de EEUU",
-      "summary": "La reconsideración planteada por el senador Nicanor Cochi obtuvo 11 de los 15 votos necesarios. La decisión coincide con la visita de Juan Pablo Segura, quien ratificó el respaldo de Washington al Gobierno de Rodrigo Paz.",
-      "url": "https://eldeber.com.bo/pais/senado-vuelve-cerrar-paso-ortuno-plena-visita-enviado-eeuu_1796331519",
-      "published": "Thu, 03 Dec 2026 20:58:39 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Aprehenden al exministro Reymi Ferreira por el caso radares",
-      "summary": "Ferreira es investigado por presuntas irregularidades en la contratación e implementación del Sidacta, proyecto que contemplaba la adquisición e instalación de 13 radares, además de centros de control y sistemas de comunicación",
-      "url": "https://eldeber.com.bo/la-paz/aprehenden-exministro-reymi-ferreira-caso-radares_1796330866",
-      "published": "Thu, 03 Dec 2026 20:47:46 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Caso avioneta robada: seis policías y un fiscal obtienen libertad irrestricta",
-      "summary": "Seis policías y el fiscal Roberto Carlos Arriarán fueron beneficiados con la revocatoria de sus medidas cautelares. La defensa sostuvo que no existen elementos suficientes para atribuirles responsabilidad por incumplimiento de deberes y cohecho pasivo",
-      "url": "https://eldeber.com.bo/beni/caso-avioneta-robada-seis-policias-fiscal-obtienen-libertad-irrestricta_1796330592",
-      "published": "Thu, 03 Dec 2026 20:43:12 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Tarija: dictan sentencia de 15 años a mujer involucrada en trata de personas",
-      "summary": "El fiscal del caso asignado, Héctor Acuña, dijo que el hecho sucedió el 31 de agosto de 2021, cuando la adolescente fue llevada desde la ciudad de La Paz hasta Yacuiba, donde estuvo al cuidado de la ahora sentenciada",
-      "url": "https://eldeber.com.bo/pais/tarija-dictan-sentencia-15-anos-mujer-involucrada-trata-personas_1796330388",
-      "published": "Thu, 03 Dec 2026 20:39:48 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "El gobernador y los transportistas cruceños unifican criterios para la reunión del viernes con el gobierno",
-      "summary": "Los transportistas salieron satisfechos del encuentro con el gobernador y señalaron que presentarán la propuesta al Gobierno este viernes en una reunión con el sector.",
-      "url": "https://eldeber.com.bo/santa-cruz/gobernador-transportistas-crucenos-unifican-criterios-reunion-viernes-gobierno_1796330351",
-      "published": "Thu, 03 Dec 2026 20:39:11 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Tarija vive la Navidad con el encendido de luces y arreglos en el centro citadino",
-      "summary": "El acto público que se desarrolló ayer marcó el inicio de la celebración de la Navidad en la ciudad de Tarija, pese a la crisis social y económica que vive el país",
-      "url": "https://eldeber.com.bo/pais/tarija-vive-navidad-encendido-luces-arreglos-centro-citadino_1796330218",
-      "published": "Thu, 03 Dec 2026 20:37:07 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "La sorpresiva y polémica destitución del presidente del comité noruego que otorga el premio Nobel de la Paz",
       "summary": "Los defensores del Premio Nobel de la Paz creen que la salida de Jørgen Watne Frydnes podría poner en entredicho la independencia del comité.",
       "url": "https://www.bbc.com/mundo/articles/cq074x9x357po?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 03 Dec 2026 20:35:32 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Las tecnológicas piden con urgencia que se adopte una seguridad avanzada online ante la amenaza de la computación cuántica y la IA",
-      "summary": "Algunas de las mayores empresas tecnológicas del mundo han instado a las organizaciones a actualizar sus sistemas de seguridad \"lo antes posible\".",
-      "url": "https://eldeber.com.bo/bbc/tecnologicas-piden-urgencia-adopte-seguridad-avanzada-online-amenaza-computacion-cuantica-ia_1796325038",
-      "published": "Thu, 03 Dec 2026 19:10:38 GMT"
     },
     {
       "category": "Mundo",
@@ -338,28 +242,12 @@
       "published": "Thu, 03 Dec 2026 18:13:54 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "\"Nos hemos quedado sin superlativos para describirlo\": el fenómeno de El Niño de 2026 se convierte en el más fuerte desde que existen registros, según la ONU",
-      "summary": "Según la agencia meteorológica y climática de Naciones Unidas, El Niño de 2026 es el más intenso desde que se tienen registros y millones de personas en todo el mundo ya sufren sus consecuencias",
-      "url": "https://eldeber.com.bo/bbc/nos-hemos-quedado-superlativos-describirlo-fenomeno-nino-2026-convierte-fuerte-existen-registros-onu_1796320508",
-      "published": "Thu, 03 Dec 2026 17:55:08 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "\"Nos hemos quedado sin superlativos para describirlo\": el fenómeno de El Niño de 2026 se convierte en el más fuerte desde que existen registros, según la ONU",
       "summary": "Según la agencia meteorológica y climática de la ONU, el fenómeno de El Niño de este año es el más intenso desde que se tienen registros.",
       "url": "https://www.bbc.com/mundo/articles/c6m25jee3xgxo?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 03 Dec 2026 17:55:02 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "\"Un misterio casi místico\": los significados ocultos de \"La gran ola\", la icónica obra de Hokusai",
-      "summary": "Las otras estampas que Hokusai dedicó al monte Fuji ofrecen pistas para entender el papel de la montaña y de los remeros que luchan contra el oleaje en su obra más célebre.",
-      "url": "https://www.bbc.com/mundo/articles/ck0538m1jemlo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 03 Dec 2026 16:24:18 GMT"
     },
     {
       "category": "Mundo",
@@ -440,6 +328,118 @@
       "summary": "Antes considerados coches para personas mayores y residentes de zonas rurales, los coches pequeños están ganando popularidad entre un público más joven.",
       "url": "https://www.bbc.com/mundo/articles/ckqx52y1r85xo?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 30 Nov 2026 12:15:28 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Operativo en canales detecta robo de energía eléctrica del alumbrado público",
+      "summary": "En el operativo se encontraron también objetos aparentemente sustraídos por personas en situación de calle",
+      "url": "https://eldeber.com.bo/santa-cruz/operativo-canales-detecta-robo-energia-electrica-alumbrado-publico_1796348456",
+      "published": "Fri, 04 Dec 2026 01:40:56 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Diésel: hay alta expectativa por la reunión de este viernes entre el gobierno y los transportistas",
+      "summary": "La cita esta fijada para este viernes, a las 14:30 en YPFB. Para ello, el dirigente de los Choferes de Bolivia, Lucio Gómez, llegó este jueves a la capital cruceña",
+      "url": "https://eldeber.com.bo/pais/diesel-hay-alta-expectativa-reunion-este-viernes-gobierno-transportistas_1796348435",
+      "published": "Fri, 04 Dec 2026 01:40:35 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Blooming, sancionado por la FIFA tras la demanda de Antony Vásquez",
+      "summary": "El club celeste deberá cancelar la deuda con el delantero colombiano para levantar la prohibición de registrar nuevos futbolistas.",
+      "url": "https://eldeber.com.bo/deportes/blooming-sancionado-fifa-demanda-antony-vasquez_1796348406",
+      "published": "Fri, 04 Dec 2026 01:40:06 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Encuentro Aladi: Rodrigo Paz posicionó a Bolivia como potencial para exportar recursos",
+      "summary": "",
+      "url": "https://eldeber.com.bo/politica/encuentro-aladi-rodrigo-paz-posiciono-bolivia-potencial-exportar-recursos_1796346707",
+      "published": "Fri, 04 Dec 2026 01:11:47 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Gobierno argentino anuncia sanciones a cuatro nuevas firmas por operar en islas Malvinas",
+      "summary": "Las cuentas de redes sociales oficiales de la Presidencia argentina informaron que \"se iniciarán procedimientos administrativos sancionatorios\" contra la empresa Subses, supuesta proveedora de infraestructura submarina en la cuenca norte de las Malvinas, y a los fondos Ayalim Mutual Funds Ltd., Tamir Fishunan Mutual Funds Ltd. y More Mutual Funds por su rol como accionistas de ",
+      "url": "https://eldeber.com.bo/mundo/gobierno-argentino-anuncia-sanciones-cuatro-nuevas-firmas-operar-islas-malvinas_1796346062",
+      "published": "Fri, 04 Dec 2026 01:01:02 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "La visita a Machu Picchu costará 163 soles (48,61 dólares) a turistas extranjeros en 2027",
+      "summary": "El incremento de 11 soles (3,16 dólares) para los visitantes extranjeros y de 5 soles (1,44 dólares) para los visitantes nacionales corresponde a la aplicación en las entradas de una tasa para la mejora de servicios y mantenimiento tanto del complejo de Machu Picchu como del Camino Inca, correspondiente al Servicio Nacional de Áreas Naturales Protegidas (Sernanp)",
+      "url": "https://eldeber.com.bo/mundo/visita-machu-picchu-costara-163-soles-48-61-dolares-turistas-extranjeros-2027_1796345927",
+      "published": "Fri, 04 Dec 2026 00:58:47 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Trump indulta a 63 personas entre ellas condenadas por delitos relacionados con drogas",
+      "summary": "Los nueve beneficiarios condenados por infracciones ambientales recibieron indultos, al igual que dos de las personas condenadas por delitos de drogas, que ya habían cumplido sus penas de prisión, de acuerdo con medios locales",
+      "url": "https://eldeber.com.bo/mundo/trump-indulta-63-personas-ellas-condenadas-delitos-relacionados-drogas_1796345759",
+      "published": "Fri, 04 Dec 2026 00:55:59 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Banco Central paraguayo destaca calma del sistema financiero tras un mes de caída de Ueno",
+      "summary": "El pasado 3 de noviembre, el BCP comunicó la intervención de Ueno bank mediante un proceso de resolución al detectar que el ratio de solvencia de la entidad había caído por debajo del 50 % requerido, lo que se cree ocurrió, en parte, por los préstamos irregulares hechos a empresas vinculadas al grupo empresarial que controlaba el banco",
+      "url": "https://eldeber.com.bo/mundo/banco-central-paraguayo-destaca-calma-sistema-financiero-mes-caida-ueno_1796345662",
+      "published": "Fri, 04 Dec 2026 00:54:22 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Pueblos indígenas de cinco países de América forman alianza frente a la crisis climática",
+      "summary": "La iniciativa lleva por título 'Construyendo Resiliencia Climática desde Perspectivas Indígenas' (BCRIP, por su sigla en inglés) y congrega a pueblos originarios de Canadá y América Latina, cuenta con el respaldo de la organización no gubernamental Save the Children y el financiamiento de Global Affairs Canada",
+      "url": "https://eldeber.com.bo/pais/pueblos-indigenas-cinco-paises-america-forman-alianza-frente-crisis-climatica_1796345507",
+      "published": "Fri, 04 Dec 2026 00:51:47 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "CRE hace parte de la remodelación de la plaza de Cotoca",
+      "summary": "El acuerdo institucional establece que CRE cubrirá la inversión destinada a las refacciones y al embellecimiento de la plaza principal de ‘la capital de la jalea’",
+      "url": "https://eldeber.com.bo/santa-cruz/cre-hace-parte-remodelacion-plaza-cotoca_1796345139",
+      "published": "Fri, 04 Dec 2026 00:45:39 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Jensen Huang reconoce ante el Senado de EE.UU. que chips de IA de Nvidia podrían haber entrado de contrabando en China",
+      "summary": "El director de Nvidia se enfrentó a un intenso interrogatorio por parte de los legisladores estadounidenses sobre el contrabando de chips de IA, su relación extramatrimonial con una supuesta espía china y las preocupaciones en materia de seguridad nacional.",
+      "url": "https://www.bbc.com/mundo/articles/cmn4k27e0322o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 04 Dec 2026 00:31:36 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Una plataforma digital busca acercar a los padres de familia a la vida escolar de sus hijos",
+      "summary": "Un estudiante de la carrera de Ingeniería de Sistemas y profesor de la Unidad Educativa Juana Azurduy de Padilla, en Warnes, desarrolló una plataforma digital que permite controlar la asistencia, consultar calificaciones y mantener informados a los padres de familia. La herramienta se encuentra en fase piloto en tres unidades educativas",
+      "url": "https://eldeber.com.bo/santa-cruz/plataforma-digital-busca-acercar-padres-familia-vida-escolar-hijos_1796344107",
+      "published": "Fri, 04 Dec 2026 00:28:27 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Lluvias golpean los Valles cruceños: derrumbes aíslan comunidades y ponen en riesgo varias rutas",
+      "summary": "El deslizamiento en Los Churcos cortó la conexión entre Postrervalle y Mosquera, mientras que en Masicurí reportan árboles caídos y hundimientos. En otras zonas, las precipitaciones provocaron la caída de un poste eléctrico y elevaron el riesgo de riadas",
+      "url": "https://eldeber.com.bo/santa-cruz/lluvias-golpean-valles-crucenos-derrumbes-aislan-comunidades-ponen-riesgo-varias-rutas_1796343776",
+      "published": "Fri, 04 Dec 2026 00:22:56 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Vallegrande moviliza brigadas especializadas y canes para encontrar a menor de 6 años",
+      "summary": "El menor está desaparecido desde el pasado lunes en la comunidad Los Pinos. Equipos de rescate, bomberos, policías y vecinos participan en el operativo de búsqueda, que se reforzó con la llegada de personal especializado desde Santa Cruz",
+      "url": "https://eldeber.com.bo/santa-cruz/vallegrande-moviliza-brigadas-especializadas-canes-encontrar-menor-6-anos_1796342819",
+      "published": "Fri, 04 Dec 2026 00:06:59 GMT"
     }
   ]
 }
