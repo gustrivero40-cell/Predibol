@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T22:18:08.571434+00:00",
+  "updated": "2026-12-05T23:15:24.697476+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -88,6 +88,38 @@
       "summary": "Su afición infantil por los roedores lo llevó a la idea de entrenar ratas para que detectaran minas terrestres ocultas que quedaban tras las guerras.",
       "url": "https://www.bbc.com/mundo/articles/c51k9p9yj4l3o?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 03 Dec 2026 10:42:53 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Los gráficos que muestran cómo Nvidia se convirtió en una máquina de hacer dinero valorada en billones de dólares",
+      "summary": "En tan solo unos años, el fabricante de chips se convirtió en una de las empresas tecnológicas más importantes del mundo. La BBC analiza su espectacular ascenso.",
+      "url": "https://www.bbc.com/mundo/articles/ckwy9w7z3yrqo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 05 Dec 2026 23:06:24 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "¿Buscas regalos navideños? 21 hogares de acogida exponen sus creaciones en Santa Cruz de la Sierra",
+      "summary": "Podrás encontrar decoraciones navideñas, artesanías, panetones, tejidos, repostería y más. La muestra de los 21 centros de acogida se realiza este fin de semana en la plaza 24 de Septiembre de la capital cruceña.",
+      "url": "https://eldeber.com.bo/santa-cruz/buscas-regalos-navidenos-21-hogares-acogida-exponen-creaciones-santa-cruz_1796511096",
+      "published": "Sat, 05 Dec 2026 22:53:07 GMT"
+    },
+    {
+      "category": "Deportes",
+      "source": "EL DEBER",
+      "title": "Barcelona también sabe golear sin Lamine Yamal",
+      "summary": "El equipo de Hansi Flick goleó 4-1 al Celta con tantos de Gavi, Anthony Gordon y un doblete de Raphinha, que llegó a los 100 goles con la camiseta azulgrana. El Barça sumó su octava victoria consecutiva y amplió provisionalmente su ventaja en la cima de LaLiga.",
+      "url": "https://eldeber.com.bo/deportes/barcelona-sabe-golear-lamine-yamal_1796509826",
+      "published": "Sat, 05 Dec 2026 22:30:26 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Tomayapo venció a Real Oruro y salió del penúltimo lugar",
+      "summary": "El equipo tarijeño ganó por 0-1 con un tanto de penal de Marvin Bejarano (11') y llegó a 27 puntos. La derrota de GV San José también confirmó el descenso del conjunto orureño.",
+      "url": "https://eldeber.com.bo/deportes/tomayapo-vencio-real-oruro-salio-penultimo-lugar_1796509302",
+      "published": "Sat, 05 Dec 2026 22:21:42 GMT"
     },
     {
       "category": "Bolivia",
@@ -252,42 +284,10 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Monitoreo satelital de la ONU detecta emisiones de metano en basureros de La Paz y genera preocupación sanitaria",
-      "summary": "",
-      "url": "https://eldeber.com.bo/la-paz/monitoreo-satelital-onu-detecta-emisiones-metano-basureros-paz-genera-preocupacion-sanitaria_1796486536",
-      "published": "Sat, 05 Dec 2026 16:02:16 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
       "title": "Caso fósiles: Gobernación ve una denuncia absurda y prepara una solicitud de rechazo",
       "summary": "La vicegobernadora Paola Aguirre informó que funcionarios del municipio de Puerto Suárez fueron parte de la comitiva de inspección a Motacucito",
       "url": "https://eldeber.com.bo/santa-cruz/caso-fosiles-gobernacion-ve-denuncia-absurda-prepara-solicitud-rechazo_1796485400",
       "published": "Sat, 05 Dec 2026 15:43:20 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Lectura y matemáticas, sugieren como las prioridades para revertir la crisis educativa en Bolivia",
-      "summary": "El director del Observatorio Plurinacional de Calidad Educativa (OPCE) advirtió que los resultados de la evaluación regional de la Unesco evidencian profundas brechas de aprendizaje. Planteó atender de inmediato las dificultades en lectura y matemáticas, además de revisar la formación docente y los planes curriculares",
-      "url": "https://eldeber.com.bo/pais/lectura-matematicas-sugieren-prioridades-revertir-crisis-educativa-bolivia_1796484947",
-      "published": "Sat, 05 Dec 2026 15:35:47 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Transparencia apunta al entorno de Achacollo y anuncia un rastreo financiero",
-      "summary": "El Gobierno sospecha que la exministra pudo realizar operaciones económicas a través de terceros. Las pesquisas serán coordinadas con la Fiscalía y la UIF, en el marco del caso Fondo Indígena.",
-      "url": "https://eldeber.com.bo/pais/transparencia-apunta-entorno-achacollo-anuncia-rastreo-financiero_1796484418",
-      "published": "Sat, 05 Dec 2026 15:26:58 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Lula postea en redes su encuentro con Rodrigo Paz y adelanta que éste acudirá a su posesión el  5 de enero",
-      "summary": "Uno de los principales temas del encuentro fue el mejoramiento de la infraestructura hidroviaria entre ambas naciones, con el propósito de facilitar la salida de la producción boliviana hacia el océano Atlántico y mejorar las condiciones para el abastecimiento de combustibles en Bolivia.",
-      "url": "https://eldeber.com.bo/pais/lula-postea-redes-encuentro-rodrigo-paz-adelanta-este-acudira-posesion-5-enero_1796484337",
-      "published": "Sat, 05 Dec 2026 15:25:37 GMT"
     },
     {
       "category": "Bolivia",
@@ -344,6 +344,14 @@
       "summary": "Con lo que parece un dilema con una decisión obvia, el filósofo Peter Singer cambió la forma en que millones de personas piensan sobre ayudar a los demás.",
       "url": "https://www.bbc.com/mundo/articles/crkvxdz5z3vo?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 05 Dec 2026 11:30:32 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Donald Trump nombra nuevo portavoz de la Casa Blanca",
+      "summary": "El presidente estadounidense anunció el viernes el nombramiento del actual embajador ante la ONU, Mike Waltz, como nuevo portavoz de la Casa Blanca, casi cuatro meses después de la salida de Karoline Leavitt.",
+      "url": "https://eldeber.com.bo/rfi/donald-trump-nombra-nuevo-portavoz-casa-blanca_1796466478",
+      "published": "Sat, 05 Dec 2026 10:27:58 GMT"
     },
     {
       "category": "Mundo",
@@ -432,14 +440,6 @@
       "summary": "El tema migratorio fue clave durante la campaña electoral en España y Vox ya adelantó que sus líneas clave serán la \"prioridad nacional\" y la \"remigración\".",
       "url": "https://www.bbc.com/mundo/articles/ck24e6dmjdglo?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 04 Dec 2026 05:01:09 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "Jensen Huang reconoce ante el Senado de EE.UU. que chips de IA de Nvidia podrían haber entrado de contrabando en China",
-      "summary": "El director de Nvidia se enfrentó a un intenso interrogatorio por parte de los legisladores estadounidenses sobre el contrabando de chips de IA, su relación extramatrimonial con una supuesta espía china y las preocupaciones en materia de seguridad nacional.",
-      "url": "https://www.bbc.com/mundo/articles/cmn4k27e0322o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 04 Dec 2026 00:31:36 GMT"
     }
   ]
 }
