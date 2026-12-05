@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T19:29:36.448440+00:00",
+  "updated": "2026-12-05T20:26:03.979425+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -40,14 +40,6 @@
       "summary": "Vox incorporó la \"remigración\" a su programa electoral, un concepto que gana terreno entre los movimientos de extrema derecha europeos. ¿Qué significa?",
       "url": "https://www.bbc.com/mundo/articles/cq23j17yg820o?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 01 Dec 2026 05:02:40 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "La sorpresiva y polémica destitución del presidente del comité noruego que otorga el premio Nobel de la Paz",
-      "summary": "Los defensores del Premio Nobel de la Paz creen que la salida de Jørgen Watne Frydnes podría poner en entredicho la independencia del comité.",
-      "url": "https://www.bbc.com/mundo/articles/cq074x9x357po?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 03 Dec 2026 20:35:32 GMT"
     },
     {
       "category": "Mundo",
@@ -100,10 +92,50 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
+      "title": "Isack Hadjar logra su primera pole en Abu Dabi",
+      "summary": "El francés encabezará la parrilla en la última carrera de la temporada de Fórmula 1, escoltado por los Mercedes de Kimi Antonelli y George Russell. Max Verstappen partirá cuarto, mientras que Fernando Alonso saldrá desde el puesto 19.",
+      "url": "https://eldeber.com.bo/deportes/isack-hadjar-logra-primera-pole-abu-dabi_1796502169",
+      "published": "Sat, 05 Dec 2026 20:22:49 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "El presidente argentino Javier Milei visitará Bolivia en 2027, anuncia Rodrigo Paz",
+      "summary": "El presidente boliviano anunció que coordinó el encuentro con su homólogo argentino durante la Cumbre del Mercosur, realizada en Uruguay. También expresó el respaldo de Bolivia al reclamo argentino por las Islas Malvinas.",
+      "url": "https://eldeber.com.bo/pais/presidente-argentino-javier-milei-visitara-bolivia-2027-afirmo-rodrigo-paz_1796501530",
+      "published": "Sat, 05 Dec 2026 20:12:30 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Guabirá está obligado a ganar ante ABB para seguir en carrera por un premio internacional",
+      "summary": "El equipo azucarero recibirá este domingo a ABB, desde las 16:00, en Montero. El DT Leo Égüez aseguró que el plantel está completo, salvo Pablo Melgar, y mantiene la fe en lograr la clasificación.",
+      "url": "https://eldeber.com.bo/deportes/guabira-esta-obligado-ganar-abb-seguir-carrera-premio-internacional_1796499190",
+      "published": "Sat, 05 Dec 2026 19:33:10 GMT"
+    },
+    {
+      "category": "Deportes",
+      "source": "BBC Mundo",
+      "title": "Ejecutan a Nidal Hasan, el primer militar ajusticiado en EE.UU. con pelotón de fusilamiento desde la II Guerra Mundial",
+      "summary": "El excomandante del Ejército de EE.UU y autor del ataque en Fort Hood, fue ejecutado este sábado a las 19:00 GMT, en la misma base militar de Texas donde, en 2009, mató a 13 soldados desarmados e hirió a decenas más.",
+      "url": "https://www.bbc.com/mundo/articles/cmgrez1dkq4po?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 05 Dec 2026 19:29:08 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
       "title": "Manchester United llega a tiempo para vencer al Coventry",
       "summary": "Tras permanecer más de tres horas bloqueado en su ciudad deportiva por una protesta de sus hinchas, el equipo de Pochettino venció por 3-1 y sumó tres puntos importantes en su lucha por salir del descenso.",
       "url": "https://eldeber.com.bo/deportes/manchester-united-llega-tiempo-vencer-coventry_1796498606",
       "published": "Sat, 05 Dec 2026 19:23:26 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Ministro Aramayo: \"Achacollo fue aprehendida en Brasil, tiene alerta roja de Interpol\"",
+      "summary": "Contradicciones. La defensa de Achacollo asegura que es falso que la exautoridad haya sido aprehendida en Brasil. En tanto, el ministro de la Presidencia asevera lo contrario y afirma que Cancillería y el Ministerio de Gobierno procuran los trámites para traerla de vuelta a Bolivia.",
+      "url": "https://eldeber.com.bo/pais/ministro-aramayo-achacollo-fue-aprehendida-brasil-tiene-alerta-roja-interpol_1796498353",
+      "published": "Sat, 05 Dec 2026 19:19:13 GMT"
     },
     {
       "category": "Bolivia",
@@ -144,6 +176,14 @@
       "summary": "La lucha contra la corrupción y la atracción de inversiones fueron los principales temas destacados por la autoridad departamental",
       "url": "https://eldeber.com.bo/santa-cruz/jp-anticipa-encuentro-washington-luis-mendez-subsecretario-adjunto-america-sur-departamento-estado-eeuu_1796490658",
       "published": "Sat, 05 Dec 2026 17:10:58 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Woplix, la aplicación creada en Cotoca que busca convertir la lectura en una experiencia visual y social",
+      "summary": "Miguel Zambrana, Sony Olmos Cabrera y Fernando Pedraza desarrollaron una plataforma que combina textos breves con stickers y GIFs para incentivar el hábito lector. La aplicación ya está disponible en la App Store y sus creadores esperan habilitarla próximamente para Android",
+      "url": "https://eldeber.com.bo/santa-cruz/woplix-aplicacion-creada-cotoca-busca-convertir-lectura-experiencia-visual-social_1796487736",
+      "published": "Sat, 05 Dec 2026 16:22:16 GMT"
     },
     {
       "category": "Mundo",
@@ -212,6 +252,14 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
+      "title": "Francia reducirá a la mitad los visados turísticos para ciudadanos rusos en 2027",
+      "summary": "Francia reducirá un 50% los visados turísticos que concede a ciudadanos rusos en 2027 con respecto a 2025, en represalia por la guerra en Ucrania.",
+      "url": "https://eldeber.com.bo/rfi/francia-reducira-mitad-visados-turisticos-ciudadanos-rusos-2027_1796481421",
+      "published": "Sat, 05 Dec 2026 14:37:01 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
       "title": "Vicegobernadora Aguirre: \"El error de Bascopé fue  decir en público lo que muchos hombres piensan\"",
       "summary": "El ministro de Trabajo, Williams Bascopé, admitió que sus expresiones fueron machistas y pidió disculpas públicas. Muchas organizaciones de la sociedad rechazan esas disculpas y exigen su destitución",
       "url": "https://eldeber.com.bo/pais/vicegobernadora-aguirre-error-bascope-fue-decir-publico-muchos-hombres-piensan_1796480842",
@@ -236,22 +284,6 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Toyosa presenta oficialmente Toyota Gazoo Racing en Bolivia y abre las puertas a una nueva cultura deportiva automotriz",
-      "summary": "La compañía presentó Gazoo Racing en Bolivia, develó el GR Yaris, inauguró una boutique exclusiva y anunció la incorporación del destacado piloto boliviano Marco Bulacia Wilkinson como representante oficial de Gazoo Racing Bolivia",
-      "url": "https://eldeber.com.bo/te-puede-interesar/toyosa-presenta-oficialmente-toyota-gazoo-racing-bolivia-abre-puertas-nueva-cultura-deportiva-automotriz_1796476417",
-      "published": "Sat, 05 Dec 2026 13:13:37 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Bloqueos de transportistas por el precio del diésel se reducen a cuatro este sábado",
-      "summary": "La ABC reportó tres puntos de conflicto en Santa Cruz y uno en Potosí, uno menos que los registrados el viernes. Mientras tanto, los transportistas mantienen sus medidas de presión y esperan una respuesta del Gobierno en la reunión prevista para el lunes",
-      "url": "https://eldeber.com.bo/pais/bloqueos-transportistas-precio-diesel-reducen-cuatro-este-sabado_1796475970",
-      "published": "Sat, 05 Dec 2026 13:06:29 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
       "title": "Qué debes comer si tomaste alcohol de más y quieres minimizar los síntomas de la resaca",
       "summary": "Según los expertos, lo que consumes para \"forrar el estómago\" antes de salir, lo que comes al volver a casa o el desayuno que preparas a la mañana siguiente podrían estar empeorando las náuseas y el malestar estomacal",
       "url": "https://eldeber.com.bo/bbc/debes-comer-si-tomaste-alcohol-quieres-minimizar-sintomas-resaca_1796474162",
@@ -264,30 +296,6 @@
       "summary": "El principal consejo es beber menos alcohol si no quieres resaca. Pero en caso que eso sea inevitable, una buena alimentación puede reducir los efectos al día siguiente.",
       "url": "https://www.bbc.com/mundo/articles/cm20qdev2xqyo?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 05 Dec 2026 12:35:55 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Blooming recupera jugadores para recibir a Real Potosí",
-      "summary": "La academia volverá a contar con Richard Spenhay, Juan José González, Julio Vila y Gabriel Valverde, quienes cumplieron sus respectivas sanciones. Además, Danny Bejarano está en proceso de recuperación y podría reaparecer el lunes en el Tahuichi.",
-      "url": "https://eldeber.com.bo/deportes/blooming-recupera-jugadores-recibir-real-potosi_1796473696",
-      "published": "Sat, 05 Dec 2026 12:28:16 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Oriente visita a FC Universitario con la clasificación internacional asegurada",
-      "summary": "El equipo refinero jugará este sábado desde las 15:30 en el estadio Félix Capriles de Cochabamba. Recupera a Francisco López, Dico Roca y Joel Bernal, pero tendrá dos bajas por lesión.",
-      "url": "https://eldeber.com.bo/deportes/oriente-visita-fc-universitario-clasificacion-internacional-asegurada_1796473480",
-      "published": "Sat, 05 Dec 2026 12:24:40 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "San Juan quiere dar el salto a Primera ante Mineros en el Tahuichi",
-      "summary": "El equipo cruceño recibe este sábado a Mineros de Potosí, desde las 15:00, en el estadio Tahuichi Aguilera. Tras el 2-2 en la ida, necesita ganar para conquistar la Copa Simón Bolívar y conseguir el ascenso directo.",
-      "url": "https://eldeber.com.bo/deportes/san-juan-quiere-dar-salto-primera-mineros-tahuichi_1796473419",
-      "published": "Sat, 05 Dec 2026 12:23:39 GMT"
     },
     {
       "category": "Bolivia",
@@ -322,28 +330,20 @@
       "published": "Sat, 05 Dec 2026 11:54:13 GMT"
     },
     {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Una avioneta lanza volantes y paquetes de puré sobre La Habana",
+      "summary": "La aeronave lanzó panfletos que reclamaban “elecciones transparentes” en la isla cubana. También cayeron paquetes de puré de papa instantáneo de la marca americana Idahoan.",
+      "url": "https://eldeber.com.bo/rfi/avioneta-lanza-volantes-paquetes-pure-habana_1796470619",
+      "published": "Sat, 05 Dec 2026 11:36:59 GMT"
+    },
+    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "Qué es \"el niño que se ahoga\", uno de los experimentos mentales más influyentes de la filosofía contemporánea",
       "summary": "Con lo que parece un dilema con una decisión obvia, el filósofo Peter Singer cambió la forma en que millones de personas piensan sobre ayudar a los demás.",
       "url": "https://www.bbc.com/mundo/articles/crkvxdz5z3vo?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 05 Dec 2026 11:30:32 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Cara a cara",
-      "summary": "Trató de limpiar su imagen al reconocer su machismo y decir que reflexionará profundamente sobre esa actitud. Necesario, sí; pero tarde.",
-      "url": "https://eldeber.com.bo/opinion/cara-cara_1796469843",
-      "published": "Sat, 05 Dec 2026 11:24:03 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Más allá de las palabras: el impacto de la misoginia",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/alla-palabras-impacto-misoginia_1796468765",
-      "published": "Sat, 05 Dec 2026 11:06:05 GMT"
     },
     {
       "category": "Mundo",
