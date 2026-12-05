@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T16:22:02.294566+00:00",
+  "updated": "2026-12-05T17:21:19.738944+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -98,6 +98,14 @@
       "published": "Thu, 03 Dec 2026 10:42:53 GMT"
     },
     {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "'JP'  anticipa encuentro en Washington con Luis Méndez, subsecretario adjunto para América del Sur del departamento de Estado de EEUU",
+      "summary": "La lucha contra la corrupción y la atracción de inversiones fueron los principales temas destacados por la autoridad departamental",
+      "url": "https://eldeber.com.bo/santa-cruz/jp-anticipa-encuentro-washington-luis-mendez-subsecretario-adjunto-america-sur-departamento-estado-eeuu_1796490658",
+      "published": "Sat, 05 Dec 2026 17:10:58 GMT"
+    },
+    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "El respaldo total de Trump al jefe de Nvidia conlleva un riesgo político considerable",
@@ -120,6 +128,14 @@
       "summary": "",
       "url": "https://eldeber.com.bo/la-paz/monitoreo-satelital-onu-detecta-emisiones-metano-basureros-paz-genera-preocupacion-sanitaria_1796486536",
       "published": "Sat, 05 Dec 2026 16:02:16 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Caso fósiles: Gobernación ve una denuncia absurda y prepara una solicitud de rechazo",
+      "summary": "La vicegobernadora Paola Aguirre informó que funcionarios del municipio de Puerto Suárez fueron parte de la comitiva de inspección a Motacucito",
+      "url": "https://eldeber.com.bo/santa-cruz/caso-fosiles-gobernacion-ve-denuncia-absurda-prepara-solicitud-rechazo_1796485400",
+      "published": "Sat, 05 Dec 2026 15:43:20 GMT"
     },
     {
       "category": "Bolivia",
@@ -332,26 +348,10 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "EBA reporta una deuda de Bs 64,4 millones de municipios por alimentación escolar",
-      "summary": "De acuerdo con un comunicado de la empresa, las cuentas por cobrar ascienden a Bs 64.490.378,29 y corresponden a obligaciones económicas pendientes de diferentes municipios por la provisión de alimentos destinados a la alimentación escolar",
-      "url": "https://eldeber.com.bo/economia/eba-reporta-deuda-bs-64-4-millones-municipios-alimentacion-escolar_1796437573",
-      "published": "Sat, 05 Dec 2026 02:26:13 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
       "title": "Terminales de Santa Cruz, La Paz y Cochabamba reanudan la venta de pasajes tras cinco días de paro",
       "summary": "Las empresas de transporte interdepartamental retomaron sus operaciones de manera paulatina y habilitaron las salidas de buses hacia distintos destinos del país. El sector ingresó en un cuarto intermedio hasta el lunes, cuando se espera una nueva reunión con el Gobierno",
       "url": "https://eldeber.com.bo/pais/terminales-santa-cruz-paz-cochabamba-reanudan-venta-pasajes-cinco-dias-paro_1796437501",
       "published": "Sat, 05 Dec 2026 02:25:01 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Reponen la plataforma en el tramo Santa Cruz-Abapó, pero piden circular con precaución",
-      "summary": "En el sector Tarumá se ejecutan labores de encauzamiento de aguas con maquinaria pesada, a fin de orientar el flujo hídrico, prevenir procesos erosivos y proteger la estructura de la carretera",
-      "url": "https://eldeber.com.bo/santa-cruz/reponen-plataforma-tramo-santa-cruz-abapo-piden-circular-precaucion_1796437381",
-      "published": "Sat, 05 Dec 2026 02:23:01 GMT"
     },
     {
       "category": "Mundo",
