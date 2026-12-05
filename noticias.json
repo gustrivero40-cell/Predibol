@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T20:26:03.979425+00:00",
+  "updated": "2026-12-05T21:21:12.827569+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -92,6 +92,30 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
+      "title": "“Las palabras nos menosprecian a todas”: La primera dama de Bolivia responde al ministro de Trabajo",
+      "summary": "Aunque no mencionó directamente al ministro, Bibi Urquidi se pronunció luego de las polémicas declaraciones de la autoridad sobre las mujeres.",
+      "url": "https://eldeber.com.bo/pais/palabras-nos-menosprecian-todas-primera-dama-bolivia-responde-bascope_1796505094",
+      "published": "Sat, 05 Dec 2026 21:12:45 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Bolivia busca potenciar su salida comercial por el río Paraguay",
+      "summary": "Los presidentes de Bolivia, Paraguay y Uruguay se reunirán el 14 de diciembre en Tarija para impulsar la Hidrovía Paraguay-Paraná.",
+      "url": "https://eldeber.com.bo/economia/bolivia-busca-potenciar-salida-comercial-rio-paraguay_1796504504",
+      "published": "Sat, 05 Dec 2026 21:01:44 GMT"
+    },
+    {
+      "category": "Deportes",
+      "source": "BBC Mundo",
+      "title": "Ejecutan a Nidal Hasan, el primer militar ajusticiado en EE.UU. con pelotón de fusilamiento desde la II Guerra Mundial",
+      "summary": "El excomandante del Ejército de EE.UU y autor del ataque en Fort Hood, fue ejecutado este sábado a las 19:00 GMT, en la misma base militar de Texas donde, en 2009, mató a 13 soldados desarmados e hirió a decenas más.",
+      "url": "https://www.bbc.com/mundo/articles/cmgrez1dkq4po?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 05 Dec 2026 20:44:07 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
       "title": "Isack Hadjar logra su primera pole en Abu Dabi",
       "summary": "El francés encabezará la parrilla en la última carrera de la temporada de Fórmula 1, escoltado por los Mercedes de Kimi Antonelli y George Russell. Max Verstappen partirá cuarto, mientras que Fernando Alonso saldrá desde el puesto 19.",
       "url": "https://eldeber.com.bo/deportes/isack-hadjar-logra-primera-pole-abu-dabi_1796502169",
@@ -112,14 +136,6 @@
       "summary": "El equipo azucarero recibirá este domingo a ABB, desde las 16:00, en Montero. El DT Leo Égüez aseguró que el plantel está completo, salvo Pablo Melgar, y mantiene la fe en lograr la clasificación.",
       "url": "https://eldeber.com.bo/deportes/guabira-esta-obligado-ganar-abb-seguir-carrera-premio-internacional_1796499190",
       "published": "Sat, 05 Dec 2026 19:33:10 GMT"
-    },
-    {
-      "category": "Deportes",
-      "source": "BBC Mundo",
-      "title": "Ejecutan a Nidal Hasan, el primer militar ajusticiado en EE.UU. con pelotón de fusilamiento desde la II Guerra Mundial",
-      "summary": "El excomandante del Ejército de EE.UU y autor del ataque en Fort Hood, fue ejecutado este sábado a las 19:00 GMT, en la misma base militar de Texas donde, en 2009, mató a 13 soldados desarmados e hirió a decenas más.",
-      "url": "https://www.bbc.com/mundo/articles/cmgrez1dkq4po?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 05 Dec 2026 19:29:08 GMT"
     },
     {
       "category": "Bolivia",
@@ -284,10 +300,10 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Qué debes comer si tomaste alcohol de más y quieres minimizar los síntomas de la resaca",
-      "summary": "Según los expertos, lo que consumes para \"forrar el estómago\" antes de salir, lo que comes al volver a casa o el desayuno que preparas a la mañana siguiente podrían estar empeorando las náuseas y el malestar estomacal",
-      "url": "https://eldeber.com.bo/bbc/debes-comer-si-tomaste-alcohol-quieres-minimizar-sintomas-resaca_1796474162",
-      "published": "Sat, 05 Dec 2026 12:36:02 GMT"
+      "title": "Organizaciones estudiantiles piden derecho al voto a los 16 años en Francia",
+      "summary": "Los estudiantes solicitan el derecho a voto a partir de 16 años en Francia para pesar más en el debate público, a cinco meses de la elección presidencial.",
+      "url": "https://eldeber.com.bo/rfi/organizaciones-estudiantiles-piden-derecho-voto-16-anos-francia_1796475867",
+      "published": "Sat, 05 Dec 2026 13:04:27 GMT"
     },
     {
       "category": "Mundo",
@@ -298,28 +314,12 @@
       "published": "Sat, 05 Dec 2026 12:35:55 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Por qué Trump otorgó un indulto póstumo a la estrella del jazz Billie Holiday",
-      "summary": "Billie Holiday, cuyo nombre real era Eleanora Fagan, está considerada una de las más grandes músicas de jazz de la historia de Estados Unidos",
-      "url": "https://eldeber.com.bo/bbc/trump-otorgo-indulto-postumo-estrella-jazz-billie-holiday_1796472803",
-      "published": "Sat, 05 Dec 2026 12:13:23 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "Por qué Trump otorgó un indulto póstumo a la estrella del jazz Billie Holiday",
       "summary": "El indulto de Trump a Billie Holiday llega casi 80 años después de que la cantante de jazz fuera condenada por posesión de narcóticos.",
       "url": "https://www.bbc.com/mundo/articles/c83vg7de6r49o?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 05 Dec 2026 12:13:19 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "\"Dicen que soy la Alexander von Humboldt brasileña\": la científica que descubrió 6 especies de tamanduá, un oso hormiguero de América del Sur",
-      "summary": "La científica describió seis nuevas especies de oso hormiguero —todas ellas de osos hormigueros enanos del género Cyclopes— y participó en el trabajo de descripción de una nueva especie de perezoso",
-      "url": "https://eldeber.com.bo/bbc/dicen-soy-alexander-von-humboldt-brasilena-cientifica-descubrio-6-especies-tamandua-oso-hormiguero-america-sur_1796471660",
-      "published": "Sat, 05 Dec 2026 11:54:20 GMT"
     },
     {
       "category": "Mundo",
