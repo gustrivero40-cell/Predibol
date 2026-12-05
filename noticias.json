@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T14:10:28.656335+00:00",
+  "updated": "2026-12-05T15:14:56.844667+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -112,6 +112,22 @@
       "summary": "Su afición infantil por los roedores lo llevó a la idea de entrenar ratas para que detectaran minas terrestres ocultas que quedaban tras las guerras.",
       "url": "https://www.bbc.com/mundo/articles/c51k9p9yj4l3o?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 03 Dec 2026 10:42:53 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Camacho presenta el proyecto de corredor internacional que conectará la Chiquitania con Paraguay y Brasil",
+      "summary": "El proyecto de integración vial Ñemopeteï, que contempla la construcción de un corredor internacional de más de 1.200 kilómetros para conectar la Chiquitania y el Oriente boliviano con el Chaco paraguayo y el estado brasileño de Mato Grosso, fue presentado este viernes por el embajador de Bolivia en Paraguay, Luis Fernando Camacho.",
+      "url": "https://eldeber.com.bo/pais/camacho-presenta-proyecto-corredor-internacional-conectara-chiquitania-paraguay-brasil_1796483045",
+      "published": "Sat, 05 Dec 2026 15:04:05 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Vicegobernadora Aguirre: \"El error de Bascopé fue  decir en público lo que muchos hombres piensan\"",
+      "summary": "El ministro de Trabajo, Williams Bascopé, admitió que sus expresiones fueron machistas y pidió disculpas públicas. Muchas organizaciones de la sociedad rechazan esas disculpas y exigen su destitución",
+      "url": "https://eldeber.com.bo/pais/vicegobernadora-aguirre-error-bascope-fue-decir-publico-muchos-hombres-piensan_1796480842",
+      "published": "Sat, 05 Dec 2026 14:27:22 GMT"
     },
     {
       "category": "Bolivia",
@@ -338,28 +354,12 @@
       "published": "Sat, 05 Dec 2026 01:36:12 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Paz exige que Achacollo, Ferreira y Zavaleta respondan por casos de corrupción",
-      "summary": "El presidente se pronunció tras la aprehensión de la exministra Nemesia Achacollo en Brasil y la detención domiciliaria del exministro Reymi Ferreira por el caso de los radares. Afirmó que la Justicia debe establecer responsabilidades y evitar que estos hechos queden impunes",
-      "url": "https://eldeber.com.bo/pais/paz-exige-achacollo-ferreira-zavaleta-respondan-casos-corrupcion_1796432089",
-      "published": "Sat, 05 Dec 2026 00:54:49 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "Abby Choi, la joven millonaria asesinada por la familia de su exmarido en un caso que conmociona a Hong Kong",
       "summary": "Tras el divorcio, Choi siguió manteniendo a la familia de su exmarido, pero la relación se deterioró cuando quiso vender el apartamento de lujo donde vivían sus exsuegros.",
       "url": "https://www.bbc.com/mundo/articles/c862pd331w6qo?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 05 Dec 2026 00:17:02 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Justicia rechaza liberar a Fernando Cerimedo, seguirá en Chonchocoro",
-      "summary": "El exasesor presidencial deberá continuar con detención preventiva en Chonchocoro, mientras se resuelve la apelación presentada por su abogada. La defensa cuestiona que el juez haya rechazado la cesación pese a que dos testigos cuya declaración estaba pendiente ya comparecieron ante la Fiscalía",
-      "url": "https://eldeber.com.bo/la-paz/justicia-rechaza-liberar-fernando-cerimedo-seguira-chonchocoro_1796429535",
-      "published": "Sat, 05 Dec 2026 00:12:15 GMT"
     },
     {
       "category": "Mundo",
