@@ -1,14 +1,6 @@
 {
-  "updated": "2026-12-05T15:14:56.844667+00:00",
+  "updated": "2026-12-05T16:22:02.294566+00:00",
   "items": [
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "Detienen a la esposa del expresidente de Paraguay Santiago Peña e imputan a ambos por lavado de dinero y enriquecimiento ilícito",
-      "summary": "Los fiscales investigan siete pagos en efectivo por un total de unos US$350.000 que el matrimonio habría hecho para decorar y amueblar su casa de verano.",
-      "url": "https://www.bbc.com/mundo/articles/c6y4jx8m4mj0o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 02 Dec 2026 22:54:30 GMT"
-    },
     {
       "category": "Mundo",
       "source": "BBC Mundo",
@@ -76,14 +68,6 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "Quiénes son los lefebvrianos, el grupo ultraconservador excomulgado por el Vaticano luego de desafiar al papa León XIV ordenando a 4 obispos",
-      "summary": "La ordenación de cuatro nuevos obispos sin la autorización de León XIV profundiza la brecha con el Vaticano.",
-      "url": "https://www.bbc.com/mundo/articles/c05yv48m0dgo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 03 Dec 2026 16:19:50 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
       "title": "Por segundo año consecutivo, más venezolanos regresan a su país de los que emigran, según la OIM",
       "summary": "La directora general de la OIM, Amy Pope, fue recibida en Venezuela por la presidenta encargada Delcy Rodríguez y aseguró que la dinámica de la migración venezolana está cambiando.",
       "url": "https://www.bbc.com/mundo/articles/c95y1j5jn415o?at_medium=RSS&at_campaign=rss",
@@ -112,6 +96,54 @@
       "summary": "Su afición infantil por los roedores lo llevó a la idea de entrenar ratas para que detectaran minas terrestres ocultas que quedaban tras las guerras.",
       "url": "https://www.bbc.com/mundo/articles/c51k9p9yj4l3o?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 03 Dec 2026 10:42:53 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "El respaldo total de Trump al jefe de Nvidia conlleva un riesgo político considerable",
+      "summary": "El apoyo del presidente a Jensen Huang está en desacuerdo con muchos miembros de su partido, e incluso podría marcar su legado.",
+      "url": "https://www.bbc.com/mundo/articles/cw24edzp975ro?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 05 Dec 2026 16:18:06 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Cómo \"2+2=5\" se convirtió en un símbolo de libertad y poder",
+      "summary": "En este video recorremos el sorprendente viaje de una suma imposible que pasó de la filosofía a la literatura.",
+      "url": "https://www.bbc.com/mundo/watch/cm62pdnrvdvno?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 05 Dec 2026 16:11:22 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Monitoreo satelital de la ONU detecta emisiones de metano en basureros de La Paz y genera preocupación sanitaria",
+      "summary": "",
+      "url": "https://eldeber.com.bo/la-paz/monitoreo-satelital-onu-detecta-emisiones-metano-basureros-paz-genera-preocupacion-sanitaria_1796486536",
+      "published": "Sat, 05 Dec 2026 16:02:16 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Lectura y matemáticas, sugieren como las prioridades para revertir la crisis educativa en Bolivia",
+      "summary": "El director del Observatorio Plurinacional de Calidad Educativa (OPCE) advirtió que los resultados de la evaluación regional de la Unesco evidencian profundas brechas de aprendizaje. Planteó atender de inmediato las dificultades en lectura y matemáticas, además de revisar la formación docente y los planes curriculares",
+      "url": "https://eldeber.com.bo/pais/lectura-matematicas-sugieren-prioridades-revertir-crisis-educativa-bolivia_1796484947",
+      "published": "Sat, 05 Dec 2026 15:35:47 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Transparencia apunta al entorno de Achacollo y anuncia un rastreo financiero",
+      "summary": "El Gobierno sospecha que la exministra pudo realizar operaciones económicas a través de terceros. Las pesquisas serán coordinadas con la Fiscalía y la UIF, en el marco del caso Fondo Indígena.",
+      "url": "https://eldeber.com.bo/pais/transparencia-apunta-entorno-achacollo-anuncia-rastreo-financiero_1796484418",
+      "published": "Sat, 05 Dec 2026 15:26:58 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Lula postea en redes su encuentro con Rodrigo Paz y adelanta que éste acudirá a su posesión el  5 de enero",
+      "summary": "Uno de los principales temas del encuentro fue el mejoramiento de la infraestructura hidroviaria entre ambas naciones, con el propósito de facilitar la salida de la producción boliviana hacia el océano Atlántico y mejorar las condiciones para el abastecimiento de combustibles en Bolivia.",
+      "url": "https://eldeber.com.bo/pais/lula-postea-redes-encuentro-rodrigo-paz-adelanta-este-acudira-posesion-5-enero_1796484337",
+      "published": "Sat, 05 Dec 2026 15:25:37 GMT"
     },
     {
       "category": "Bolivia",
@@ -320,38 +352,6 @@
       "summary": "En el sector Tarumá se ejecutan labores de encauzamiento de aguas con maquinaria pesada, a fin de orientar el flujo hídrico, prevenir procesos erosivos y proteger la estructura de la carretera",
       "url": "https://eldeber.com.bo/santa-cruz/reponen-plataforma-tramo-santa-cruz-abapo-piden-circular-precaucion_1796437381",
       "published": "Sat, 05 Dec 2026 02:23:01 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "EEUU difunde imágenes de la mansión incautada a Sebastián Marset en Santa Cruz",
-      "summary": "La encargada de Negocios de Estados Unidos, Amanda Porter, visitó el inmueble y destacó la cooperación con el Gobierno de Rodrigo Paz. En marzo, las autoridades bolivianas reportaron que los bienes incautados al narcotraficante superaban los $us 15 millones",
-      "url": "https://eldeber.com.bo/santa-cruz/eeuu-difunde-imagenes-mansion-incautada-sebastian-marset-santa-cruz_1796436877",
-      "published": "Sat, 05 Dec 2026 02:14:37 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Bolivia acumula una inflación de 7,20 % entre enero y noviembre de este año",
-      "summary": "La variación positiva del 1,10 % registrada en noviembre se explica por el aumento de precios sobre todo en las divisiones de alimentos y bebidas no alcohólicas, muebles, bienes y servicios domésticos, alimentos y bebidas consumidos fuera del hogar, salud y vivienda y servicios básicos, entre otros",
-      "url": "https://eldeber.com.bo/economia/bolivia-acumula-inflacion-7-20-enero-noviembre-este-ano_1796436832",
-      "published": "Sat, 05 Dec 2026 02:13:52 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "La senadora Quiroga descarta la ampliación del estado de excepción",
-      "summary": "Por otro lado, la misma senadora afirma que el Presupuesto General del Estado 2027 será al menos tratado antes de concluir el 2026, puesto que ingresan a receso el 23 de diciembre y retornan en enero",
-      "url": "https://eldeber.com.bo/pais/senadora-quiroga-descarta-ampliacion-estado-excepcion_1796435342",
-      "published": "Sat, 05 Dec 2026 01:49:02 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Bloqueos continuarán este fin de semana y transportistas amenazan con convocar a un cabildo",
-      "summary": "Los transportistas abandonaron la reunión con el Ejecutivo en Santa Cruz y dieron plazo hasta el lunes para recibir una respuesta a sus demandas",
-      "url": "https://eldeber.com.bo/pais/bloqueos-continuaran-este-fin-semana-transportistas-amenazan-convocar-cabildo_1796434572",
-      "published": "Sat, 05 Dec 2026 01:36:12 GMT"
     },
     {
       "category": "Mundo",
