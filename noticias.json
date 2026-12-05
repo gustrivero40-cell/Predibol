@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T11:51:07.036372+00:00",
+  "updated": "2026-12-05T12:58:19.875384+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -36,14 +36,6 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "La controvertida clínica pública en Suecia que reevalúa diagnósticos de autismo y déficit de atención",
-      "summary": "Si bien muchos encuentran reconfortante un diagnóstico de TDAH o autismo, una clínica financiada por el gobierno en Suecia está reevaluando a aquellos que sienten que ese diagnóstico no los representa.",
-      "url": "https://www.bbc.com/mundo/articles/cqx2x7xzdeero?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 02 Dec 2026 10:45:52 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
       "title": "Las imágenes del macrojuicio que comenzó en El Salvador contra más de 500 presuntos miembros de la mara Barrio 18",
       "summary": "El proceso reúne a más de 560 acusados, entre ellos varios de los líderes históricos de las dos facciones de Barrio 18, los Sureños y los Revolucionarios. Organizaciones de derechos humanos cuestionan estos procesos colectivos",
       "url": "https://www.bbc.com/mundo/articles/cxvg21q0yjmyo?at_medium=RSS&at_campaign=rss",
@@ -56,14 +48,6 @@
       "summary": "Vox incorporó la \"remigración\" a su programa electoral, un concepto que gana terreno entre los movimientos de extrema derecha europeos. ¿Qué significa?",
       "url": "https://www.bbc.com/mundo/articles/cq23j17yg820o?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 01 Dec 2026 05:02:40 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "La maravilla de la naturaleza creada por el impacto de un meteorito gigante en Canadá",
-      "summary": "En Quebec, un anillo de agua rodea las montañas del cráter de Manicouagan y dibuja un \"ojo\" visible desde el espacio.",
-      "url": "https://www.bbc.com/mundo/articles/cwvg27rm3ez8o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 01 Dec 2026 00:54:11 GMT"
     },
     {
       "category": "Mundo",
@@ -128,6 +112,54 @@
       "summary": "Su afición infantil por los roedores lo llevó a la idea de entrenar ratas para que detectaran minas terrestres ocultas que quedaban tras las guerras.",
       "url": "https://www.bbc.com/mundo/articles/c51k9p9yj4l3o?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 03 Dec 2026 10:42:53 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Qué debes comer si tomaste alcohol de más y quieres minimizar los síntomas de la resaca",
+      "summary": "El principal consejo es beber menos alcohol si no quieres resaca. Pero en caso que eso sea inevitable, una buena alimentación puede reducir los efectos al día siguiente.",
+      "url": "https://www.bbc.com/mundo/articles/cm20qdev2xqyo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 05 Dec 2026 12:35:55 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Blooming recupera jugadores para recibir a Real Potosí",
+      "summary": "La academia volverá a contar con Richard Spenhay, Juan José González, Julio Vila y Gabriel Valverde, quienes cumplieron sus respectivas sanciones. Además, Danny Bejarano está en proceso de recuperación y podría reaparecer el lunes en el Tahuichi.",
+      "url": "https://eldeber.com.bo/deportes/blooming-recupera-jugadores-recibir-real-potosi_1796473696",
+      "published": "Sat, 05 Dec 2026 12:28:16 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Oriente visita a FC Universitario con la clasificación internacional asegurada",
+      "summary": "El equipo refinero jugará este sábado desde las 15:30 en el estadio Félix Capriles de Cochabamba. Recupera a Francisco López, Dico Roca y Joel Bernal, pero tendrá dos bajas por lesión.",
+      "url": "https://eldeber.com.bo/deportes/oriente-visita-fc-universitario-clasificacion-internacional-asegurada_1796473480",
+      "published": "Sat, 05 Dec 2026 12:24:40 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "San Juan quiere dar el salto a Primera ante Mineros en el Tahuichi",
+      "summary": "El equipo cruceño recibe este sábado a Mineros de Potosí, desde las 15:00, en el estadio Tahuichi Aguilera. Tras el 2-2 en la ida, necesita ganar para conquistar la Copa Simón Bolívar y conseguir el ascenso directo.",
+      "url": "https://eldeber.com.bo/deportes/san-juan-quiere-dar-salto-primera-mineros-tahuichi_1796473419",
+      "published": "Sat, 05 Dec 2026 12:23:39 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Por qué Trump otorgó un indulto póstumo a la estrella del jazz Billie Holiday",
+      "summary": "El indulto de Trump a Billie Holiday llega casi 80 años después de que la cantante de jazz fuera condenada por posesión de narcóticos.",
+      "url": "https://www.bbc.com/mundo/articles/c83vg7de6r49o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 05 Dec 2026 12:13:19 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "\"Dicen que soy la Alexander von Humboldt brasileña\": la científica que descubrió 6 especies de tamanduá, un oso hormiguero de América del Sur",
+      "summary": "Bióloga e médica veterinária Flávia Miranda é uma das referências internacionais em estudos com xenartros (tamanduás, preguiças e tatus) e acaba de ganhar um prêmio no Reino Unido. Em entrevista à BBC News Brasil, ela destaca as principais ameaças a esses animais.",
+      "url": "https://www.bbc.com/mundo/articles/c6kgr3jrkvy2o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 05 Dec 2026 11:54:13 GMT"
     },
     {
       "category": "Mundo",
@@ -306,30 +338,6 @@
       "published": "Fri, 04 Dec 2026 23:18:34 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "El refugio de Achacollo en Brasil complica su extradición a Bolivia",
-      "summary": "La aprehensión de la ex ministra de Desarrollo Rural y Tierras, Nemesia Achacollo, en Brasil no significa que su retorno sea inmediato. Su eventual extradición dependerá de las gestiones diplomáticas y judiciales que realice el Estado de Bolivia",
-      "url": "https://eldeber.com.bo/pais/refugio-achacollo-brasil-complica-extradicion-bolivia_1796425613",
-      "published": "Fri, 04 Dec 2026 23:06:53 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Edwin Almendras es el nuevo presidente del Tribunal Agroambiental y asumirá en enero de 2027",
-      "summary": "De esa forma, las tres instituciones del Órgano Judicial: el Tribunal Supremo de Justicia, Tribunal Agroambiental y Consejo de la Magistratura ya tienen nuevos presidentes",
-      "url": "https://eldeber.com.bo/pais/edwin-almendras-nuevo-presidente-tribunal-agroambiental-asumira-enero-2027_1796425426",
-      "published": "Fri, 04 Dec 2026 23:03:46 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Diésel: dirigentes del transporte federado y la Confederación de Chóferes retoman el diálogo con el gobierno",
-      "summary": "La cita se desarrolla este viernes, en instalaciones de YPFB, de la capital cruceña y busca una solución al problema del precio del diésel",
-      "url": "https://eldeber.com.bo/santa-cruz/diesel-dirigentes-transporte-federado-confederacion-choferes-retoman-dialogo_1796424235",
-      "published": "Fri, 04 Dec 2026 22:43:55 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "Una avioneta sobrevuela La Habana y lanza panfletos contra el gobierno cubano, que lo califica como \"una clara provocación contrarrevolucionaria\"",
@@ -424,14 +432,6 @@
       "summary": "El tema migratorio fue clave durante la campaña electoral en España y Vox ya adelantó que sus líneas clave serán la \"prioridad nacional\" y la \"remigración\".",
       "url": "https://www.bbc.com/mundo/articles/ck24e6dmjdglo?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 04 Dec 2026 05:01:09 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "\"Finalmente vuelvo a casa\": el excandidato opositor Edmundo González regresa a Venezuela tras exiliarse en España luego de las elecciones presidenciales de 2024",
-      "summary": "Edmundo González reconoció los cambios registrados en Venezuela tras la captura de Nicolás Maduro y Cilia Flores el pasado 3 de enero en un ataque militar de Estados Unidos.",
-      "url": "https://www.bbc.com/mundo/articles/cmlyd9nyw34xo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 04 Dec 2026 02:41:27 GMT"
     },
     {
       "category": "Mundo",
