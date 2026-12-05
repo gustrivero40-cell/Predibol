@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T23:53:16.685644+00:00",
+  "updated": "2026-12-05T01:17:54.929491+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -24,14 +24,6 @@
       "summary": "El caso ha sacado a la luz un drama que, solo en el país norteamericano, afecta a más de 5,4 millones de niños al año, según datos de la OCDE.",
       "url": "https://www.bbc.com/mundo/articles/ckzd9g23m053o?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 02 Dec 2026 16:31:44 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "Cómo el fallecido magnate Warren Buffett se convirtió en el \"inversor más exitoso del mundo\"",
-      "summary": "El filántropo estadounidense apodado el \"Sabio de Omaha\", por su perspicacia en las inversiones, instó a sus colegas multimillonarios a donar gran parte de su fortuna.",
-      "url": "https://www.bbc.com/mundo/articles/cm0rk94lpqv2o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 02 Dec 2026 14:49:39 GMT"
     },
     {
       "category": "Mundo",
@@ -156,6 +148,46 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
+      "title": "Paz exige que Achacollo, Ferreira y Zavaleta respondan por casos de corrupción",
+      "summary": "El presidente se pronunció tras la aprehensión de la exministra Nemesia Achacollo en Brasil y la detención domiciliaria del exministro Reymi Ferreira por el caso de los radares. Afirmó que la Justicia debe establecer responsabilidades y evitar que estos hechos queden impunes",
+      "url": "https://eldeber.com.bo/pais/paz-exige-achacollo-ferreira-zavaleta-respondan-casos-corrupcion_1796432089",
+      "published": "Sat, 05 Dec 2026 00:54:49 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Abby Choi, la joven millonaria asesinada por la familia de su exmarido en un caso que conmociona a Hong Kong",
+      "summary": "Tras el divorcio, Choi siguió manteniendo a la familia de su exmarido, pero la relación se deterioró cuando quiso vender el apartamento de lujo donde vivían sus exsuegros.",
+      "url": "https://www.bbc.com/mundo/articles/c862pd331w6qo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 05 Dec 2026 00:17:02 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Justicia rechaza liberar a Fernando Cerimedo, seguirá en Chonchocoro",
+      "summary": "El exasesor presidencial deberá continuar con detención preventiva en Chonchocoro, mientras se resuelve la apelación presentada por su abogada. La defensa cuestiona que el juez haya rechazado la cesación pese a que dos testigos cuya declaración estaba pendiente ya comparecieron ante la Fiscalía",
+      "url": "https://eldeber.com.bo/la-paz/justicia-rechaza-liberar-fernando-cerimedo-seguira-chonchocoro_1796429535",
+      "published": "Sat, 05 Dec 2026 00:12:15 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Diésel: \"no es una ruptura del diálogo\", aclaró el ministro Zamora, tras reunirse con los transportistas",
+      "summary": "Después de casi cinco horas de reunión, el diálogo entre el gobierno nacional y los transportistas no llegó a buen puerto. Se dieron plazo hasta el lunes",
+      "url": "https://eldeber.com.bo/pais/diesel-no-puede-dar-precio-fijo-reitero-ministro-defensa-dialogo-transportistas_1796429286",
+      "published": "Sat, 05 Dec 2026 00:08:06 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Oruro se une contra los decretos recientemente emitidos por el gobierno",
+      "summary": "La Central Obrera Departamental (COD), junto a organizaciones cívicas, vecinales, gremiales, de salud, transporte y sectores sindicales de Oruro, anunció medidas de presión contra el Gobierno. David Villca dio un ultimátum al presidente y aseguró que ese departamento está unido para enfrentar las políticas económicas del Ejecutivo",
+      "url": "https://eldeber.com.bo/pais/oruro-une-decretos-recientemente-emitidos-gobierno_1796428172",
+      "published": "Fri, 04 Dec 2026 23:49:32 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
       "title": "\"No hemos quedado en nada\", dice Lucio Gómez y da plazo al gobierno nacional hasta el lunes",
       "summary": "Entre tanto, las medidas de presión se mantienen, tanto los bloqueos como el paro indefinido, según informaron.",
       "url": "https://eldeber.com.bo/pais/no-hemos-quedado-nada-dice-lucio-gomez-da-plazo-gobierno-nacional-lunes_1796427497",
@@ -180,7 +212,7 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Edwin Almendras, el nuevo presidente del Tribunal Agroambiental y asumirá en enero de 2027",
+      "title": "Edwin Almendras es el nuevo presidente del Tribunal Agroambiental y asumirá en enero de 2027",
       "summary": "De esa forma, las tres instituciones del Órgano Judicial: el Tribunal Supremo de Justicia, Tribunal Agroambiental y Consejo de la Magistratura ya tienen nuevos presidentes",
       "url": "https://eldeber.com.bo/pais/edwin-almendras-nuevo-presidente-tribunal-agroambiental-asumira-enero-2027_1796425426",
       "published": "Fri, 04 Dec 2026 23:03:46 GMT"
@@ -292,42 +324,10 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Instalan audiencia de ‘Payo’, requerido por EEUU y mencionado en el caso Marset",
-      "summary": "David P. T. fue presentado ante un juez después de ser aprehendido en un departamento del segundo anillo de Santa Cruz, donde la Policía encontró dos escopetas y municiones. La Fiscalía informó que tiene una notificación con sello rojo del FBI y varios procesos penales abiertos",
-      "url": "https://eldeber.com.bo/santa-cruz/instalan-audiencia-payo-requerido-eeuu-mencionado-caso-marset_1796416972",
-      "published": "Fri, 04 Dec 2026 20:42:52 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
       "title": "A chicotazos: Choferes son castigados para circular en Tres Cruces",
       "summary": "En el quinto día de paro indefinido por el precio del diésel, los transportistas cumplen bloqueos en distintas regiones del país, pese a la convocatoria del Gobierno a dialogar para hallar una solución.",
       "url": "https://eldeber.com.bo/pais/chicotazos-choferes-castigados-circular-tres-cruces_1796416486",
       "published": "Fri, 04 Dec 2026 20:34:46 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Piden anular el Gremio-Mirassol por un posible pacto para evitar el descenso",
-      "summary": "La denuncia fue presentada ante el Tribunal de Justicia Deportiva de Brasil, que deberá analizar las pruebas sobre una posible conducta antideportiva. Si se comprueba la irregularidad, Grêmio podría perder los puntos y descender a segunda división.",
-      "url": "https://eldeber.com.bo/deportes/piden-anular-gremio-mirassol-posible-pacto-evitar-descenso_1796416388",
-      "published": "Fri, 04 Dec 2026 20:33:32 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Juan Pablo Velasco presenta hoja de ruta para importar diésel y reducir el rol de YPFB",
-      "summary": "La propuesta contempla siete ejes fundamentales entre los que se destaca abrir el mercado a operadores privados para que se encarguen de la importación del carburante bajo un respaldo técnico, económico y jurídica",
-      "url": "https://eldeber.com.bo/santa-cruz/juan-pablo-velasco-presenta-hoja-ruta-importar-diesel-reducir-rol-ypfb_1796416369",
-      "published": "Fri, 04 Dec 2026 20:32:49 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Diputado Zegarra pide a ministro Oviedo intervenir una comunidad por presencia de grupos armados",
-      "summary": "Según Zegarra, se encuentran en su mayoría colombianos, uruguayos y argentinos con uniformes camuflados y armas de grueso calibre",
-      "url": "https://eldeber.com.bo/pais/diputado-zegarra-pide-ministro-oviedo-intervenir-comunidad-presencia-grupos-armados_1796416242",
-      "published": "Fri, 04 Dec 2026 20:30:42 GMT"
     },
     {
       "category": "Bolivia",
