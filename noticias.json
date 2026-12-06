@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T21:46:38.413637+00:00",
+  "updated": "2026-12-06T22:44:49.920733+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -56,6 +56,46 @@
       "summary": "Su afición infantil por los roedores lo llevó a la idea de entrenar ratas para que detectaran minas terrestres ocultas que quedaban tras las guerras.",
       "url": "https://www.bbc.com/mundo/articles/c51k9p9yj4l3o?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 03 Dec 2026 10:42:53 GMT"
+    },
+    {
+      "category": "Deportes",
+      "source": "EL DEBER",
+      "title": "Bolívar está a un paso de conquistar el título de la temporada",
+      "summary": "La Academia paceña venció por 2-1 a Aurora en el Hernando Siles y llegó a los 67 puntos. Una victoria el próximo domingo ante San Antonio, en Cochabamba, le permitirá coronarse campeón del fútbol boliviano.",
+      "url": "https://eldeber.com.bo/deportes/bolivar-esta-paso-conquistar-titulo-temporada_1796595820",
+      "published": "Sun, 06 Dec 2026 22:24:26 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Tarija: Buses de pasajeros retomaron los viajes al norte del país",
+      "summary": "Más de 15 empresas de transporte reanudaron los viajes desde Tarija hacia Cochabamba, La Paz, Oruro, Sucre y otras ciudades, luego de cinco días de paro indefinido.",
+      "url": "https://eldeber.com.bo/pais/tarija-buses-pasajeros-retomaron-viajes-norte-pais_1796595545",
+      "published": "Sun, 06 Dec 2026 22:19:05 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Always Ready goleó a GV San José y llevará la definición del título hasta la última fecha",
+      "summary": "El equipo alteño se impuso por 5-0 ante un GV San José que ya había perdido la categoría y se mantiene en la pelea por el campeonato. Álvaro Quiroga, por partida doble, Juan Godoy (2) y Carmelo Algarañaz marcaron los goles. Con 67 puntos, los dirigidos por el cuadro alteño siguen a la caza de Bolívar, que también ganó y llega como líder a la última jornada.",
+      "url": "https://eldeber.com.bo/deportes/always-ready-goleo-gv-san-jose-llevara-definicion-titulo-ultima-fecha_1796595489",
+      "published": "Sun, 06 Dec 2026 22:18:09 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Hidrovía, trenes y cielos abiertos: Bolivia alista su agenda logística",
+      "summary": "El encuentro presidencial de Urupabol, previsto para el 14 de diciembre en Tarija, abordará la conexión comercial con el Atlántico. El Gobierno también anuncia avances para ampliar la oferta de aerolíneas y reforzar la flota de BoA.",
+      "url": "https://eldeber.com.bo/economia/hidrovia-trenes-cielos-abiertos-bolivia-alista-agenda-logistica_1796594558",
+      "published": "Sun, 06 Dec 2026 22:02:38 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Vientos fuertes, lluvias y temperaturas de hasta 37 °C, así será el clima en Santa Cruz esta semana",
+      "summary": "Esta nueva semana en Santa Cruz tendrá calor intenso, elevada humedad y lluvias. Las precipitaciones serán más fuertes durante el fin de semana.",
+      "url": "https://eldeber.com.bo/santa-cruz/lluvias-vientos-fuertes-temperaturas-37-c-asi-sera-clima-santa-cruz-esta-semana_1796594505",
+      "published": "Sun, 06 Dec 2026 22:01:45 GMT"
     },
     {
       "category": "Bolivia",
@@ -228,14 +268,6 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "\"Se me ha crucificado\": Bascopé renuncia tras ola de críticas por sus dichos misóginos",
-      "summary": "El abogado anunció su dimisión en una rueda de prensa en el Ministerio de Trabajo. Admitió que se equivocó, pero atribuyó a algunos sectores un afán de venganza. Pidió disculpas a la gobernadora de Pando y destacó el liderazgo de la vicegobernadora cruceña.",
-      "url": "https://eldeber.com.bo/pais/bascope-renuncia-ola-criticas-dichos-mujeres_1796574264",
-      "published": "Sun, 06 Dec 2026 16:24:24 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
       "title": "\"Del eco-turismo al ego-turismo\": el desplome de visitantes en Tulum y cómo este paraíso mexicano busca renovarse en plena crisis",
       "summary": "La sobreoferta de preventas sin liquidez, los fraudes, las clausuras ambientales y la caída del turismo dejaron cientos de obras inconclusas por falta de capital y rentabilidad.",
       "url": "https://eldeber.com.bo/bbc/eco-turismo-ego-turismo-desplome-visitantes-tulum-este-paraiso-mexicano-busca-renovarse-plena-crisis_1796573051",
@@ -252,42 +284,10 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Verstappen gana en Abu Dabi y cierra la temporada de la F1 con una victoria",
-      "summary": "El neerlandés se impuso en Yas Marina por delante de Oscar Piastri y Andrea Kimi Antonelli, en la última carrera del Mundial de Fórmula Uno",
-      "url": "https://eldeber.com.bo/deportes/verstappen-gana-abu-dabi-cierra-temporada-f1-victoria_1796572366",
-      "published": "Sun, 06 Dec 2026 15:52:58 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
       "title": "Opositores María Corina Machado y Edmundo González Urrutia regresan a Venezuela.",
       "summary": "Ambos abandonaron el país, perseguidos, tras unas elecciones en las que defendieron el triunfo de González Urrutia, acusando al entonces gobierno de Nicolás Maduro de fraude electoral.",
       "url": "https://eldeber.com.bo/rfi/opositores-maria-corina-machado-edmundo-gonzalez-urrutia-regresan-venezuela_1796571567",
       "published": "Sun, 06 Dec 2026 15:39:27 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Encapuchados armados asaltan la vivienda de una exfiscal en el Plan Tres Mil",
-      "summary": "Los asaltantes se llevaron Bs 1.500 y cinco teléfonos celulares. De acuerdo con la declaración de la exfiscal, los sujetos serían presuntamente de nacionalidad brasileña",
-      "url": "https://eldeber.com.bo/santa-cruz/encapuchados-armados-asaltan-vivienda-exfiscal-plan-tres-mil_1796570248",
-      "published": "Sun, 06 Dec 2026 15:17:28 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Ministro Zamora desahucia la propuesta de diésel a Bs 14,90 planteada por 'JP'",
-      "summary": "El ministro de Obras Públicas considera inviable la propuesta del gobernador cruceño. El Ejecutivo está dispuesto a revisar la fórmula que determina el precio del carburante, pero descarta abrogar el Decreto Supremo 5716.",
-      "url": "https://eldeber.com.bo/pais/ministro-zamora-desahucia-propuesta-diesel-bs-14-90-planteada-jp_1796569473",
-      "published": "Sun, 06 Dec 2026 15:04:33 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Conflicto por el diésel: hay 3 puntos de bloqueo, todos en Santa Cruz",
-      "summary": "El Gobierno y los transportistas vuelven al diálogo este lunes, mientras sectores de los interculturales exigen la anulación del Decreto 5716 y el mecanismo que fija el precio del diésel, aseguran que la medida no es política",
-      "url": "https://eldeber.com.bo/pais/conflicto-diesel-registran-tres-puntos-bloqueo-todos-santa-cruz_1796567952",
-      "published": "Sun, 06 Dec 2026 14:39:12 GMT"
     },
     {
       "category": "Mundo",
