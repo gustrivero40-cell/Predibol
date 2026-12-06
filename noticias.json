@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T14:53:35.959741+00:00",
+  "updated": "2026-12-06T15:44:42.212988+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -76,7 +76,23 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Conflicto por el diésel: se registran 3 puntos de bloqueo, todos en Santa Cruz",
+      "title": "Encapuchados armados asaltan la vivienda de una exfiscal en el Plan Tres Mil",
+      "summary": "Los asaltantes se llevaron Bs 1.500 y cinco teléfonos celulares. De acuerdo con la declaración de la exfiscal, los sujetos serían presuntamente de nacionalidad brasileña",
+      "url": "https://eldeber.com.bo/santa-cruz/encapuchados-armados-asaltan-vivienda-exfiscal-plan-tres-mil_1796570248",
+      "published": "Sun, 06 Dec 2026 15:17:28 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Ministro Zamora desahucia la propuesta de diésel a Bs 14,90 planteada por 'JP'",
+      "summary": "El ministro de Obras Públicas considera inviable la propuesta del gobernador cruceño. El Ejecutivo está dispuesto a revisar la fórmula que determina el precio del carburante, pero descarta abrogar el Decreto Supremo 5716.",
+      "url": "https://eldeber.com.bo/pais/ministro-zamora-desahucia-propuesta-diesel-bs-14-90-planteada-jp_1796569473",
+      "published": "Sun, 06 Dec 2026 15:04:33 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Conflicto por el diésel: hay 3 puntos de bloqueo, todos en Santa Cruz",
       "summary": "El Gobierno y los transportistas vuelven al diálogo este lunes, mientras sectores de los interculturales exigen la anulación del Decreto 5716 y el mecanismo que fija el precio del diésel, aseguran que la medida no es política",
       "url": "https://eldeber.com.bo/pais/conflicto-diesel-registran-tres-puntos-bloqueo-todos-santa-cruz_1796567952",
       "published": "Sun, 06 Dec 2026 14:39:12 GMT"
@@ -290,14 +306,6 @@
       "published": "Sat, 05 Dec 2026 23:57:16 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Hallan refugio de ‘topos’ equipado bajo un puente y vecinos denuncian robos",
-      "summary": "Un operativo municipal descubrió conexiones eléctricas, electrodomésticos, autopartes y armas bajo el cuarto anillo y avenida Piraí. Vecinos denuncian robos y reclaman acciones para frenar la inseguridad",
-      "url": "https://eldeber.com.bo/santa-cruz/hallan-refugio-topos-equipado-puente-vecinos-denuncian-robos_1796514441",
-      "published": "Sat, 05 Dec 2026 23:47:21 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "Los gráficos que muestran cómo Nvidia se convirtió en una máquina de hacer dinero valorada en billones de dólares",
@@ -312,14 +320,6 @@
       "summary": "El excomandante del Ejército de EE.UU y autor del ataque en Fort Hood, fue ejecutado este sábado a las 19:00 GMT, en la misma base militar de Texas donde, en 2009, mató a 13 soldados desarmados e hirió a decenas más.",
       "url": "https://www.bbc.com/mundo/articles/cmgrez1dkq4po?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 05 Dec 2026 20:44:07 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Nuevo rumbo en relaciones con EEUU",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/nuevo-rumbo-relaciones-eeuu_1796493226",
-      "published": "Sat, 05 Dec 2026 17:53:46 GMT"
     },
     {
       "category": "Mundo",
