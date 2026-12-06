@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T17:44:10.656574+00:00",
+  "updated": "2026-12-06T18:47:35.323839+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -60,18 +60,42 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "\"Las empresas no están preparadas\": cómo la menopausia lleva a mujeres latinoamericanas a dejar sus empleos en la cima de sus carreras",
-      "summary": "\"No es el embarazo sino la menopausia donde las mujeres dejan de trabajar\", nos dice una trabajadora. Y la realidad es que ignorar la menopausia tiene un costo económico.",
-      "url": "https://www.bbc.com/mundo/articles/cm930n75gjgzo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 03 Dec 2026 12:12:26 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
       "title": "El monje budista que entrenó a ratas \"superestrella\" para detectar minas terrestres",
       "summary": "Su afición infantil por los roedores lo llevó a la idea de entrenar ratas para que detectaran minas terrestres ocultas que quedaban tras las guerras.",
       "url": "https://www.bbc.com/mundo/articles/c51k9p9yj4l3o?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 03 Dec 2026 10:42:53 GMT"
+    },
+    {
+      "category": "Deportes",
+      "source": "EL DEBER",
+      "title": "Real Madrid deja escapar puntos ante el Athletic",
+      "summary": "El equipo blanco rescató un empate 1-1 en San Mamés pese a jugar con diez desde el minuto 31. Ahora está a ocho puntos del líder de LaLiga.",
+      "url": "https://eldeber.com.bo/deportes/real-madrid-deja-escapar-puntos-athletic_1796581651",
+      "published": "Sun, 06 Dec 2026 18:27:31 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "“Le querían cortar el dedo a mi hija”, el dramático relato de una exfiscal tras el asalto a su familia",
+      "summary": "La exfiscal contó que cinco hombres armados ingresaron a su vivienda durante la madrugada y amenazaron a sus hijos menores exigiendo dinero. Su esposo sufrió golpes en la cabeza y las costillas, y su hermana resultó herida en una mano",
+      "url": "https://eldeber.com.bo/santa-cruz/le-querian-cortar-dedo-hija-dramatico-relato-exfiscal-asalto-familia_1796580058",
+      "published": "Sun, 06 Dec 2026 18:00:58 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "\"Hay una doble moral\" y \"me voy porque asumo mi error\": las 7 frases en la renuncia de Bascopé",
+      "summary": "Williams Bascopé anunció este domingo 6 de diciembre su renuncia al cargo de ministro de Trabajo, Empleo y Previsión Social, tras la ola de cuestionamientos y pedidos de destitución que generaron sus declaraciones sobre las mujeres, calificadas de machistas y misóginas por diferentes sectores de la sociedad boliviana.",
+      "url": "https://eldeber.com.bo/pais/hay-doble-moral-me-voy-porque-asumo-error-7-frases-renuncia-bascope_1796579952",
+      "published": "Sun, 06 Dec 2026 17:59:12 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Irán permitirá a las mujeres conducir motocicletas, solo si usan hiyab",
+      "summary": "Teherán ha puesto en marcha un programa que permite a las mujeres obtener un permiso de conducir motocicletas, sujeto a condiciones impuestas por la policía.",
+      "url": "https://www.bbc.com/mundo/articles/c6x294ljjz57o?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 06 Dec 2026 17:46:49 GMT"
     },
     {
       "category": "Bolivia",
@@ -242,14 +266,6 @@
       "published": "Sun, 06 Dec 2026 11:57:05 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "7 lecciones de Warren Buffett, el magnate que comenzó a invertir a los 11 años y se retiró con una fortuna de más de US$150 mil millones",
-      "summary": "El multimillonario y filántropo estadounidense Warren Buffett, que falleció el martes a los 96 años, fue considerado por muchos el mayor creador de riqueza del mundo",
-      "url": "https://eldeber.com.bo/bbc/7-lecciones-warren-buffett-magnate-comenzo-invertir-11-anos-retiro-fortuna-us-150-mil-millones_1796554532",
-      "published": "Sun, 06 Dec 2026 10:55:32 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "7 lecciones de Warren Buffett, el magnate que comenzó a invertir a los 11 años y se retiró con una fortuna de más de US$150 mil millones",
@@ -296,22 +312,6 @@
       "summary": "Un estudio revela que la subsidencia en ciudades como Lagos y Alejandría avanza más rápido de lo que se pensaba.",
       "url": "https://www.bbc.com/mundo/articles/cwp9d84x93v0o?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 06 Dec 2026 04:17:25 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Haití recupera zonas estratégicas con apoyo militar de El Salvador",
-      "summary": "La ofensiva permitió recuperar instalaciones energéticas, militares y espacios públicos. El despliegue de 2.500 soldados salvadoreños despierta expectativas entre los haitianos, pero también cuestionamientos de derechos",
-      "url": "https://eldeber.com.bo/mundo/haiti-recupera-zonas-estrategicas-apoyo-militar-salvador_1796519264",
-      "published": "Sun, 06 Dec 2026 01:07:44 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Paz alista cumbre en Tarija  y viajes a Brasil y Panamá",
-      "summary": "La agenda internacional del mandatario prioriza la integración regional, la apertura de mercados e inversiones",
-      "url": "https://eldeber.com.bo/pais/paz-alista-cumbre-tarija-viajes-brasil-panama_1796518964",
-      "published": "Sun, 06 Dec 2026 01:02:44 GMT"
     },
     {
       "category": "Mundo",
