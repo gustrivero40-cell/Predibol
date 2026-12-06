@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T13:59:54.623051+00:00",
+  "updated": "2026-12-06T14:53:35.959741+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -74,12 +74,68 @@
       "published": "Thu, 03 Dec 2026 10:42:53 GMT"
     },
     {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Conflicto por el diésel: se registran 3 puntos de bloqueo, todos en Santa Cruz",
+      "summary": "El Gobierno y los transportistas vuelven al diálogo este lunes, mientras sectores de los interculturales exigen la anulación del Decreto 5716 y el mecanismo que fija el precio del diésel, aseguran que la medida no es política",
+      "url": "https://eldeber.com.bo/pais/conflicto-diesel-registran-tres-puntos-bloqueo-todos-santa-cruz_1796567952",
+      "published": "Sun, 06 Dec 2026 14:39:12 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Paz llega a Charagua para negociar el 50/50 con las autonomías indígenas",
+      "summary": "Bolivia cuenta con nueve gobiernos autónomos indígenas. El encuentro forma parte de las negociaciones que impulsa el Ejecutivo para redistribuir los recursos fiscales y las competencias del Estado.",
+      "url": "https://eldeber.com.bo/pais/paz-llega-charagua-negociar-50-50-autonomias-indigenas_1796567387",
+      "published": "Sun, 06 Dec 2026 14:29:47 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Guabirá recibe a ABB obligado a ganar para seguir soñando con un premio internacional",
+      "summary": "El equipo azucarero jugará este domingo, desde las 16:00, en el estadio Gilberto Parada de Montero. Leo Égüez confía en su plantel para conseguir el objetivo en las dos últimas fechas.",
+      "url": "https://eldeber.com.bo/deportes/guabira-recibe-abb-obligado-ganar-seguir-sonando-premio-internacional_1796566386",
+      "published": "Sun, 06 Dec 2026 14:13:06 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "La Gobernación pide cerrar el caso Motacucito y defenderá a investigadores",
+      "summary": "Una testigo confirmó ante la Policía que la comunidad autorizó el retiro de la pieza paleontológica. Los científicos garantizan su devolución una vez concluidos los estudios.",
+      "url": "https://eldeber.com.bo/pais/gobernacion-pide-cerrar-caso-motacucito-defendera-investigadores_1796566235",
+      "published": "Sun, 06 Dec 2026 14:10:35 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Always Ready está obligado a ganarle a GV San José para seguir en la pelea por el título",
+      "summary": "El Millonario recibirá este domingo al descendido equipo orureño, desde las 16:00, en el estadio Municipal de El Alto. Comparte la cima con Bolívar, pero necesita sumar de a tres para mantener sus aspiraciones de campeonato.",
+      "url": "https://eldeber.com.bo/deportes/always-ready-esta-obligado-ganar-seguir-pelea_1796565874",
+      "published": "Sun, 06 Dec 2026 14:05:38 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Garibay desafió la lluvia y completó la Maratón de Valencia",
+      "summary": "El fondista boliviano recorrió los 42,195 kilómetros en territorio español, en una competencia marcada por la lluvia. Su registro quedó por encima de su mejor marca personal, que también es récord nacional.",
+      "url": "https://eldeber.com.bo/deportes/garibay-desafio-lluvia-completo-maraton-valencia_1796565564",
+      "published": "Sun, 06 Dec 2026 13:59:24 GMT"
+    },
+    {
       "category": "Deportes",
       "source": "EL DEBER",
       "title": "Bolívar no quiere ceder terreno en la lucha por el título",
       "summary": "La Academia recibirá este domingo al equipo valluno en el Hernando Siles, desde las 16:00, con la obligación de sumar tres puntos para mantenerse en la cima y dar otro paso hacia la conquista del campeonato.",
       "url": "https://eldeber.com.bo/deportes/bolivar-no-quiere-ceder-terreno-lucha-titulo_1796565009",
       "published": "Sun, 06 Dec 2026 13:50:09 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Envían a la cárcel a dos ex fiscales de Beni por favorecer a investigados en caso de $us 513.000",
+      "summary": "Ambos exfiscales son investigados por las resoluciones de sobreseimiento que favorecieron a los implicados en el proceso por el millonario decomiso de divisas",
+      "url": "https://eldeber.com.bo/beni/envian-carcel-dos-ex-fiscales-beni-favorecer-investigados-caso-us-513-000_1796564521",
+      "published": "Sun, 06 Dec 2026 13:42:01 GMT"
     },
     {
       "category": "Bolivia",
@@ -96,6 +152,14 @@
       "summary": "Más de 100 aficionados viajaron a Interlagos junto a Travelero. Las reservas para la edición de 2027 ya están abiertas",
       "url": "https://eldeber.com.bo/te-puede-interesar/asi-vivieron-ronico-capi-formula-1-sao-paulo-travelero-events_1796563638",
       "published": "Sun, 06 Dec 2026 13:27:18 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "\"Una tremenda decisión\": la conmovedora historia de cómo el actor Ian Charleson interpretó a Hamlet mientras moría de sida",
+      "summary": "La película Elsinore, que podría ser candidata al Oscar, cuenta la historia de la última gran interpretación del protagonista de \"Carros de fuego\" antes de su muerte a los 40 años.",
+      "url": "https://eldeber.com.bo/bbc/tremenda-decision-conmovedora-historia-actor-ian-charleson-interpreto-hamlet-mientras-moria-sida_1796558229",
+      "published": "Sun, 06 Dec 2026 11:57:09 GMT"
     },
     {
       "category": "Mundo",
@@ -160,22 +224,6 @@
       "summary": "Un estudio revela que la subsidencia en ciudades como Lagos y Alejandría avanza más rápido de lo que se pensaba.",
       "url": "https://www.bbc.com/mundo/articles/cwp9d84x93v0o?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 06 Dec 2026 04:17:25 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Jair Bolsonaro recibe el alta tras dos semanas hospitalizado y vuelve a prisión domiciliaria",
-      "summary": "Tras 16 días internado por una obstrucción intestinal y una neumonía, el expresidente brasileño continuará bajo atención médica en su domicilio, donde cumple una condena de 27 años por golpismo.",
-      "url": "https://eldeber.com.bo/mundo/jair-bolsonaro-recibe-alta-dos-semanas-hospitalizado-vuelve-prision-domiciliaria_1796525308",
-      "published": "Sun, 06 Dec 2026 02:48:33 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Una explosión por presunta fuga de gas deja a una mujer con el 80% del cuerpo quemado en Santa Cruz",
-      "summary": "El hecho ocurrió en un departamento de la zona norte de Santa Cruz de la Sierra. Dos mujeres quedaron gravemente heridas y con quemaduras. La cocina del departamento alquilado quedó completamente destruida.",
-      "url": "https://eldeber.com.bo/santa-cruz/explosion-fuga-gas-dejo-mujer-80-cuerpo-quemado-santa-cruz_1796524562",
-      "published": "Sun, 06 Dec 2026 02:36:02 GMT"
     },
     {
       "category": "Bolivia",
@@ -272,54 +320,6 @@
       "summary": "",
       "url": "https://eldeber.com.bo/opinion/nuevo-rumbo-relaciones-eeuu_1796493226",
       "published": "Sat, 05 Dec 2026 17:53:46 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Cara a cara",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/cara-cara_1796493033",
-      "published": "Sat, 05 Dec 2026 17:50:33 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Bolivia ante la fractura del Mercosur",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/bolivia-fractura-mercosur_1796492015",
-      "published": "Sat, 05 Dec 2026 17:33:35 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "El andamiaje de la corrupción",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/andamiaje-corrupcion_1796491679",
-      "published": "Sat, 05 Dec 2026 17:27:59 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Los secretos de tu empresa en manos de la IA",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/secretos-empresa-manos-ia_1796491435",
-      "published": "Sat, 05 Dec 2026 17:23:55 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Bandas de precios y una alcancía para el diésel",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/bandas-precios-alcancia-diesel_1796491181",
-      "published": "Sat, 05 Dec 2026 17:19:41 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Bolivia en el Mercosur: ¡ya entramos, ahora hay que cumplir!",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/bolivia-mercosur-entramos-ahora-hay-cumplir_1796490957",
-      "published": "Sat, 05 Dec 2026 17:15:57 GMT"
     },
     {
       "category": "Mundo",
