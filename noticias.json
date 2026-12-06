@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T02:52:19.028518+00:00",
+  "updated": "2026-12-06T03:56:34.171794+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -88,6 +88,14 @@
       "summary": "Su afición infantil por los roedores lo llevó a la idea de entrenar ratas para que detectaran minas terrestres ocultas que quedaban tras las guerras.",
       "url": "https://www.bbc.com/mundo/articles/c51k9p9yj4l3o?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 03 Dec 2026 10:42:53 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Jair Bolsonaro recibe el alta tras dos semanas hospitalizado y vuelve a prisión domiciliaria",
+      "summary": "Tras 16 días internado por una obstrucción intestinal y una neumonía, el expresidente brasileño continuará bajo atención médica en su domicilio, donde cumple una condena de 27 años por golpismo.",
+      "url": "https://eldeber.com.bo/mundo/jair-bolsonaro-recibe-alta-dos-semanas-hospitalizado-vuelve-prision-domiciliaria_1796525308",
+      "published": "Sun, 06 Dec 2026 02:48:33 GMT"
     },
     {
       "category": "Bolivia",
@@ -274,14 +282,6 @@
       "published": "Sat, 05 Dec 2026 19:19:13 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Woplix, la aplicación creada en Cotoca que busca convertir la lectura en una experiencia visual y social",
-      "summary": "Miguel Zambrana, Sony Olmos Cabrera y Fernando Pedraza desarrollaron una plataforma que combina textos breves con stickers y GIFs para incentivar el hábito lector. La aplicación ya está disponible en la App Store y sus creadores esperan habilitarla próximamente para Android",
-      "url": "https://eldeber.com.bo/santa-cruz/woplix-aplicacion-creada-cotoca-busca-convertir-lectura-experiencia-visual-social_1796487736",
-      "published": "Sat, 05 Dec 2026 16:22:16 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "El respaldo total de Trump al jefe de Nvidia conlleva un riesgo político considerable",
@@ -333,7 +333,7 @@
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "\"Dicen que soy la Alexander von Humboldt brasileña\": la científica que descubrió 6 especies de tamanduá, un oso hormiguero de América del Sur",
-      "summary": "264\nLa bióloga y médica veterinaria Flávia Miranda es una de las referentes internacionales en estudios sobre xenartros (osos hormigueros, perezosos y armadillos) y acaba de ganar un premio en el Reino Unido. En una entrevista con la BBC News Brasil, destaca las principales amenazas para estos animales.",
+      "summary": "La bióloga y médica veterinaria Flávia Miranda es una de las referentes internacionales en estudios sobre xenartros (osos hormigueros, perezosos y armadillos) y acaba de ganar un premio en el Reino Unido. En una entrevista con la BBC News Brasil, destaca las principales amenazas para estos animales.",
       "url": "https://www.bbc.com/mundo/articles/c6kgr3jrkvy2o?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 05 Dec 2026 11:54:13 GMT"
     },
