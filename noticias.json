@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T10:52:31.700363+00:00",
+  "updated": "2026-12-06T11:46:50.518863+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -76,6 +76,14 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
+      "title": "7 lecciones de Warren Buffett, el magnate que comenzó a invertir a los 11 años y se retiró con una fortuna de más de US$150 mil millones",
+      "summary": "Buffett desarrolló su propia forma de gestionar negocios, centrándose en inversiones a largo plazo y evitando la compra y venta rápida de acciones.",
+      "url": "https://www.bbc.com/mundo/articles/ck879lwv4g08o?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 06 Dec 2026 10:55:27 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
       "title": "Multitudes se congregan en Bondi Beach, Australia, para conmemorar el primer aniversario de un tiroteo masivo durante una celebración de Hanukkah",
       "summary": "La congregación conmemora el ataque del 14 de diciembre de 2025, el peor tiroteo masivo en Australia en casi tres décadas, que dejó 15 muertos, entre ellos una niña de 10 años.",
       "url": "https://www.bbc.com/mundo/articles/cm93rwrgn2eno?at_medium=RSS&at_campaign=rss",
@@ -132,10 +140,66 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
+      "title": "Haití recupera zonas estratégicas con apoyo militar de El Salvador",
+      "summary": "La ofensiva permitió recuperar instalaciones energéticas, militares y espacios públicos. El despliegue de 2.500 soldados salvadoreños despierta expectativas entre los haitianos, pero también cuestionamientos de derechos",
+      "url": "https://eldeber.com.bo/mundo/haiti-recupera-zonas-estrategicas-apoyo-militar-salvador_1796519264",
+      "published": "Sun, 06 Dec 2026 01:07:44 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Paz alista cumbre en Tarija  y viajes a Brasil y Panamá",
+      "summary": "La agenda internacional del mandatario prioriza la integración regional, la apertura de mercados e inversiones",
+      "url": "https://eldeber.com.bo/pais/paz-alista-cumbre-tarija-viajes-brasil-panama_1796518964",
+      "published": "Sun, 06 Dec 2026 01:02:44 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Nemesia Achacollo ofertó bienes millonarios antes de abandonar suelo boliviano",
+      "summary": "Las autoridades de la justicia tienen un plazo de 60 días para remitir documentación a Brasil con fines de extradición. Ganaderos de San Ignacio piden recuperar los recursos del Fondo Indígena. Fue arrestada el viernes en San Pablo",
+      "url": "https://eldeber.com.bo/pais/nemesia-achacollo-oferto-bienes-millonarios-antes-abandonar-suelo-boliviano_1796518536",
+      "published": "Sun, 06 Dec 2026 00:55:36 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Se acaba el año y Legislativo se queda sin tiempo para definir fiscal general y PGE",
+      "summary": "En el Senado apuestan que hasta el 19 aprobarán una ley de convocatoria para la elección del fiscal; la ley también ampliará el interinato de Armando Urioste",
+      "url": "https://eldeber.com.bo/pais/acaba-ano-legislativo-queda-tiempo-definir-fiscal-general-pge_1796518300",
+      "published": "Sun, 06 Dec 2026 00:51:40 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "El paro pierde fuerza, pero el precio del diésel abre una pugna por el rol de YPFB",
+      "summary": "Las terminales del eje central reactivaron sus operaciones y los bloqueos disminuyeron. Los choferes dan plazo al Gobierno hasta el lunes, mientras la Gobernación cruceña plantea una reforma del mercado de combustibles",
+      "url": "https://eldeber.com.bo/santa-cruz/paro-pierde-fuerza-precio-diesel-abre-pugna-rol-ypfb_1796517974",
+      "published": "Sun, 06 Dec 2026 00:46:14 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "El 85% de las alcaldías deben por obras y servicios que ya reciben",
+      "summary": "Santa Cruz de la Sierra, Cochabamba, El Alto y La Paz tienen las mayores obligaciones. Economistas advierten sobre el impacto en las empresas contratistas, la ejecución de obras y el sistema financiero",
+      "url": "https://eldeber.com.bo/santa-cruz/85-alcaldias-deben-obras-servicios-reciben_1796517252",
+      "published": "Sun, 06 Dec 2026 00:34:12 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
       "title": "El paro golpea a la cadena avícola y provoca pérdidas",
       "summary": "Los avicultores afectados rematan a Bs 15 los ejemplares sobrevivientes. Por las medidas de presión unos 200 pollos murieron en los camiones parados. La ADA advierte dificultades para abastecer a Beni y la Chiquitania",
       "url": "https://eldeber.com.bo/economia/paro-golpea-cadena-avicola-provoca-perdidas_1796516686",
       "published": "Sun, 06 Dec 2026 00:24:46 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Las exportaciones crecen, pero persisten las barreras para atraer las inversiones",
+      "summary": "En octubre, las exportaciones alcanzaron los $us 1.366,7 millones y dejaron un superávit comercial de $us 99 millones. Pero economistas y empresarios advierten que persisten las trabas para atraer inversiones, generar confianza y dinamizar la economía",
+      "url": "https://eldeber.com.bo/economia/exportaciones-crecen-persisten-barreras-atraer-inversiones_1796516561",
+      "published": "Sun, 06 Dec 2026 00:22:41 GMT"
     },
     {
       "category": "Bolivia",
@@ -152,6 +216,22 @@
       "summary": "La campaña se desarrollará del 7 al 11 de diciembre, de 07:00 a 17:00. Los interesados podrán acudir directamente al hospital con su cédula de identidad, sin necesidad de una orden médica.",
       "url": "https://eldeber.com.bo/santa-cruz/hospital-montero-ofrecera-atencion-gratuita-detectar-cancer-cavidad-oral_1796515264",
       "published": "Sun, 06 Dec 2026 00:01:04 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "EL DEBER elige a los productores cruceños como Personaje del Año 2026",
+      "summary": "El Patujú de Bronce distinguirá el esfuerzo de quienes garantizan la seguridad alimentaria del país pese a las adversidades. El grupo multimedia también rendirá un homenaje póstumo al sacerdote Piotr Nawrot, artífice del rescate del patrimonio musical de las misiones jesuíticas",
+      "url": "https://eldeber.com.bo/santa-cruz/deber-elige-productores-crucenos-personaje-ano-2026_1796515036",
+      "published": "Sat, 05 Dec 2026 23:57:16 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Hallan refugio de ‘topos’ equipado bajo un puente y vecinos denuncian robos",
+      "summary": "Un operativo municipal descubrió conexiones eléctricas, electrodomésticos, autopartes y armas bajo el cuarto anillo y avenida Piraí. Vecinos denuncian robos y reclaman acciones para frenar la inseguridad",
+      "url": "https://eldeber.com.bo/santa-cruz/hallan-refugio-topos-equipado-puente-vecinos-denuncian-robos_1796514441",
+      "published": "Sat, 05 Dec 2026 23:47:21 GMT"
     },
     {
       "category": "Bolivia",
@@ -176,70 +256,6 @@
       "summary": "En tan solo unos años, el fabricante de chips se convirtió en una de las empresas tecnológicas más importantes del mundo. La BBC analiza su espectacular ascenso.",
       "url": "https://www.bbc.com/mundo/articles/ckwy9w7z3yrqo?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 05 Dec 2026 23:06:24 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "¿Buscas regalos navideños? 21 hogares de acogida exponen sus creaciones en Santa Cruz de la Sierra",
-      "summary": "Podrás encontrar decoraciones navideñas, artesanías, panetones, tejidos, repostería y más. La muestra de los 21 centros de acogida se realiza este fin de semana en la plaza 24 de Septiembre de la capital cruceña.",
-      "url": "https://eldeber.com.bo/santa-cruz/buscas-regalos-navidenos-21-hogares-acogida-exponen-creaciones-santa-cruz_1796511096",
-      "published": "Sat, 05 Dec 2026 22:53:07 GMT"
-    },
-    {
-      "category": "Deportes",
-      "source": "EL DEBER",
-      "title": "Barcelona también sabe golear sin Lamine Yamal",
-      "summary": "El equipo de Hansi Flick goleó 4-1 al Celta con tantos de Gavi, Anthony Gordon y un doblete de Raphinha, que llegó a los 100 goles con la camiseta azulgrana. El Barça sumó su octava victoria consecutiva y amplió provisionalmente su ventaja en la cima de LaLiga.",
-      "url": "https://eldeber.com.bo/deportes/barcelona-sabe-golear-lamine-yamal_1796509826",
-      "published": "Sat, 05 Dec 2026 22:30:26 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Tomayapo venció a Real Oruro y salió del penúltimo lugar",
-      "summary": "El equipo tarijeño ganó por 0-1 con un tanto de penal de Marvin Bejarano (11') y llegó a 27 puntos. La derrota de GV San José también confirmó el descenso del conjunto orureño.",
-      "url": "https://eldeber.com.bo/deportes/tomayapo-vencio-real-oruro-salio-penultimo-lugar_1796509302",
-      "published": "Sat, 05 Dec 2026 22:21:42 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Paola Aguirre anuncia que el Gobierno prevé pagar el bono de vacunación la próxima semana",
-      "summary": "La vicegobernadora de Santa Cruz informó que existe el compromiso de aprobar una ley corta para viabilizar el desembolso de los recursos correspondientes a la gestión 2026.",
-      "url": "https://eldeber.com.bo/santa-cruz/paola-aguirre-anuncia-gobierno-preve-pagar-bono-vacunacion-proxima-semana_1796508225",
-      "published": "Sat, 05 Dec 2026 22:04:10 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Advierten riesgos de deudas millonarias por tarifas eléctricas",
-      "summary": "Especialistas comparan las experiencias de Chile, Argentina y República Dominicana y plantean que Bolivia debe revisar su política tarifaria y focalizar los subsidios.",
-      "url": "https://eldeber.com.bo/economia/advierten-riesgos-deudas-millonarias-tarifas-electricas_1796507509",
-      "published": "Sat, 05 Dec 2026 21:51:49 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Oriente suma un empate en Cochabamba frente a Universitario",
-      "summary": "Ambos quedaron conformes con el resultado, llegaron al compromiso sin urgencias. El conjunto refinero ya está clasificado a la Copa Sudamericana de 2027; el local no tiene premio y tampoco está en zona de descenso.",
-      "url": "https://eldeber.com.bo/deportes/oriente-suma-empate-cochabamba-frente-universitario_1796507407",
-      "published": "Sat, 05 Dec 2026 21:50:07 GMT"
-    },
-    {
-      "category": "Deportes",
-      "source": "EL DEBER",
-      "title": "¡San Juan es campeón de la Copa Simón Bolívar y asciende a la División Profesional!",
-      "summary": "El conjunto cruceño goleó por 3-0 a Mineros de Potosí en el Tahuichi, se impuso con un global de 5-2 y selló su ascenso a la máxima categoría del fútbol boliviano.",
-      "url": "https://eldeber.com.bo/deportes/san-juan-campeon-copa-simon-bolivar-asciende-division-profesional_1796505547",
-      "published": "Sat, 05 Dec 2026 21:19:07 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Bolivia busca potenciar su salida comercial por el río Paraguay",
-      "summary": "Los presidentes de Bolivia, Paraguay y Uruguay se reunirán el 14 de diciembre en Tarija para impulsar la Hidrovía Paraguay-Paraná.",
-      "url": "https://eldeber.com.bo/economia/bolivia-busca-potenciar-salida-comercial-rio-paraguay_1796504504",
-      "published": "Sat, 05 Dec 2026 21:01:44 GMT"
     },
     {
       "category": "Deportes",
@@ -354,14 +370,6 @@
       "published": "Sat, 05 Dec 2026 11:30:32 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Donald Trump nombra nuevo portavoz de la Casa Blanca",
-      "summary": "El presidente estadounidense anunció el viernes el nombramiento del actual embajador ante la ONU, Mike Waltz, como nuevo portavoz de la Casa Blanca, casi cuatro meses después de la salida de Karoline Leavitt.",
-      "url": "https://eldeber.com.bo/rfi/donald-trump-nombra-nuevo-portavoz-casa-blanca_1796466478",
-      "published": "Sat, 05 Dec 2026 10:27:58 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "Qué hay detrás del auge de los restaurantes de carnes a la parrilla en Corea del Norte de los que se regodea el hermético régimen",
@@ -384,14 +392,6 @@
       "summary": "Los panfletos pedían elecciones libres y libertad de expresión en el país. De momento se desconoce quién organizó el vuelo.",
       "url": "https://www.bbc.com/mundo/articles/cq143r36l35eo?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 04 Dec 2026 22:40:11 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "Al menos 5 personas mueren en una explosión en el principal centro nuclear de Rusia, según las autoridades",
-      "summary": "El incidente ocurrió en la ciudad de la Sarov. Representantes del centro señalaron que se tomaron todas las medidas de seguridad para evitar riesgos de radiación.",
-      "url": "https://www.bbc.com/mundo/articles/c6lym134g48ro?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 04 Dec 2026 16:56:14 GMT"
     },
     {
       "category": "Mundo",
