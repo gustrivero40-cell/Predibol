@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T11:46:50.518863+00:00",
+  "updated": "2026-12-06T12:55:08.489335+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -76,6 +76,22 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
+      "title": "\"Una tremenda decisión\": la conmovedora historia de cómo el actor Ian Charleson interpretó a Hamlet mientras moría de sida",
+      "summary": "La película \"Elsinore\" revive la última actuación del actor escocés, quien pasó a la historia por su papel en \"Carros de Fuego\".",
+      "url": "https://www.bbc.com/mundo/articles/cm62pwe23pe6o?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 06 Dec 2026 11:57:05 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "7 lecciones de Warren Buffett, el magnate que comenzó a invertir a los 11 años y se retiró con una fortuna de más de US$150 mil millones",
+      "summary": "El multimillonario y filántropo estadounidense Warren Buffett, que falleció el martes a los 96 años, fue considerado por muchos el mayor creador de riqueza del mundo",
+      "url": "https://eldeber.com.bo/bbc/7-lecciones-warren-buffett-magnate-comenzo-invertir-11-anos-retiro-fortuna-us-150-mil-millones_1796554532",
+      "published": "Sun, 06 Dec 2026 10:55:32 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
       "title": "7 lecciones de Warren Buffett, el magnate que comenzó a invertir a los 11 años y se retiró con una fortuna de más de US$150 mil millones",
       "summary": "Buffett desarrolló su propia forma de gestionar negocios, centrándose en inversiones a largo plazo y evitando la compra y venta rápida de acciones.",
       "url": "https://www.bbc.com/mundo/articles/ck879lwv4g08o?at_medium=RSS&at_campaign=rss",
@@ -90,12 +106,28 @@
       "published": "Sun, 06 Dec 2026 10:31:34 GMT"
     },
     {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Por qué no hay una palabra que signifique \"por favor\" en los idiomas nórdicos",
+      "summary": "Nunca ha sido tan importante ser un viajero educado y respetuoso. Pero ¿cómo se pide algo amablemente cuando no existe una palabra equivalente a \"por favor\" en el idioma del país que uno visita?",
+      "url": "https://eldeber.com.bo/bbc/no-hay-palabra-signifique-favor-idiomas-nordicos_1796551211",
+      "published": "Sun, 06 Dec 2026 10:00:11 GMT"
+    },
+    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "Por qué no hay una palabra que signifique \"por favor\" en los idiomas nórdicos",
       "summary": "Que no tengan una palabra específica no significa que la corrección y los buenos modales no sean apreciados en Suecia, Finlandia, Noruega y Dinamarca.",
       "url": "https://www.bbc.com/mundo/articles/ck9qzxyp5x2xo?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 06 Dec 2026 10:00:06 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Los datos satelitales que muestran la rapidez con la que se están hundiendo algunas ciudades de África",
+      "summary": "El estudio reveló que algunas urbes, entre ellas Lagos en Nigeria y Alejandría en Egipto, se están hundiendo mucho más rápido de lo que había estimado previamente en 2021 el organismo climático de la ONU",
+      "url": "https://eldeber.com.bo/bbc/datos-satelitales-muestran-rapidez-estan-hundiendo-algunas-ciudades-africa_1796530651",
+      "published": "Sun, 06 Dec 2026 04:17:31 GMT"
     },
     {
       "category": "Mundo",
@@ -180,7 +212,7 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "El 85% de las alcaldías deben por obras y servicios que ya reciben",
+      "title": "El 85% de las deudas por obras y servicios se concentra en Santa Cruz, La Paz, Cochabamba y El Alto",
       "summary": "Santa Cruz de la Sierra, Cochabamba, El Alto y La Paz tienen las mayores obligaciones. Economistas advierten sobre el impacto en las empresas contratistas, la ejecución de obras y el sistema financiero",
       "url": "https://eldeber.com.bo/santa-cruz/85-alcaldias-deben-obras-servicios-reciben_1796517252",
       "published": "Sun, 06 Dec 2026 00:34:12 GMT"
@@ -212,14 +244,6 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "El Hospital de Montero ofrecerá atención gratuita para detectar el cáncer de cavidad oral",
-      "summary": "La campaña se desarrollará del 7 al 11 de diciembre, de 07:00 a 17:00. Los interesados podrán acudir directamente al hospital con su cédula de identidad, sin necesidad de una orden médica.",
-      "url": "https://eldeber.com.bo/santa-cruz/hospital-montero-ofrecera-atencion-gratuita-detectar-cancer-cavidad-oral_1796515264",
-      "published": "Sun, 06 Dec 2026 00:01:04 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
       "title": "EL DEBER elige a los productores cruceños como Personaje del Año 2026",
       "summary": "El Patujú de Bronce distinguirá el esfuerzo de quienes garantizan la seguridad alimentaria del país pese a las adversidades. El grupo multimedia también rendirá un homenaje póstumo al sacerdote Piotr Nawrot, artífice del rescate del patrimonio musical de las misiones jesuíticas",
       "url": "https://eldeber.com.bo/santa-cruz/deber-elige-productores-crucenos-personaje-ano-2026_1796515036",
@@ -232,22 +256,6 @@
       "summary": "Un operativo municipal descubrió conexiones eléctricas, electrodomésticos, autopartes y armas bajo el cuarto anillo y avenida Piraí. Vecinos denuncian robos y reclaman acciones para frenar la inseguridad",
       "url": "https://eldeber.com.bo/santa-cruz/hallan-refugio-topos-equipado-puente-vecinos-denuncian-robos_1796514441",
       "published": "Sat, 05 Dec 2026 23:47:21 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Santa Cruz tiene tres puntos de bloqueo; es el único departamento con rutas cortadas en Bolivia",
-      "summary": "Hay tres puntos de bloqueo en Santa Cruz. Tras seis días de protestas por el diésel, algunas empresas de la Terminal Bimodal reanudaron la venta de pasajes y usuarios reportan precios más elevados.",
-      "url": "https://eldeber.com.bo/santa-cruz/santa-cruz-unico-departamento-bloqueos-activos-reporte-abc_1796512948",
-      "published": "Sat, 05 Dec 2026 23:27:06 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "¿Cuánto cuesta hacer mercado el fin de semana en Santa Cruz?",
-      "summary": "El tomate se vende desde Bs 3 el kilo, pero la arroba de papa llega hasta Bs 120. Conozca los precios de verduras, frutas, carnes y otros productos de la canasta familiar.",
-      "url": "https://eldeber.com.bo/economia/cuanto-cuesta-hacer-mercado-fin-semana-santa-cruz_1796512281",
-      "published": "Sat, 05 Dec 2026 23:11:21 GMT"
     },
     {
       "category": "Mundo",
@@ -400,14 +408,6 @@
       "summary": "La fotógrafa mexicana fue reconocida con uno de los galardones ambientales más importante de la ONU.",
       "url": "https://www.bbc.com/mundo/articles/c9m2j4g453rzo?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 04 Dec 2026 16:06:53 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "Por qué la cifra de multimillonarios alcanzó un récord en 2026, mientras aumenta la pobreza global",
-      "summary": "Según el banco suizo UBS, la riqueza combinada de los multimillonarios del mundo asciende actualmente a casi 20 billones de dólares. Al tiempo, la cifra de \"pobreza multidimensional\" alcanza ahora los 1.200 millones de personas.",
-      "url": "https://www.bbc.com/mundo/articles/c862pr1y5143o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 04 Dec 2026 14:00:22 GMT"
     },
     {
       "category": "Mundo",
