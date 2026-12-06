@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T12:55:08.489335+00:00",
+  "updated": "2026-12-06T13:59:54.623051+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -74,6 +74,30 @@
       "published": "Thu, 03 Dec 2026 10:42:53 GMT"
     },
     {
+      "category": "Deportes",
+      "source": "EL DEBER",
+      "title": "Bolívar no quiere ceder terreno en la lucha por el título",
+      "summary": "La Academia recibirá este domingo al equipo valluno en el Hernando Siles, desde las 16:00, con la obligación de sumar tres puntos para mantenerse en la cima y dar otro paso hacia la conquista del campeonato.",
+      "url": "https://eldeber.com.bo/deportes/bolivar-no-quiere-ceder-terreno-lucha-titulo_1796565009",
+      "published": "Sun, 06 Dec 2026 13:50:09 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "De la fase regional a la gloria: el camino de San Juan FC al ascenso",
+      "summary": "El equipo cruceño ganó 13 encuentros, empató cinco y perdió apenas dos en su camino hacia el título de la Copa Simón Bolívar 2026. Marcó 47 goles y recibió 17 para sellar su llegada a la División Profesional.",
+      "url": "https://eldeber.com.bo/deportes/fase-regional-gloria-camino-san-juan-fc-ascenso_1796564412",
+      "published": "Sun, 06 Dec 2026 13:40:12 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Así vivieron Ronico y El Capi la Fórmula 1 en São Paulo con Travelero Events",
+      "summary": "Más de 100 aficionados viajaron a Interlagos junto a Travelero. Las reservas para la edición de 2027 ya están abiertas",
+      "url": "https://eldeber.com.bo/te-puede-interesar/asi-vivieron-ronico-capi-formula-1-sao-paulo-travelero-events_1796563638",
+      "published": "Sun, 06 Dec 2026 13:27:18 GMT"
+    },
+    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "\"Una tremenda decisión\": la conmovedora historia de cómo el actor Ian Charleson interpretó a Hamlet mientras moría de sida",
@@ -100,7 +124,7 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "Multitudes se congregan en Bondi Beach, Australia, para conmemorar el primer aniversario de un tiroteo masivo durante una celebración de Hanukkah",
+      "title": "Australia conmemora el primer aniversario del tiroteo masivo en Bondi Beach durante una celebración de Hanukkah",
       "summary": "La congregación conmemora el ataque del 14 de diciembre de 2025, el peor tiroteo masivo en Australia en casi tres décadas, que dejó 15 muertos, entre ellos una niña de 10 años.",
       "url": "https://www.bbc.com/mundo/articles/cm93rwrgn2eno?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 06 Dec 2026 10:31:34 GMT"
@@ -156,22 +180,6 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Un rescate inesperado: encontró un gatito bajo la lluvia y resultó ser un gato montés",
-      "summary": "El ciudadano pensó que se trataba de un gato doméstico, pero descubrió su verdadera especie cuando lo llevó al Centro de Atención y Derivación de Fauna Silvestre de Santa Cruz.",
-      "url": "https://eldeber.com.bo/santa-cruz/rescate-inesperado-encontro-gatito-lluvia-resulto-ser-gato-montes_1796521903",
-      "published": "Sun, 06 Dec 2026 01:51:43 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Más de 230 familias afectadas y rutas obstruidas por las intensas lluvias en Tipuani",
-      "summary": "Las precipitaciones registradas entre el 4 y 5 de diciembre provocaron nuevos anegamientos y acumulación de sedimentos. El ingreso a la comunidad de Cangalli está completamente obstruido.",
-      "url": "https://eldeber.com.bo/pais/230-familias-afectadas-rutas-obstruidas-intensas-lluvias-tipuani_1796519978",
-      "published": "Sun, 06 Dec 2026 01:19:38 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
       "title": "Haití recupera zonas estratégicas con apoyo militar de El Salvador",
       "summary": "La ofensiva permitió recuperar instalaciones energéticas, militares y espacios públicos. El despliegue de 2.500 soldados salvadoreños despierta expectativas entre los haitianos, pero también cuestionamientos de derechos",
       "url": "https://eldeber.com.bo/mundo/haiti-recupera-zonas-estrategicas-apoyo-militar-salvador_1796519264",
@@ -220,26 +228,10 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "El paro golpea a la cadena avícola y provoca pérdidas",
-      "summary": "Los avicultores afectados rematan a Bs 15 los ejemplares sobrevivientes. Por las medidas de presión unos 200 pollos murieron en los camiones parados. La ADA advierte dificultades para abastecer a Beni y la Chiquitania",
-      "url": "https://eldeber.com.bo/economia/paro-golpea-cadena-avicola-provoca-perdidas_1796516686",
-      "published": "Sun, 06 Dec 2026 00:24:46 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
       "title": "Las exportaciones crecen, pero persisten las barreras para atraer las inversiones",
       "summary": "En octubre, las exportaciones alcanzaron los $us 1.366,7 millones y dejaron un superávit comercial de $us 99 millones. Pero economistas y empresarios advierten que persisten las trabas para atraer inversiones, generar confianza y dinamizar la economía",
       "url": "https://eldeber.com.bo/economia/exportaciones-crecen-persisten-barreras-atraer-inversiones_1796516561",
       "published": "Sun, 06 Dec 2026 00:22:41 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Zúñiga cuestiona su condena por la asonada militar: “¿Se pretende lavar la imagen del anterior gobierno?”",
-      "summary": "Tras recibir 15 años de prisión por la toma militar de plaza Murillo (2024), el excomandante anunció que dará batalla jurídica y cuestionó a las exautoridades del gobierno de Luis Arce.",
-      "url": "https://eldeber.com.bo/pais/zuniga-cuestiona-condena-asonada-militar-pretende-lavar-imagen-anterior-gobierno_1796516259",
-      "published": "Sun, 06 Dec 2026 00:17:39 GMT"
     },
     {
       "category": "Bolivia",
@@ -344,6 +336,14 @@
       "summary": "En este video recorremos el sorprendente viaje de una suma imposible que pasó de la filosofía a la literatura.",
       "url": "https://www.bbc.com/mundo/watch/cm62pdnrvdvno?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 05 Dec 2026 16:11:22 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Toyosa presenta oficialmente Toyota Gazoo Racing en Bolivia y abre las puertas a una nueva cultura deportiva automotriz",
+      "summary": "La compañía presentó Gazoo Racing en Bolivia, develó el GR Yaris, inauguró una boutique exclusiva y anunció la incorporación del destacado piloto boliviano Marco Bulacia Wilkinson como representante oficial de Gazoo Racing Bolivia",
+      "url": "https://eldeber.com.bo/te-puede-interesar/toyosa-presenta-oficialmente-toyota-gazoo-racing-bolivia-abre-puertas-nueva-cultura-deportiva-automotriz_1796476417",
+      "published": "Sat, 05 Dec 2026 13:13:37 GMT"
     },
     {
       "category": "Mundo",
