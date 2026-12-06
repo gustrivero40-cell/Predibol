@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T15:44:42.212988+00:00",
+  "updated": "2026-12-06T16:46:14.270544+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -72,6 +72,38 @@
       "summary": "Su afición infantil por los roedores lo llevó a la idea de entrenar ratas para que detectaran minas terrestres ocultas que quedaban tras las guerras.",
       "url": "https://www.bbc.com/mundo/articles/c51k9p9yj4l3o?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 03 Dec 2026 10:42:53 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Viceministro García: se aprehendió a Achacollo, pero tiene estatus de “refugio provisional” y Conare debe evaluar",
+      "summary": "Hasta 2025, la ex ministra de Evo y ex dirigente bartolina, Nemesia Achacollo estaba ofertando propiedades millonarias en Santa Cruz para “darse a la fuga” y para no someterse a la Justicia, según el Gobierno.",
+      "url": "https://eldeber.com.bo/pais/viceministro-garcia-aprehendio-achacollo-tiene-estatus-refugio-provisional-conare-debe-evaluar_1796574938",
+      "published": "Sun, 06 Dec 2026 16:35:38 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "\"Se me ha crucificado\": Bascopé renuncia tras ola de críticas por sus dichos misóginos",
+      "summary": "El abogado constitucionalista permaneció poco más de seis meses en el gabinete de Rodrigo Paz. El viernes había pedido disculpas y descartado su dimisión.",
+      "url": "https://eldeber.com.bo/pais/bascope-renuncia-ola-criticas-dichos-mujeres_1796574264",
+      "published": "Sun, 06 Dec 2026 16:24:24 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "\"Del eco-turismo al ego-turismo\": el desplome de visitantes en Tulum y cómo este paraíso mexicano busca renovarse en plena crisis",
+      "summary": "El famoso destino turístico en el Caribe mexicano sufrió una fuerte crisis que tiene múltiples causas. Los tulumnenses se preguntan qué falló y qué deben corregir. Estuvimos allá.",
+      "url": "https://www.bbc.com/mundo/articles/cj5y1xkyny3vo?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 06 Dec 2026 16:04:06 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Verstappen gana en Abu Dabi y cierra la temporada de la F1 con una victoria",
+      "summary": "El neerlandés se impuso en Yas Marina por delante de Oscar Piastri y Andrea Kimi Antonelli, en la última carrera del Mundial de Fórmula Uno",
+      "url": "https://eldeber.com.bo/deportes/verstappen-gana-abu-dabi-cierra-temporada-f1-victoria_1796572366",
+      "published": "Sun, 06 Dec 2026 15:52:58 GMT"
     },
     {
       "category": "Bolivia",
@@ -282,30 +314,6 @@
       "published": "Sun, 06 Dec 2026 00:46:14 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "El 85% de las deudas por obras y servicios se concentra en Santa Cruz, La Paz, Cochabamba y El Alto",
-      "summary": "Santa Cruz de la Sierra, Cochabamba, El Alto y La Paz tienen las mayores obligaciones. Economistas advierten sobre el impacto en las empresas contratistas, la ejecución de obras y el sistema financiero",
-      "url": "https://eldeber.com.bo/santa-cruz/85-alcaldias-deben-obras-servicios-reciben_1796517252",
-      "published": "Sun, 06 Dec 2026 00:34:12 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Las exportaciones crecen, pero persisten las barreras para atraer las inversiones",
-      "summary": "En octubre, las exportaciones alcanzaron los $us 1.366,7 millones y dejaron un superávit comercial de $us 99 millones. Pero economistas y empresarios advierten que persisten las trabas para atraer inversiones, generar confianza y dinamizar la economía",
-      "url": "https://eldeber.com.bo/economia/exportaciones-crecen-persisten-barreras-atraer-inversiones_1796516561",
-      "published": "Sun, 06 Dec 2026 00:22:41 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "EL DEBER elige a los productores cruceños como Personaje del Año 2026",
-      "summary": "El Patujú de Bronce distinguirá el esfuerzo de quienes garantizan la seguridad alimentaria del país pese a las adversidades. El grupo multimedia también rendirá un homenaje póstumo al sacerdote Piotr Nawrot, artífice del rescate del patrimonio musical de las misiones jesuíticas",
-      "url": "https://eldeber.com.bo/santa-cruz/deber-elige-productores-crucenos-personaje-ano-2026_1796515036",
-      "published": "Sat, 05 Dec 2026 23:57:16 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "Los gráficos que muestran cómo Nvidia se convirtió en una máquina de hacer dinero valorada en billones de dólares",
@@ -328,14 +336,6 @@
       "summary": "El apoyo del presidente a Jensen Huang está en desacuerdo con muchos miembros de su partido, e incluso podría marcar su legado.",
       "url": "https://www.bbc.com/mundo/articles/cw24edzp975ro?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 05 Dec 2026 16:18:06 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "Cómo \"2+2=5\" se convirtió en un símbolo de libertad y poder",
-      "summary": "En este video recorremos el sorprendente viaje de una suma imposible que pasó de la filosofía a la literatura.",
-      "url": "https://www.bbc.com/mundo/watch/cm62pdnrvdvno?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 05 Dec 2026 16:11:22 GMT"
     },
     {
       "category": "Bolivia",
