@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T16:46:14.270544+00:00",
+  "updated": "2026-12-06T17:44:10.656574+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -76,6 +76,30 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
+      "title": "Una mujer es asesinada casi cada 4 días en Bolivia",
+      "summary": "Además, las tentativas de feminicidio aumentan un 27 %",
+      "url": "https://eldeber.com.bo/pais/mujer-asesinada-casi-cada-4-dias-bolivia_1796577510",
+      "published": "Sun, 06 Dec 2026 17:20:03 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Bolivia registra 54,6% menos denuncias de delitos contra la vida, pero suben los asesinatos",
+      "summary": "El Obscd reportó 333 denuncias entre enero y agosto de 2026, frente a 733 en el mismo periodo de 2025. Aunque el registro general muestra una caída, los casos de asesinato aumentaron 20,6%, los feminicidios 1,8% y los infanticidios 68,4%",
+      "url": "https://eldeber.com.bo/pais/bolivia-registra-54-6-menos-denuncias-delitos-vida-suben-asesinatos_1796575563",
+      "published": "Sun, 06 Dec 2026 16:46:03 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Sergio Ramos podría volver a las canchas en 2027 como promesa electoral en Peñarol",
+      "summary": "El candidato a presidente del club uruguayo, Freddy García, inició gestiones para incorporar al defensor español en 2027, si gana las elecciones del próximo 12 de diciembre.",
+      "url": "https://eldeber.com.bo/deportes/sergio-ramos-podria-volver-canchas-2027-promesa-electoral-penarol_1796575497",
+      "published": "Sun, 06 Dec 2026 16:44:57 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
       "title": "Viceministro García: se aprehendió a Achacollo, pero tiene estatus de “refugio provisional” y Conare debe evaluar",
       "summary": "Hasta 2025, la ex ministra de Evo y ex dirigente bartolina, Nemesia Achacollo estaba ofertando propiedades millonarias en Santa Cruz para “darse a la fuga” y para no someterse a la Justicia, según el Gobierno.",
       "url": "https://eldeber.com.bo/pais/viceministro-garcia-aprehendio-achacollo-tiene-estatus-refugio-provisional-conare-debe-evaluar_1796574938",
@@ -85,7 +109,7 @@
       "category": "Bolivia",
       "source": "EL DEBER",
       "title": "\"Se me ha crucificado\": Bascopé renuncia tras ola de críticas por sus dichos misóginos",
-      "summary": "El abogado constitucionalista permaneció poco más de seis meses en el gabinete de Rodrigo Paz. El viernes había pedido disculpas y descartado su dimisión.",
+      "summary": "El abogado anunció su dimisión en una rueda de prensa en el Ministerio de Trabajo. Admitió que se equivocó, pero atribuyó a algunos sectores un afán de venganza. Pidió disculpas a la gobernadora de Pando y destacó el liderazgo de la vicegobernadora cruceña.",
       "url": "https://eldeber.com.bo/pais/bascope-renuncia-ola-criticas-dichos-mujeres_1796574264",
       "published": "Sun, 06 Dec 2026 16:24:24 GMT"
     },
@@ -288,30 +312,6 @@
       "summary": "La agenda internacional del mandatario prioriza la integración regional, la apertura de mercados e inversiones",
       "url": "https://eldeber.com.bo/pais/paz-alista-cumbre-tarija-viajes-brasil-panama_1796518964",
       "published": "Sun, 06 Dec 2026 01:02:44 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Nemesia Achacollo ofertó bienes millonarios antes de abandonar suelo boliviano",
-      "summary": "Las autoridades de la justicia tienen un plazo de 60 días para remitir documentación a Brasil con fines de extradición. Ganaderos de San Ignacio piden recuperar los recursos del Fondo Indígena. Fue arrestada el viernes en San Pablo",
-      "url": "https://eldeber.com.bo/pais/nemesia-achacollo-oferto-bienes-millonarios-antes-abandonar-suelo-boliviano_1796518536",
-      "published": "Sun, 06 Dec 2026 00:55:36 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Se acaba el año y Legislativo se queda sin tiempo para definir fiscal general y PGE",
-      "summary": "En el Senado apuestan que hasta el 19 aprobarán una ley de convocatoria para la elección del fiscal; la ley también ampliará el interinato de Armando Urioste",
-      "url": "https://eldeber.com.bo/pais/acaba-ano-legislativo-queda-tiempo-definir-fiscal-general-pge_1796518300",
-      "published": "Sun, 06 Dec 2026 00:51:40 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "El paro pierde fuerza, pero el precio del diésel abre una pugna por el rol de YPFB",
-      "summary": "Las terminales del eje central reactivaron sus operaciones y los bloqueos disminuyeron. Los choferes dan plazo al Gobierno hasta el lunes, mientras la Gobernación cruceña plantea una reforma del mercado de combustibles",
-      "url": "https://eldeber.com.bo/santa-cruz/paro-pierde-fuerza-precio-diesel-abre-pugna-rol-ypfb_1796517974",
-      "published": "Sun, 06 Dec 2026 00:46:14 GMT"
     },
     {
       "category": "Mundo",
