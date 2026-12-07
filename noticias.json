@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T20:31:57.783514+00:00",
+  "updated": "2026-12-07T21:56:54.090120+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -24,14 +24,6 @@
       "summary": "La directora general de la OIM, Amy Pope, fue recibida en Venezuela por la presidenta encargada Delcy Rodríguez y aseguró que la dinámica de la migración venezolana está cambiando.",
       "url": "https://www.bbc.com/mundo/articles/c95y1j5jn415o?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 03 Dec 2026 15:16:24 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "El monje budista que entrenó a ratas \"superestrella\" para detectar minas terrestres",
-      "summary": "Su afición infantil por los roedores lo llevó a la idea de entrenar ratas para que detectaran minas terrestres ocultas que quedaban tras las guerras.",
-      "url": "https://www.bbc.com/mundo/articles/c51k9p9yj4l3o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 03 Dec 2026 10:42:53 GMT"
     },
     {
       "category": "Mundo",
@@ -132,6 +124,102 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
+      "title": "Romería a Cotoca: despliegan personal de la Policía para resguardar la seguridad de los peregrinos",
+      "summary": "El lado izquierdo de la doble vía hacia Cotoca permanecerá cerrado desde las 17:00 de este lunes hasta las 06:00 del martes",
+      "url": "https://eldeber.com.bo/santa-cruz/romeria-cotoca-despliegan-personal-policia-resguardar-seguridad-peregrinos_1796679979",
+      "published": "Mon, 07 Dec 2026 21:46:19 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "La asesina que se escapó de una prisión en Bélgica intercambiándose la ropa con su hija",
+      "summary": "Jessica Lancini cumplía una condena de 30 años de prisión cerca de Bruselas por el asesinato de su exmarido en 2019.",
+      "url": "https://www.bbc.com/mundo/articles/cm20vdyv7nv1o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 07 Dec 2026 21:46:00 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "“Estamos en total vulnerabilidad”, advierte magistrada del TSJ tras ataque en Santa Cruz",
+      "summary": "La magistrada Rosmery Ruiz Martínez calificó de lamentable la incursión de organizaciones criminales en el país y afirmó que la violencia registrada durante el intento de liberar a ‘Junior Trindade’ evidencia la inseguridad que enfrenta la población",
+      "url": "https://eldeber.com.bo/santa-cruz/estamos-total-vulnerabilidad-advierte-magistrada-tsj-ataque-santa-cruz_1796679469",
+      "published": "Mon, 07 Dec 2026 21:37:49 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Conforman el comité “Los Guardianes del Cordón Ecológico” para proteger el pulmón verde de Santa Cruz",
+      "summary": "A través de este comité se busca también darle seguimiento a las sanciones administrativas y las acciones legales que correspondan contra los infractores",
+      "url": "https://eldeber.com.bo/santa-cruz/conforman-comite-guardianes-cordon-ecologico-proteger-pulmon-verde-santa-cruz_1796679432",
+      "published": "Mon, 07 Dec 2026 21:37:12 GMT"
+    },
+    {
+      "category": "Deportes",
+      "source": "EL DEBER",
+      "title": "Palmeiras viaja a Catar en un avión de lujo para disputar la Copa Intercontinental",
+      "summary": "El Verdao embarcó este lunes en un lujoso avión chárter en Brasilia con destino a Doha, donde intentará conquistar el inédito título de la Copa Intercontinental.",
+      "url": "https://eldeber.com.bo/deportes/palmeiras-viaja-catar-avion-lujo-disputar-copa-intercontinental_1796678889",
+      "published": "Mon, 07 Dec 2026 21:28:09 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Amplían 15 días más el pago del bono Juancito Pinto",
+      "summary": "El ministro de Educación también destacó que esta jornada, los bachilleres de la gestión 2026 comenzaron a imprimir sus títulos, a través del sistema habilitado",
+      "url": "https://eldeber.com.bo/pais/amplian-15-dias-pago-bono-juancito-pinto_1796678732",
+      "published": "Mon, 07 Dec 2026 21:25:32 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "La industria manufacturera prevé cerrar el 2026 con una caída de hasta el 2%",
+      "summary": "La Cámara Nacional de Industrias (CNI) asegura que la Asamblea Legislativa y el Poder Ejecutivo deben dar continuidad al tratamiento y aprobación de las nuevas normas, a fin de generar condiciones favorables para la recuperación económica",
+      "url": "https://eldeber.com.bo/economia/industria-manufacturera-preve-cerrar-2026-caida-2_1796677519",
+      "published": "Mon, 07 Dec 2026 21:05:19 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Lucas Careaga conquista su décimo título nacional de karting y ahora se enfoca en la Fórmula 4",
+      "summary": "El fin de semana se consagró campeón de la categoría Profesional en La Paz. Para 2027 tiene planificado correr en al menos 12 fechas estadounidenses",
+      "url": "https://eldeber.com.bo/deportes/lucas-careaga-conquista-decimo-titulo-nacional-karting-ahora-enfoca-formula-4_1796676979",
+      "published": "Mon, 07 Dec 2026 20:56:21 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Intervienen un inmueble en el centro cruceño y arrestan a 10 personas por el caso 'Junior Trindade'",
+      "summary": "Efectivos del DACI y al menos cinco patrullas intervinieron una vivienda ubicada entre las calles Independencia y Velasco. El operativo busca identificar a los implicados en el ataque armado registrado en una clínica privada, donde permanece internado el brasileño",
+      "url": "https://eldeber.com.bo/santa-cruz/intervienen-inmueble-centro-cruceno-arrestan-10-personas-caso-junior-trindade_1796675860",
+      "published": "Mon, 07 Dec 2026 20:37:40 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Taylor Swift vuelve a encender rumores de embarazo",
+      "summary": "Tras su boda con el jugador de la NFL en julio, algunos seguidores comenzaron a especular sobre la posibilidad de que la pareja esté esperando a su primer hijo",
+      "url": "https://eldeber.com.bo/sociales/taylor-swift-vuelve-encender-rumores-embarazo_1796675676",
+      "published": "Mon, 07 Dec 2026 20:34:36 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Emiten alertas naranja y amarilla por posibles desbordes de ríos en cuatro departamentos",
+      "summary": "En el caso de la alerta amarilla, se debe a un posible incremento de niveles, formación de humedales y desbordamientos puntuales en las cuencas de los ríos Chayanta, Ravelo, Potolo, La Paz, Katari, Kekha Jahuira, Suches y Rocha que afectará a los departamentos de Potosí, La Paz y Cochabamba",
+      "url": "https://eldeber.com.bo/pais/emiten-alertas-naranja-amarilla-posibles-desbordes-rios-cuatro-departamentos_1796675650",
+      "published": "Mon, 07 Dec 2026 20:34:10 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Cotoca: la romería hacia el Santuario de la Patrona del Oriente saldrá a las 18:00",
+      "summary": "Efectivos de la Unidad Operativo de Tránsito cerrarán uno de los carriles de la doble vía a Cotoca, desde el cuarto anillo hasta el Santuario, para dar paso seguro a los peregrinos.",
+      "url": "https://eldeber.com.bo/santa-cruz/cotoca-romeria-santuario-patrona-oriente-saldra-18-00_1796675223",
+      "published": "Mon, 07 Dec 2026 20:27:03 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
       "title": "Tarija: Presidentes de Uruguay y Paraguay visitarán la casa campestre El Picacho",
       "summary": "Según fuentes allegadas al entorno presidencial, los tres mandatarios almorzarán allí el próximo 14 y recorrerán el lugar convertido hoy en un atractivo turístico",
       "url": "https://eldeber.com.bo/pais/tarija-presidentes-uruguay-paraguay-visitaran-casa-campestre-picacho_1796674059",
@@ -220,14 +308,6 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Más problemas para Oriente: tres demandas y una millonaria deuda en FIFA",
-      "summary": "El club albiverde acumula sanciones por reclamos económicos de dos futbolistas y un entrenador que pasaron por la institución. Los montos de las tres demandas superan los 260.000 dólares, sin contar todos los intereses y multas correspondientes.",
-      "url": "https://eldeber.com.bo/deportes/problemas-oriente-tres-demandas-millonaria-deuda-fifa_1796665723",
-      "published": "Mon, 07 Dec 2026 17:48:43 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
       "title": "Los restos de 6 indígenas devueltos por Francia a Sudamérica que rememoran la infame historia de los zoológicos humanos en Europa",
       "summary": "Los restos de seis indígenas sudamericanos que fueron exhibidos en los llamados \"zoológicos humanos\" que proliferaron en Europa hasta mediados del siglo XX regresaron a su tierra ancestral en la Guayana Francesa 134 años después.",
       "url": "https://eldeber.com.bo/bbc/restos-6-indigenas-devueltos-francia-sudamerica-rememoran-infame-historia-zoologicos-humanos-europa_1796664652",
@@ -244,78 +324,6 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Pontons revela los planes de San Juan para su debut en la División Profesional",
-      "summary": "El dirigente del club cruceño explicó cómo planificaron el ascenso desde su participación en torneos provinciales. También adelantó que buscarán mantener una planilla acorde a sus posibilidades económicas para afrontar el desafío en la División Profesional.",
-      "url": "https://eldeber.com.bo/deportes/pontons-revela-planes-san-juan-debut-division-profesional_1796664093",
-      "published": "Mon, 07 Dec 2026 17:21:33 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Gobernación cruceña pide priorizar el debate del proyecto de ley del 50/50 en la Asamblea Legislativa",
-      "summary": "La propuesta, elaborada por las comisiones técnicas de las gobernaciones, plantea una coparticipación tributaria gradual del 5% hasta alcanzar el 15%, sin afectar los recursos que perciben los municipios, las autonomías indígenas y las universidades públicas.",
-      "url": "https://eldeber.com.bo/santa-cruz/gobernacion-crucena-pide-priorizar-debate-proyecto-ley-50-50-asamblea-legislativa_1796662366",
-      "published": "Mon, 07 Dec 2026 16:52:46 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Schrupp anuncia un informe para cuestionar el costo del diésel y el papel de YPFB",
-      "summary": "El vocero de la Gobernación de Santa Cruz adelantó que esta semana presentará cotizaciones internacionales y un análisis financiero para sostener que Bolivia puede acceder a combustible a precios competitivos",
-      "url": "https://eldeber.com.bo/economia/schrupp-anuncia-informe-cuestionar-costo-diesel-papel-ypfb_1796662274",
-      "published": "Mon, 07 Dec 2026 16:51:14 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Arranca La Paz Open con siete representantes nacionales",
-      "summary": "Murkel Dellien, Federico Zeballos, Boris Arias y Agustín Cuéllar serán los representantes nacionales en singles. Además, habrá tres duplas bolivianas en la competencia de dobles.",
-      "url": "https://eldeber.com.bo/deportes/arranca-paz-open-siete-representantes-nacionales_1796661198",
-      "published": "Mon, 07 Dec 2026 16:33:29 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "La Policía busca en El Coloradillo al grupo armado que intentó rescatar a un líder criminal en Santa Cruz",
-      "summary": "Los grupos especiales de la Policía realizan operativos en distintas zonas del departamento cruceño, en busca de capturar a 26 sujetos armados que intentaron liberar a un detenido",
-      "url": "https://eldeber.com.bo/santa-cruz/policia-busca-coloradillo-grupo-armado-intento-rescatar-lider-criminal-santa-cruz_1796661117",
-      "published": "Mon, 07 Dec 2026 16:31:57 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Legislativo juega contra el tiempo, debe iniciar actuaciones para elegir al nuevo Fiscal General",
-      "summary": "La Asamblea Legislativa Plurinacional sesionará este martes a las 10:00 para activar las tareas preparatorias rumbo a la selección de la nueva autoridad del Ministerio Público, en medio de la presión por el vencimiento del interinato de José Armando Urioste, previsto para el 4 de enero, y el inicio del receso legislativo fijado del 20 de diciembre al 5 de enero.",
-      "url": "https://eldeber.com.bo/pais/legislativo-juega-tiempo-debe-iniciar-actuaciones-elegir-nuevo-fiscal-general_1796659549",
-      "published": "Mon, 07 Dec 2026 16:05:49 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Gobierno proyecta una inversión de $us 500 millones para convertir Viru Viru en un hub aéreo",
-      "summary": "El Ejecutivo busca atraer capital extranjero y ampliar las libertades aéreas para fortalecer la conectividad internacional de Bolivia. La meta incluye avanzar hasta la novena libertad, que permite a aerolíneas extranjeras transportar pasajeros entre ciudades de otro país.",
-      "url": "https://eldeber.com.bo/economia/gobierno-proyecta-inversion-us-500-millones-convertir-viru-viru-hub-aereo_1796658861",
-      "published": "Mon, 07 Dec 2026 15:54:21 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Bolivia se juega su expansión aérea internacional en la evaluación de la FAA para mantener la Categoría 1",
-      "summary": "La auditoría de la Administración Federal de Aviación de Estados Unidos (FAA) examinará la capacidad de supervisión de la autoridad aeronáutica boliviana. Mantener la máxima categoría es clave para fortalecer las operaciones internacionales de BOA, proyectar nuevas rutas y atraer aerolíneas extranjeras.",
-      "url": "https://eldeber.com.bo/economia/bolivia-juega-expansion-aerea-internacional-evaluacion-faa-mantener-categoria-1_1796657379",
-      "published": "Mon, 07 Dec 2026 15:29:39 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Rafael Mendoza se consagró campeón departamental de rally",
-      "summary": "El piloto de la categoría RC2 ganó el Rally Warnes, última fecha del calendario departamental, y cerró la temporada en lo más alto de la clasificación general.",
-      "url": "https://eldeber.com.bo/deportes/rafael-mendoza-consagro-campeon-departamental-rally_1796656572",
-      "published": "Mon, 07 Dec 2026 15:16:12 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
       "title": "\"La Odisea\", \"La bola negra\" y \"La invitación\" dominan las nominaciones de los Globos de Oro: esta es la lista completa de candidaturas de 2027",
       "summary": "Este lunes se anunciaron las producciones que competirán por coronarse en la 84ª edición de los Globos de Oro.",
       "url": "https://eldeber.com.bo/bbc/odisea-bola-negra-invitacion-dominan-nominaciones-globos-oro-esta-lista-completa-candidaturas-2027_1796654461",
@@ -328,14 +336,6 @@
       "summary": "Se acerca la temporada de premios de Hollywood y los Globos de Oro, que se entregan el 10 de enero en Los Ángeles, son el pistoletazo de salida. Este lunes se anunciaron las nominaciones.",
       "url": "https://www.bbc.com/mundo/articles/c54gnwnj7lp7o?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 07 Dec 2026 14:21:21 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Así irrumpieron los encapuchados armados en la clínica para rescatar al criminal 'Pablo Escobar de Goiás'",
-      "summary": "(VIDEO) No lograron liberar al brasileño, los miembros de su facción fueron arremetidos con disparos por los custodios que resguardaban la sala de internación y terminaron escapando",
-      "url": "https://eldeber.com.bo/santa-cruz/asi-irrumpieron-encapuchados-armados-clinica-rescate-criminal-pablo-escobar-goias_1796652733",
-      "published": "Mon, 07 Dec 2026 14:12:13 GMT"
     },
     {
       "category": "Bolivia",
