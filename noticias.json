@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T14:44:22.889972+00:00",
+  "updated": "2026-12-07T16:05:39.415790+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -42,14 +42,6 @@
       "published": "Thu, 03 Dec 2026 10:42:53 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Eisenkot anuncia que está preparado para formar gobierno en Israel y reemplazar a Netanyahu",
-      "summary": "Gadi Eisenkot, líder del partido Yashar, comunicó al presidente de Israel, Isaac Herzog, que está preparado para formar gobierno, apenas unas horas antes de que expirara el plazo fijado de 28 días.",
-      "url": "https://eldeber.com.bo/bbc/eisenkot-anuncia-esta-preparado-formar-gobierno-israel-reemplazar-netanyahu_1796590507",
-      "published": "Sun, 06 Dec 2026 20:55:07 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "Eisenkot anuncia que está preparado para formar gobierno en Israel y reemplazar a Netanyahu",
@@ -60,7 +52,7 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "Un limoncello adulterado mató a mi hija y dos años después sigo luchando por justicia",
+      "title": "Un limoncello adulterado mató a mi hija y dos años después sigo luchando por obtener justicia",
       "summary": "El padre de Greta Otteson sigue buscando respuestas dos años después de que una bebida que contenía metanol envenenara a su hija y a su prometido.",
       "url": "https://www.bbc.com/mundo/articles/crx27w4e29jdo?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 06 Dec 2026 19:25:51 GMT"
@@ -156,6 +148,78 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
+      "title": "Gobierno proyecta una inversión de $us 500 millones para convertir Viru Viru en un hub aéreo",
+      "summary": "El Ejecutivo busca atraer capital extranjero y ampliar las libertades aéreas para fortalecer la conectividad internacional de Bolivia. La meta incluye avanzar hasta la novena libertad, que permite a aerolíneas extranjeras transportar pasajeros entre ciudades de otro país.",
+      "url": "https://eldeber.com.bo/economia/gobierno-proyecta-inversion-us-500-millones-convertir-viru-viru-hub-aereo_1796658861",
+      "published": "Mon, 07 Dec 2026 15:54:21 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Bolivia se juega su expansión aérea internacional en la evaluación de la FAA para mantener la Categoría 1",
+      "summary": "La auditoría de la Administración Federal de Aviación de Estados Unidos (FAA) examinará la capacidad de supervisión de la autoridad aeronáutica boliviana. Mantener la máxima categoría es clave para fortalecer las operaciones internacionales de BOA, proyectar nuevas rutas y atraer aerolíneas extranjeras.",
+      "url": "https://eldeber.com.bo/economia/bolivia-juega-expansion-aerea-internacional-evaluacion-faa-mantener-categoria-1_1796657379",
+      "published": "Mon, 07 Dec 2026 15:29:39 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Rafael Mendoza se consagró campeón departamental de rally",
+      "summary": "El piloto de la categoría RC2 ganó el Rally Warnes, última fecha del calendario departamental, y cerró la temporada en lo más alto de la clasificación general.",
+      "url": "https://eldeber.com.bo/deportes/rafael-mendoza-consagro-campeon-departamental-rally_1796656572",
+      "published": "Mon, 07 Dec 2026 15:16:12 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Falsas ofertas y actualizaciones esconden trampas de fraude digital",
+      "summary": "BCP y Yape advierten sobre los engaños que utilizan los delincuentes digitales para acceder a información personal y cuentas bancarias, y ofrecen recomendaciones para prevenir el fraude",
+      "url": "https://eldeber.com.bo/dinero/falsas-ofertas-actualizaciones-esconden-trampas-fraude-digital_1796656148",
+      "published": "Mon, 07 Dec 2026 15:09:46 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Gestionan la expulsión de Junior, requerido por la justicia de Brasil",
+      "summary": "El ministro Marco Antonio Oviedo anunció gestiones con la Fiscalía, la justicia boliviana y la Policía Federal de Brasil tras el intento frustrado de rescate del líder criminal en Santa Cruz de la Sierra",
+      "url": "https://eldeber.com.bo/pais/gestionan-expulsion-junior-requerido-justicia-brasil_1796655884",
+      "published": "Mon, 07 Dec 2026 15:04:44 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "El Gobierno declara en emergencia a organismos de seguridad y admite que las redes narco superan sus previsiones",
+      "summary": "El intento de liberar al ‘Pablo Escobar de Goiás’ en una clínica cruceña activa una respuesta estatal de emergencia. El Ejecutivo gestiona su expulsión a Brasil y reclama mayor compromiso de la justicia.",
+      "url": "https://eldeber.com.bo/la-paz/gobierno-declara-emergencia-organismos-seguridad-admite-redes-narco-superan-previsiones_1796655360",
+      "published": "Mon, 07 Dec 2026 14:56:00 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "La CAO, 'Personaje del Año' de EL DEBER: “Somos un sector que trae divisas limpias”",
+      "summary": "El presidente de la Cámara Agropecuaria del Oriente, Klaus Frerking, agradeció la distinción que EL DEBER entregará el 18 de diciembre con el Patujú de Bronce. Destacó que el sector genera 1,6 millones de empleos y aporta más de $us 3.200 millones en exportaciones, pese a las dificultades que atravesó durante este año",
+      "url": "https://eldeber.com.bo/economia/cao-personaje-ano-somos-sector-trae-divisas-limpias_1796655223",
+      "published": "Mon, 07 Dec 2026 14:53:43 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Terceros termina una temporada irregular con Santos y su futuro está en el aire",
+      "summary": "El atacante boliviano volvió a ser convocado para el último partido del Peixe en el Brasileirao, pero no sumó minutos. Miguel Terceros tiene contrato hasta 2029, aunque su continuidad en el club brasileño no está asegurada.",
+      "url": "https://eldeber.com.bo/deportes/terceros-termina-temporada-irregular-santos-futuro-esta-aire_1796654535",
+      "published": "Mon, 07 Dec 2026 14:42:15 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Gobierno busca acuerdo con transportistas para proteger la economía de diciembre",
+      "summary": "El ministro de Obras Públicas anunció que la reunión con los choferes está prevista para el martes en Cochabamba. El Ejecutivo trabaja en una propuesta para revisar los costos que inciden en el precio del diésel y busca alcanzar un acuerdo con los distintos sectores del transporte.",
+      "url": "https://eldeber.com.bo/pais/gobierno-busca-acuerdo-transportistas-proteger-economia-diciembre_1796654481",
+      "published": "Mon, 07 Dec 2026 14:41:21 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
       "title": "Seis jóvenes planeaban secuestrar a Kylian Mbappé",
       "summary": "La investigación reveló que la banda coordinaba sus ataques desde Snapchat y tenía una lista de objetivos entre futbolistas, artistas y comerciantes adinerados.",
       "url": "https://eldeber.com.bo/deportes/seis-jovenes-planeaban-secuestrar-kylian-mbappe_1796653923",
@@ -188,6 +252,14 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
+      "title": "Así irrumpieron los encapuchados armados en la clínica para rescatar al criminal 'Pablo Escobar de Goiás'",
+      "summary": "(VIDEO) No lograron liberar al brasileño, los miembros de su facción fueron arremetidos con disparos por los custodios que resguardaban la sala de internación y terminaron escapando",
+      "url": "https://eldeber.com.bo/santa-cruz/asi-irrumpieron-encapuchados-armados-clinica-rescate-criminal-pablo-escobar-goias_1796652733",
+      "published": "Mon, 07 Dec 2026 14:12:13 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
       "title": "El indirecto tiene dos candidatos y todo se resolverá este sábado",
       "summary": "El descenso directo del conjunto orureño dejó la pelea por el indirecto exclusivamente entre ABB y Real Tomayapo. Los alteños tienen 26 puntos y los tarijeños 27, por lo que ambos definirán su futuro este sábado, cuando disputen sus respectivos compromisos desde las 15:00.",
       "url": "https://eldeber.com.bo/deportes/indirecto-tiene-dos-candidatos-todo-resolvera-este-sabado_1796651486",
@@ -205,7 +277,7 @@
       "category": "Bolivia",
       "source": "EL DEBER",
       "title": "Disparos dejaron orificios de 15 cm en la pared y techo desplomado tras el rescate frustrado de un líder criminal",
-      "summary": "Los daños materiales en la clínica se produjeron luego de que un grupo armado irrumpiera el lugar en busca de rescatar a Engri Junior de Almeida Maia, el 'Pablo Escobar de Goiás', que se encontraba internado desde sufrir un disparo en la cabeza. Sus afiliados trataron de liberarlo antes de ser trasladado a una cárcel pública",
+      "summary": "Los daños materiales en la clínica se produjeron luego de que un grupo armado irrumpiera en el lugar en busca de rescatar a Engri Junior de Almeida Maia, el 'Pablo Escobar de Goiás', que se encontraba internado desde sufrir un disparo en la cabeza. Sus afiliados trataron de liberarlo antes de ser trasladado a una cárcel pública",
       "url": "https://eldeber.com.bo/santa-cruz/disparos-dejaron-orificios-15-cm-pared-techo-desplomado-rescate-frustrado-lider-criminal_1796651411",
       "published": "Mon, 07 Dec 2026 13:50:11 GMT"
     },
@@ -245,7 +317,7 @@
       "category": "Bolivia",
       "source": "EL DEBER",
       "title": "Grupo armado usó de escudo a tres personas para intentar rescatar a un líder criminal en Santa Cruz",
-      "summary": "Los sujetos armados entraron a la clínica por el ingreso principal y el garaje, tomaron como escudo a un guardia de seguridad y a dos civiles para subír las gradas para llegar a la sala de internación, pero los custodios policiales se percataron del hecho y se desencadenó el enfrentamiento armado.",
+      "summary": "Los sujetos armados entraron a la clínica por el ingreso principal y el garaje, tomaron como escudo a un guardia de seguridad y a dos civiles para subir las gradas y llegar a la sala de internación, pero los custodios policiales se percataron del hecho y se desencadenó el enfrentamiento armado.",
       "url": "https://eldeber.com.bo/santa-cruz/grupo-armado-uso-escudo-tres-personas-intentar-rescatar-lider-criminal-santa-cruz_1796647904",
       "published": "Mon, 07 Dec 2026 12:51:44 GMT"
     },
@@ -274,36 +346,12 @@
       "published": "Mon, 07 Dec 2026 12:28:49 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Miembro de la seguridad privada de la clínica donde está Junior: \"Solo escuché disparos y todo se salió de control\"",
-      "summary": "Uno de sus colegas resultó herido en la mano, tras la irrupción de una veintena de hombres que pretendieron rescatar a Junior de Alemeida, alias el 'Pablo Escobar de Goiás', quien tiene una orden de detención preventiva y que sigue bajo vigilancia policial",
-      "url": "https://eldeber.com.bo/santa-cruz/miembro-seguridad-privada-clinica-donde-esta-junior-solo-escuche-disparos-todo-salio-control_1796645900",
-      "published": "Mon, 07 Dec 2026 12:18:20 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "¿Quién es el jefe criminal al que sujetos armados intentaron liberar dos veces en Santa Cruz?",
-      "summary": "La Policía lo considera un criminal de alta peligrosidad, incluso, de mayor poder que el narcotraficante uruguayo Sebastián Marset, a quien también le brindaba servicios de seguridad y sicariatos. El brasileño, permanece bajo custodia policial tras el ataque de un grupo armado a la clínica donde estaba internado.",
-      "url": "https://eldeber.com.bo/santa-cruz/quien-jefe-criminal-sujetos-armados-intentaron-liberar-dos-veces-santa-cruz_1796645664",
-      "published": "Mon, 07 Dec 2026 12:14:24 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "Cómo afectará la deuda de 242% del PIB reconocida por el chavismo a la recuperación de la economía de Venezuela",
       "summary": "Por primera vez en casi una década las autoridades venezolanas presentaron un informe sobre el estado de las cuentas públicas, revelando la existencia de la mayor deuda externa del mundo.",
       "url": "https://www.bbc.com/mundo/articles/crkgv1522zqjo?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 07 Dec 2026 11:57:14 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Clínica donde fue la incursión del grupo armado reporta dos trabajadores de seguridad heridos",
-      "summary": "La institución informó que un grupo de personas armadas ingresó a sus instalaciones con la intención de llevarse por la fuerza a un paciente con orden de detención preventiva, Junior de Almeida. No se registraron víctimas fatales ni pacientes heridos.",
-      "url": "https://eldeber.com.bo/santa-cruz/clinica-confirma-incursion-grupo-armado-reporta-dos-trabajadores-seguridad-heridos_1796643224",
-      "published": "Mon, 07 Dec 2026 11:34:17 GMT"
     },
     {
       "category": "Mundo",
@@ -322,14 +370,6 @@
       "published": "Mon, 07 Dec 2026 11:25:57 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Dejé que un agente de IA organizara mi vida y se volvió extrañamente protector conmigo",
-      "summary": "Como parte de un experimento periodístico, un hombre dejó su vida en manos de un agente de inteligencia artificial durante un mes para ver qué pasaba.",
-      "url": "https://eldeber.com.bo/bbc/deje-agente-ia-organizara-vida-volvio-extranamente-protector-conmigo_1796640793",
-      "published": "Mon, 07 Dec 2026 10:53:13 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "Dejé que un agente de IA organizara mi vida y se volvió extrañamente protector conmigo",
@@ -344,46 +384,6 @@
       "summary": "Los grupos yihadistas parecen estar centrándose en problemas locales en lugar de en el terrorismo global. ¿Significa esto un cambio real?",
       "url": "https://www.bbc.com/mundo/articles/cmkgklygx545o?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 07 Dec 2026 04:43:16 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Dos esposas y un marido en 'Señora mentira'",
-      "summary": "La puesta en escena se presentará los días 13 y 20 de diciembre en el Teatro de Chaplin Show",
-      "url": "https://eldeber.com.bo/cultura-y-entretenimiento/dos-esposas-marido-senora-mentira_1796609278",
-      "published": "Mon, 07 Dec 2026 02:07:58 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Gobierno y choferes reanudan el diálogo sin acuerdos por el diésel",
-      "summary": "El Ejecutivo descarta abrogar el Decreto Supremo 5716, mientras los transportistas exigen otra fórmula para estabilizar el precio del carburante. Los bloqueos persisten en la carretera al Beni",
-      "url": "https://eldeber.com.bo/pais/gobierno-choferes-reanudan-dialogo-acuerdos-diesel_1796608934",
-      "published": "Mon, 07 Dec 2026 02:02:14 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Bomberos piden participar en reglamentación de la ley",
-      "summary": "Tras su aprobación, el personal voluntario plantea que su experiencia técnica sea tomada en cuenta",
-      "url": "https://eldeber.com.bo/santa-cruz/bomberos-piden-participar-reglamentacion-ley_1796608513",
-      "published": "Mon, 07 Dec 2026 01:55:13 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Ciclovías y parques, así avanzan las obras realizadas con crédito externo",
-      "summary": "La Alcaldía cruceña impulsa cuatro componentes financiados por el Banco Mundial, un canal emisario, una red de ciclovías, la regeneración del centro y un parque lineal ecológico. Las intervenciones reciben valoraciones y cuestionamientos",
-      "url": "https://eldeber.com.bo/santa-cruz/ciclovias-parques-asi-avanzan-obras-realizadas-credito-externo_1796608285",
-      "published": "Mon, 07 Dec 2026 01:51:25 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Bascopé deja el Ministerio de Trabajo entre disculpas  y denuncias de persecución",
-      "summary": "El ministro de Trabajo admitió que se equivocó, pero denunció una campaña de descrédito en su contra. Su salida se suma a una serie de ajustes ministeriales que tuvieron lugar en 13 meses de gestión gubernamental. Paz debe asumir la decisión",
-      "url": "https://eldeber.com.bo/pais/bascope-deja-ministerio-trabajo-disculpas-denuncias-persecucion_1796606951",
-      "published": "Mon, 07 Dec 2026 01:29:11 GMT"
     },
     {
       "category": "Mundo",
