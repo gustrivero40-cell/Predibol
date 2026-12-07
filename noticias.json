@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T11:56:44.479756+00:00",
+  "updated": "2026-12-07T13:16:21.109294+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -98,36 +98,12 @@
       "published": "Sun, 06 Dec 2026 20:15:44 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Factos (ii)",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/factos-ii_1796587873",
-      "published": "Sun, 06 Dec 2026 20:11:13 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Nueva ola de ciberataques: la IA acelera el riesgo",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/nueva-ola-ciberataques-ia-acelera-riesgo_1796587600",
-      "published": "Sun, 06 Dec 2026 20:06:40 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "Un limoncello adulterado mató a mi hija y dos años después sigo luchando por justicia",
       "summary": "El padre de Greta Otteson sigue buscando respuestas dos años después de que una bebida que contenía metanol envenenara a su hija y a su prometido.",
       "url": "https://www.bbc.com/mundo/articles/crx27w4e29jdo?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 06 Dec 2026 19:25:51 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Irán permitirá a las mujeres conducir motocicletas, solo si usan hiyab",
-      "summary": "Tanto hombres como mujeres pueden obtener un permiso de conducir para automóviles, pero la legislación actual estipula que solo los hombres pueden obtener un permiso para conducir motocicletas",
-      "url": "https://eldeber.com.bo/bbc/iran-permitira-mujeres-conducir-motocicletas-solo-si-usan-hiyab_1796579215",
-      "published": "Sun, 06 Dec 2026 17:46:55 GMT"
     },
     {
       "category": "Mundo",
@@ -180,14 +156,6 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "El respaldo total de Trump al jefe de Nvidia conlleva un riesgo político considerable",
-      "summary": "El apoyo del presidente a Jensen Huang está en desacuerdo con muchos miembros de su partido, e incluso podría marcar su legado.",
-      "url": "https://www.bbc.com/mundo/articles/cw24edzp975ro?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 05 Dec 2026 16:18:06 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
       "title": "Qué debes comer si tomaste alcohol de más y quieres minimizar los síntomas de la resaca",
       "summary": "El principal consejo es beber menos alcohol si no quieres resaca. Pero en caso que eso sea inevitable, una buena alimentación puede reducir los efectos al día siguiente.",
       "url": "https://www.bbc.com/mundo/articles/cm20qdev2xqyo?at_medium=RSS&at_campaign=rss",
@@ -232,6 +200,70 @@
       "summary": "Tras el divorcio, Choi siguió manteniendo a la familia de su exmarido, pero la relación se deterioró cuando quiso vender el apartamento de lujo donde vivían sus exsuegros.",
       "url": "https://www.bbc.com/mundo/articles/c862pd331w6qo?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 05 Dec 2026 00:17:02 GMT"
+    },
+    {
+      "category": "Deportes",
+      "source": "EL DEBER",
+      "title": "Pablo Escobar: “El desarrollo del fútbol no es solo resultados deportivos”",
+      "summary": "Desde hace dos años es director de Desarrollo Deportivo de la FBF. Habla de su labor desde el escritorio para el crecimiento del balompié nacional, también recuerda su paso por las canchas",
+      "url": "https://eldeber.com.bo/deportes/pablo-escobar-desarrollo-futbol-no-solo-resultados-deportivos_1796648642",
+      "published": "Mon, 07 Dec 2026 13:04:02 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Grupo armado usó de escudo a tres personas para intentar rescatar a un líder criminal en Santa Cruz",
+      "summary": "Los sujetos armados entraron a la clínica por el ingreso principal y el garaje, tomaron como escudo a un guardia de seguridad y a dos civiles para subír las gradas para llegar a la sala de internación, pero los custodios policiales se percataron del hecho y se desencadenó el enfrentamiento armado.",
+      "url": "https://eldeber.com.bo/santa-cruz/grupo-armado-uso-escudo-tres-personas-intentar-rescatar-lider-criminal-santa-cruz_1796647904",
+      "published": "Mon, 07 Dec 2026 12:51:44 GMT"
+    },
+    {
+      "category": "Deportes",
+      "source": "EL DEBER",
+      "title": "Guabirá, pendiente de lo que haga Independiente ante The Strongest",
+      "summary": "El equipo azucarero dio un paso importante hacia la clasificación a la Copa Sudamericana 2027 tras vencer a ABB y alcanzar los 40 puntos. Sin embargo, para asegurar su boleto deberá esperar que Independiente empate o pierda este lunes frente al Tigre, en Sucre.",
+      "url": "https://eldeber.com.bo/deportes/guabira-pendiente-haga-independiente-the-strongest_1796647882",
+      "published": "Mon, 07 Dec 2026 12:51:38 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Gobierno programa reunión con transportistas para el martes en Cochabamba",
+      "summary": "Hasta el viernes, fracasaron los tres primeros intentos de llegar a un acuerdo con los transportistas sobre el precio del diésel",
+      "url": "https://eldeber.com.bo/cochabamba/gobierno-programa-reunion-transportistas-martes-cochabamba_1796647601",
+      "published": "Mon, 07 Dec 2026 12:46:41 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Blooming quiere despedirse de su gente con una victoria",
+      "summary": "La academia cruceña jugará este lunes, desde las 19:00, en el estadio Ramón Tahuichi Aguilera, por la fecha 29 del torneo todos contra todos, sin chances de clasificar a un torneo internacional.",
+      "url": "https://eldeber.com.bo/deportes/blooming-quiere-despedirse-gente-victoria_1796646514",
+      "published": "Mon, 07 Dec 2026 12:28:49 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Miembro de la seguridad privada de la clínica donde está Junior: \"Solo escuché disparos y todo se salió de control\"",
+      "summary": "Uno de sus colegas resultó herido en la mano, tras la irrupción de una veintena de hombres que pretendieron rescatar a Junior de Alemeida, alias el 'Pablo Escobar de Goiás', quien tiene una orden de detención preventiva y que sigue bajo vigilancia policial",
+      "url": "https://eldeber.com.bo/santa-cruz/miembro-seguridad-privada-clinica-donde-esta-junior-solo-escuche-disparos-todo-salio-control_1796645900",
+      "published": "Mon, 07 Dec 2026 12:18:20 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "¿Quién es el jefe criminal al que sujetos armados intentaron liberar dos veces en Santa Cruz?",
+      "summary": "La Policía lo considera un criminal de alta peligrosidad, incluso, de mayor poder que el narcotraficante uruguayo Sebastián Marset, a quien también le brindaba servicios de seguridad y sicariatos. El brasileño, permanece bajo custodia policial tras el ataque de un grupo armado a la clínica donde estaba internado.",
+      "url": "https://eldeber.com.bo/santa-cruz/quien-jefe-criminal-sujetos-armados-intentaron-liberar-dos-veces-santa-cruz_1796645664",
+      "published": "Mon, 07 Dec 2026 12:14:24 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Cómo afectará la deuda de 242% del PIB reconocida por el chavismo a la recuperación de la economía de Venezuela",
+      "summary": "Por primera vez en casi una década las autoridades venezolanas presentaron un informe sobre el estado de las cuentas públicas, revelando la existencia de la mayor deuda externa del mundo.",
+      "url": "https://www.bbc.com/mundo/articles/crkgv1522zqjo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 07 Dec 2026 11:57:14 GMT"
     },
     {
       "category": "Bolivia",
@@ -300,30 +332,6 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Transporte asegura que \"no hay convocatoria al diálogo\"; se cumple una semana en rechazo al diésel",
-      "summary": "El sector se mantiene en estado de emergencia en rechazo al nuevo mecanismo de fijación del precio del diésel. Pese a que el Gobierno anunció que el diálogo se retomaría este lunes, los dirigentes aseguran que no hubo \"convocatoria formal\".",
-      "url": "https://eldeber.com.bo/pais/semana-rechazo-mecanismo-diesel-transporte-asegura-no-hay-convocatoria-dialogo_1796617932",
-      "published": "Mon, 07 Dec 2026 04:37:22 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "San José se alista para la Navidad con el encendido de luces en su plaza principal",
-      "summary": "​Familias josesanas, autoridades locales y niños celebraron el inicio de las fiestas decembrinas tras la misa dominical.",
-      "url": "https://eldeber.com.bo/santa-cruz/san-jose-alista-navidad-encendido-luces-plaza-principal_1796612435",
-      "published": "Mon, 07 Dec 2026 03:01:49 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Virgen de Cotoca: el municipio renueva su plaza principal para recibir a miles de peregrinos",
-      "summary": "La Plaza 8 de Diciembre fue inaugurada y bendecida antes de la festividad de la Virgen. El proyecto busca revalorizar el patrimonio cultural, religioso y turístico del municipio.",
-      "url": "https://eldeber.com.bo/santa-cruz/virgen-cotoca-municipio-renueva-plaza-principal-recibir-miles-peregrinos-devotos_1796610481",
-      "published": "Mon, 07 Dec 2026 02:29:06 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
       "title": "Dos esposas y un marido en 'Señora mentira'",
       "summary": "La puesta en escena se presentará los días 13 y 20 de diciembre en el Teatro de Chaplin Show",
       "url": "https://eldeber.com.bo/cultura-y-entretenimiento/dos-esposas-marido-senora-mentira_1796609278",
@@ -356,14 +364,6 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Indignación y tristeza en Nueva York por la muerte de un chef chino golpeado por un grupo de adolescentes",
-      "summary": "Miles de manifestantes marcharon por el puente de Brooklyn, en la ciudad de Nueva York, exigiendo justicia para un hombre que fue brutalmente golpeado hasta la muerte en el metro.",
-      "url": "https://eldeber.com.bo/bbc/indignacion-tristeza-nueva-york-muerte-chef-chino-golpeado-grupo-adolescentes_1796607709",
-      "published": "Mon, 07 Dec 2026 01:41:49 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
       "title": "Bascopé deja el Ministerio de Trabajo entre disculpas  y denuncias de persecución",
       "summary": "El ministro de Trabajo admitió que se equivocó, pero denunció una campaña de descrédito en su contra. Su salida se suma a una serie de ajustes ministeriales que tuvieron lugar en 13 meses de gestión gubernamental. Paz debe asumir la decisión",
       "url": "https://eldeber.com.bo/pais/bascope-deja-ministerio-trabajo-disculpas-denuncias-persecucion_1796606951",
@@ -388,10 +388,10 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Elías, un niño de 9 años está desaparecido tras una fuerte riada en Puna, Potosí",
-      "summary": "El niño debía cruzar un río para llegar a su escuela. La hipótesis es que el niño fue sorprendido, al volver a su hogar, por la repentina crecida del río. La Gobernación de Potosí, Defensa Civil y la Policía realizan un rastrillaje con canes por tierra y buzos en una represa",
-      "url": "https://eldeber.com.bo/pais/elias-nino-9-anos-esta-desaparecido-fuerte-riada-puna-potosi_1796605461",
-      "published": "Mon, 07 Dec 2026 01:04:21 GMT"
+      "title": "España desembolsó $us 1.500 millones en 40 años de cooperación con Bolivia",
+      "summary": "En España residen 230.000 bolivianos, quienes envían más del 50% de las remesas que recibe el país. En 2027, ambas naciones celebrarán 180 años de relaciones diplomáticas.",
+      "url": "https://eldeber.com.bo/pais/espana-desembolso-us-1-500-millones-40-anos-cooperacion-bolivia_1796606131",
+      "published": "Mon, 07 Dec 2026 01:15:31 GMT"
     },
     {
       "category": "Bolivia",
