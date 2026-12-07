@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T13:16:21.109294+00:00",
+  "updated": "2026-12-07T14:44:22.889972+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -50,46 +50,6 @@
       "published": "Sun, 06 Dec 2026 20:55:07 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "El daño inadmisible al Cordón Ecológico",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/dano-inadmisible-cordon-ecologico_1796589450",
-      "published": "Sun, 06 Dec 2026 20:37:30 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Cara a cara",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/cara-cara_1796589304",
-      "published": "Sun, 06 Dec 2026 20:35:04 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "La mayor corrupción gubernamental",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/mayor-corrupcion-gubernamental_1796588766",
-      "published": "Sun, 06 Dec 2026 20:26:06 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Ascensión de Guarayos: una educación enraizada en la cultura",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/ascension-guarayos-educacion-enraizada-cultura_1796588545",
-      "published": "Sun, 06 Dec 2026 20:22:25 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Todos se graban, todos se delatan",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/todos-graban-todos-delatan_1796588282",
-      "published": "Sun, 06 Dec 2026 20:18:02 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "Eisenkot anuncia que está preparado para formar gobierno en Israel y reemplazar a Netanyahu",
@@ -104,14 +64,6 @@
       "summary": "El padre de Greta Otteson sigue buscando respuestas dos años después de que una bebida que contenía metanol envenenara a su hija y a su prometido.",
       "url": "https://www.bbc.com/mundo/articles/crx27w4e29jdo?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 06 Dec 2026 19:25:51 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "Irán permitirá a las mujeres conducir motocicletas, solo si usan hiyab",
-      "summary": "Teherán ha puesto en marcha un programa que permite a las mujeres obtener un permiso de conducir motocicletas, sujeto a condiciones impuestas por la policía.",
-      "url": "https://www.bbc.com/mundo/articles/c6x294ljjz57o?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 06 Dec 2026 17:46:49 GMT"
     },
     {
       "category": "Mundo",
@@ -200,6 +152,86 @@
       "summary": "Tras el divorcio, Choi siguió manteniendo a la familia de su exmarido, pero la relación se deterioró cuando quiso vender el apartamento de lujo donde vivían sus exsuegros.",
       "url": "https://www.bbc.com/mundo/articles/c862pd331w6qo?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 05 Dec 2026 00:17:02 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Seis jóvenes planeaban secuestrar a Kylian Mbappé",
+      "summary": "La investigación reveló que la banda coordinaba sus ataques desde Snapchat y tenía una lista de objetivos entre futbolistas, artistas y comerciantes adinerados.",
+      "url": "https://eldeber.com.bo/deportes/seis-jovenes-planeaban-secuestrar-kylian-mbappe_1796653923",
+      "published": "Mon, 07 Dec 2026 14:32:03 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Arman un candado de seguridad en el departamento por la búsqueda de los encapuchados",
+      "summary": "La autoridad ratificó que se está haciendo operativos en todo el departamento y en las zonas de frontera con los recaudos necesarios",
+      "url": "https://eldeber.com.bo/santa-cruz/arman-candado-seguridad-departamento-comandante-policia-busqueda-encapuchados_1796653376",
+      "published": "Mon, 07 Dec 2026 14:22:56 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "7 policías frustraron el rescate de un narco brasileño en Santa Cruz",
+      "summary": "La Policía intensificó los operativos en Santa Cruz, intervino cuatro vehículos vinculados con el hecho y ejecutó aprehensiones. Las investigaciones continúan.",
+      "url": "https://eldeber.com.bo/pais/7-policias-frustraron-rescate-narco-brasileno-santa-cruz_1796653360",
+      "published": "Mon, 07 Dec 2026 14:22:40 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "\"La Odisea\", \"La bola negra\" y \"La invitación\" dominan las nominaciones de los Globos de Oro: esta es la lista completa de candidaturas de 2027",
+      "summary": "Se acerca la temporada de premios de Hollywood y los Globos de Oro, que se entregan el 10 de enero en Los Ángeles, son el pistoletazo de salida. Este lunes se anunciaron las nominaciones.",
+      "url": "https://www.bbc.com/mundo/articles/c54gnwnj7lp7o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 07 Dec 2026 14:21:21 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "El indirecto tiene dos candidatos y todo se resolverá este sábado",
+      "summary": "El descenso directo del conjunto orureño dejó la pelea por el indirecto exclusivamente entre ABB y Real Tomayapo. Los alteños tienen 26 puntos y los tarijeños 27, por lo que ambos definirán su futuro este sábado, cuando disputen sus respectivos compromisos desde las 15:00.",
+      "url": "https://eldeber.com.bo/deportes/indirecto-tiene-dos-candidatos-todo-resolvera-este-sabado_1796651486",
+      "published": "Mon, 07 Dec 2026 13:51:53 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Gálvez dice que ataque armado en clínica evidencia la dimensión de la lucha contra el narcotráfico",
+      "summary": "El vocero presidencial cuestionó que esa lucha no sea acompañada por todas las autoridades, ni líderes políticos. El Gobierno anunció que no retrocederá en su lucha contra el narcotráfico y el narcoterrorismo.",
+      "url": "https://eldeber.com.bo/pais/galvez-dice-ataque-armado-clinica-evidencia-dimension-lucha-narcotrafico_1796651413",
+      "published": "Mon, 07 Dec 2026 13:50:13 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Disparos dejaron orificios de 15 cm en la pared y techo desplomado tras el rescate frustrado de un líder criminal",
+      "summary": "Los daños materiales en la clínica se produjeron luego de que un grupo armado irrumpiera el lugar en busca de rescatar a Engri Junior de Almeida Maia, el 'Pablo Escobar de Goiás', que se encontraba internado desde sufrir un disparo en la cabeza. Sus afiliados trataron de liberarlo antes de ser trasladado a una cárcel pública",
+      "url": "https://eldeber.com.bo/santa-cruz/disparos-dejaron-orificios-15-cm-pared-techo-desplomado-rescate-frustrado-lider-criminal_1796651411",
+      "published": "Mon, 07 Dec 2026 13:50:11 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Oriente se alista para cerrar el año, pero la continuidad de Florentín y del plantel es una incógnita",
+      "summary": "El equipo refinero recibirá este viernes a Real Oruro, desde las 20:30, en el estadio Ramón Tahuichi Aguilera, por la última fecha del torneo todos contra todos. Oriente ya aseguró su clasificación a la Copa Sudamericana, pero ahora la incertidumbre pasa por la continuidad del entrenador Gustavo Florentín y de gran parte de sus futbolistas para 2027.",
+      "url": "https://eldeber.com.bo/deportes/oriente-alista-cerrar-ano-continuidad-florentin-plantel-incognita_1796650189",
+      "published": "Mon, 07 Dec 2026 13:29:49 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Boris Arias conquista su segundo título del año en el Challenger de Temuco",
+      "summary": "El tenista boliviano se consagró campeón de dobles junto al uruguayo Ignacio Carou. Con esta corona, alcanzó los 27 títulos de su carrera profesional en la modalidad.",
+      "url": "https://eldeber.com.bo/deportes/boris-arias-conquista-segundo-titulo-ano-challenger-temuco_1796649669",
+      "published": "Mon, 07 Dec 2026 13:21:09 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "San Juan FC. la ‘Naranja mecánica’ del norte cruceño",
+      "summary": "Jorge Pontons, presidente de San Juan FC, cumplió ascendiendo a la División Profesional 2027, luego de una campaña ideal en Copa Simón Bolívar temporada 2026",
+      "url": "https://eldeber.com.bo/deportes/san-juan-fc-naranja-mecanica-norte-cruceno_1796649480",
+      "published": "Mon, 07 Dec 2026 13:18:00 GMT"
     },
     {
       "category": "Deportes",
@@ -292,14 +324,6 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "¿Por qué no ganan los libertarios?",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/no-ganan-libertarios_1796640921",
-      "published": "Mon, 07 Dec 2026 10:55:21 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
       "title": "Dejé que un agente de IA organizara mi vida y se volvió extrañamente protector conmigo",
       "summary": "Como parte de un experimento periodístico, un hombre dejó su vida en manos de un agente de inteligencia artificial durante un mes para ver qué pasaba.",
       "url": "https://eldeber.com.bo/bbc/deje-agente-ia-organizara-vida-volvio-extranamente-protector-conmigo_1796640793",
@@ -312,14 +336,6 @@
       "summary": "¿Podría un agente de IA hacerme sentir como un maestro zen de la administración de mi vida? Durante un mes, le di acceso a mi tecnología y mis datos para ver qué sucedía.",
       "url": "https://www.bbc.com/mundo/articles/c3x29r1750rxo?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 07 Dec 2026 10:37:46 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Frustran rescate de Junior de Almeida de una clínica donde un grupo armado irrumpió esta madrugada",
-      "summary": "De Almeida permanece internado en la clínica, tras recibir un disparo en la cabeza desde el 24 de octubre. El intento frustrado del rescate habría provocado un tiroteo con los policías que custodiaban al extranjero",
-      "url": "https://eldeber.com.bo/santa-cruz/frustran-rescate-junior-almeida-donde-grupo-armado-irrumpio-esta-madrugada_1796638611",
-      "published": "Mon, 07 Dec 2026 10:16:51 GMT"
     },
     {
       "category": "Mundo",
@@ -370,14 +386,6 @@
       "published": "Mon, 07 Dec 2026 01:29:11 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Más de 11 interinatos frenan la institucionalización de entidades y empresas estatales",
-      "summary": "Este año desde el Gobierno y el Legislativo hubo dos intenciones declaradas de institucionalizar YPFB y la Aduana, pero ninguna prosperó. Expertos ven que el Gobierno no tiene voluntad política para acabar con estos interinatos",
-      "url": "https://eldeber.com.bo/pais/11-interinatos-frenan-institucionalizacion-entidades-empresas-estatales_1796606557",
-      "published": "Mon, 07 Dec 2026 01:22:37 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "Indignación y tristeza en Nueva York por la muerte de un chef chino golpeado por un grupo de adolescentes",
@@ -392,14 +400,6 @@
       "summary": "En España residen 230.000 bolivianos, quienes envían más del 50% de las remesas que recibe el país. En 2027, ambas naciones celebrarán 180 años de relaciones diplomáticas.",
       "url": "https://eldeber.com.bo/pais/espana-desembolso-us-1-500-millones-40-anos-cooperacion-bolivia_1796606131",
       "published": "Mon, 07 Dec 2026 01:15:31 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Los barquitos vuelven a El Arenal y reviven los recuerdos de generaciones de cruceños",
-      "summary": "Después de cerca de dos décadas, las embarcaciones a pedal regresaron a la laguna del histórico parque. Decenas de familias disfrutaron este fin de semanas del atractivo y pidieron a la Alcaldía garantizar su mantenimiento y seguridad",
-      "url": "https://eldeber.com.bo/santa-cruz/barquitos-vuelven-arenal-reviven-recuerdos-generaciones-crucenos_1796604356",
-      "published": "Mon, 07 Dec 2026 00:45:56 GMT"
     },
     {
       "category": "Mundo",
