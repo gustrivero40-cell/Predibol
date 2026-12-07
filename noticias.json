@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T23:42:40.747325+00:00",
+  "updated": "2026-12-07T01:05:04.283478+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -60,8 +60,16 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
+      "title": "El parque El Arenal recupera sus barquitos y vuelve a convocar a las familias",
+      "summary": "Los carritos acuáticos regresaron después de años de ausencia y reactivan uno de los paseos tradicionales de Santa Cruz. Niños y adultos vuelven a compartir una experiencia que forma parte de la memoria de la ciudad.",
+      "url": "https://eldeber.com.bo/santa-cruz/arenal-recupera-barquitos-vuelve-convocar-familias_1796600843",
+      "published": "Sun, 06 Dec 2026 23:47:23 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
       "title": "Santa Cruz busca tener su propio Hospital de Amor para brindar atención gratuita a pacientes con cáncer",
-      "summary": "El gobernador de Santa Cruz viajó hasta Barretos, Brasil, para conocer de cerca el funcionamiento de este centro oncológico, al que acuden miles de bolivianos en busca de tratamiento gratuito. Velasco realizó el viaje con empresarios privados dispuestos a apoyar el proyecto.",
+      "summary": "El gobernador de Santa Cruz viajó a Brasil para conocer el funcionamiento de esta red de centros oncológicos, a la que acuden miles de bolivianos en busca de tratamiento gratuito. Velasco realizó el viaje con empresarios privados dispuestos a apoyar un proyecto así en Santa Cruz.",
       "url": "https://eldeber.com.bo/santa-cruz/santa-cruz-busca-tener-propio-hospital-amor-brindar-atencion-gratuita-pacientes-cancer_1796599714",
       "published": "Sun, 06 Dec 2026 23:28:34 GMT"
     },
@@ -234,44 +242,12 @@
       "published": "Sun, 06 Dec 2026 19:00:12 GMT"
     },
     {
-      "category": "Deportes",
-      "source": "EL DEBER",
-      "title": "Real Madrid deja escapar puntos ante el Athletic",
-      "summary": "El equipo blanco rescató un empate 1-1 en San Mamés pese a jugar con diez desde el minuto 31. Ahora está a ocho puntos del líder de LaLiga.",
-      "url": "https://eldeber.com.bo/deportes/real-madrid-deja-escapar-puntos-athletic_1796581651",
-      "published": "Sun, 06 Dec 2026 18:27:31 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "“Le querían cortar el dedo a mi hija”, el dramático relato de una exfiscal tras el asalto a su familia",
-      "summary": "La exfiscal contó que cinco hombres armados ingresaron a su vivienda durante la madrugada y amenazaron a sus hijos menores exigiendo dinero. Su esposo sufrió golpes en la cabeza y las costillas, y su hermana resultó herida en una mano",
-      "url": "https://eldeber.com.bo/santa-cruz/le-querian-cortar-dedo-hija-dramatico-relato-exfiscal-asalto-familia_1796580058",
-      "published": "Sun, 06 Dec 2026 18:00:58 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "\"Hay una doble moral\" y \"me voy porque asumo mi error\": las 7 frases en la renuncia de Bascopé",
-      "summary": "Williams Bascopé anunció este domingo 6 de diciembre su renuncia al cargo de ministro de Trabajo, Empleo y Previsión Social, tras la ola de cuestionamientos y pedidos de destitución que generaron sus declaraciones sobre las mujeres, calificadas de machistas y misóginas por diferentes sectores de la sociedad boliviana.",
-      "url": "https://eldeber.com.bo/pais/hay-doble-moral-me-voy-porque-asumo-error-7-frases-renuncia-bascope_1796579952",
-      "published": "Sun, 06 Dec 2026 17:59:12 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "Irán permitirá a las mujeres conducir motocicletas, solo si usan hiyab",
       "summary": "Teherán ha puesto en marcha un programa que permite a las mujeres obtener un permiso de conducir motocicletas, sujeto a condiciones impuestas por la policía.",
       "url": "https://www.bbc.com/mundo/articles/c6x294ljjz57o?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 06 Dec 2026 17:46:49 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "\"Del eco-turismo al ego-turismo\": el desplome de visitantes en Tulum y cómo este paraíso mexicano busca renovarse en plena crisis",
-      "summary": "La sobreoferta de preventas sin liquidez, los fraudes, las clausuras ambientales y la caída del turismo dejaron cientos de obras inconclusas por falta de capital y rentabilidad.",
-      "url": "https://eldeber.com.bo/bbc/eco-turismo-ego-turismo-desplome-visitantes-tulum-este-paraiso-mexicano-busca-renovarse-plena-crisis_1796573051",
-      "published": "Sun, 06 Dec 2026 16:04:11 GMT"
     },
     {
       "category": "Mundo",
@@ -400,6 +376,30 @@
       "summary": "Tras el divorcio, Choi siguió manteniendo a la familia de su exmarido, pero la relación se deterioró cuando quiso vender el apartamento de lujo donde vivían sus exsuegros.",
       "url": "https://www.bbc.com/mundo/articles/c862pd331w6qo?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 05 Dec 2026 00:17:02 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "El fenómeno de El Niño apunta a niveles históricos y podría prolongarse hasta mayo de 2027",
+      "summary": "La OMM advierte que el fenómeno alcanzará su punto máximo entre diciembre y enero. Hay un 80% de probabilidad de que persista hasta mayo.",
+      "url": "https://eldeber.com.bo/mundo/fenomeno-nino-apunta-niveles-historicos-podria-prolongarse-mayo-2027_1796604522",
+      "published": "Mon, 07 Dec 2026 00:48:42 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Hospital de Montero realizará campaña gratuita de detección temprana del cáncer de cavidad oral",
+      "summary": "Del 7 al 11 de diciembre, el Hospital de Tercer Nivel Montero llevará adelante su segunda campaña de prevención y detección temprana del cáncer de cavidad oral, con atención gratuita.",
+      "url": "https://eldeber.com.bo/salud-y-bienestar/hospital-montero-realizara-campana-gratuita-deteccion-temprana-cancer-cavidad-oral_1796603947",
+      "published": "Mon, 07 Dec 2026 00:39:38 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Buscan a un hombre que desapareció en las aguas del río Yapacaní",
+      "summary": "El hombre de 42 años llegó al lugar junto a sus familiares para disfrutar de la jornada, pero no volvió a salir del agua. Equipos de rescate, policías y personal municipal buscan al hombre.",
+      "url": "https://eldeber.com.bo/santa-cruz/buscan-hombre-desaparecio-aguas-rio-yapacani_1796602363",
+      "published": "Mon, 07 Dec 2026 00:14:51 GMT"
     },
     {
       "category": "Mundo",
