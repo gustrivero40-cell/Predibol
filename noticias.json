@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T04:07:27.322655+00:00",
+  "updated": "2026-12-07T05:46:47.378265+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -154,14 +154,6 @@
       "published": "Sun, 06 Dec 2026 20:51:00 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Se mantienen los tres puntos de bloqueo en Santa Cruz; choferes esperan una respuesta del Gobierno este lunes",
-      "summary": "La dirigencia nacional de choferes dio un ultimátum al Gobierno por el precio del diésel y la abrogación del DS 5716. En Santa Cruz, los cortes afectan la ruta hacia el Beni.",
-      "url": "https://eldeber.com.bo/santa-cruz/mantienen-tres-puntos-bloqueo-santa-cruz-choferes-esperan-respuesta-gobierno-este-lunes_1796588744",
-      "published": "Sun, 06 Dec 2026 20:25:56 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "Eisenkot anuncia que está preparado para formar gobierno en Israel y reemplazar a Netanyahu",
@@ -232,14 +224,6 @@
       "summary": "Buffett desarrolló su propia forma de gestionar negocios, centrándose en inversiones a largo plazo y evitando la compra y venta rápida de acciones.",
       "url": "https://www.bbc.com/mundo/articles/ck879lwv4g08o?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 06 Dec 2026 10:55:27 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "Australia conmemora el primer aniversario del tiroteo masivo en Bondi Beach durante una celebración de Hanukkah",
-      "summary": "La congregación conmemora el ataque del 14 de diciembre de 2025, el peor tiroteo masivo en Australia en casi tres décadas, que dejó 15 muertos, entre ellos una niña de 10 años.",
-      "url": "https://www.bbc.com/mundo/articles/cm93rwrgn2eno?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 06 Dec 2026 10:31:34 GMT"
     },
     {
       "category": "Mundo",
@@ -328,6 +312,22 @@
       "summary": "Tras el divorcio, Choi siguió manteniendo a la familia de su exmarido, pero la relación se deterioró cuando quiso vender el apartamento de lujo donde vivían sus exsuegros.",
       "url": "https://www.bbc.com/mundo/articles/c862pd331w6qo?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 05 Dec 2026 00:17:02 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "¿Ha fallado el yihadismo global, o el extremismo islámico simplemente está cambiando de forma?",
+      "summary": "Los grupos yihadistas parecen estar centrándose en problemas locales en lugar de en el terrorismo global. ¿Significa esto un cambio real?",
+      "url": "https://www.bbc.com/mundo/articles/cmkgklygx545o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 07 Dec 2026 04:43:16 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Transporte asegura que \"no hay convocatoria al diálogo\"; se cumple una semana en rechazo al diésel",
+      "summary": "El sector se mantiene en estado de emergencia en rechazo al nuevo mecanismo de fijación del precio del diésel. Pese a que el Gobierno anunció que el diálogo se retomaría este lunes, los dirigentes aseguran que no hubo \"convocatoria formal\".",
+      "url": "https://eldeber.com.bo/pais/semana-rechazo-mecanismo-diesel-transporte-asegura-no-hay-convocatoria-dialogo_1796617932",
+      "published": "Mon, 07 Dec 2026 04:37:22 GMT"
     },
     {
       "category": "Bolivia",
