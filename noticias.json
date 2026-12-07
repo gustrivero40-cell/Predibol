@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T18:33:46.743126+00:00",
+  "updated": "2026-12-07T20:31:57.783514+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -124,18 +124,74 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "Qué hay detrás del auge de los restaurantes de carnes a la parrilla en Corea del Norte de los que se regodea el hermético régimen",
-      "summary": "La proliferación de nuevos restaurantes de parrillada evidencia el auge de la clase consumidora en Corea del Norte. Pero, ¿de dónde viene esa prosperidad?",
-      "url": "https://www.bbc.com/mundo/articles/c3pw4v8ql1eko?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 05 Dec 2026 05:01:20 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
       "title": "Abby Choi, la joven millonaria asesinada por la familia de su exmarido en un caso que conmociona a Hong Kong",
       "summary": "Tras el divorcio, Choi siguió manteniendo a la familia de su exmarido, pero la relación se deterioró cuando quiso vender el apartamento de lujo donde vivían sus exsuegros.",
       "url": "https://www.bbc.com/mundo/articles/c862pd331w6qo?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 05 Dec 2026 00:17:02 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Tarija: Presidentes de Uruguay y Paraguay visitarán la casa campestre El Picacho",
+      "summary": "Según fuentes allegadas al entorno presidencial, los tres mandatarios almorzarán allí el próximo 14 y recorrerán el lugar convertido hoy en un atractivo turístico",
+      "url": "https://eldeber.com.bo/pais/tarija-presidentes-uruguay-paraguay-visitaran-casa-campestre-picacho_1796674059",
+      "published": "Mon, 07 Dec 2026 20:07:39 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Destacan el encuentro trinacional que pone a Tarija en los \"ojos del mundo\"",
+      "summary": "Los presidentes de Bolivia, Rodrigo Paz; de Uruguay, Yamandú Orsi, y de Paraguay, Pedro Alliana, se reunirán el 14 de este mes en la capital tarijeña",
+      "url": "https://eldeber.com.bo/pais/destacan-encuentro-trinacional-pone-tarija-ojos-mundo_1796673857",
+      "published": "Mon, 07 Dec 2026 20:04:17 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Policía secuestra cuatro vehículos y armas de grueso calibre tras rescate frustrado de 'Junior Trindade'",
+      "summary": "El comandante departamental, Edson Fernández, confirmó el hallazgo de armas largas, cargadores y munición. La Policía presume que los atacantes pertenecen al grupo criminal Amigos del Estado. Los encapuchados ingresaron a la clínica, pero no llegaron hasta la sala donde estaba internado el brasileño",
+      "url": "https://eldeber.com.bo/santa-cruz/policia-secuestra-cuatro-vehiculos-armas-grueso-calibre-rescate-frustrado-junior-trindade_1796673192",
+      "published": "Mon, 07 Dec 2026 19:53:12 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "\"Tengo 21 años y me diagnosticaron un cáncer incurable en el intestino. Nunca se es demasiado joven para esta enfermedad\"",
+      "summary": "Sophie Hoile-Davies ha tenido que aplazar los objetivos que se planteó para el futuro desde que le diagnosticaron cáncer de intestino en estadio 4 a los 21 años.",
+      "url": "https://eldeber.com.bo/bbc/tengo-21-anos-me-diagnosticaron-cancer-incurable-intestino-nunca-demasiado-joven-esta-enfermedad_1796671884",
+      "published": "Mon, 07 Dec 2026 19:31:24 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "\"Tengo 21 años y me diagnosticaron un cáncer incurable en el intestino. Nunca se es demasiado joven para esta enfermedad\"",
+      "summary": "Sophie es una de las personas jóvenes, cada vez más numerosas, a las que se les ha diagnosticado cáncer de intestino.",
+      "url": "https://www.bbc.com/mundo/articles/c61wr4lr94jwo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 07 Dec 2026 19:31:19 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Tigo Business y Cloudflare se alían para fortalecer la ciberseguridad de las empresas bolivianas",
+      "summary": "La alianza incorpora soluciones de protección de sitios web, aplicaciones y equipos de trabajo, combinando tecnología de alcance global con gestión especializada y monitoreo continuo",
+      "url": "https://eldeber.com.bo/te-puede-interesar/tigo-business-cloudflare-alian-fortalecer-ciberseguridad-empresas-bolivianas_1796671400",
+      "published": "Mon, 07 Dec 2026 19:27:43 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Invitan a la peregrinación al Monte de La Grandiosa, en Asuzaquí, donde se apareció la virgen de Cotoca",
+      "summary": "Documentos históricos sitúan el hallazgo de la imagen  alrededor de 1790, cuando dos hombres la encontraron en el interior de un árbol en el Monte de La Grandiosa",
+      "url": "https://eldeber.com.bo/santa-cruz/invitan-peregrinacion-monte-grandiosa-asuzaqui-donde-aparecio-virgen-cotoca_1796671338",
+      "published": "Mon, 07 Dec 2026 19:22:52 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Tras dos semanas sin el servicio de micros, la Alcaldía de Sucre licitará las líneas para el transporte libre",
+      "summary": "",
+      "url": "https://eldeber.com.bo/pais/dos-semanas-servicio-micros-alcaldia-sucre-licitara-lineas-transporte-libre_1796669128",
+      "published": "Mon, 07 Dec 2026 18:45:48 GMT"
     },
     {
       "category": "Bolivia",
@@ -168,6 +224,14 @@
       "summary": "El club albiverde acumula sanciones por reclamos económicos de dos futbolistas y un entrenador que pasaron por la institución. Los montos de las tres demandas superan los 260.000 dólares, sin contar todos los intereses y multas correspondientes.",
       "url": "https://eldeber.com.bo/deportes/problemas-oriente-tres-demandas-millonaria-deuda-fifa_1796665723",
       "published": "Mon, 07 Dec 2026 17:48:43 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Los restos de 6 indígenas devueltos por Francia a Sudamérica que rememoran la infame historia de los zoológicos humanos en Europa",
+      "summary": "Los restos de seis indígenas sudamericanos que fueron exhibidos en los llamados \"zoológicos humanos\" que proliferaron en Europa hasta mediados del siglo XX regresaron a su tierra ancestral en la Guayana Francesa 134 años después.",
+      "url": "https://eldeber.com.bo/bbc/restos-6-indigenas-devueltos-francia-sudamerica-rememoran-infame-historia-zoologicos-humanos-europa_1796664652",
+      "published": "Mon, 07 Dec 2026 17:30:52 GMT"
     },
     {
       "category": "Mundo",
@@ -252,79 +316,15 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Falsas ofertas y actualizaciones esconden trampas de fraude digital",
-      "summary": "BCP y Yape advierten sobre los engaños que utilizan los delincuentes digitales para acceder a información personal y cuentas bancarias, y ofrecen recomendaciones para prevenir el fraude",
-      "url": "https://eldeber.com.bo/dinero/falsas-ofertas-actualizaciones-esconden-trampas-fraude-digital_1796656148",
-      "published": "Mon, 07 Dec 2026 15:09:46 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Gestionan la expulsión de Junior, requerido por la justicia de Brasil",
-      "summary": "El ministro Marco Antonio Oviedo anunció gestiones con la Fiscalía, la justicia boliviana y la Policía Federal de Brasil tras el intento frustrado de rescate del líder criminal en Santa Cruz de la Sierra",
-      "url": "https://eldeber.com.bo/pais/gestionan-expulsion-junior-requerido-justicia-brasil_1796655884",
-      "published": "Mon, 07 Dec 2026 15:04:44 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "El Gobierno declara en emergencia a organismos de seguridad y admite que las redes narco superan sus previsiones",
-      "summary": "El intento de liberar al ‘Pablo Escobar de Goiás’ en una clínica cruceña activa una respuesta estatal de emergencia. El Ejecutivo gestiona su expulsión a Brasil y reclama mayor compromiso de la justicia.",
-      "url": "https://eldeber.com.bo/la-paz/gobierno-declara-emergencia-organismos-seguridad-admite-redes-narco-superan-previsiones_1796655360",
-      "published": "Mon, 07 Dec 2026 14:56:00 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "La CAO, 'Personaje del Año' de EL DEBER: “Somos un sector que trae divisas limpias”",
-      "summary": "El presidente de la Cámara Agropecuaria del Oriente, Klaus Frerking, agradeció la distinción que EL DEBER entregará el 18 de diciembre con el Patujú de Bronce. Destacó que el sector genera 1,6 millones de empleos y aporta más de $us 3.200 millones en exportaciones, pese a las dificultades que atravesó durante este año",
-      "url": "https://eldeber.com.bo/economia/cao-personaje-ano-somos-sector-trae-divisas-limpias_1796655223",
-      "published": "Mon, 07 Dec 2026 14:53:43 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Terceros termina una temporada irregular con Santos y su futuro está en el aire",
-      "summary": "El atacante boliviano volvió a ser convocado para el último partido del Peixe en el Brasileirao, pero no sumó minutos. Miguel Terceros tiene contrato hasta 2029, aunque su continuidad en el club brasileño no está asegurada.",
-      "url": "https://eldeber.com.bo/deportes/terceros-termina-temporada-irregular-santos-futuro-esta-aire_1796654535",
-      "published": "Mon, 07 Dec 2026 14:42:15 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Gobierno busca acuerdo con transportistas para proteger la economía de diciembre",
-      "summary": "El ministro de Obras Públicas anunció que la reunión con los choferes está prevista para el martes en Cochabamba. El Ejecutivo trabaja en una propuesta para revisar los costos que inciden en el precio del diésel y busca alcanzar un acuerdo con los distintos sectores del transporte.",
-      "url": "https://eldeber.com.bo/pais/gobierno-busca-acuerdo-transportistas-proteger-economia-diciembre_1796654481",
-      "published": "Mon, 07 Dec 2026 14:41:21 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Seis jóvenes planeaban secuestrar a Kylian Mbappé",
-      "summary": "La investigación reveló que la banda coordinaba sus ataques desde Snapchat y tenía una lista de objetivos entre futbolistas, artistas y comerciantes adinerados.",
-      "url": "https://eldeber.com.bo/deportes/seis-jovenes-planeaban-secuestrar-kylian-mbappe_1796653923",
-      "published": "Mon, 07 Dec 2026 14:32:03 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Arman un candado de seguridad en el departamento por la búsqueda de los encapuchados",
-      "summary": "La autoridad ratificó que se está haciendo operativos en todo el departamento y en las zonas de frontera con los recaudos necesarios",
-      "url": "https://eldeber.com.bo/santa-cruz/arman-candado-seguridad-departamento-comandante-policia-busqueda-encapuchados_1796653376",
-      "published": "Mon, 07 Dec 2026 14:22:56 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "7 policías frustraron el rescate de un narco brasileño en Santa Cruz",
-      "summary": "La Policía intensificó los operativos en Santa Cruz, intervino cuatro vehículos vinculados con el hecho y ejecutó aprehensiones. Las investigaciones continúan.",
-      "url": "https://eldeber.com.bo/pais/7-policias-frustraron-rescate-narco-brasileno-santa-cruz_1796653360",
-      "published": "Mon, 07 Dec 2026 14:22:40 GMT"
+      "title": "\"La Odisea\", \"La bola negra\" y \"La invitación\" dominan las nominaciones de los Globos de Oro: esta es la lista completa de candidaturas de 2027",
+      "summary": "Este lunes se anunciaron las producciones que competirán por coronarse en la 84ª edición de los Globos de Oro.",
+      "url": "https://eldeber.com.bo/bbc/odisea-bola-negra-invitacion-dominan-nominaciones-globos-oro-esta-lista-completa-candidaturas-2027_1796654461",
+      "published": "Mon, 07 Dec 2026 14:41:01 GMT"
     },
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "\"La Odisea\", \"La bola negra\" y \"La invitación\" dominan las nominaciones de los Globos de Oro: esta es la lista completa de candidaturas de 2027",
+      "title": "Estos son los nominados a los Globos de Oro 2027: ¿está tu película favorita en la lista?",
       "summary": "Se acerca la temporada de premios de Hollywood y los Globos de Oro, que se entregan el 10 de enero en Los Ángeles, son el pistoletazo de salida. Este lunes se anunciaron las nominaciones.",
       "url": "https://www.bbc.com/mundo/articles/c54gnwnj7lp7o?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 07 Dec 2026 14:21:21 GMT"
@@ -340,18 +340,10 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Gálvez dice que ataque armado en clínica evidencia la dimensión de la lucha contra el narcotráfico",
-      "summary": "El vocero presidencial cuestionó que esa lucha no sea acompañada por todas las autoridades, ni líderes políticos. El Gobierno anunció que no retrocederá en su lucha contra el narcotráfico y el narcoterrorismo.",
-      "url": "https://eldeber.com.bo/pais/galvez-dice-ataque-armado-clinica-evidencia-dimension-lucha-narcotrafico_1796651413",
-      "published": "Mon, 07 Dec 2026 13:50:13 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Disparos dejaron orificios de 15 cm en la pared y techo desplomado tras el rescate frustrado de un líder criminal",
-      "summary": "Los daños materiales en la clínica se produjeron luego de que un grupo armado irrumpiera en el lugar en busca de rescatar a Engri Junior de Almeida Maia, el 'Pablo Escobar de Goiás', que se encontraba internado desde sufrir un disparo en la cabeza. Sus afiliados trataron de liberarlo antes de ser trasladado a una cárcel pública",
-      "url": "https://eldeber.com.bo/santa-cruz/disparos-dejaron-orificios-15-cm-pared-techo-desplomado-rescate-frustrado-lider-criminal_1796651411",
-      "published": "Mon, 07 Dec 2026 13:50:11 GMT"
+      "title": "Cómo afectará la deuda de 242% del PIB reconocida por el chavismo a la recuperación de la economía de Venezuela",
+      "summary": "Cómo muchas de las cosas ocurridas en Venezuela desde la captura de Nicolás Maduro el pasado 3 de enero, el informe económico \"Venezuela Renace\" presentado el 1 de diciembre por la presidenta interina Delcy Rodríguez trajo buenas y malas noticias.",
+      "url": "https://eldeber.com.bo/bbc/afectara-deuda-242-pib-reconocida-chavismo-recuperacion-economia-venezuela_1796644639",
+      "published": "Mon, 07 Dec 2026 11:57:19 GMT"
     },
     {
       "category": "Mundo",
@@ -368,6 +360,14 @@
       "summary": "La investigación señala que fueron entrenados en Abu Dabi y después enviados al país africano.",
       "url": "https://www.bbc.com/mundo/articles/crx27w077ge6o?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 07 Dec 2026 11:29:05 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Tempest: qué se sabe del avanzado avión de combate que desarrollan Reino Unido, Italia y Japón (y por qué dicen que será el último tripulado por humanos)",
+      "summary": "Tempest es el nombre que recibirá el futuro avión de combate de la Real Fuerza Aérea de Reino Unido (RAF, por sus siglas en inglés), en un claro homenaje al Hawker Tempest, uno de los aviones más célebres utilizados por los pilotos británicos contra la Alemania nazi durante la Segunda Guerra Mundial.",
+      "url": "https://eldeber.com.bo/bbc/tempest-sabe-avanzado-avion-combate-desarrollan-reino-unido-italia-japon-dicen-sera-ultimo-tripulado-humanos_1796642928",
+      "published": "Mon, 07 Dec 2026 11:28:48 GMT"
     },
     {
       "category": "Mundo",
