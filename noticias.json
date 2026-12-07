@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T07:34:31.816432+00:00",
+  "updated": "2026-12-07T09:29:05.570331+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -108,22 +108,6 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Always Ready goleó a GV San José y llevará la definición del título hasta la última fecha",
-      "summary": "El equipo alteño se impuso por 5-0 ante un GV San José que ya había perdido la categoría y se mantiene en la pelea por el campeonato. Álvaro Quiroga, por partida doble, Juan Godoy (2) y Carmelo Algarañaz marcaron los goles. Con 67 puntos, los dirigidos por el cuadro alteño siguen a la caza de Bolívar, que también ganó y llega como líder a la última jornada.",
-      "url": "https://eldeber.com.bo/deportes/always-ready-goleo-gv-san-jose-llevara-definicion-titulo-ultima-fecha_1796595489",
-      "published": "Sun, 06 Dec 2026 22:18:09 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Hidrovía, trenes y cielos abiertos: Bolivia alista su agenda logística",
-      "summary": "El encuentro presidencial de Urupabol, previsto para el 14 de diciembre en Tarija, abordará la conexión comercial con el Atlántico. El Gobierno también anuncia avances para ampliar la oferta de aerolíneas y reforzar la flota de BoA.",
-      "url": "https://eldeber.com.bo/economia/hidrovia-trenes-cielos-abiertos-bolivia-alista-agenda-logistica_1796594558",
-      "published": "Sun, 06 Dec 2026 22:02:38 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
       "title": "Vientos fuertes, lluvias y temperaturas de hasta 37 °C, así será el clima en Santa Cruz esta semana",
       "summary": "Esta nueva semana en Santa Cruz tendrá calor intenso, elevada humedad y lluvias. Las precipitaciones serán más fuertes durante el fin de semana.",
       "url": "https://eldeber.com.bo/santa-cruz/lluvias-vientos-fuertes-temperaturas-37-c-asi-sera-clima-santa-cruz-esta-semana_1796594505",
@@ -132,26 +116,42 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "La COB y Alianza Unidad exigen a Paz que  una mujer ocupe el Ministerio de Trabajo",
-      "summary": "En Bolivia el poder tiene rostro masculino. En el gabinete del presidente Paz solo hay una mujer. En el Legislativo los presidentes del Senado y Diputados son varones y repiten gestión, el TSE y el Ministerio Público también son liderados por hombres.",
-      "url": "https://eldeber.com.bo/pais/cob-alianza-unidad-exigen-paz-mujer-ocupe-ministerio-trabajo_1796590748",
-      "published": "Sun, 06 Dec 2026 20:59:08 GMT"
+      "title": "El daño inadmisible al Cordón Ecológico",
+      "summary": "",
+      "url": "https://eldeber.com.bo/opinion/dano-inadmisible-cordon-ecologico_1796589450",
+      "published": "Sun, 06 Dec 2026 20:37:30 GMT"
     },
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Concepción celebrará sus 317 años con serenata, tradición y un churrasco popular de ocho reses",
-      "summary": "La fiesta patronal en honor a la Inmaculada Concepción de María se vivirá este 7 y 8 de diciembre con conciertos, feria artesanal, competencias deportivas, procesión y actividades para toda la familia.",
-      "url": "https://eldeber.com.bo/santa-cruz/concepcion-celebrara-317-anos-serenata-musica-tradicion-churrasco-popular-ocho-reses_1796590606",
-      "published": "Sun, 06 Dec 2026 20:57:00 GMT"
+      "title": "Cara a cara",
+      "summary": "",
+      "url": "https://eldeber.com.bo/opinion/cara-cara_1796589304",
+      "published": "Sun, 06 Dec 2026 20:35:04 GMT"
     },
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Aduana decomisa 13 vehículos ilegales valuados en Bs 3,5 millones",
-      "summary": "Los operativos se realizaron en La Paz, Cochabamba y Oruro. Entre los motorizados hay automóviles, camionetas, vagonetas y motocicletas.",
-      "url": "https://eldeber.com.bo/economia/aduana-decomisa-13-vehiculos-ilegales-valuados-bs-3-5-millones_1796590260",
-      "published": "Sun, 06 Dec 2026 20:51:00 GMT"
+      "title": "La mayor corrupción gubernamental",
+      "summary": "",
+      "url": "https://eldeber.com.bo/opinion/mayor-corrupcion-gubernamental_1796588766",
+      "published": "Sun, 06 Dec 2026 20:26:06 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Ascensión de Guarayos: una educación enraizada en la cultura",
+      "summary": "",
+      "url": "https://eldeber.com.bo/opinion/ascension-guarayos-educacion-enraizada-cultura_1796588545",
+      "published": "Sun, 06 Dec 2026 20:22:25 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Todos se graban, todos se delatan",
+      "summary": "",
+      "url": "https://eldeber.com.bo/opinion/todos-graban-todos-delatan_1796588282",
+      "published": "Sun, 06 Dec 2026 20:18:02 GMT"
     },
     {
       "category": "Mundo",
@@ -164,10 +164,18 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "‘Votemos’: una experiencia teatral inmersiva que pone los prejuicios sobre la mesa",
-      "summary": "¿Y si en lugar de mirar una obra de teatro sintieras que estás dentro de ella? La obra Votemos anuncia una nueva función tras agotar las entradas de sus 12 presentaciones anteriores.",
-      "url": "https://eldeber.com.bo/santa-cruz/votemos-experiencia-teatral-inmersiva-pone-prejuicios-mesa_1796587596",
-      "published": "Sun, 06 Dec 2026 20:06:36 GMT"
+      "title": "Factos (ii)",
+      "summary": "",
+      "url": "https://eldeber.com.bo/opinion/factos-ii_1796587873",
+      "published": "Sun, 06 Dec 2026 20:11:13 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Nueva ola de ciberataques: la IA acelera el riesgo",
+      "summary": "",
+      "url": "https://eldeber.com.bo/opinion/nueva-ola-ciberataques-ia-acelera-riesgo_1796587600",
+      "published": "Sun, 06 Dec 2026 20:06:40 GMT"
     },
     {
       "category": "Mundo",
@@ -200,14 +208,6 @@
       "summary": "El famoso destino turístico en el Caribe mexicano sufrió una fuerte crisis que tiene múltiples causas. Los tulumnenses se preguntan qué falló y qué deben corregir. Estuvimos allá.",
       "url": "https://www.bbc.com/mundo/articles/cj5y1xkyny3vo?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 06 Dec 2026 16:04:06 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Opositores María Corina Machado y Edmundo González Urrutia regresan a Venezuela.",
-      "summary": "Ambos abandonaron el país, perseguidos, tras unas elecciones en las que defendieron el triunfo de González Urrutia, acusando al entonces gobierno de Nicolás Maduro de fraude electoral.",
-      "url": "https://eldeber.com.bo/rfi/opositores-maria-corina-machado-edmundo-gonzalez-urrutia-regresan-venezuela_1796571567",
-      "published": "Sun, 06 Dec 2026 15:39:27 GMT"
     },
     {
       "category": "Mundo",
