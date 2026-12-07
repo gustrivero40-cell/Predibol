@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T09:29:05.570331+00:00",
+  "updated": "2026-12-07T10:49:48.178060+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -90,14 +90,6 @@
       "published": "Sun, 06 Dec 2026 22:45:48 GMT"
     },
     {
-      "category": "Deportes",
-      "source": "EL DEBER",
-      "title": "Bolívar está a un paso de conquistar el título de la temporada",
-      "summary": "La Academia paceña venció por 2-1 a Aurora en el Hernando Siles y llegó a los 67 puntos. Una victoria el próximo domingo ante San Antonio, en Cochabamba, le permitirá coronarse campeón del fútbol boliviano.",
-      "url": "https://eldeber.com.bo/deportes/bolivar-esta-paso-conquistar-titulo-temporada_1796595820",
-      "published": "Sun, 06 Dec 2026 22:24:26 GMT"
-    },
-    {
       "category": "Bolivia",
       "source": "EL DEBER",
       "title": "Tarija: Buses de pasajeros retomaron los viajes al norte del país",
@@ -180,7 +172,7 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "Un limoncello envenenado mató a mi hija; dos años después, sigo luchando por la justicia",
+      "title": "Un limoncello adulterado mató a mi hija y dos años después sigo luchando por justicia",
       "summary": "El padre de Greta Otteson sigue buscando respuestas dos años después de que una bebida que contenía metanol envenenara a su hija y a su prometido.",
       "url": "https://www.bbc.com/mundo/articles/crx27w4e29jdo?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 06 Dec 2026 19:25:51 GMT"
@@ -240,14 +232,6 @@
       "summary": "Un estudio revela que la subsidencia en ciudades como Lagos y Alejandría avanza más rápido de lo que se pensaba.",
       "url": "https://www.bbc.com/mundo/articles/cwp9d84x93v0o?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 06 Dec 2026 04:17:25 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "Los gráficos que muestran cómo Nvidia se convirtió en una máquina de hacer dinero valorada en billones de dólares",
-      "summary": "En tan solo unos años, el fabricante de chips se convirtió en una de las empresas tecnológicas más importantes del mundo. La BBC analiza su espectacular ascenso.",
-      "url": "https://www.bbc.com/mundo/articles/ckwy9w7z3yrqo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 05 Dec 2026 23:06:24 GMT"
     },
     {
       "category": "Deportes",
@@ -312,6 +296,22 @@
       "summary": "Tras el divorcio, Choi siguió manteniendo a la familia de su exmarido, pero la relación se deterioró cuando quiso vender el apartamento de lujo donde vivían sus exsuegros.",
       "url": "https://www.bbc.com/mundo/articles/c862pd331w6qo?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 05 Dec 2026 00:17:02 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Dejé que un agente de IA organizara mi vida y se volvió extrañamente protector conmigo",
+      "summary": "¿Podría un agente de IA hacerme sentir como un maestro zen de la administración de mi vida? Durante un mes, le di acceso a mi tecnología y mis datos para ver qué sucedía.",
+      "url": "https://www.bbc.com/mundo/articles/c3x29r1750rxo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 07 Dec 2026 10:37:46 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Frustran rescate de Junior de Almeida de una clínica donde un grupo armado irrumpió esta madrugada",
+      "summary": "De Almeida permanece internado en la clínica, tras recibir un disparo en la cabeza desde el 24 de octubre. El intento frustrado del rescate habría provocado un tiroteo con los policías que custodiaban al extranjero",
+      "url": "https://eldeber.com.bo/santa-cruz/frustran-rescate-junior-almeida-donde-grupo-armado-irrumpio-esta-madrugada_1796638611",
+      "published": "Mon, 07 Dec 2026 10:16:51 GMT"
     },
     {
       "category": "Mundo",
