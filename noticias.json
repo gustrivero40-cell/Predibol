@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T17:29:53.177732+00:00",
+  "updated": "2026-12-07T18:33:46.743126+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -8,14 +8,6 @@
       "summary": "El caso ha sacado a la luz un drama que, solo en el país norteamericano, afecta a más de 5,4 millones de niños al año, según datos de la OCDE.",
       "url": "https://www.bbc.com/mundo/articles/ckzd9g23m053o?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 02 Dec 2026 16:31:44 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "Las tecnológicas piden con urgencia que se adopte una seguridad avanzada online ante la amenaza de la computación cuántica y la IA",
-      "summary": "Los expertos explican cómo los avances en inteligencia artificial y computación cuántica podrían afectar a los sistemas de seguridad digital y qué medidas se están tomando para adaptarlos a las nuevas tecnologías.",
-      "url": "https://www.bbc.com/mundo/articles/crz9dvy4kv4vo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 03 Dec 2026 18:44:41 GMT"
     },
     {
       "category": "Mundo",
@@ -148,6 +140,46 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
+      "title": "Hallan sin vida a hombre que desapareció en el río Yapacaní tras rescatar a sus dos hijas",
+      "summary": "Desde la Dirección de Medio Ambiente recomendaron a la población extremar precauciones al realizar actividades de baño o pesca en el río Yapacaní, debido al incremento constante del nivel del agua",
+      "url": "https://eldeber.com.bo/santa-cruz/hallan-vida-hombre-desaparecio-rio-yapacani-rescatar-dos-hijas_1796667272",
+      "published": "Mon, 07 Dec 2026 18:14:32 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "“Me puse a orar con mi familia”: el terror durante balacera en una clínica en Santa Cruz",
+      "summary": "Un testigo que acompañaba a un familiar relató los momentos de angustia que vivieron durante el ataque armado de la madrugada. Según su testimonio, transcurrió aproximadamente una hora y media desde que comenzaron los disparos hasta que llegaron los policías uniformados para resguardar el establecimiento.",
+      "url": "https://eldeber.com.bo/santa-cruz/me-puse-orar-familia-terror-hora-media-balacera-clinica-santa-cruz_1796667084",
+      "published": "Mon, 07 Dec 2026 18:11:24 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Beni pide al Gobierno despejar las vías bloqueadas ante los graves perjuicios que enfrenta el departamento",
+      "summary": "La administración departamental solicitó al Ministerio de Gobierno el desbloqueo pacífico de la carretera que conecta Beni con Santa Cruz y la presencia permanente de la fuerza pública. La expresidenta Jeanine Áñez también expresó su preocupación por el aislamiento de los benianos.",
+      "url": "https://eldeber.com.bo/beni/beni-pide-gobierno-despejar-vias-bloqueadas-graves-perjuicios-enfrenta-departamento_1796666096",
+      "published": "Mon, 07 Dec 2026 17:55:27 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Más problemas para Oriente: tres demandas y una millonaria deuda en FIFA",
+      "summary": "El club albiverde acumula sanciones por reclamos económicos de dos futbolistas y un entrenador que pasaron por la institución. Los montos de las tres demandas superan los 260.000 dólares, sin contar todos los intereses y multas correspondientes.",
+      "url": "https://eldeber.com.bo/deportes/problemas-oriente-tres-demandas-millonaria-deuda-fifa_1796665723",
+      "published": "Mon, 07 Dec 2026 17:48:43 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Los restos de 6 indígenas devueltos por Francia a Sudamérica que rememoran la infame historia de los zoológicos humanos en Europa",
+      "summary": "Fueron llevados a Europa para ser exhibidos como parte de muestras de personas de otras etnias. Muchos murieron en esos lugares.",
+      "url": "https://www.bbc.com/mundo/articles/c5j9m480mzl9o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 07 Dec 2026 17:30:46 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
       "title": "Pontons revela los planes de San Juan para su debut en la División Profesional",
       "summary": "El dirigente del club cruceño explicó cómo planificaron el ascenso desde su participación en torneos provinciales. También adelantó que buscarán mantener una planilla acorde a sus posibilidades económicas para afrontar el desafío en la División Profesional.",
       "url": "https://eldeber.com.bo/deportes/pontons-revela-planes-san-juan-debut-division-profesional_1796664093",
@@ -160,6 +192,14 @@
       "summary": "La propuesta, elaborada por las comisiones técnicas de las gobernaciones, plantea una coparticipación tributaria gradual del 5% hasta alcanzar el 15%, sin afectar los recursos que perciben los municipios, las autonomías indígenas y las universidades públicas.",
       "url": "https://eldeber.com.bo/santa-cruz/gobernacion-crucena-pide-priorizar-debate-proyecto-ley-50-50-asamblea-legislativa_1796662366",
       "published": "Mon, 07 Dec 2026 16:52:46 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Schrupp anuncia un informe para cuestionar el costo del diésel y el papel de YPFB",
+      "summary": "El vocero de la Gobernación de Santa Cruz adelantó que esta semana presentará cotizaciones internacionales y un análisis financiero para sostener que Bolivia puede acceder a combustible a precios competitivos",
+      "url": "https://eldeber.com.bo/economia/schrupp-anuncia-informe-cuestionar-costo-diesel-papel-ypfb_1796662274",
+      "published": "Mon, 07 Dec 2026 16:51:14 GMT"
     },
     {
       "category": "Bolivia",
@@ -300,14 +340,6 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "El indirecto tiene dos candidatos y todo se resolverá este sábado",
-      "summary": "El descenso directo del conjunto orureño dejó la pelea por el indirecto exclusivamente entre ABB y Real Tomayapo. Los alteños tienen 26 puntos y los tarijeños 27, por lo que ambos definirán su futuro este sábado, cuando disputen sus respectivos compromisos desde las 15:00.",
-      "url": "https://eldeber.com.bo/deportes/indirecto-tiene-dos-candidatos-todo-resolvera-este-sabado_1796651486",
-      "published": "Mon, 07 Dec 2026 13:51:53 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
       "title": "Gálvez dice que ataque armado en clínica evidencia la dimensión de la lucha contra el narcotráfico",
       "summary": "El vocero presidencial cuestionó que esa lucha no sea acompañada por todas las autoridades, ni líderes políticos. El Gobierno anunció que no retrocederá en su lucha contra el narcotráfico y el narcoterrorismo.",
       "url": "https://eldeber.com.bo/pais/galvez-dice-ataque-armado-clinica-evidencia-dimension-lucha-narcotrafico_1796651413",
@@ -320,38 +352,6 @@
       "summary": "Los daños materiales en la clínica se produjeron luego de que un grupo armado irrumpiera en el lugar en busca de rescatar a Engri Junior de Almeida Maia, el 'Pablo Escobar de Goiás', que se encontraba internado desde sufrir un disparo en la cabeza. Sus afiliados trataron de liberarlo antes de ser trasladado a una cárcel pública",
       "url": "https://eldeber.com.bo/santa-cruz/disparos-dejaron-orificios-15-cm-pared-techo-desplomado-rescate-frustrado-lider-criminal_1796651411",
       "published": "Mon, 07 Dec 2026 13:50:11 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Oriente se alista para cerrar el año, pero la continuidad de Florentín y del plantel es una incógnita",
-      "summary": "El equipo refinero recibirá este viernes a Real Oruro, desde las 20:30, en el estadio Ramón Tahuichi Aguilera, por la última fecha del torneo todos contra todos. Oriente ya aseguró su clasificación a la Copa Sudamericana, pero ahora la incertidumbre pasa por la continuidad del entrenador Gustavo Florentín y de gran parte de sus futbolistas para 2027.",
-      "url": "https://eldeber.com.bo/deportes/oriente-alista-cerrar-ano-continuidad-florentin-plantel-incognita_1796650189",
-      "published": "Mon, 07 Dec 2026 13:29:49 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Boris Arias conquista su segundo título del año en el Challenger de Temuco",
-      "summary": "El tenista boliviano se consagró campeón de dobles junto al uruguayo Ignacio Carou. Con esta corona, alcanzó los 27 títulos de su carrera profesional en la modalidad.",
-      "url": "https://eldeber.com.bo/deportes/boris-arias-conquista-segundo-titulo-ano-challenger-temuco_1796649669",
-      "published": "Mon, 07 Dec 2026 13:21:09 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "San Juan FC. la ‘Naranja mecánica’ del norte cruceño",
-      "summary": "Jorge Pontons, presidente de San Juan FC, cumplió ascendiendo a la División Profesional 2027, luego de una campaña ideal en Copa Simón Bolívar temporada 2026",
-      "url": "https://eldeber.com.bo/deportes/san-juan-fc-naranja-mecanica-norte-cruceno_1796649480",
-      "published": "Mon, 07 Dec 2026 13:18:00 GMT"
-    },
-    {
-      "category": "Deportes",
-      "source": "EL DEBER",
-      "title": "Pablo Escobar: “El desarrollo del fútbol no es solo resultados deportivos”",
-      "summary": "Desde hace dos años es director de Desarrollo Deportivo de la FBF. Habla de su labor desde el escritorio para el crecimiento del balompié nacional, también recuerda su paso por las canchas",
-      "url": "https://eldeber.com.bo/deportes/pablo-escobar-desarrollo-futbol-no-solo-resultados-deportivos_1796648642",
-      "published": "Mon, 07 Dec 2026 13:04:02 GMT"
     },
     {
       "category": "Mundo",
