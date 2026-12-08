@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T18:58:12.615958+00:00",
+  "updated": "2026-12-08T20:07:58.098765+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -10,12 +10,60 @@
       "published": "Wed, 02 Dec 2026 16:31:44 GMT"
     },
     {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Recuperan el cuerpo de una, de las siete personas que cayeron al río Beni hace tres días",
+      "summary": "Las labores de búsqueda todavía continúan ya que permanecen desaparecidas otras seis personas que cayeron a las aguas del río Beni",
+      "url": "https://eldeber.com.bo/pais/recuperan-cuerpo-persona-cayo-rio-beni-hace-tres-dias-faltan-seis_1796759765",
+      "published": "Tue, 08 Dec 2026 19:56:30 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Aprueba en grande el proyecto de Ley de Inversiones en la comisión de diputados",
+      "summary": "La comisión instaló su tercera sesión ordinaria a las 11:00 de este martes, con el propósito de abordar además el proyecto de Ley del Presupuesto General del Estado 2027",
+      "url": "https://eldeber.com.bo/pais/aprueba-grande-proyecto-ley-inversiones-comision-diputados_1796759507",
+      "published": "Tue, 08 Dec 2026 19:51:47 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Donan a Bolivia 528 paquetes de medicamentos para emergencias sanitarias",
+      "summary": "La entrega fue recibida por la ministra de Salud y Deportes, Marcela Flores, en un acto virtual que reafirma los lazos de amistad, solidaridad y cooperación entre ambos países",
+      "url": "https://eldeber.com.bo/pais/donan-bolivia-528-paquetes-medicamentos-emergencias-sanitarias_1796759288",
+      "published": "Tue, 08 Dec 2026 19:48:08 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "¿Cómo pudo el hombre acusado de violarme alegar que consentí mantener relaciones sexuales si yo tenía 14 años?",
+      "summary": "A partir del próximo marzo, los adultos que mantengan relaciones sexuales con menores de 16 años podrán ser condenados por violación independientemente del consentimiento.",
+      "url": "https://www.bbc.com/mundo/articles/cxe89pv46rr2o?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 08 Dec 2026 19:20:20 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Pandilleros 'machetean' a un adolescente y lo dejan con dos heridas en la espalda",
+      "summary": "(VIDEO) El hecho se registró en el barrio Ferbo, en la capital cruceña. Su familia denuncia que fue agredido al ser confundido por un 'barrabrava'.",
+      "url": "https://eldeber.com.bo/santa-cruz/pandilleros-machetean-adolescente-dejan-dos-heridas-espalda_1796756588",
+      "published": "Tue, 08 Dec 2026 19:03:08 GMT"
+    },
+    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "El extraordinario descubrimiento del bosque tropical submarino más grande del mundo frente a las costas de Brasil",
       "summary": "Los investigadores brasileños que identificaron este ecosistema afirman que este bosque recién descubierto contribuye a evitar que la temperatura del planeta siga aumentando.",
       "url": "https://www.bbc.com/mundo/watch/cm3eg2v45nx8o?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 08 Dec 2026 18:45:40 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Muere Frank Miller, autor de ‘Batman: El Regreso del Caballero Oscuro’, ‘Sin City’ y ‘300’",
+      "summary": "El guionista y dibujante de cómics falleció a los 69 años. Su obra se especializó en mundos ultraviolentos, oscuros y en decadencia, revolucionando su arte y creando toda una escuela",
+      "url": "https://eldeber.com.bo/cultura-y-entretenimiento/muere-frank-miller-autor-batman-regreso-caballero-oscuro-city-300_1796754874",
+      "published": "Tue, 08 Dec 2026 18:34:34 GMT"
     },
     {
       "category": "Bolivia",
@@ -156,14 +204,6 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Con un parche donde estuvo la traqueotomía y en silla de ruedas, así expulsan a Junior de Almeida",
-      "summary": "De Almeida se encontraba hospitalizado desde el pasado 24 de octubre, cuando resultó gravemente herido de bala en la cabeza durante un enfrentamiento con efectivos de la Fuerza Especial de Lucha Contra el Narcotráfico (Felcn), en el municipio cruceño de Concepción",
-      "url": "https://eldeber.com.bo/pais/parche-donde-estuvo-traqueotomia-silla-ruedas-asi-expulsan-junior-almeida_1796742972",
-      "published": "Tue, 08 Dec 2026 15:17:03 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
       "title": "Postergan sesión legislativa en la que debía conformarse la Comisión Mixta para elegir al Fiscal General",
       "summary": "La sesión fue postergada hasta el viernes por la ausencia de varios miembros de la directiva de la Cámara de Senadores.",
       "url": "https://eldeber.com.bo/la-paz/postergan-sesion-legislativa-debia-conformarse-comision-mixta-elegir-fiscal-general_1796742750",
@@ -172,42 +212,10 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Bolivia evalúa el uso de mosquitos estériles para frenar el dengue, zika y chikunguña",
-      "summary": "Dos expertos internacionales visitarán los laboratorios del Inlasa y Cenetrop para evaluar la implementación de esta tecnología, que busca reducir la población del mosquito transmisor de estas enfermedades.",
-      "url": "https://eldeber.com.bo/pais/bolivia-evalua-uso-mosquitos-esteriles-frenar-dengue-zika-chikunguna_1796742183",
-      "published": "Tue, 08 Dec 2026 15:03:03 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Aprehenden al abogado del 'Pablo Escobar de Goiás' tras el fallido rescate del líder criminal",
-      "summary": "La Policía confirmó que son tres las personas aprehendidas luego de las investigaciones activadas posterior al enfrentamiento armado con criminales que intentaban rescatar a Engri Junior de Almeida, de una clínica en la capital cruceña",
-      "url": "https://eldeber.com.bo/santa-cruz/aprehenden-abogado-pablo-escobar-goias-fallido-rescate-lider-criminal_1796741327",
-      "published": "Tue, 08 Dec 2026 14:48:47 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "El fiscal general del Estado explica por qué el capo Junior de Almeida es expulsado de Bolivia",
-      "summary": "El ciudadano brasileño, señalado como líder del Tercer Comando Puro de Goiás, fue entregado mediante una resolución de salida obligatoria definitiva.",
-      "url": "https://eldeber.com.bo/santa-cruz/fiscal-general-estado-explica-capo-junior-almeida-expulsado-bolivia_1796741248",
-      "published": "Tue, 08 Dec 2026 14:47:28 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
       "title": "La Alcaldía cruceña repone 40 rejillas robadas y las reemplaza por tapas de hormigón",
       "summary": "La Alcaldía de la capital cruceña busca frenar los robos de infraestructura pública con tapas más económicas y durables. Los trabajos continúan en distintos puntos de la ciudad.",
       "url": "https://eldeber.com.bo/santa-cruz/alcaldia-crucena-repone-40-rejillas-robadas-reemplaza-tapas-hormigon_1796740653",
       "published": "Tue, 08 Dec 2026 14:37:33 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Morales declara y anuncia testimonio de periodista sobre difusión de datos de la UIF",
-      "summary": "La ex directora de la Unidad de Investigaciones Financieras (UIF) debe comparecer ante la Fiscalía de La Paz en el marco de una investigación penal por presuntas irregularidades durante su gestión. La exautoridad rechaza las acusaciones.",
-      "url": "https://eldeber.com.bo/pais/morales-declara-anuncia-testimonio-periodista-difusion-datos-uif_1796739690",
-      "published": "Tue, 08 Dec 2026 14:21:30 GMT"
     },
     {
       "category": "Bolivia",
@@ -328,14 +336,6 @@
       "summary": "Un estudio revela que la subsidencia en ciudades como Lagos y Alejandría avanza más rápido de lo que se pensaba.",
       "url": "https://www.bbc.com/mundo/articles/cwp9d84x93v0o?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 06 Dec 2026 04:17:25 GMT"
-    },
-    {
-      "category": "Deportes",
-      "source": "BBC Mundo",
-      "title": "Ejecutan a Nidal Hasan, el primer militar ajusticiado en EE.UU. con pelotón de fusilamiento desde la II Guerra Mundial",
-      "summary": "El excomandante del Ejército de EE.UU y autor del ataque en Fort Hood, fue ejecutado este sábado a las 19:00 GMT, en la misma base militar de Texas donde, en 2009, mató a 13 soldados desarmados e hirió a decenas más.",
-      "url": "https://www.bbc.com/mundo/articles/cmgrez1dkq4po?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 05 Dec 2026 20:44:07 GMT"
     },
     {
       "category": "Mundo",
