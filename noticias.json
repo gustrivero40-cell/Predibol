@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T23:03:49.242067+00:00",
+  "updated": "2026-12-08T00:22:58.741205+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -8,6 +8,14 @@
       "summary": "El caso ha sacado a la luz un drama que, solo en el país norteamericano, afecta a más de 5,4 millones de niños al año, según datos de la OCDE.",
       "url": "https://www.bbc.com/mundo/articles/ckzd9g23m053o?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 02 Dec 2026 16:31:44 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "\"Es realmente emocionante\": la NASA publica las primeras imágenes del universo captadas por su nuevo telescopio espacial",
+      "summary": "Echa un vistazo a las primeras fotos de nuestro universo captadas por el superpoderoso telescopio Nancy Grace Roman de la NASA.",
+      "url": "https://www.bbc.com/mundo/articles/cmy861e5jye7o?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 08 Dec 2026 00:04:55 GMT"
     },
     {
       "category": "Mundo",
@@ -48,14 +56,6 @@
       "summary": "El famoso destino turístico en el Caribe mexicano sufrió una fuerte crisis que tiene múltiples causas. Los tulumnenses se preguntan qué falló y qué deben corregir. Estuvimos allá.",
       "url": "https://www.bbc.com/mundo/articles/cj5y1xkyny3vo?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 06 Dec 2026 16:04:06 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "7 lecciones de Warren Buffett, el magnate que comenzó a invertir a los 11 años y se retiró con una fortuna de más de US$150 mil millones",
-      "summary": "Buffett desarrolló su propia forma de gestionar negocios, centrándose en inversiones a largo plazo y evitando la compra y venta rápida de acciones.",
-      "url": "https://www.bbc.com/mundo/articles/ck879lwv4g08o?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 06 Dec 2026 10:55:27 GMT"
     },
     {
       "category": "Mundo",
@@ -114,6 +114,54 @@
       "published": "Sat, 05 Dec 2026 00:17:02 GMT"
     },
     {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Imputan por homicidio a adolescente que apuñaló a su padrastro en presunta defensa de su madre",
+      "summary": "El menor fue trasladado a dependencias de la Fuerza Especial de Lucha Contra el Crimen de Cotoca y será puesto a disposición de un juez de la Niñez y Adolescencia",
+      "url": "https://eldeber.com.bo/santa-cruz/imputan-homicidio-adolescente-apunala-padrastro-presunta-defensa-madre_1796687550",
+      "published": "Mon, 07 Dec 2026 23:52:30 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Confirman el arribo del segundo avión que reforzará la flota de BoA",
+      "summary": "Se trata del segundo Boeing 737-800 de 189 pasajeros que operará bajo un contrato de arrendamiento en modalidad ACMI (Aeronave, Tripulación, Mantenimiento y Seguros), previsto entre diciembre de 2026 y febrero de 2027",
+      "url": "https://eldeber.com.bo/economia/confirman-arribo-segundo-avion-reforzara-flota-boa_1796686017",
+      "published": "Mon, 07 Dec 2026 23:26:57 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Fieles caminan hacia el santuario de Cotoca pidiendo salud, trabajo y mejores días para Bolivia",
+      "summary": "Miles de feligreses iniciaron el recorrido para pedir favores, cumplir promesas y renovar la fe en la Patrona del oriente boliviano",
+      "url": "https://eldeber.com.bo/santa-cruz/fieles-caminan-santuario-cotoca-pidiendo-salud-trabajo-mejores-dias-bolivia_1796685856",
+      "published": "Mon, 07 Dec 2026 23:24:16 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Rodrigo Panoso viste a la Mamita de Cotoca con un diseño inspirado en la historia y la fe",
+      "summary": "Con el inicio de las festividades, miles de fieles volvieron a posar su mirada sobre la imagen de la patrona del Oriente boliviano, quien este año luce un vestido que combina arte, tradición y una profunda expresión de fe",
+      "url": "https://eldeber.com.bo/santa-cruz/rodrigo-panoso-viste-mamita-cotoca-diseno-inspirado-historia-fe_1796685640",
+      "published": "Mon, 07 Dec 2026 23:20:40 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Precio del diésel: policías gasifican y logran desbloquear la ruta nueva hacia Cochabamba",
+      "summary": "La Federación de Comunidades Interculturales de Yapacaní marcharon y en un cabildo, determinaron bloquear, de manera indefinida, el puente de esa localidad",
+      "url": "https://eldeber.com.bo/santa-cruz/precio-diesel-policias-gasifican-logran-desbloquear-ruta-nueva-cochabamba_1796684558",
+      "published": "Mon, 07 Dec 2026 23:02:38 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "El homenaje de Banksy al fallecido actor Michael Caine que apareció en Londres",
+      "summary": "Una nueva obra del misterioso artista Banksy apareció este lunes en el centro de Londres en homenaje al actor Michael Caine, quien falleció la semana pasada a los 93 años.",
+      "url": "https://eldeber.com.bo/bbc/homenaje-banksy-fallecido-actor-michael-caine-aparecio-londres_1796683983",
+      "published": "Mon, 07 Dec 2026 22:53:03 GMT"
+    },
+    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "El homenaje de Banksy al fallecido actor Michael Caine que apareció en Londres",
@@ -128,6 +176,14 @@
       "summary": "Santa Cruz  actualmente registra tres puntos de bloqueos, todos en la ruta hacia la Chiquitania",
       "url": "https://eldeber.com.bo/santa-cruz/diesel-tension-yapacani-inicio-bloqueo-instalado-interculturales_1796682543",
       "published": "Mon, 07 Dec 2026 22:29:03 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Por qué se reinició la búsqueda del vuelo MH370 más de una década después de que desapareciera",
+      "summary": "El gobierno malasio anunció la reanudación de la búsqueda del avión MH370 de Malaysia Airlines, desaparecido hace más de una década.",
+      "url": "https://eldeber.com.bo/bbc/reinicio-busqueda-vuelo-mh370-decada-despues-desapareciera_1796681756",
+      "published": "Mon, 07 Dec 2026 22:15:56 GMT"
     },
     {
       "category": "Mundo",
@@ -168,6 +224,14 @@
       "summary": "Bruno Mars aprovechó su estancia en la CDMX para visitar la Arena Coliseo, donde sorprendió a los asistentes y disfrutó de una función de lucha libre",
       "url": "https://eldeber.com.bo/sociales/bruno-mars-lanza-lucha-libre-mexico_1796680749",
       "published": "Mon, 07 Dec 2026 21:59:09 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "La asesina que se escapó de una prisión en Bélgica intercambiándose la ropa con su hija",
+      "summary": "Una mujer condenada por asesinato se fugó de una prisión en Bélgica tras intercambiarse la ropa con su hija adolescente, que la estaba visitando.",
+      "url": "https://eldeber.com.bo/bbc/asesina-escapo-prision-belgica-intercambiandose-ropa-hija_1796680137",
+      "published": "Mon, 07 Dec 2026 21:48:57 GMT"
     },
     {
       "category": "Bolivia",
@@ -274,60 +338,12 @@
       "published": "Mon, 07 Dec 2026 20:27:03 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Tarija: Presidentes de Uruguay y Paraguay visitarán la casa campestre El Picacho",
-      "summary": "Según fuentes allegadas al entorno presidencial, los tres mandatarios almorzarán allí el próximo 14 y recorrerán el lugar convertido hoy en un atractivo turístico",
-      "url": "https://eldeber.com.bo/pais/tarija-presidentes-uruguay-paraguay-visitaran-casa-campestre-picacho_1796674059",
-      "published": "Mon, 07 Dec 2026 20:07:39 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Destacan el encuentro trinacional que pone a Tarija en los \"ojos del mundo\"",
-      "summary": "Los presidentes de Bolivia, Rodrigo Paz; de Uruguay, Yamandú Orsi, y de Paraguay, Pedro Alliana, se reunirán el 14 de este mes en la capital tarijeña",
-      "url": "https://eldeber.com.bo/pais/destacan-encuentro-trinacional-pone-tarija-ojos-mundo_1796673857",
-      "published": "Mon, 07 Dec 2026 20:04:17 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Policía secuestra cuatro vehículos y armas de grueso calibre tras rescate frustrado de 'Junior Trindade'",
-      "summary": "El comandante departamental, Edson Fernández, confirmó el hallazgo de armas largas, cargadores y munición. La Policía presume que los atacantes pertenecen al grupo criminal Amigos del Estado. Los encapuchados ingresaron a la clínica, pero no llegaron hasta la sala donde estaba internado el brasileño",
-      "url": "https://eldeber.com.bo/santa-cruz/policia-secuestra-cuatro-vehiculos-armas-grueso-calibre-rescate-frustrado-junior-trindade_1796673192",
-      "published": "Mon, 07 Dec 2026 19:53:12 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "\"Tengo 21 años y me diagnosticaron un cáncer incurable en el intestino. Nunca se es demasiado joven para esta enfermedad\"",
-      "summary": "Sophie Hoile-Davies ha tenido que aplazar los objetivos que se planteó para el futuro desde que le diagnosticaron cáncer de intestino en estadio 4 a los 21 años.",
-      "url": "https://eldeber.com.bo/bbc/tengo-21-anos-me-diagnosticaron-cancer-incurable-intestino-nunca-demasiado-joven-esta-enfermedad_1796671884",
-      "published": "Mon, 07 Dec 2026 19:31:24 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "\"Tengo 21 años y me diagnosticaron un cáncer incurable en el intestino. Nunca se es demasiado joven para esta enfermedad\"",
       "summary": "Sophie es una de las personas jóvenes, cada vez más numerosas, a las que se les ha diagnosticado cáncer de intestino.",
       "url": "https://www.bbc.com/mundo/articles/c61wr4lr94jwo?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 07 Dec 2026 19:31:19 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Tigo Business y Cloudflare se alían para fortalecer la ciberseguridad de las empresas bolivianas",
-      "summary": "La alianza incorpora soluciones de protección de sitios web, aplicaciones y equipos de trabajo, combinando tecnología de alcance global con gestión especializada y monitoreo continuo",
-      "url": "https://eldeber.com.bo/te-puede-interesar/tigo-business-cloudflare-alian-fortalecer-ciberseguridad-empresas-bolivianas_1796671400",
-      "published": "Mon, 07 Dec 2026 19:27:43 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Invitan a la peregrinación al Monte de La Grandiosa, en Asuzaquí, donde se apareció la virgen de Cotoca",
-      "summary": "Documentos históricos sitúan el hallazgo de la imagen  alrededor de 1790, cuando dos hombres la encontraron en el interior de un árbol en el Monte de La Grandiosa",
-      "url": "https://eldeber.com.bo/santa-cruz/invitan-peregrinacion-monte-grandiosa-asuzaqui-donde-aparecio-virgen-cotoca_1796671338",
-      "published": "Mon, 07 Dec 2026 19:22:52 GMT"
     },
     {
       "category": "Mundo",
@@ -346,14 +362,6 @@
       "published": "Mon, 07 Dec 2026 14:21:21 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Cómo afectará la deuda de 242% del PIB reconocida por el chavismo a la recuperación de la economía de Venezuela",
-      "summary": "Cómo muchas de las cosas ocurridas en Venezuela desde la captura de Nicolás Maduro el pasado 3 de enero, el informe económico \"Venezuela Renace\" presentado el 1 de diciembre por la presidenta interina Delcy Rodríguez trajo buenas y malas noticias.",
-      "url": "https://eldeber.com.bo/bbc/afectara-deuda-242-pib-reconocida-chavismo-recuperacion-economia-venezuela_1796644639",
-      "published": "Mon, 07 Dec 2026 11:57:19 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "Cómo afectará la deuda de 242% del PIB reconocida por el chavismo a la recuperación de la economía de Venezuela",
@@ -368,14 +376,6 @@
       "summary": "La investigación señala que fueron entrenados en Abu Dabi y después enviados al país africano.",
       "url": "https://www.bbc.com/mundo/articles/crx27w077ge6o?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 07 Dec 2026 11:29:05 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Tempest: qué se sabe del avanzado avión de combate que desarrollan Reino Unido, Italia y Japón (y por qué dicen que será el último tripulado por humanos)",
-      "summary": "Tempest es el nombre que recibirá el futuro avión de combate de la Real Fuerza Aérea de Reino Unido (RAF, por sus siglas en inglés), en un claro homenaje al Hawker Tempest, uno de los aviones más célebres utilizados por los pilotos británicos contra la Alemania nazi durante la Segunda Guerra Mundial.",
-      "url": "https://eldeber.com.bo/bbc/tempest-sabe-avanzado-avion-combate-desarrollan-reino-unido-italia-japon-dicen-sera-ultimo-tripulado-humanos_1796642928",
-      "published": "Mon, 07 Dec 2026 11:28:48 GMT"
     },
     {
       "category": "Mundo",
