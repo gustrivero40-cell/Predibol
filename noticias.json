@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T22:28:56.624932+00:00",
+  "updated": "2026-12-08T23:34:03.311490+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -12,10 +12,98 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
+      "title": "Informe médico de Brasil determina que Junior Trindade está en condiciones de cumplir su condena en la cárcel",
+      "summary": "Un reconocimiento médico realizado en Goiás determinó que Engri Junior está en condiciones para cumplir detención en la cárcel. Esta valoración contrasta con la situación que atravesó en Bolivia, donde permaneció internado durante más de un mes en una clínica privada sin ser llevado a Palmasola",
+      "url": "https://eldeber.com.bo/pais/informe-medico-brasil-determina-junior-trindade-esta-condiciones-cumplir-condena-carcel_1796771935",
+      "published": "Tue, 08 Dec 2026 23:18:55 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Fexpocruz revela el calendario de ferias para el 2027, conózcalo",
+      "summary": "El presidente de Fexpocruz, Klaus Frerking, destacó el papel de las ferias como plataformas que conectan a los sectores productivos y empresariales con nuevos mercados, generando un impacto que trasciende los espacios feriales",
+      "url": "https://eldeber.com.bo/economia/fexpocruz-revela-calendario-ferias-2027-conozcala_1796771424",
+      "published": "Tue, 08 Dec 2026 23:10:24 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Trabajos de limpieza de canales supera el 45% de avance en la ciudad",
+      "summary": "Hasta la fecha se han limpiado más de 267 kilómetros de canales revestidos, que representa el 45% de avance del servicio. La alcaldía pidió a la población en general no botar la basura en estos espacios para evitar la saturación del agua en días de lluvia",
+      "url": "https://eldeber.com.bo/santa-cruz/trabajos-limpieza-canales-supera-45-avance-ciudad_1796770973",
+      "published": "Tue, 08 Dec 2026 23:02:53 GMT"
+    },
+    {
+      "category": "Deportes",
+      "source": "EL DEBER",
+      "title": "Barcelona vence al Manchester City y se adueña del liderato",
+      "summary": "Con goles de Fermín López y Raphinha, el conjunto de Hansi Flick se impuso por 2-1 ante el equipo inglés en un partido de alta exigencia y escaló a lo más alto de la clasificación con 15 puntos.",
+      "url": "https://eldeber.com.bo/deportes/barcelona-vence-manchester-city-aduena-liderato_1796770804",
+      "published": "Tue, 08 Dec 2026 23:00:07 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Manchester United vuelve a tropezar y empata ante el Leipzig",
+      "summary": "El equipo de Mauricio Pochettino igualó 1-1 frente al conjunto alemán, que mostró mayor iniciativa y generó las ocasiones más claras. El empate mantiene a los ingleses entre los 24 primeros de la Champions.",
+      "url": "https://eldeber.com.bo/deportes/manchester-united-vuelve-tropezar-empata-leipzig_1796770647",
+      "published": "Tue, 08 Dec 2026 22:57:29 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Tarija: Aduana comisa mercancía de contrabando valorada en más de Bs 139.000",
+      "summary": "La Aduana Nacional ejecutó cuatro intervenciones consecutivas logrando el comiso preventivo de mercancía de diversa índole sin documentación de respaldo legal o con severas inconsistencias entre lo declarado en los documentos presentados y la mercancía verificada físicamente",
+      "url": "https://eldeber.com.bo/pais/tarija-aduana-comisa-mercancia-contrabando-valorada-bs-139-000_1796770481",
+      "published": "Tue, 08 Dec 2026 22:54:41 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Bayern Múnich sufre una histórica derrota ante el Slavia Praga y complica su clasificación",
+      "summary": "El conjunto checo sorprendió al gigante alemán con una victoria por 5-3 en Múnich, liderado por un brillante David Jurasek, decisivo en cuatro goles. El Bayern complicó sus opciones de avanzar directamente a los octavos de final de la Champions.",
+      "url": "https://eldeber.com.bo/deportes/bayern-munich-sufre-historica-derrota-slavia-praga-complica-clasificacion_1796770470",
+      "published": "Tue, 08 Dec 2026 22:54:30 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "El PSG muestra fragilidad y rescata un empate agónico ante Aston Villa",
+      "summary": "Los dirigidos por Luis Enrique sufrieron en Inglaterra, pero consiguieron igualar 1-1 ante Aston Villa gracias a las intervenciones de Matvey Safonov y al tanto de Willian Pacho.",
+      "url": "https://eldeber.com.bo/deportes/psg-muestra-fragilidad-rescata-empate-agonico-aston-villa_1796769408",
+      "published": "Tue, 08 Dec 2026 22:36:48 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Financiarán viviendas para familias afectadas por la mazamorra en Sucre, afirma el gobernador",
+      "summary": "La autoridad departamental sostuvo una reunión con el director de AEVivienda, Jorge Vaca, para definir acciones conjuntas en favor de las familias afectadas por desastres naturales en las comunidades de Palcapampa, Sacopaya, Tumpeca y Caraviri",
+      "url": "https://eldeber.com.bo/pais/financiaran-viviendas-familias-afectadas-mazamorra-sucre-afirma-gobernador_1796768950",
+      "published": "Tue, 08 Dec 2026 22:29:10 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Perdonazo tributario: mañana vence el plazo. ¿Ya aprovechó el descuento?",
+      "summary": "El beneficio estipula un descuento del 50% sobre el tributo omitido para inmuebles, vehículos y patentes, además de multas e intereses para deudas comprendidas entre las gestiones 1995 y 2020.",
+      "url": "https://eldeber.com.bo/santa-cruz/perdonazo-tributario-manana-vence-plazo-aprovecho-descuento_1796768934",
+      "published": "Tue, 08 Dec 2026 22:28:54 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
       "title": "Con polémica y sufrimiento, el Nápoles consigue una victoria vital en la Champions",
       "summary": "Los napolitanos se impusieron por 2-1 al Brujas gracias a un penal señalado tras la intervención del VAR y convertido por Kevin De Bruyne.",
       "url": "https://eldeber.com.bo/deportes/polemica-sufrimiento-napoles-consigue-victoria-vital-champions_1796768326",
       "published": "Tue, 08 Dec 2026 22:18:46 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "El ejecutivo acusado en EE.UU. de desviar chips de Nvidia a China valorados en miles de millones de dólares",
+      "summary": "Un ejecutivo que trabajaba para la empresa singapurense Megaspeed desvió chips de Nvidia de forma ilegal a China, de acuerdo a la justicia estadounidense.",
+      "url": "https://eldeber.com.bo/bbc/ejecutivo-acusado-ee-uu-desviar-chips-nvidia-china-valorados-miles-millones-dolares_1796767889",
+      "published": "Tue, 08 Dec 2026 22:11:29 GMT"
     },
     {
       "category": "Mundo",
@@ -116,74 +204,10 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "El barril de crudo brent sube un 1,34 %, hasta 90,75 dólares, tras nuevos ataques en Ormuz",
-      "summary": "El crudo del mar del Norte, de referencia en Europa, avanzó 1,20 dólares en el Intercontinental Exchange (ICE) de Londres frente a los 89,55 dólares en que cerró la última sesión",
-      "url": "https://eldeber.com.bo/mundo/barril-crudo-brent-sube-1-34-90-75-dolares-nuevos-ataques-ormuz_1796762822",
-      "published": "Tue, 08 Dec 2026 20:47:02 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Alcaldía inicia reordenamiento de micros y trufis alrededor de los mercados",
-      "summary": "El plan de reordenamiento con canal exclusivo para el transporte público, busca brindar seguridad a los usuarios ante el peligro que corre al descender de estas unidades",
-      "url": "https://eldeber.com.bo/santa-cruz/alcaldia-inicia-reordenamiento-micros-trufis-alrededor-mercados_1796761550",
-      "published": "Tue, 08 Dec 2026 20:25:50 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Confirman que Nemesia Achacollo permanece arrestada con fines de extradición en Brasil",
-      "summary": "",
-      "url": "https://eldeber.com.bo/pais/confirman-nemesia-achacollo-permanece-arrestada-fines-extradicion-brasil_1796761487",
-      "published": "Tue, 08 Dec 2026 20:24:47 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Pink solicita el divorcio de Carey Hart tras casi 21 años de matrimonio",
-      "summary": "Pink presentó una solicitud de divorcio en Nueva York, nueve meses después de que trascendiera su separación",
-      "url": "https://eldeber.com.bo/sociales/pink-solicita-divorcio-carey-hart-casi-21-anos-matrimonio_1796761380",
-      "published": "Tue, 08 Dec 2026 20:23:00 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Junior Trindade llega a Brasil y es recluido en un complejo penitenciario de Goiás",
-      "summary": "A su llegada a Brasil, el juez André Reis Lacerda, del Tribunal de Justicia de Goiás, dispuso que se garantice una evaluación médica inmediata antes de su ingreso al recinto penitenciario",
-      "url": "https://eldeber.com.bo/pais/junior-trindade-llega-brasil-recluido-complejo-penitenciario-goias_1796760525",
-      "published": "Tue, 08 Dec 2026 20:08:45 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Recuperan el cuerpo de una, de las siete personas que cayeron al río Beni hace tres días",
-      "summary": "Las labores de búsqueda todavía continúan ya que permanecen desaparecidas otras seis personas que cayeron a las aguas del río Beni",
-      "url": "https://eldeber.com.bo/pais/recuperan-cuerpo-persona-cayo-rio-beni-hace-tres-dias-faltan-seis_1796759765",
-      "published": "Tue, 08 Dec 2026 19:56:30 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Ministro Justiniano descalifica a los bloqueadores y asegura que “la siembra no espera”",
-      "summary": "La autoridad de Gobierno manifestó que ningún productor pone en riesgo la alimentación de su familia, ya que cuando “el clima da la oportunidad”, se necesita trabajar y producir",
-      "url": "https://eldeber.com.bo/economia/ministro-justiniano-tilda-maleantes-cabecillas-bloqueos-asegura-siembra-no-espera_1796759691",
-      "published": "Tue, 08 Dec 2026 19:54:51 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Aprueba en grande el proyecto de Ley de Inversiones en la comisión de diputados",
-      "summary": "La comisión instaló su tercera sesión ordinaria a las 11:00 de este martes, con el propósito de abordar además el proyecto de Ley del Presupuesto General del Estado 2027",
-      "url": "https://eldeber.com.bo/pais/aprueba-grande-proyecto-ley-inversiones-comision-diputados_1796759507",
-      "published": "Tue, 08 Dec 2026 19:51:47 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Donan a Bolivia 528 paquetes de medicamentos para emergencias sanitarias",
-      "summary": "La entrega fue recibida por la ministra de Salud y Deportes, Marcela Flores, en un acto virtual que reafirma los lazos de amistad, solidaridad y cooperación entre ambos países",
-      "url": "https://eldeber.com.bo/pais/donan-bolivia-528-paquetes-medicamentos-emergencias-sanitarias_1796759288",
-      "published": "Tue, 08 Dec 2026 19:48:08 GMT"
+      "title": "¿Cómo pudo el hombre acusado de violarme alegar con éxito que consentí tener relaciones sexuales si yo tenía 14 años?",
+      "summary": "Sadie tenía 14 años cuando, según cuenta, fue violada por un amigo de la familia de unos 30 años.",
+      "url": "https://eldeber.com.bo/bbc/pudo-hombre-acusado-violarme-alegar-exito-consenti-tener-relaciones-sexuales-si-yo-tenia-14-anos_1796757626",
+      "published": "Tue, 08 Dec 2026 19:20:26 GMT"
     },
     {
       "category": "Mundo",
@@ -194,44 +218,12 @@
       "published": "Tue, 08 Dec 2026 19:20:20 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Pandilleros 'machetean' a un adolescente y lo dejan con dos heridas en la espalda",
-      "summary": "(VIDEO) El hecho se registró en el barrio Ferbo, en la capital cruceña. Su familia denuncia que fue agredido al ser confundido por un 'barrabrava'.",
-      "url": "https://eldeber.com.bo/santa-cruz/pandilleros-machetean-adolescente-dejan-dos-heridas-espalda_1796756588",
-      "published": "Tue, 08 Dec 2026 19:03:08 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "El extraordinario descubrimiento del bosque tropical submarino más grande del mundo frente a las costas de Brasil",
       "summary": "Los investigadores brasileños que identificaron este ecosistema afirman que este bosque recién descubierto contribuye a evitar que la temperatura del planeta siga aumentando.",
       "url": "https://www.bbc.com/mundo/watch/cm3eg2v45nx8o?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 08 Dec 2026 18:45:40 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Muere Frank Miller, autor de ‘Batman: El Regreso del Caballero Oscuro’, ‘Sin City’ y ‘300’",
-      "summary": "El guionista y dibujante de cómics falleció a los 69 años. Su obra se especializó en mundos ultraviolentos, oscuros y en decadencia, revolucionando su arte y creando toda una escuela",
-      "url": "https://eldeber.com.bo/cultura-y-entretenimiento/muere-frank-miller-autor-batman-regreso-caballero-oscuro-city-300_1796754874",
-      "published": "Tue, 08 Dec 2026 18:34:34 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Dos encapuchados irrumpen en una vivienda y acribillan a una joven embarazada mientras dormía en Entre Ríos",
-      "summary": "Encapuchados irrumpieron en la vivienda y le dispararon en reiteradas ocasiones  El ataque acabó con la vida de la joven y del bebé que llevaba en el vientre.",
-      "url": "https://eldeber.com.bo/cochabamba/dos-encapuchados-irrumpen-vivienda-acribillan-joven-embarazada-mientras-dormia-rios_1796754833",
-      "published": "Tue, 08 Dec 2026 18:34:18 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Guabirá espera el retorno de Jorge Lovera para la temporada 2027",
-      "summary": "Rafael Paz, presidente del club azucarero, reconoció que no existe un documento firmado por el préstamo del volante a Oriente Petrolero, pero aseguró que ambos clubes acordaron de palabra que el futbolista regresaría a Guabirá en 2027.",
-      "url": "https://eldeber.com.bo/deportes/guabira-espera-retorno-jorge-lovera-temporada-2027_1796751594",
-      "published": "Tue, 08 Dec 2026 17:39:54 GMT"
     },
     {
       "category": "Mundo",
@@ -244,10 +236,18 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Cuenta Maravilla del BNB llega con más de 300 ganadores al mes y un premio mayor de Bs 500.000",
-      "summary": "La nueva Caja de Ahorro ofrece sorteos diarios, semanales y mensuales, además de distintas formas de acumular cupones mediante el ahorro y las operaciones digitales. Una iniciativa con la que el BNB agradece la confianza de sus clientes y les brinda más oportunidades de ganar",
-      "url": "https://eldeber.com.bo/te-puede-interesar/cuenta-maravilla-bnb-llega-300-ganadores-mes-premio-mayor-bs-500-000_1796750463",
-      "published": "Tue, 08 Dec 2026 17:21:03 GMT"
+      "title": "El futuro del agro llega a Bolivia: Toyosa Equipos presenta el tractor híbrido Zoomlion",
+      "summary": "La empresa perteneciente al Grupo Saavedra incorpora tecnología híbrida de última generación a su portafolio de maquinaria agrícola, con una propuesta que optimiza el consumo de combustible, mejora la eficiencia operativa y apuesta por la productividad del campo boliviano",
+      "url": "https://eldeber.com.bo/dinero/futuro-agro-llega-bolivia-toyosa-equipos-presenta-tractor-hibrido-zoomlion_1796749203",
+      "published": "Tue, 08 Dec 2026 17:00:03 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Corporación COFAR marca un nuevo hito en la industria farmacéutica boliviana con el lanzamiento de SLENDER",
+      "summary": "La incorporación de SLENDER refleja el compromiso de COFAR de responder a las necesidades cambiantes de la salud, acercando alternativas terapéuticas innovadoras que contribuyan al bienestar y la calidad de vida de las personas",
+      "url": "https://eldeber.com.bo/te-puede-interesar/corporacion-cofar-marca-nuevo-hito-industria-farmaceutica-boliviana-lanzamiento-slender_1796746869",
+      "published": "Tue, 08 Dec 2026 16:27:24 GMT"
     },
     {
       "category": "Mundo",
