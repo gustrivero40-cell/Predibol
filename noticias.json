@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T04:02:15.712735+00:00",
+  "updated": "2026-12-08T05:30:58.542870+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -8,6 +8,14 @@
       "summary": "El caso ha sacado a la luz un drama que, solo en el país norteamericano, afecta a más de 5,4 millones de niños al año, según datos de la OCDE.",
       "url": "https://www.bbc.com/mundo/articles/ckzd9g23m053o?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 02 Dec 2026 16:31:44 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "\"El gobierno está apoyando el terrorismo judío\": los exgenerales israelíes que protegen a los palestinos en Cisjordania de los ataques de colonos",
+      "summary": "Excomandantes israelíes voluntarios están intentando detener los ataques contra los palestinos que recolectan aceitunas tras el aumento de la violencia de los colonos este año. Estuvimos allí.",
+      "url": "https://www.bbc.com/mundo/articles/cxzd9gpg204qo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 08 Dec 2026 04:51:40 GMT"
     },
     {
       "category": "Bolivia",
@@ -432,14 +440,6 @@
       "summary": "La cirugía cerebral en pacientes multilingües mientras están despiertos está transformando nuestra comprensión de cómo se codifica el lenguaje en el cerebro.",
       "url": "https://www.bbc.com/mundo/articles/crz9d4qnned4o?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 04 Dec 2026 10:55:32 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "Qué puede cambiar para los inmigrantes en España tras la victoria de PP y Vox en las elecciones",
-      "summary": "El tema migratorio fue clave durante la campaña electoral en España y Vox ya adelantó que sus líneas clave serán la \"prioridad nacional\" y la \"remigración\".",
-      "url": "https://www.bbc.com/mundo/articles/ck24e6dmjdglo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 04 Dec 2026 05:01:09 GMT"
     }
   ]
 }
