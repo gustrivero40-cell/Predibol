@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T13:15:22.580624+00:00",
+  "updated": "2026-12-08T14:42:30.940403+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -8,6 +8,70 @@
       "summary": "El caso ha sacado a la luz un drama que, solo en el país norteamericano, afecta a más de 5,4 millones de niños al año, según datos de la OCDE.",
       "url": "https://www.bbc.com/mundo/articles/ckzd9g23m053o?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 02 Dec 2026 16:31:44 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Investigación de la BBC cuestiona la seguridad de la IA: chatbots explican cómo construir y detonar una bomba",
+      "summary": "Una investigación de la BBC reveló que, durante una prueba de seguridad de plataformas de inteligencia artificial, varios sistemas fueron capaces de explicar a reporteros y expertos cómo armar y detonar una bomba.",
+      "url": "https://www.bbc.com/mundo/articles/c6n0lpd5v507o?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 08 Dec 2026 14:19:33 GMT"
+    },
+    {
+      "category": "Deportes",
+      "source": "EL DEBER",
+      "title": "Hallan sin vida a un exjugador de la selección de Sudáfrica",
+      "summary": "Thando Mngomeni, de 43 años, fue encontrado con heridas de arma blanca en Johannesburgo. La Policía investiga el homicidio y ya interrogó a una persona de interés en el caso.",
+      "url": "https://eldeber.com.bo/deportes/hallan-vida-exjugador-seleccion-sudafrica_1796739338",
+      "published": "Tue, 08 Dec 2026 14:15:38 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Desde penas de 30 años a extinción de bienes: esto es lo que propone 'JP' Velasco contra el crimen organizado",
+      "summary": "El gobernador de Santa Cruz presentó un proyecto de ley que plantea penas de 30 años, tribunales especializados y nuevas herramientas para combatir las organizaciones criminales.",
+      "url": "https://eldeber.com.bo/santa-cruz/penas-30-anos-extincion-bienes-esto-propone-jp-velasco-crimen-organizado_1796739273",
+      "published": "Tue, 08 Dec 2026 14:14:33 GMT"
+    },
+    {
+      "category": "Deportes",
+      "source": "EL DEBER",
+      "title": "Robson será baja de Bolívar ante San Antonio",
+      "summary": "",
+      "url": "https://eldeber.com.bo/deportes/robson-sera-baja-bolivar-san-antonio_1796737577",
+      "published": "Tue, 08 Dec 2026 13:46:17 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "\"No queremos llegar al paro\": choferes no descartan protestas y exigen que el diésel vuelva a Bs 17,95",
+      "summary": "El transporte urbano de Santa Cruz espera los resultados de la reunión entre el Gobierno y la Confederación de Choferes. Exige abrogar el DS 5716 y mantener el combustible en Bs 17,95 durante seis meses.",
+      "url": "https://eldeber.com.bo/pais/no-queremos-llegar-paro-choferes-no-descartan-protestas-exigen-diesel-vuelva-bs-17-95_1796736750",
+      "published": "Tue, 08 Dec 2026 13:32:30 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Última fecha de infarto: así se definirán el campeón y el descenso indirecto",
+      "summary": "La División Profesional bajará el telón este fin de semana con dos definiciones pendientes: Bolívar y Always Ready lucharán por el título, mientras que Real Tomayapo y ABB buscarán evitar el descenso indirecto. Ya están definidos los clasificados a los torneos internacionales y GV San José perdió la categoría de manera directa.",
+      "url": "https://eldeber.com.bo/deportes/ultima-fecha-infarto-asi-definiran-campeon-descenso-indirecto_1796736638",
+      "published": "Tue, 08 Dec 2026 13:30:39 GMT"
+    },
+    {
+      "category": "Deportes",
+      "source": "EL DEBER",
+      "title": "Barcelona-City, el plato fuerte de una jornada de Champions",
+      "summary": "La sexta jornada de la Champions League tendrá nueve encuentros este martes, con el enfrentamiento entre Barcelona y Manchester City como uno de los principales atractivos. Ambos llegan con realidades diferentes y buscarán sumar puntos para acercarse a los octavos de final.",
+      "url": "https://eldeber.com.bo/deportes/barcelona-city-plato-fuerte-jornada-champions_1796736005",
+      "published": "Tue, 08 Dec 2026 13:20:05 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Chapetón dice que prácticamente está listo el proyecto de ley para la elección del Fiscal General",
+      "summary": "La senadora informó que las comisiones de Justicia de ambas cámaras trabajan en una propuesta única que recoge el contenido de cinco proyectos legislativos. La intención es agilizar el proceso y evitar problemas normativos, aunque el receso parlamentario y el vencimiento del interinato de José Armando Urioste presionan los plazos.",
+      "url": "https://eldeber.com.bo/la-paz/chapeton-dice-practicamente-esta-listo-proyecto-ley-eleccion-fiscal-general_1796735001",
+      "published": "Tue, 08 Dec 2026 13:03:21 GMT"
     },
     {
       "category": "Bolivia",
@@ -20,8 +84,8 @@
     {
       "category": "Deportes",
       "source": "BBC Mundo",
-      "title": "La extrema derecha llega al poder en un estado alemán por primera vez desde la derrota de los nazis en la Segunda Guerra Mundial",
-      "summary": "Los opositores habían intentado impedir que la AfD formara su primer gobierno regional en Sajonia-Anhalt.",
+      "title": "La extrema derecha llega al poder en un estado de Alemania por primera vez desde la derrota de los nazis en la Segunda Guerra Mundial",
+      "summary": "Los opositores intentaron impedir que la AfD formara su primer gobierno regional en Sajonia-Anhalt, en Alemania oriental, pero los legisladores finalmente votaron a favor de que su líder, Ulrich Siegmund, se convirtiera en primer ministro estatal.",
       "url": "https://www.bbc.com/mundo/articles/cm4gn07gwwpzo?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 08 Dec 2026 12:51:34 GMT"
     },
@@ -56,6 +120,14 @@
       "summary": "La ABC reporta tres puntos de bloqueo en el departamento, mientras que interculturales instalaron otro en Yapacaní, que afecta los viajes hacia Cochabamba. Hay amenaza de bloqueo en Guarayos.",
       "url": "https://eldeber.com.bo/santa-cruz/4-bloqueos-persisten-santa-cruz-transporte-alista-nueva-reunion-gobierno_1796732810",
       "published": "Tue, 08 Dec 2026 12:26:50 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Tras fallido rescate, expulsan de Bolivia al 'Pablo Escobar de Goiás'",
+      "summary": "El brasileño es sindicado de ser el líder de la organización criminal 'Amigos do Estado' con nexos con el PCC y el Primer Comando de Goiás. Estuvo internado desde octubre tras quedar herido de bala en un enfrentamiento con la Policía, pero el 7 de diciembre, los miembros de su facción intentaron rescatarlo",
+      "url": "https://eldeber.com.bo/santa-cruz/fallido-rescate-expulsan-bolivia-pablo-escobar-goias_1796732339",
+      "published": "Tue, 08 Dec 2026 12:18:59 GMT"
     },
     {
       "category": "Mundo",
@@ -178,14 +250,6 @@
       "published": "Tue, 08 Dec 2026 04:51:40 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "COMUNICADO TIGO",
-      "summary": "",
-      "url": "https://eldeber.com.bo/comunicados/comunicado-tigo_1796701733",
-      "published": "Tue, 08 Dec 2026 03:48:53 GMT"
-    },
-    {
       "category": "Deportes",
       "source": "EL DEBER",
       "title": "El fútbol boliviano tiene a sus ocho clasificados para las Copas de la Conmebol 2027",
@@ -290,62 +354,6 @@
       "published": "Sat, 05 Dec 2026 00:17:02 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "La violencia armada irrumpe en la vida cruceña",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/violencia-armada-irrumpe-vida-crucena_1796686724",
-      "published": "Mon, 07 Dec 2026 23:38:44 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Cara a cara",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/cara-cara_1796686545",
-      "published": "Mon, 07 Dec 2026 23:35:45 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Humano: la palabra del año 2026",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/humano-palabra-ano-2026_1796686342",
-      "published": "Mon, 07 Dec 2026 23:32:22 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "El problema de las empresas públicas",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/problema-empresas-publicas_1796686158",
-      "published": "Mon, 07 Dec 2026 23:29:18 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Cuidemos nuestra salud mental",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/cuidemos-nuestra-salud-mental_1796685962",
-      "published": "Mon, 07 Dec 2026 23:26:02 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Una nueva etapa en la construcción del destino autonómico cruceño",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/nueva-etapa-construccion-destino-autonomico-cruceno_1796685779",
-      "published": "Mon, 07 Dec 2026 23:22:59 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "La raíz del problema está en su casa, no es el maestro",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/raiz-problema-esta-casa-no-maestro_1796685542",
-      "published": "Mon, 07 Dec 2026 23:19:02 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "El homenaje de Banksy al fallecido actor Michael Caine que apareció en Londres",
@@ -376,14 +384,6 @@
       "summary": "Fueron llevados a Europa para ser exhibidos como parte de muestras de personas de otras etnias. Muchos murieron en esos lugares.",
       "url": "https://www.bbc.com/mundo/articles/c5j9m480mzl9o?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 07 Dec 2026 17:30:46 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "Estos son los nominados a los Globos de Oro 2027: ¿está tu película favorita en la lista?",
-      "summary": "Se acerca la temporada de premios de Hollywood y los Globos de Oro, que se entregan el 10 de enero en Los Ángeles, son el pistoletazo de salida. Este lunes se anunciaron las nominaciones.",
-      "url": "https://www.bbc.com/mundo/articles/c54gnwnj7lp7o?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 07 Dec 2026 14:21:21 GMT"
     },
     {
       "category": "Mundo",
