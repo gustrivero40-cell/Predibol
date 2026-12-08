@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T20:07:58.098765+00:00",
+  "updated": "2026-12-08T21:23:53.115114+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -10,12 +10,92 @@
       "published": "Wed, 02 Dec 2026 16:31:44 GMT"
     },
     {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Quién es Ulrich Siegmund, el primer político de extrema derecha en gobernar un estado alemán desde 1945",
+      "summary": "Nacido en un pueblo cercano a Berlín poco después de la reunificación alemana, Ulrich Siegmund militó en la centroderecha y vendió fragancias para comercios antes de ganar por primera vez una elecciones estatales para la AfD.",
+      "url": "https://www.bbc.com/mundo/articles/cmedqp2we1v4o?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 08 Dec 2026 21:10:21 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "La FBF apunta al 31 de enero para iniciar la temporada 2027 y analiza implementar vuelos chárter",
+      "summary": "Este jueves se desarrollará una jornada clave en La Paz, donde también se definirán los formatos de competición y la distribución de los premios internacionales.",
+      "url": "https://eldeber.com.bo/deportes/fbf-apunta-31-enero-iniciar-temporada-2027-analiza-implementar-vuelos-charter_1796763603",
+      "published": "Tue, 08 Dec 2026 21:00:03 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Ratifican a Giovanni Ortuño como presidente de la Confederación de Empresarios Privados de Bolivia",
+      "summary": "El empresario boliviano puso su cargo a disposición el pasado 20 de noviembre, luego de que el presidente del Estado, Rodrigo Paz, lo postulara para asumir como embajador de Bolivia ante el Gobierno de Estados Unidos",
+      "url": "https://eldeber.com.bo/economia/ratifican-giovanni-ortuno-presidente-confederacion-empresarios-privados-bolivia_1796763286",
+      "published": "Tue, 08 Dec 2026 20:54:46 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Así es la prisión donde está recluido Junior Trindade: celdas con apertura externa y estrictas medidas de seguridad",
+      "summary": "Junior Trindade tiene pendiente 40 procesos penales en diferentes estados de Brasil por delitos de asesinato, tráfico de drogas y otros. También, sobre él pesa dos condenas que suman 50 años de prisión en Goiás",
+      "url": "https://eldeber.com.bo/pais/asi-prision-donde-esta-recluido-junior-trindade-celdas-apertura-externa-estrictas-medidas-seguridad_1796763250",
+      "published": "Tue, 08 Dec 2026 20:54:10 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "El barril de crudo brent sube un 1,34 %, hasta 90,75 dólares, tras nuevos ataques en Ormuz",
+      "summary": "El crudo del mar del Norte, de referencia en Europa, avanzó 1,20 dólares en el Intercontinental Exchange (ICE) de Londres frente a los 89,55 dólares en que cerró la última sesión",
+      "url": "https://eldeber.com.bo/mundo/barril-crudo-brent-sube-1-34-90-75-dolares-nuevos-ataques-ormuz_1796762822",
+      "published": "Tue, 08 Dec 2026 20:47:02 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Alcaldía inicia reordenamiento de micros y trufis alrededor de los mercados",
+      "summary": "El plan de reordenamiento con canal exclusivo para el transporte público, busca brindar seguridad a los usuarios ante el peligro que corre al descender de estas unidades",
+      "url": "https://eldeber.com.bo/santa-cruz/alcaldia-inicia-reordenamiento-micros-trufis-alrededor-mercados_1796761550",
+      "published": "Tue, 08 Dec 2026 20:25:50 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Confirman que Nemesia Achacollo permanece arrestada con fines de extradición en Brasil",
+      "summary": "",
+      "url": "https://eldeber.com.bo/pais/confirman-nemesia-achacollo-permanece-arrestada-fines-extradicion-brasil_1796761487",
+      "published": "Tue, 08 Dec 2026 20:24:47 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Pink solicita el divorcio de Carey Hart tras casi 21 años de matrimonio",
+      "summary": "Pink presentó una solicitud de divorcio en Nueva York, nueve meses después de que trascendiera su separación",
+      "url": "https://eldeber.com.bo/sociales/pink-solicita-divorcio-carey-hart-casi-21-anos-matrimonio_1796761380",
+      "published": "Tue, 08 Dec 2026 20:23:00 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Junior Trindade llega a Brasil y es recluido en un complejo penitenciario de Goiás",
+      "summary": "A su llegada a Brasil, el juez André Reis Lacerda, del Tribunal de Justicia de Goiás, dispuso que se garantice una evaluación médica inmediata antes de su ingreso al recinto penitenciario",
+      "url": "https://eldeber.com.bo/pais/junior-trindade-llega-brasil-recluido-complejo-penitenciario-goias_1796760525",
+      "published": "Tue, 08 Dec 2026 20:08:45 GMT"
+    },
+    {
       "category": "Bolivia",
       "source": "EL DEBER",
       "title": "Recuperan el cuerpo de una, de las siete personas que cayeron al río Beni hace tres días",
       "summary": "Las labores de búsqueda todavía continúan ya que permanecen desaparecidas otras seis personas que cayeron a las aguas del río Beni",
       "url": "https://eldeber.com.bo/pais/recuperan-cuerpo-persona-cayo-rio-beni-hace-tres-dias-faltan-seis_1796759765",
       "published": "Tue, 08 Dec 2026 19:56:30 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Ministro Justiniano descalifica a los bloqueadores y asegura que “la siembra no espera”",
+      "summary": "La autoridad de Gobierno manifestó que ningún productor pone en riesgo la alimentación de su familia, ya que cuando “el clima da la oportunidad”, se necesita trabajar y producir",
+      "url": "https://eldeber.com.bo/economia/ministro-justiniano-tilda-maleantes-cabecillas-bloqueos-asegura-siembra-no-espera_1796759691",
+      "published": "Tue, 08 Dec 2026 19:54:51 GMT"
     },
     {
       "category": "Bolivia",
@@ -148,82 +228,10 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Oriente volvió a parar y la presencia del primer plantel ante Real Oruro está en duda",
-      "summary": "Los jugadores albiverdes retomaron la medida de presión por los salarios adeudados. Desde el vestuario aseguran que la deuda alcanza los cuatro meses y advierten que podrían no presentarse este viernes en el Tahuichi.",
-      "url": "https://eldeber.com.bo/deportes/oriente-volvio-parar-presencia-primer-plantel-real-oruro-esta-duda_1796747944",
-      "published": "Tue, 08 Dec 2026 16:39:04 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Rafael Paz considera que la Sudamericana es un premio consuelo para Guabirá",
-      "summary": "El presidente del Rojo reconoció que el objetivo era alcanzar la Copa Libertadores y adelantó que la dirigencia priorizará jugadores nacionales, con un máximo de cuatro extranjeros para la próxima temporada.",
-      "url": "https://eldeber.com.bo/deportes/rafael-paz-considera-sudamericana-premio-consuelo-guabira_1796747590",
-      "published": "Tue, 08 Dec 2026 16:33:10 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
       "title": "Gobierno cuestiona a la UIF por tardar 7 años en investigar cuentas de Achacollo",
       "summary": "Según el Viceministerio de Transparencia, los primeros reportes llegaron a la UIF, pero los informes elaborados en 2017 y 2019 fueron observados y devueltos, hasta que finalmente se emitió un documento en agosto de 2022.",
       "url": "https://eldeber.com.bo/pais/gobierno-cuestiona-uif-tardar-7-anos-investigar-cuentas-achacollo_1796747473",
       "published": "Tue, 08 Dec 2026 16:31:13 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Un abogado defensor de autoridades del MAS fue aprehendido por financiar al jefe criminal expulsado de Bolivia",
-      "summary": "La fiscalía lo imputará por el presunto delito de Legitimación de Ganancias Ilícitas (LGI). Fue aprehendido por la unidad de sustancias controladas y será puesto a disposición del juez cautelar en las próximas horas",
-      "url": "https://eldeber.com.bo/santa-cruz/abogado-fue-aprehendido-financiar-jefe-criminal-expulsado-bolivia_1796746391",
-      "published": "Tue, 08 Dec 2026 16:13:11 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Junior Trindade abandona Bolivia entre lágrimas y en Brasil le espera una larga condena",
-      "summary": "El líder de la organización criminal Amigos del Estado fue entregado a la Policía Federal de Brasil, un día después del frustrado intento de liberarlo de una clínica cruceña. Un jefe policial brasileño anticipa su reclusión en un penal federal de máxima seguridad.",
-      "url": "https://eldeber.com.bo/pais/junior-trindade-abandona-bolivia-lagrimas-brasil-le-espera-larga-condena_1796745076",
-      "published": "Tue, 08 Dec 2026 15:51:16 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Gobierno revisará leyes que frenan la lucha contra el narcotráfico y el crimen organizado",
-      "summary": "El viceministro Dorian Badani anunció un estudio de las normas vigentes para identificar obstáculos legales y plantear modificaciones. La revisión forma parte de los desafíos del Ejecutivo para 2027, en el marco de la política antidroga 2026-2030.",
-      "url": "https://eldeber.com.bo/pais/gobierno-revisara-leyes-frenan-lucha-narcotrafico-crimen-organizado_1796744613",
-      "published": "Tue, 08 Dec 2026 15:43:33 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Santa Cruz concentra 7 puntos de bloqueo; Guarayos se une al corte de rutas",
-      "summary": "Al menos siete sectores tienen cortes de ruta, en medio del rechazo de transportistas y campesinos al decreto que modifica el precio del diésel.",
-      "url": "https://eldeber.com.bo/santa-cruz/santa-cruz-concentra-7-puntos-bloqueo-guarayos-une-corte-rutas_1796744190",
-      "published": "Tue, 08 Dec 2026 15:36:30 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Postergan sesión legislativa en la que debía conformarse la Comisión Mixta para elegir al Fiscal General",
-      "summary": "La sesión fue postergada hasta el viernes por la ausencia de varios miembros de la directiva de la Cámara de Senadores.",
-      "url": "https://eldeber.com.bo/la-paz/postergan-sesion-legislativa-debia-conformarse-comision-mixta-elegir-fiscal-general_1796742750",
-      "published": "Tue, 08 Dec 2026 15:12:30 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "La Alcaldía cruceña repone 40 rejillas robadas y las reemplaza por tapas de hormigón",
-      "summary": "La Alcaldía de la capital cruceña busca frenar los robos de infraestructura pública con tapas más económicas y durables. Los trabajos continúan en distintos puntos de la ciudad.",
-      "url": "https://eldeber.com.bo/santa-cruz/alcaldia-crucena-repone-40-rejillas-robadas-reemplaza-tapas-hormigon_1796740653",
-      "published": "Tue, 08 Dec 2026 14:37:33 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Investigación de la BBC cuestiona la seguridad de la IA: chatbots explican cómo construir y detonar una bomba",
-      "summary": "Plataformas de inteligencia artificial, incluidas versiones de Grok de Elon Musk y Gemini de Google, proporcionaron instrucciones para fabricar bombas a la BBC como parte de una investigación sobre la seguridad de los chatbots.",
-      "url": "https://eldeber.com.bo/bbc/investigacion-bbc-cuestiona-seguridad-ia-chatbots-explican-construir-detonar-bomba_1796739579",
-      "published": "Tue, 08 Dec 2026 14:19:39 GMT"
     },
     {
       "category": "Mundo",
@@ -236,7 +244,7 @@
     {
       "category": "Deportes",
       "source": "BBC Mundo",
-      "title": "La extrema derecha llega al poder en un estado de Alemania por primera vez desde la derrota de los nazis en la Segunda Guerra Mundial",
+      "title": "La extrema derecha gobernará en un estado de Alemania por primera vez desde el fin de la Segunda Guerra Mundial",
       "summary": "Los opositores intentaron impedir que la AfD formara su primer gobierno regional en Sajonia-Anhalt, en Alemania oriental, pero los legisladores finalmente votaron a favor de que su líder, Ulrich Siegmund, se convirtiera en primer ministro estatal.",
       "url": "https://www.bbc.com/mundo/articles/cm4gn07gwwpzo?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 08 Dec 2026 12:51:34 GMT"
@@ -328,14 +336,6 @@
       "summary": "El famoso destino turístico en el Caribe mexicano sufrió una fuerte crisis que tiene múltiples causas. Los tulumnenses se preguntan qué falló y qué deben corregir. Estuvimos allá.",
       "url": "https://www.bbc.com/mundo/articles/cj5y1xkyny3vo?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 06 Dec 2026 16:04:06 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "Los datos satelitales que muestran la rapidez con la que se están hundiendo algunas ciudades de África",
-      "summary": "Un estudio revela que la subsidencia en ciudades como Lagos y Alejandría avanza más rápido de lo que se pensaba.",
-      "url": "https://www.bbc.com/mundo/articles/cwp9d84x93v0o?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 06 Dec 2026 04:17:25 GMT"
     },
     {
       "category": "Mundo",
