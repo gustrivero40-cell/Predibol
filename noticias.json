@@ -1,6 +1,94 @@
 {
-  "updated": "2026-12-09T21:08:30.216313+00:00",
+  "updated": "2026-12-09T22:40:15.257741+00:00",
   "items": [
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Sant Cruz de la Sierra: Amplían perdonazo tributario municipal hasta el 30 de diciembre",
+      "summary": "La medida busca ampliar el beneficio a los contribuyentes del municipio cruceño en el pago de impuestos a bienes inmuebles, vehículos automotores y patentes de funcionamiento",
+      "url": "https://eldeber.com.bo/santa-cruz/sant-cruz-sierra-amplian-perdonazo-tributario-municipal-30-diciembre_1796855504",
+      "published": "Wed, 09 Dec 2026 22:31:44 GMT"
+    },
+    {
+      "category": "Deportes",
+      "source": "EL DEBER",
+      "title": "Con un Mbappé brillante, el Real Madrid golpea al Arsenal y sigue perfecto en la Champions",
+      "summary": "El conjunto dirigido por José Mourinho se impuso por 4-2 en el Emirates Stadium y mantiene el liderato con seis victorias en seis partidos.",
+      "url": "https://eldeber.com.bo/deportes/mbappe-brillante-real-madrid-golpea-arsenal-sigue-perfecto-champions_1796855341",
+      "published": "Wed, 09 Dec 2026 22:29:01 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Magisterio Urbano exige la renuncia del ministro de Educación",
+      "summary": "El sector anunció una marcha para este jueves, en la mañana, por el centro de la capital cruceña",
+      "url": "https://eldeber.com.bo/pais/magisterio-urbano-exige-renuncia-ministro-educacion_1796854838",
+      "published": "Wed, 09 Dec 2026 22:20:38 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "El Atlético de Madrid deja escapar la victoria ante el PSV y se complica en la Champions",
+      "summary": "El conjunto dirigido por Diego Simeone igualó por 1-1 en Eindhoven tras recibir el gol del empate a cinco minutos del final.",
+      "url": "https://eldeber.com.bo/deportes/atletico-madrid-deja-escapar-victoria-psv-complica-champions_1796854804",
+      "published": "Wed, 09 Dec 2026 22:20:05 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Piden informe a un banco de EEUU por un pago que recibió Marset por supuesta venta de droga",
+      "summary": "Marset, a través de sus abogados, volvió a admitir en EEUU que se dedicaba a traficar sustancias controladas desde países sudamericanos, entre ellos Bolivia y Paraguay, hacia Europa. Sin embargo, el uruguayo niega haber traficado droga en Estados Unidos",
+      "url": "https://eldeber.com.bo/pais/piden-informe-banco-eeuu-pago-recibio-marset-supuesta-venta-droga_1796854395",
+      "published": "Wed, 09 Dec 2026 22:13:15 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "\"Nunca les dije a mis hermanos que mi mamá había fallecido\": habla por primera vez en TV la niña que sobrevivió durante 40 días en la selva amazónica junto a sus tres hermanos menores",
+      "summary": "Cuatro años después de la tragedia, Lesly habló públicamente por primera vez ante las cámaras de Noticias Caracol, junto a su tía y el esposo de esta, quienes recibieron la custodia de los cuatro hermanos luego de un complejo proceso legal.",
+      "url": "https://www.bbc.com/mundo/articles/cm702vp288n2o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 09 Dec 2026 21:34:25 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Lionel Messi sorprende al protagonizar el anuncio de la nueva serie de Harry Potter",
+      "summary": "El astro argentino se adentra en el universo mágico de Hogwarts junto a Dominic McLaughlin, en una producción que se estrenará el 25 de diciembre.",
+      "url": "https://eldeber.com.bo/deportes/lionel-messi-sorprende-protagonizar-anuncio-nueva-serie-harry-potter_1796851509",
+      "published": "Wed, 09 Dec 2026 21:25:09 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Diésel: levantan el bloqueo en Cuatro Cañadas hasta las 20:00 y en Yapacaní lo refuerzan",
+      "summary": "Este miércoles 9 de diciembre la medida cumple su noveno día. Era protagonizada por los interculturales y exigían la abrogación del Decreto Supremo 5716",
+      "url": "https://eldeber.com.bo/santa-cruz/diesel-levantan-bloqueo-cuatro-canadas_1796850801",
+      "published": "Wed, 09 Dec 2026 21:13:21 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Florentín deja en suspenso su futuro en Oriente: “No tenemos nada definido”",
+      "summary": "El estratega paraguayo no descartó continuar al frente del refinero, aunque reveló que existen sondeos y condicionó su permanencia a la resolución de varios asuntos pendientes.",
+      "url": "https://eldeber.com.bo/deportes/florentin-deja-suspenso-futuro-oriente-no-tenemos-nada-definido_1796850635",
+      "published": "Wed, 09 Dec 2026 21:10:35 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "La Gobernación reactiva la pavimentación de 61,25 km de la carretera Faja Norte-Yapacaní",
+      "summary": "La obra estuvo paralizada durante 18 meses y retomó los trabajos tras un acuerdo con Fonplata. La Gobernación aseguró que mantendrá las especificaciones técnicas originales y estima una vida útil de 20 años para la infraestructura",
+      "url": "https://eldeber.com.bo/economia/gobernacion-reactiva-pavimentacion-61-25-km-carretera-faja-norte-yapacani_1796850407",
+      "published": "Wed, 09 Dec 2026 21:06:47 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Expulsan a brasileño buscado con tres órdenes de aprehensión que se refugiaba en Santa Cruz",
+      "summary": "El extranjero de 40 años fue expulsado del país por el paso fronterizo de Arroyo Concepción, en Puerto Quijarro. Según la Policía, era buscado por asociación delictuosa y robo agravado. Permanecía en Santa Cruz utilizando la identidad de su hermano",
+      "url": "https://eldeber.com.bo/santa-cruz/expulsan-brasileno-buscado-tres-ordenes-aprehension-refugiaba-santa-cruz_1796850001",
+      "published": "Wed, 09 Dec 2026 21:00:01 GMT"
+    },
     {
       "category": "Bolivia",
       "source": "EL DEBER",
@@ -92,26 +180,10 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Firman el ´pacto de los Salares' entre le presidente Paz y autoridades en Uyuni",
-      "summary": "La primera autoridad del Estado subrayó la oportunidad en el turismo, la minería, el comercio y la industrialización del litio que significa Uyuni.",
-      "url": "https://eldeber.com.bo/pais/firman-pacto-salares-le-presidente-paz-autoridades-uyuni_1796846052",
-      "published": "Wed, 09 Dec 2026 19:54:12 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
       "title": "“Navidad mágica”, el agasajo adelantado que recibieron niños del Centro Terapéutico Municipal",
       "summary": "Los niños con capacidades diferentes y sus familias vivieron una jornada de fiesta con música, regalos y otras sorpresas en vísperas de las fiestas de fin de año",
       "url": "https://eldeber.com.bo/santa-cruz/navidad-magica-agasajo-adelantado-recibieron-ninos-centro-terapeutico-municipal_1796845849",
       "published": "Wed, 09 Dec 2026 19:50:49 GMT"
-    },
-    {
-      "category": "Deportes",
-      "source": "EL DEBER",
-      "title": "Palmeiras vence a Toluca y avanza en la Copa Intercontinental",
-      "summary": "Con un gol decisivo del paraguayo Ramón Sosa, el conjunto brasileño se impuso por 2-1 al campeón mexicano y ahora enfrentará al Mamelodi Sundowns.",
-      "url": "https://eldeber.com.bo/deportes/palmeiras-vence-toluca-avanza-copa-intercontinental_1796844654",
-      "published": "Wed, 09 Dec 2026 19:30:56 GMT"
     },
     {
       "category": "Bolivia",
@@ -132,14 +204,6 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Fijan para el jueves la audiencia del abogado de Junior de Almeida, aprehendido por financiar 'pagos elevados'",
-      "summary": "La Fiscalía lo imputó por el presunto delito de Legitimación de Ganancias Ilícitas (LGI), por realizar pagos vinculados al líder de 'Amigos do Estado', criminal brasileño que fue expulsado del país tras su rescate frustrado",
-      "url": "https://eldeber.com.bo/santa-cruz/fijan-jueves-audiencia-abogado-junior-almeida-aprehendido-financiar-pagos-elevados_1796842581",
-      "published": "Wed, 09 Dec 2026 18:56:21 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
       "title": "Mi hijo murió por los consejos de la IA: la preocupación de padres y médicos por diagnósticos que parecen convincentes",
       "summary": "Reconocidos médicos han expresado una \"preocupación genuina\" en lo que se refiere al uso de la inteligencia artificial para obtener consejos sobre salud física o mental.",
       "url": "https://eldeber.com.bo/bbc/hijo-murio-consejos-ia-preocupacion-padres-medicos-diagnosticos-parecen-convincentes_1796842256",
@@ -148,58 +212,18 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "Mi hijo murió por los consejos de la IA: la preocupación de padres y médicos por diagnósticos que parecen convincentes",
+      "title": "Mi hijo murió por los consejos de ChatGPT: la preocupación de padres y médicos por el uso de la IA para diagnósticos de salud",
       "summary": "Las familias de dos adolescentes quieren crear conciencia sobre los riesgos a los que se pueden enfrentar los jóvenes si tratan a la IA como una amiga, mentora o terapeuta.",
       "url": "https://www.bbc.com/mundo/articles/cwdd1pjnz1j0o?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 09 Dec 2026 18:50:50 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "'JP' Velasco insiste en bajar el diésel a Bs 14,90: \"El Gobierno no logró un acuerdo con todo el transporte\"",
-      "summary": "\"La solución la propusimos\", señaló el gobernador de Santa Cruz sobre su sugerencia sobre el diésel. Advirtió que persisten bloqueos en Santa Cruz y que se necesita una solución definitiva, no temporal.",
-      "url": "https://eldeber.com.bo/santa-cruz/jp-velasco-insiste-bajar-diesel-bs-14-90-gobierno-no-logro-acuerdo-todo-transporte_1796839166",
-      "published": "Wed, 09 Dec 2026 17:59:26 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Ante la retardación de justicia, el Gobierno anuncia reforma judicial para 2027",
-      "summary": "El viceministro de Transparencia advirtió sobre las fallas estructurales en el sistema judicial, durante un acto por el Día de la Lucha Contra la Corrupción, e informó que 71 instituciones presentaron 82 propuestas para fortalecer la transparencia en el Estado.",
-      "url": "https://eldeber.com.bo/pais/retardacion-justicia-gobierno-anuncia-reforma-judicial-2027_1796839158",
-      "published": "Wed, 09 Dec 2026 17:59:18 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "\"Rinda cuentas ante la ley, es ahí donde tiene que presentar sus argumentos\", responde el vocero presidencial a Marset",
-      "summary": "José Luis Gálvez se pronunció luego de las declaraciones del narcotraficante uruguayo Sebastián Marset, detenido en EEUU. \"No hablamos con delincuentes\", recalcó el vocero presidencial y aseguró que, en caso de detectar actos irregulares en contra de algún funcionario, se activarán las investigaciones",
-      "url": "https://eldeber.com.bo/pais/rinda-cuentas-ley-ahi-donde-tiene-presentar-argumentos-responde-vocero-presidencial-declaraciones-marset_1796837823",
-      "published": "Wed, 09 Dec 2026 17:37:03 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "El icónico \"vestido de la venganza\" de la princesa Diana de Gales se vende por US$5,8 millones en una subasta en Nueva York",
+      "title": "El \"vestido de la venganza\": por qué se llama así la icónica prenda que lució la princesa Diana de Gales y que se subastó por US$5,8 millones",
       "summary": "La casa de subastas Sotheby's esperaba que alcanzara un precio máximo de US$300.000, pero sumándole las comisiones, el compardor pagará un total de US$7,1 millones.",
       "url": "https://www.bbc.com/mundo/articles/c624l137qypo?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 09 Dec 2026 17:36:20 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Paz cuestiona inversión de $us 1.200 millones en el litio y plantea diversificar la economía de los salares",
-      "summary": "En la firma del Pacto de los Salares, en la Isla Incahuasi, el presidente propuso combinar industrialización, turismo, minería y protección ambiental. Afirmó que el desarrollo de estas regiones debe acordarse con las comunidades y no imponerse desde el Gobierno.",
-      "url": "https://eldeber.com.bo/pais/paz-cuestiona-inversion-us-1-200-millones-litio-plantea-diversificar-economia-salares_1796836751",
-      "published": "Wed, 09 Dec 2026 17:19:11 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Irán entra en confinamiento con cierre de escuelas y oficinas por un brote de gripe y escasez de combustible",
-      "summary": "Decenas de millones de personas en todo Irán se enfrentan a una suspensión inesperada de actividades decretada por el gobierno por la escasez de combustible —agravada por la guerra con Estados Unidos e Israel— y la propagación de la gripe.",
-      "url": "https://eldeber.com.bo/bbc/iran-entra-confinamiento-cierre-escuelas-oficinas-brote-gripe-escasez-combustible_1796836153",
-      "published": "Wed, 09 Dec 2026 17:09:13 GMT"
     },
     {
       "category": "Mundo",
@@ -212,18 +236,10 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "En operativos simultáneos capturan al menos 6 sujetos vinculados al rescate frustrado de Junior de Almeida",
-      "summary": "Vehículos, armas y extranjeros aprehendidos, fue el resultado de los operativos realizados en Santa Cruz, dentro de las acciones de búsqueda del grupo armado que irrumpió una clínica para liberar a su jefe criminal, Engri Junior de Almeida Maia, antes de su expulsión",
-      "url": "https://eldeber.com.bo/santa-cruz/operativos-simultaneos-capturan-menos-6-sujetos-vinculados-rescate-frustrado-junior-almeida_1796836018",
-      "published": "Wed, 09 Dec 2026 17:06:58 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "La sensación térmica puede subir hasta 5°C; Santa Cruz tendrá días de lluvia, calor y fuertes vientos",
-      "summary": "Las temperaturas llegarán a los 32°C en la capital cruceña y habrá chubascos dispersos, aunque el calor seguirá predominando. La Chiquitania será la región más caliente. Así estará el clima en estos próximos cuatro días.",
-      "url": "https://eldeber.com.bo/santa-cruz/5-c-sensacion-termica-santa-cruz-tendra-dias-lluvia-calor-fuertes-vientos_1796834927",
-      "published": "Wed, 09 Dec 2026 16:48:47 GMT"
+      "title": "TC Brokers celebra 10 años y proyecta una nueva etapa de crecimiento y transformación en el mercado asegurador",
+      "summary": "La empresa, integrante del Grupo Saavedra, conmemora una década de trayectoria fortaleciendo su propuesta de valor, ampliando sus soluciones de seguros y apostando por una atención cada vez más especializada para personas y empresas",
+      "url": "https://eldeber.com.bo/te-puede-interesar/tc-brokers-celebra-10-anos-proyecta-nueva-etapa-crecimiento-transformacion-mercado-asegurador_1796831543",
+      "published": "Wed, 09 Dec 2026 15:52:23 GMT"
     },
     {
       "category": "Bolivia",
@@ -240,14 +256,6 @@
       "summary": "La Secretaría de Gestión de Riesgo de Ecuador señaló que, desde agosto de este año, un total de 47 personas han muerto debido a las fuertes lluvias, que se han intensificado a causa de el súper El Niño.",
       "url": "https://www.bbc.com/mundo/articles/c6d91p2w4597o?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 09 Dec 2026 15:13:24 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "\"Sería una total pérdida de relevancia para la región\": por qué está en riesgo la oportunidad de que alguien de América Latina lidere la ONU",
-      "summary": "La organización planetaria evalúa desde hace meses quién debe asumir su Secretaría General a partir del 1º de enero de 2027, cuando finalice el mandato del portugués António Guterres, pero sigue sin lograr un acuerdo básico.",
-      "url": "https://eldeber.com.bo/bbc/seria-total-perdida-relevancia-region-esta-riesgo-oportunidad-alguien-america-latina-lidere-onu_1796819555",
-      "published": "Wed, 09 Dec 2026 12:32:35 GMT"
     },
     {
       "category": "Mundo",
@@ -368,14 +376,6 @@
       "summary": "La directora general de la OIM, Amy Pope, fue recibida en Venezuela por la presidenta encargada Delcy Rodríguez y aseguró que la dinámica de la migración venezolana está cambiando.",
       "url": "https://www.bbc.com/mundo/articles/c95y1j5jn415o?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 03 Dec 2026 15:16:24 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "Un limoncello adulterado mató a mi hija y dos años después sigo luchando por obtener justicia",
-      "summary": "El padre de Greta Otteson sigue buscando respuestas dos años después de que una bebida que contenía metanol envenenara a su hija y a su prometido.",
-      "url": "https://www.bbc.com/mundo/articles/crx27w4e29jdo?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 06 Dec 2026 19:25:51 GMT"
     },
     {
       "category": "Mundo",
