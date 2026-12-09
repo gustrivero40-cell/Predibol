@@ -1,11 +1,19 @@
 {
-  "updated": "2026-12-09T04:27:57.206760+00:00",
+  "updated": "2026-12-09T06:13:42.984124+00:00",
   "items": [
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "\"La autoridad del líder es casi divina, por eso no pueden permitir dioses\": las denuncias de persecución contra los cristianos en Corea del Norte",
+      "summary": "Un nuevo informe recoge testimonios de cientos de desertores que afirman haber sido perseguidos a causa de su fe.",
+      "url": "https://www.bbc.com/mundo/articles/cmd71843zeqgo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 09 Dec 2026 04:35:45 GMT"
+    },
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Gobierno y transportistas alcanzan un acuerdo y abren una salida al conflicto por el diésel",
-      "summary": "Tras una nueva jornada de negociaciones en Cochabamba, el Ejecutivo y la dirigencia del transporte lograron acercar posiciones sobre el Decreto Supremo 5716. El entendimiento busca poner fin a las medidas de presión que afectan la circulación vehicular en diferentes regiones del país.",
+      "title": "Gobierno y transportistas alcanzan un acuerdo, se modificará el D.S. 5716",
+      "summary": "Tras una nueva jornada de negociaciones en Cochabamba, el Gobierno accedió a derogar el Decreto Supremo 5716 y fijar el precio del diésel en bs 17,90 el litro. Los transportistas se comprometieron a levantar las medidas de presión.",
       "url": "https://eldeber.com.bo/pais/gobierno-transportistas-alcanzan-acuerdo-abren-salida-conflicto-diesel_1796789402",
       "published": "Wed, 09 Dec 2026 04:10:02 GMT"
     },
@@ -312,14 +320,6 @@
       "summary": "Echa un vistazo a las primeras fotos de nuestro universo captadas por el superpoderoso telescopio Nancy Grace Roman de la NASA.",
       "url": "https://www.bbc.com/mundo/articles/cmy861e5jye7o?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 08 Dec 2026 00:04:55 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "\"Nos hemos quedado sin superlativos para describirlo\": el fenómeno de El Niño de 2026 se convierte en el más fuerte desde que existen registros, según la ONU",
-      "summary": "Según la agencia meteorológica y climática de la ONU, el fenómeno de El Niño de este año es el más intenso desde que se tienen registros.",
-      "url": "https://www.bbc.com/mundo/articles/c6m25jee3xgxo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 03 Dec 2026 17:55:02 GMT"
     },
     {
       "category": "Mundo",
