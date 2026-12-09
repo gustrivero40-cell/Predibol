@@ -1,6 +1,38 @@
 {
-  "updated": "2026-12-09T18:18:46.883938+00:00",
+  "updated": "2026-12-09T19:41:53.331043+00:00",
   "items": [
+    {
+      "category": "Deportes",
+      "source": "EL DEBER",
+      "title": "Palmeiras vence a Toluca y avanza en la Copa Intercontinental",
+      "summary": "Con un gol decisivo del paraguayo Ramón Sosa, el conjunto brasileño se impuso por 2-1 al campeón mexicano y ahora enfrentará al Mamelodi Sundowns.",
+      "url": "https://eldeber.com.bo/deportes/palmeiras-vence-toluca-avanza-copa-intercontinental_1796844654",
+      "published": "Wed, 09 Dec 2026 19:30:56 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "\"Tememos por nuestra vida\": los cubanos expulsados por EE.UU. que viven en un limbo en República Centroafricana",
+      "summary": "Ocho cubanos fueron entrevistados por la BBC después de que fueran expulsados desde EE.UU. a varios países africanos. Dicen que están en un \"limbo jurídico\".",
+      "url": "https://www.bbc.com/mundo/articles/cjwy5202xv92o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 09 Dec 2026 19:29:47 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Fijan para el jueves la audiencia del abogado de Junior de Almeida, aprehendido por financiar 'pagos elevados'",
+      "summary": "La Fiscalía lo imputó por el presunto delito de Legitimación de Ganancias Ilícitas (LGI), por realizar pagos vinculados al líder de 'Amigos do Estado', criminal brasileño que fue expulsado del país tras su rescate frustrado",
+      "url": "https://eldeber.com.bo/santa-cruz/fijan-jueves-audiencia-abogado-junior-almeida-aprehendido-financiar-pagos-elevados_1796842581",
+      "published": "Wed, 09 Dec 2026 18:56:21 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Mi hijo murió por los consejos de la IA: la preocupación de padres y médicos por diagnósticos que parecen convincentes",
+      "summary": "Las familias de dos adolescentes quieren crear conciencia sobre los riesgos a los que se pueden enfrentar los jóvenes si tratan a la IA como una amiga, mentora o terapeuta.",
+      "url": "https://www.bbc.com/mundo/articles/cwdd1pjnz1j0o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 09 Dec 2026 18:50:50 GMT"
+    },
     {
       "category": "Bolivia",
       "source": "EL DEBER",
@@ -16,6 +48,14 @@
       "summary": "El viceministro de Transparencia advirtió sobre las fallas estructurales en el sistema judicial, durante un acto por el Día de la Lucha Contra la Corrupción, e informó que 71 instituciones presentaron 82 propuestas para fortalecer la transparencia en el Estado.",
       "url": "https://eldeber.com.bo/pais/retardacion-justicia-gobierno-anuncia-reforma-judicial-2027_1796839158",
       "published": "Wed, 09 Dec 2026 17:59:18 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "\"Rinda cuentas ante la ley, es ahí donde tiene que presentar sus argumentos\", responde el vocero presidencial a Marset",
+      "summary": "José Luis Gálvez se pronunció luego de las declaraciones del narcotraficante uruguayo Sebastián Marset, detenido en EEUU. \"No hablamos con delincuentes\", recalcó el vocero presidencial y aseguró que, en caso de detectar actos irregulares en contra de algún funcionario, se activarán las investigaciones",
+      "url": "https://eldeber.com.bo/pais/rinda-cuentas-ley-ahi-donde-tiene-presentar-argumentos-responde-vocero-presidencial-declaraciones-marset_1796837823",
+      "published": "Wed, 09 Dec 2026 17:37:03 GMT"
     },
     {
       "category": "Mundo",
@@ -42,12 +82,28 @@
       "published": "Wed, 09 Dec 2026 17:19:11 GMT"
     },
     {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Irán entra en confinamiento con cierre de escuelas y oficinas por un brote de gripe y escasez de combustible",
+      "summary": "Decenas de millones de personas en todo Irán se enfrentan a una suspensión inesperada de actividades decretada por el gobierno por la escasez de combustible —agravada por la guerra con Estados Unidos e Israel— y la propagación de la gripe.",
+      "url": "https://eldeber.com.bo/bbc/iran-entra-confinamiento-cierre-escuelas-oficinas-brote-gripe-escasez-combustible_1796836153",
+      "published": "Wed, 09 Dec 2026 17:09:13 GMT"
+    },
+    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "Irán entra en confinamiento con cierre de escuelas y oficinas por un brote de gripe y escasez de combustible",
       "summary": "Los líderes iraníes han advertido a la población de que este invierno será peor debido a los ataques estadounidenses contra sus infraestructuras de gas.",
       "url": "https://www.bbc.com/mundo/articles/c6wy92e1v297o?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 09 Dec 2026 17:09:08 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "En operativos simultáneos capturan al menos 6 sujetos vinculados al rescate frustrado de Junior de Almeida",
+      "summary": "Vehículos, armas y extranjeros aprehendidos, fue el resultado de los operativos realizados en Santa Cruz, dentro de las acciones de búsqueda del grupo armado que irrumpió una clínica para liberar a su jefe criminal, Engri Junior de Almeida Maia, antes de su expulsión",
+      "url": "https://eldeber.com.bo/santa-cruz/operativos-simultaneos-capturan-menos-6-sujetos-vinculados-rescate-frustrado-junior-almeida_1796836018",
+      "published": "Wed, 09 Dec 2026 17:06:58 GMT"
     },
     {
       "category": "Bolivia",
@@ -64,6 +120,14 @@
       "summary": "El Gobierno prevé emitir hasta el viernes una norma que complementará el Decreto Supremo 5716. El nuevo precio del combustible estará sujeto a una fórmula variable que contempla las cotizaciones internacionales y los componentes de la estructura de costos.",
       "url": "https://eldeber.com.bo/pais/nuevo-decreto-fijara-diesel-bs-17-90-fin-mes-no-hay-congelamiento-tres-meses_1796835342",
       "published": "Wed, 09 Dec 2026 16:55:42 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "La sensación térmica puede subir hasta 5°C; Santa Cruz tendrá días de lluvia, calor y fuertes vientos",
+      "summary": "Las temperaturas llegarán a los 32°C en la capital cruceña y habrá chubascos dispersos, aunque el calor seguirá predominando. La Chiquitania será la región más caliente. Así estará el clima en estos próximos cuatro días.",
+      "url": "https://eldeber.com.bo/santa-cruz/5-c-sensacion-termica-santa-cruz-tendra-dias-lluvia-calor-fuertes-vientos_1796834927",
+      "published": "Wed, 09 Dec 2026 16:48:47 GMT"
     },
     {
       "category": "Bolivia",
@@ -172,58 +236,10 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Daniel Noboa designa a la expresidenta de ente electoral como embajadora ante Bolivia",
-      "summary": "Atamaint fue removida a mediados de año de la presidencia del CNE tras más de ocho años en funciones, fue duramente criticada después de que el pleno del organismo decidiera adelantar para el 29 de noviembre los comicios locales",
-      "url": "https://eldeber.com.bo/pais/daniel-noboa-designa-expresidenta-ente-electoral-embajadora-bolivia_1796828352",
-      "published": "Wed, 09 Dec 2026 14:59:12 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Dos empresas mineras internacionales esperan la Ley de Inversiones para ingresar a Bolivia",
-      "summary": "El viceministro del Tesoro y Crédito Público, Óscar Navarro, afirmó que ambas compañías manifestaron interés en desarrollar proyectos de minería a gran escala. Su llegada dependerá de la aprobación de la Ley de Inversiones y del nuevo Código Minero.",
-      "url": "https://eldeber.com.bo/economia/dos-empresas-mineras-internacionales-esperan-ley-inversiones-ingresar-bolivia_1796828159",
-      "published": "Wed, 09 Dec 2026 14:55:59 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Alcaldía de La Paz habilita espacios provisionales para depositar basura durante una semana",
-      "summary": "La Alcaldía de La Paz recurre a espacios provisionales para mantener la disposición de residuos sólidos en el relleno sanitario de Sak’a Churu, mientras trabaja en la impermeabilización de dos celdas de mayor capacidad. El alcalde César Dockweiler aseguró que la ciudad tiene espacio para una semana más.",
-      "url": "https://eldeber.com.bo/la-paz/alcaldia-paz-habilita-espacios-provisionales-depositar-basura-semana_1796827711",
-      "published": "Wed, 09 Dec 2026 14:48:31 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Interpol intensifica controles en la ruta a Cotoca y hay fuerte movimiento policial",
-      "summary": "Los operativos buscan avanzar en la investigación sobre el grupo armado que intentó liberar al brasileño Junior de Almeida. En Cotoca también se allanó un inmueble presuntamente ocupado por ciudadanos extranjeros.",
-      "url": "https://eldeber.com.bo/santa-cruz/interpol-intensifica-controles-ruta-cotoca-hay-fuerte-movimiento-policial_1796827543",
-      "published": "Wed, 09 Dec 2026 14:45:43 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Secuestran 3 vehículos presuntamente utilizados durante el rescate frustrado de Junior de Almeida",
-      "summary": "Los grupos especiales de la Policía allanaron un galpón en la zona Norte de Santa Cruz, de donde secuestraron las tres movilidades que habrían sido utilizadas por los sujetos que intentaron liberar al líder criminal de 'Amigos do Estado' antes de su expulsión",
-      "url": "https://eldeber.com.bo/santa-cruz/secuestran-3-vehiculos-presuntamente-utilizados-rescate-frustrado-junior-almeida_1796826946",
-      "published": "Wed, 09 Dec 2026 14:35:46 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Inter Stars Rush celebra su primer triunfo en España y va por la revancha ante River Plate",
-      "summary": "El equipo cruceño Sub-16 derrotó por penales al Madrid CFF tras igualar 1-1 y este miércoles volverá a enfrentarse al campeón sudamericano de la categoría.",
-      "url": "https://eldeber.com.bo/deportes/inter-stars-rush-celebra-primer-triunfo-espana-va-revancha-river-plate_1796826593",
-      "published": "Wed, 09 Dec 2026 14:29:53 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "La CNC pide aprobar la Ley de Inversiones antes de finalizar 2026",
-      "summary": "La entidad empresarial respaldó la aprobación del proyecto en la Comisión de Planificación de Diputados y exhortó a ambas cámaras legislativas a completar su tratamiento antes de cerrar la gestión.",
-      "url": "https://eldeber.com.bo/economia/cnc-pide-aprobar-ley-inversiones-antes-finalizar-2026_1796826297",
-      "published": "Wed, 09 Dec 2026 14:24:57 GMT"
+      "title": "\"Sería una total pérdida de relevancia para la región\": por qué está en riesgo la oportunidad de que alguien de América Latina lidere la ONU",
+      "summary": "La organización planetaria evalúa desde hace meses quién debe asumir su Secretaría General a partir del 1º de enero de 2027, cuando finalice el mandato del portugués António Guterres, pero sigue sin lograr un acuerdo básico.",
+      "url": "https://eldeber.com.bo/bbc/seria-total-perdida-relevancia-region-esta-riesgo-oportunidad-alguien-america-latina-lidere-onu_1796819555",
+      "published": "Wed, 09 Dec 2026 12:32:35 GMT"
     },
     {
       "category": "Mundo",
@@ -276,14 +292,6 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "El ejecutivo acusado en EE.UU. de desviar chips de Nvidia a China valorados en miles de millones de dólares",
-      "summary": "Megaspeed es una empresa singapurense que se encuentra en el centro del escándalo que rodea a Nvidia.",
-      "url": "https://www.bbc.com/mundo/articles/c623j2m4g83jo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 08 Dec 2026 22:11:24 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
       "title": "Quién es Ulrich Siegmund, el primer político de extrema derecha en gobernar un estado alemán desde 1945",
       "summary": "Nacido en un pueblo cercano a Berlín poco después de la reunificación alemana, Ulrich Siegmund militó en la centroderecha y vendió fragancias para comercios antes de ganar por primera vez una elecciones estatales para la AfD.",
       "url": "https://www.bbc.com/mundo/articles/cmedqp2we1v4o?at_medium=RSS&at_campaign=rss",
@@ -304,14 +312,6 @@
       "summary": "Varios migrantes latinoamericanos en Alemania le contaron a BBC Mundo cómo la discriminación y el temor al avance de la ultraderecha en el país están afectando sus vidas.",
       "url": "https://www.bbc.com/mundo/articles/c95yn80g6l72o?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 08 Dec 2026 17:24:28 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "Investigación de la BBC cuestiona la seguridad de la IA: chatbots explican cómo construir y detonar una bomba",
-      "summary": "Una investigación de la BBC reveló que, durante una prueba de seguridad de plataformas de inteligencia artificial, varios sistemas fueron capaces de explicar a reporteros y expertos cómo armar y detonar una bomba.",
-      "url": "https://www.bbc.com/mundo/articles/c6n0lpd5v507o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 08 Dec 2026 14:19:33 GMT"
     },
     {
       "category": "Deportes",
