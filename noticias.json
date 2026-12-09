@@ -1,6 +1,38 @@
 {
-  "updated": "2026-12-08T23:34:03.311490+00:00",
+  "updated": "2026-12-09T01:15:41.250106+00:00",
   "items": [
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "En medio de la tensión por el diésel, Gobierno y transportistas abren mesa de negociación",
+      "summary": "Los transportistas aclaran que su postura no es política y es parte de una lucha social.",
+      "url": "https://eldeber.com.bo/pais/medio-tension-diesel-gobierno-transportistas-abren-mesa-negociacion_1796777344",
+      "published": "Wed, 09 Dec 2026 00:49:04 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Hallan un quinto vehículo vinculado al intento de rescate de Junior Trindade en Santa Cruz",
+      "summary": "El motorizado fue localizado abandonado en el barrio Magisterio, por la avenida Mutualista, cerca al cuarto anillo. Efectivos de la Felcc acudieron al lugar para realizar las investigaciones",
+      "url": "https://eldeber.com.bo/santa-cruz/hallan-quinto-vehiculo-vinculado-intento-rescate-junior-trindade-santa-cruz_1796776633",
+      "published": "Wed, 09 Dec 2026 00:37:13 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Plantean ley marco para iniciar la elección del Fiscal General",
+      "summary": "Según Ávila, la propuesta no se limita a la elección del titular del Ministerio Público, sino también contempla entre seis y siete instituciones cuyas máximas autoridades deben ser designadas por la Asamblea Legislativa, entre ellas la Contraloría General del Estado, la Aduana Nacional y el Banco Central de Bolivia",
+      "url": "https://eldeber.com.bo/pais/plantean-ley-marco-iniciar-eleccion-fiscal-general_1796776514",
+      "published": "Wed, 09 Dec 2026 00:35:14 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Ministro de Defensa denuncia ataque armado contra un militar en Yapacaní",
+      "summary": "Según el informe militar recibido por el Ministerio de Defensa, el ataque ocurrió la noche del lunes, en el marco de los operativos de apoyo a la Policía Boliviana y bajo las disposiciones del estado de excepción",
+      "url": "https://eldeber.com.bo/santa-cruz/ministro-defensa-denuncia-ataque-armado-militar-yapacani_1796775285",
+      "published": "Wed, 09 Dec 2026 00:14:45 GMT"
+    },
     {
       "category": "Mundo",
       "source": "BBC Mundo",
@@ -8,6 +40,38 @@
       "summary": "El caso ha sacado a la luz un drama que, solo en el país norteamericano, afecta a más de 5,4 millones de niños al año, según datos de la OCDE.",
       "url": "https://www.bbc.com/mundo/articles/ckzd9g23m053o?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 02 Dec 2026 16:31:44 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Qué se sabe sobre la muerte a golpes de un chef chino en el metro de Nueva York que conmociona a EE.UU.",
+      "summary": "El brutal asesinato de un hombre en el metro de la ciudad de Nueva York ha provocado una indignación generalizada tanto entre los neoyorquinos como en todo el país",
+      "url": "https://eldeber.com.bo/bbc/sabe-muerte-golpes-chef-chino-metro-nueva-york-conmociona-ee-uu_1796774161",
+      "published": "Tue, 08 Dec 2026 23:56:01 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Qué se sabe sobre la muerte a golpes de un chef chino en el metro de Nueva York que conmociona a EE.UU.",
+      "summary": "Liang Jie Cai, un chef de 42 años e inmigrante chino, viajaba en metro de regreso a casa después del trabajo cuando tres adolescentes lo atacaron.",
+      "url": "https://www.bbc.com/mundo/articles/c6y4j20gd1vpo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 08 Dec 2026 23:55:55 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Con el ultimátum de los choferes crece la expectativa por el diálogo con el Gobierno",
+      "summary": "La tercera cita llega sin avances en la pulseta que existe entre ambos por el rechazo de los choferes al Decreto Supremo 5716, que establece la actualización periódica del precio del diésel acorde a los costos internacionales.",
+      "url": "https://eldeber.com.bo/pais/ultimatum-choferes-crece-expectativa-dialogo-gobierno_1796772840",
+      "published": "Tue, 08 Dec 2026 23:34:00 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Educación: 3 de cada 10 postulantes aprobaron el examen de institucionalización",
+      "summary": "El reporte ejecutivo muestra que 19.960 postulantes reprobaron (el 63,3%), mientras que 2.179 no asistieron (6,9%) y 147 exámenes fueron anulados (0,5%)",
+      "url": "https://eldeber.com.bo/pais/educacion-3-cada-10-postulantes-aprobaron-examen-institucionalizacion_1796772564",
+      "published": "Tue, 08 Dec 2026 23:29:24 GMT"
     },
     {
       "category": "Bolivia",
@@ -132,38 +196,6 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "“No hay que justificarse, sino hacerse cargo”: Núñez habla tras su sanción de un año",
-      "summary": "El argentino expresó su pesar en entrevista con Última Jugada de DIEZ y aseguró que buscará una reconsideración del fallo para continuar jugando en Bolivia.",
-      "url": "https://eldeber.com.bo/deportes/no-hay-justificarse-sino-hacerse-cargo-nunez-habla-sancion-ano_1796767421",
-      "published": "Tue, 08 Dec 2026 22:03:41 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "El presidente Paz confirma que el proyecto de ley para asumir los prediarios y bonos de vacunación ya están en la ALP",
-      "summary": "Hace unos días, la vicegobernadora de Santa Cruz, Paola Aguirre, informó que existen avances para que el Gobierno nacional asuma el pago del bono de vacunación correspondiente a la gestión 2026",
-      "url": "https://eldeber.com.bo/pais/presidente-paz-confirma-proyecto-ley-asumir-prediarios-bonos-vacunacion-estan-alp_1796765891",
-      "published": "Tue, 08 Dec 2026 21:38:11 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Presidente del Senado destaca aprobación de 101 leyes durante las gestiones 2025 y 2026",
-      "summary": "La aprobación de estas normativas contemplan ejes económicos, sociales, medio ambientales y judiciales como el de la elección de fiscales y  vocales del tribunal electoral",
-      "url": "https://eldeber.com.bo/pais/presidente-senado-destaca-aprobacion-101-leyes-gestiones-2025-2026_1796765809",
-      "published": "Tue, 08 Dec 2026 21:36:49 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Cae en Rusia el boliviano acusado de reclutar a compatriotas para la guerra",
-      "summary": "El Ministerio de Relaciones Exteriores confirmó que el ciudadano fue detenido en territorio ruso con fines de extradición, en el marco de una investigación por trata de personas con fines de reclutamiento. El proceso apunta a una presunta red que captaba bolivianos para enviarlos al conflicto armado",
-      "url": "https://eldeber.com.bo/pais/cae-rusia-boliviano-acusado-reclutar-compatriotas-guerra_1796764748",
-      "published": "Tue, 08 Dec 2026 21:19:08 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
       "title": "Quién es Ulrich Siegmund, el primer político de extrema derecha en gobernar un estado alemán desde 1945",
       "summary": "\"Nadie tiene por qué tener miedo. Todo lo contrario\". Este fue el mensaje que Ulrich Siegmund dio a la BBC antes de la votación que este martes lo convirtió en el primer político de extrema derecha en gobernar un estado alemán desde la derrota de los nazis en la II Guerra Mundial.",
       "url": "https://eldeber.com.bo/bbc/quien-ulrich-siegmund-primer-politico-extrema-derecha-gobernar-estado-aleman-1945_1796764226",
@@ -176,30 +208,6 @@
       "summary": "Nacido en un pueblo cercano a Berlín poco después de la reunificación alemana, Ulrich Siegmund militó en la centroderecha y vendió fragancias para comercios antes de ganar por primera vez una elecciones estatales para la AfD.",
       "url": "https://www.bbc.com/mundo/articles/cmedqp2we1v4o?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 08 Dec 2026 21:10:21 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "La FBF apunta al 31 de enero para iniciar la temporada 2027 y analiza implementar vuelos chárter",
-      "summary": "Este jueves se desarrollará una jornada clave en La Paz, donde también se definirán los formatos de competición y la distribución de los premios internacionales.",
-      "url": "https://eldeber.com.bo/deportes/fbf-apunta-31-enero-iniciar-temporada-2027-analiza-implementar-vuelos-charter_1796763603",
-      "published": "Tue, 08 Dec 2026 21:00:03 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Ratifican a Giovanni Ortuño como presidente de la Confederación de Empresarios Privados de Bolivia",
-      "summary": "El empresario boliviano puso su cargo a disposición el pasado 20 de noviembre, luego de que el presidente del Estado, Rodrigo Paz, lo postulara para asumir como embajador de Bolivia ante el Gobierno de Estados Unidos",
-      "url": "https://eldeber.com.bo/economia/ratifican-giovanni-ortuno-presidente-confederacion-empresarios-privados-bolivia_1796763286",
-      "published": "Tue, 08 Dec 2026 20:54:46 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Así es la prisión donde está recluido Junior Trindade: celdas con apertura externa y estrictas medidas de seguridad",
-      "summary": "Junior Trindade tiene pendiente 40 procesos penales en diferentes estados de Brasil por delitos de asesinato, tráfico de drogas y otros. También, sobre él pesa dos condenas que suman 50 años de prisión en Goiás",
-      "url": "https://eldeber.com.bo/pais/asi-prision-donde-esta-recluido-junior-trindade-celdas-apertura-externa-estrictas-medidas-seguridad_1796763250",
-      "published": "Tue, 08 Dec 2026 20:54:10 GMT"
     },
     {
       "category": "Bolivia",
@@ -400,14 +408,6 @@
       "summary": "Por primera vez en casi una década las autoridades venezolanas presentaron un informe sobre el estado de las cuentas públicas, revelando la existencia de la mayor deuda externa del mundo.",
       "url": "https://www.bbc.com/mundo/articles/crkgv1522zqjo?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 07 Dec 2026 11:57:14 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "Tempest: qué se sabe del avanzado avión de combate que desarrollan Reino Unido, Italia y Japón (y por qué dicen que será el último tripulado por humanos)",
-      "summary": "La futura aeronave no solo será prácticamente indetectable para los radares, sino que también podrá actuar como centro de mando para drones que la acompañen en combate.",
-      "url": "https://www.bbc.com/mundo/articles/ckg5rgvyj9ljo?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 07 Dec 2026 11:25:57 GMT"
     },
     {
       "category": "Mundo",
