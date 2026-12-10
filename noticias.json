@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T14:55:22.502654+00:00",
+  "updated": "2026-12-10T16:39:16.096744+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -156,6 +156,78 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
+      "title": "Se viene el sorteo internacional y los clubes bolivianos estarán atentos",
+      "summary": "La ceremonia se realizará el 17 de diciembre en Paraguay y definirá los cruces de las fases preliminares de la Libertadores y Sudamericana 2027, con seis representantes nacionales a la espera de conocer a sus rivales.",
+      "url": "https://eldeber.com.bo/deportes/viene-sorteo-internacional-clubes-bolivianos-estaran-atentos_1796919940",
+      "published": "Thu, 10 Dec 2026 16:25:49 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Raldes confirma ofertas por Nabil Nacif y analizará su futuro",
+      "summary": "Ronald Raldes confirmó que existen intereses de clubes bolivianos e internacionales por el joven futbolista. Además, se refirió a las situaciones médicas de Máximo Mamani y Franz González, que atraviesan complicaciones en sus recuperaciones.",
+      "url": "https://eldeber.com.bo/deportes/raldes-confirma-ofertas-nabil-nacif-analizara-futuro_1796919186",
+      "published": "Thu, 10 Dec 2026 16:13:06 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Santa Cruz será sede de la Reunión de Gobernadores del BID en 2028",
+      "summary": "El alcalde de Santa Cruz resaltó el movimiento económico que generará la realización de ese evento en nuestra ciudad. \"Se van a generar cerca de 250 millones de bolivianos de recursos que van a llegar a mover la economía\"",
+      "url": "https://eldeber.com.bo/santa-cruz/santa-cruz-sera-sede-reunion-gobernadores-bid-2028_1796918746",
+      "published": "Thu, 10 Dec 2026 16:05:46 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Bolivia participa en operativo internacional contra la trata que deja 148 víctimas rescatadas y 252 detenidos",
+      "summary": "La operación Turquesa VII, coordinada por Interpol, movilizó a más de 2.300 agentes de 29 países. La explotación sexual de mujeres y niñas fue la principal modalidad de trata detectada.",
+      "url": "https://eldeber.com.bo/pais/bolivia-participa-operativo-internacional-trata-deja-148-victimas-rescatadas-252-detenidos_1796917580",
+      "published": "Thu, 10 Dec 2026 15:46:20 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Miembros del PCC vinculados al rescate fallido de Junior de Almeida buscaban esconderse en el Chapare",
+      "summary": "Tras el rescate fallido, la Policía desplegó a sus unidades en todo el departamento, es así que en Montero retuvieron un vehículo en el que viajaban cuatro miembros del PCC",
+      "url": "https://eldeber.com.bo/santa-cruz/miembros-pcc-vinculados-rescate-fallido-junior-almeida-buscaban-esconderse-chapare_1796917025",
+      "published": "Thu, 10 Dec 2026 15:37:05 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Unas 290.000 personas están sin electricidad en Paraguay tras temporal que deja 12 muertos",
+      "summary": "En las últimas horas, detalló, se ha restablecido el suministro eléctrico para un 60 % de los usuarios capitalinos afectados, es decir, unos 410.000 clientes, y señaló que otros 20.000 siguen sin luz en el interior del territorio nacional.",
+      "url": "https://eldeber.com.bo/mundo/290-000-personas-estan-electricidad-paraguay-temporal-deja-12-muertos_1796916911",
+      "published": "Thu, 10 Dec 2026 15:35:24 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Abogado aprehendido sindicado de patrocinar \"pagos elevados\" de Junior de Almeida comparece ante el juez",
+      "summary": "La audiencia se desarrolla en el Palacio de Justicia. El Ministerio Público imputó al abogado por el presunto delito de Legitimación de Ganancias Ilícitas (LGI)",
+      "url": "https://eldeber.com.bo/santa-cruz/abogado-aprehendido-sindicado-patrocinar-pagos-elevados-junior-almeida-comparece-juez_1796915575",
+      "published": "Thu, 10 Dec 2026 15:12:55 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Dos personas mueren en un ataque que presuntamente tenía a De la Espriella como objetivo",
+      "summary": "\"A los delincuentes, bandidos, narcoterroristas que creen que me van a atemorizar con un atentado, vamos a hacer sobre ustedes todo el peso de la ley. Yo no retrocedo un segundo, no hay nada más difícil en la vida que enfrentarse a un hombre que no tiene miedo de morir por su país\", dijo el jefe de Estado.",
+      "url": "https://eldeber.com.bo/mundo/dos-personas-mueren-ataque-presuntamente-tenia-espriella-objetivo_1796915285",
+      "published": "Thu, 10 Dec 2026 15:08:34 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Envían a la cárcel a un hombre acusado de matar a su esposa y simular un suicidio",
+      "summary": "Los dos hijos menores de la pareja revelaron durante una evaluación psicológica que fueron testigos del hecho violento.",
+      "url": "https://eldeber.com.bo/pais/envian-carcel-hombre-acusado-matar-esposa-simular-suicidio_1796915245",
+      "published": "Thu, 10 Dec 2026 15:07:25 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
       "title": "La FBF suspende el Consejo Superior y el Comité Ejecutivo",
       "summary": "Ambas reuniones debían realizarse en La Paz, pero fueron postergadas sin fecha definida. La Federación Boliviana de Fútbol (FBF) espera que concluya el torneo todos contra todos y se conozcan los 16 equipos que disputarán la División Profesional en 2027.",
       "url": "https://eldeber.com.bo/deportes/fbf-suspende-consejo-superior-comite-ejecutivo_1796914300",
@@ -180,7 +252,7 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Sanjinés asegura que examen de ascenso fue consensuado con los maestros",
+      "title": "Sanjinés asegura que examen fue consensuado con los maestros",
       "summary": "El ministro de Educación afirmó que tuvieron reuniones con la dirigencia del magisterio para acordar los contenidos, la bibliografía y la ponderación de las preguntas. También planteó incorporar psicólogos, psicopedagogos y especialistas en neurología a la formación de futuros maestros.",
       "url": "https://eldeber.com.bo/pais/sanjines-asegura-examen-ascenso-fue-consensuado-maestros_1796912767",
       "published": "Thu, 10 Dec 2026 14:26:07 GMT"
@@ -260,26 +332,10 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Con una logística superior a la Policía y una casa de entrenamiento, así preparó el grupo armado el rescate de Junior de Almeida",
-      "summary": "Luego de que la organización que irrumpió en la clínica en busca de liberar al líder criminal de Amigos do Estado, Junior de Almeida Maia alias 'Pablo Escobar de Goiás', 9 personas fueron aprehendidas, 7 de ellos brasileños.",
-      "url": "https://eldeber.com.bo/santa-cruz/logistica-superior-policia-casa-entrenamiento-asi-preparo-grupo-armado-rescate-junior-almeida_1796905840",
-      "published": "Thu, 10 Dec 2026 12:30:40 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
       "title": "Diputados aprueba ley para atraer inversiones con bonos de carbono y financiamiento climático",
       "summary": "Esa iniciativa busca movilizar capital nacional y extranjero para proyectos de conservación de bosques, biodiversidad y acción climática. El proyecto de ley ahora pasa al Senado para su revisión.",
       "url": "https://eldeber.com.bo/pais/diputados-aprueba-ley-atraer-inversiones-bonos-carbono-financiamiento-climatico_1796905531",
       "published": "Thu, 10 Dec 2026 12:25:31 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Corre el Pacto de los salares, un proyecto de desarrollo integral para Oruro y Potosí",
-      "summary": "El plan contempla ejecutar proyectos conjuntos entre el Gobierno central y comunidades para impulsar el turismo, ganadería, agricultura, cuidar el medioambiente y agua. Perfilan reestructurar el proyecto del litio",
-      "url": "https://eldeber.com.bo/pais/corre-pacto-salares-proyecto-desarrollo-integral-oruro-potosi_1796904338",
-      "published": "Thu, 10 Dec 2026 12:06:25 GMT"
     },
     {
       "category": "Mundo",
@@ -298,14 +354,6 @@
       "published": "Thu, 10 Dec 2026 11:59:56 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Intervendrán en áreas protegidas de Urubichá tras desmonte de 10.000 hectáreas",
-      "summary": "El ministro Óscar Mario Justiniano denunció que el grupo de avasalladores continúa desmontando. Está en marcha el Encuentro Nacional Forestal",
-      "url": "https://eldeber.com.bo/santa-cruz/intervendran-areas-protegidas-urubicha-desmonte-10-000-hectareas_1796903729",
-      "published": "Thu, 10 Dec 2026 11:55:29 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "La crítica de la BBC de \"Dune: Parte 3\": la última entrega de la trilogía es un éxito de taquilla \"sorprendentemente sombrío\" y \"superficial\"",
@@ -314,60 +362,12 @@
       "published": "Thu, 10 Dec 2026 11:51:54 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "BCB ratifica tipo de cambio  flexible del dólar “para evitar sobresaltos”",
-      "summary": "Los importadores, la industria manufacturera, el transporte y la construcción están entre los sectores más expuestos a las variaciones del dólar. El esquema cambiario flexible cumple más de cinco meses",
-      "url": "https://eldeber.com.bo/economia/bcb-ratifica-tipo-cambio-flexible-dolar-evitar-sobresaltos_1796903400",
-      "published": "Thu, 10 Dec 2026 11:50:06 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Alcaldía amplía ‘perdonazo’ hasta el 30 de diciembre y descarta nueva prórroga",
-      "summary": "La afluencia de contribuyentes a las cajas de la Quinta Municipal marcó las últimas jornadas del plazo inicial del beneficio, que ahora se extenderá hasta fin de año. Es la segunda vez en este año que se aumenta el plazo para pagar tributos en mora",
-      "url": "https://eldeber.com.bo/santa-cruz/alcaldia-amplia-perdonazo-30-diciembre-descarta-nueva-prorroga_1796903114",
-      "published": "Thu, 10 Dec 2026 11:45:14 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Brasileños van presos por la venta de armas a Junior de Almeida",
-      "summary": "Personas detenidas, vehículos secuestrados y casas intervenidas es el balance de las intervenciones de la Policía tras la expulsión a su país del jefe criminal",
-      "url": "https://eldeber.com.bo/santa-cruz/brasilenos-van-presos-venta-armas-junior-almeida_1796902493",
-      "published": "Thu, 10 Dec 2026 11:34:53 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "El Legislativo debatirá la elección del fiscal general sobre tres propuestas",
-      "summary": "En la Asamblea Legislativa nadie se hace responsable de que la tarea para designar al fiscal general del Estado esté paralizada. Surgen acusaciones y apuestan por sesiones maratónicas en la  semana previa al receso de fin de año",
-      "url": "https://eldeber.com.bo/pais/legislativo-debatira-eleccion-fiscal-general-tres-propuestas_1796902138",
-      "published": "Thu, 10 Dec 2026 11:28:58 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Entregan notificaciones a micros que no cambiaron su radicatoria",
-      "summary": "Mientras fiscaliza la radicatoria, la Alcaldía cruceña también ejecuta un plan para ordenar el transporte urbano en la zona de los mercados. La medida busca liberar carriles para los vehículos particulares",
-      "url": "https://eldeber.com.bo/santa-cruz/entregan-notificaciones-micros-no-cambiaron-radicatoria_1796901782",
-      "published": "Thu, 10 Dec 2026 11:23:02 GMT"
-    },
-    {
       "category": "Deportes",
       "source": "BBC Mundo",
       "title": "¿Qué puede hacer el partido de extrema derecha AfD con su nuevo poder en el este de Alemania?",
       "summary": "El AfD ya está al frente de un gobierno local en Alemania, lo que despierta las preguntas sobre su capacidad de influir en las políticas públicas de la región.",
       "url": "https://www.bbc.com/mundo/articles/cqrlgwkwlen3o?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 10 Dec 2026 11:16:27 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "A cuidar las obras que exigimos",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/cuidar-obras-exigimos_1796900965",
-      "published": "Thu, 10 Dec 2026 11:10:49 GMT"
     },
     {
       "category": "Mundo",
