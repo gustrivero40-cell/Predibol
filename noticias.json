@@ -1,11 +1,131 @@
 {
-  "updated": "2026-12-09T22:40:15.257741+00:00",
+  "updated": "2026-12-10T00:00:19.571255+00:00",
   "items": [
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Sant Cruz de la Sierra: Amplían perdonazo tributario municipal hasta el 30 de diciembre",
-      "summary": "La medida busca ampliar el beneficio a los contribuyentes del municipio cruceño en el pago de impuestos a bienes inmuebles, vehículos automotores y patentes de funcionamiento",
+      "title": "Javier Milei, rodeado por sus seguidores, promulga reforma del Banco Central de Argentina",
+      "summary": "El mandatario ofreció un encendido discurso bajo la lluvia, rodeado por los principales integrantes de su gabinete, en un escenario sobre la calle frente a la puerta del BCRA, en el que aseguró: \"Estamos poniendo fin a una estafa de 91 años que le costó a los argentinos una inflación acumulada de casi trece trillones de puntos porcentuales\"",
+      "url": "https://eldeber.com.bo/mundo/javier-milei-rodeado-seguidores-promulga-reforma-banco-central-argentina_1796860070",
+      "published": "Wed, 09 Dec 2026 23:47:50 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Trabajos de mantenimiento y reparación de pavimento rígido contemplan un avance del 75%",
+      "summary": "La zona norte es una de las intervenciones más amplias, representando una ejecución de más de 3.000 metros cuadrados que ayudarán a mejorar las condiciones de circulación para conductores y vecinos",
+      "url": "https://eldeber.com.bo/santa-cruz/trabajos-mantenimiento-reparacion-pavimento-rigido-contemplan-avance-75_1796859524",
+      "published": "Wed, 09 Dec 2026 23:38:44 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Envían a prisión a mujer imputada por el homicidio de su pareja en Cochabamba",
+      "summary": "La Justicia determinó la detención preventiva de la mujer por seis meses en el penal de San Sebastián Mujeres; mientras se desarrolla la investigación por el delito de homicidio",
+      "url": "https://eldeber.com.bo/pais/envian-prision-mujer-imputada-homicidio-pareja-cochabamba_1796859008",
+      "published": "Wed, 09 Dec 2026 23:30:08 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Diésel: Buscan instalar mesas de trabajo en Yapacaní, San Julián y Cuatro Cañadas para levantar bloqueos",
+      "summary": "La autoridad explicó que el Ejecutivo está tendiendo puentes con representantes de estas regiones y evalúa la posibilidad de trasladarse hasta esos municipios para avanzar en conversaciones que permitan atender sus demandas y recuperar la normalidad en las vías",
+      "url": "https://eldeber.com.bo/santa-cruz/diesel-buscan-instalar-mesas-trabajo-yapacani-san-julian-cuatro-canadas-levantar-bloqueos_1796858201",
+      "published": "Wed, 09 Dec 2026 23:16:41 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Carime Ortiz y su capacidad de transformar los obstáculos en oportunidades",
+      "summary": "A los ocho meses fue sometida a una primera cirugía y a los cinco años de edad, atravesó otra intervención que marcó un antes y un después en su vida",
+      "url": "https://eldeber.com.bo/para-ellas/carime-ortiz-capacidad-transformar-obstaculos-oportunidades_1796858178",
+      "published": "Wed, 09 Dec 2026 23:16:18 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Así quedó la tabla de posiciones de la Champions League tras la sexta jornada",
+      "summary": "El Real Madrid lidera con puntaje perfecto, seguido por Barcelona y PSG. A falta de dos fechas, varios equipos importantes todavía luchan por asegurar su clasificación.",
+      "url": "https://eldeber.com.bo/deportes/asi-quedo-tabla-posiciones-champions-league-sexta-jornada_1796857503",
+      "published": "Wed, 09 Dec 2026 23:05:07 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Marco Rubio llama \"desagradecido\" al presidente Zelensky por cuestionar el apoyo de Trump a Ucrania",
+      "summary": "En una entrevista, Zelensky acusó al gobierno de Trump de no querer que Ucrania ganara la guerra contra Rusia.",
+      "url": "https://www.bbc.com/mundo/articles/cm2kl2kxw21vo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 09 Dec 2026 23:01:00 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Suben a nueve los aprehendidos por el intento de liberación de Junior Trindade",
+      "summary": "El ministro de Gobierno Marco Antonio Oviedo informó que los operativos continúan en Santa Cruz para identificar y capturar a los integrantes de la estructura que intentó rescatar al líder criminal brasileño de una clínica",
+      "url": "https://eldeber.com.bo/pais/suben-nueve-aprehendidos-intento-liberacion-junior-trindade_1796857152",
+      "published": "Wed, 09 Dec 2026 22:59:12 GMT"
+    },
+    {
+      "category": "Deportes",
+      "source": "EL DEBER",
+      "title": "Mbappé supera a Messi como jugador con más goles en Liga de Campeones antes de los 28 años",
+      "summary": "",
+      "url": "https://eldeber.com.bo/deportes/mbappe-supera-messi-jugador-goles-liga-campeones-antes-28-anos_1796857105",
+      "published": "Wed, 09 Dec 2026 22:58:25 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "\"Nunca les dije que mamá había fallecido\": habla por primera vez la niña colombiana que sobrevivió 40 días en la selva junto a sus tres hermanos menores",
+      "summary": "Cuatro años después de la tragedia, Lesly habló públicamente por primera vez ante las cámaras de Noticias Caracol, junto a su tía y el esposo de esta, quienes recibieron la custodia de los cuatro hermanos luego de un complejo proceso legal.",
+      "url": "https://www.bbc.com/mundo/articles/cm702vp288n2o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 09 Dec 2026 22:57:45 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Por qué la Reserva Federal subió de nuevo las tasas de interés en EE.UU. pese a la firme oposición de Trump",
+      "summary": "La Reserva Federal de Estados Unidos subió las tasas de interés e indicó que es probable que se produzcan más aumentos, a pesar de la presión del presidente Donald Trump para que, por el contrario, las reduzca",
+      "url": "https://eldeber.com.bo/bbc/reserva-federal-subio-nuevo-tasas-interes-ee-uu-pese-firme-oposicion-trump_1796856482",
+      "published": "Wed, 09 Dec 2026 22:48:02 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Lanzan la plataforma digital Renapsi para formalizar al rubro inmobiliario",
+      "summary": "La herramienta está abierta a los agentes inmobiliarios, estén o no vinculados a una empresa, para que cuenten con respaldo estatal. El ministro de Producción Sostenible, Óscar Mario Justiniano, sostuvo que con esta acción Bolivia da un paso más hacia la apertura al mundo",
+      "url": "https://eldeber.com.bo/economia/lanzan-plataforma-digital-renapsi-formalizar-rubro-inmobiliario_1796856255",
+      "published": "Wed, 09 Dec 2026 22:44:15 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Por qué la Reserva Federal subió de nuevo las tasas de interés en EE.UU. pese a la firme oposición de Trump",
+      "summary": "La Reserva Federal de Estados Unidos subió las tasas de interés e indicó que es probable que se produzcan más aumentos, a pesar de la presión del presidente Donald Trump para que, por el contrario, las reduzca.",
+      "url": "https://www.bbc.com/mundo/articles/cqgm3pmjd8ngo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 09 Dec 2026 22:42:35 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "El Oporto asalta Anfield con una remontada agónica ante el Liverpool",
+      "summary": "El conjunto portugués se impuso por 2-1 gracias a un gol de Borja Sainz a los 89 minutos y consiguió su tercera victoria consecutiva en la Champions.",
+      "url": "https://eldeber.com.bo/deportes/oporto-asalta-anfield-remontada-agonica-liverpool_1796856041",
+      "published": "Wed, 09 Dec 2026 22:40:41 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "El Dortmund castiga al Inter sobre el final y se acerca al top ocho de la Champions",
+      "summary": "Los dirigidos por Niko Kovac se impusieron por 2-1 gracias a un gol de Maximilian Beier en la última acción del encuentro.",
+      "url": "https://eldeber.com.bo/deportes/dortmund-castiga-inter-final-acerca-top-ocho-champions_1796855747",
+      "published": "Wed, 09 Dec 2026 22:35:49 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Santa Cruz de la Sierra: Amplían perdonazo tributario municipal hasta el 30 de diciembre",
+      "summary": "La medida busca ampliar el beneficio a los contribuyentes del municipio cruceño en el pago de impuestos a bienes inmuebles, vehículos automotores y patentes de funcionamiento.",
       "url": "https://eldeber.com.bo/santa-cruz/sant-cruz-sierra-amplian-perdonazo-tributario-municipal-30-diciembre_1796855504",
       "published": "Wed, 09 Dec 2026 22:31:44 GMT"
     },
@@ -40,14 +160,6 @@
       "summary": "Marset, a través de sus abogados, volvió a admitir en EEUU que se dedicaba a traficar sustancias controladas desde países sudamericanos, entre ellos Bolivia y Paraguay, hacia Europa. Sin embargo, el uruguayo niega haber traficado droga en Estados Unidos",
       "url": "https://eldeber.com.bo/pais/piden-informe-banco-eeuu-pago-recibio-marset-supuesta-venta-droga_1796854395",
       "published": "Wed, 09 Dec 2026 22:13:15 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "\"Nunca les dije a mis hermanos que mi mamá había fallecido\": habla por primera vez en TV la niña que sobrevivió durante 40 días en la selva amazónica junto a sus tres hermanos menores",
-      "summary": "Cuatro años después de la tragedia, Lesly habló públicamente por primera vez ante las cámaras de Noticias Caracol, junto a su tía y el esposo de esta, quienes recibieron la custodia de los cuatro hermanos luego de un complejo proceso legal.",
-      "url": "https://www.bbc.com/mundo/articles/cm702vp288n2o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 09 Dec 2026 21:34:25 GMT"
     },
     {
       "category": "Bolivia",
@@ -92,74 +204,18 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Más de $us 30 millones y 30.000 turistas: el impacto que dejaría la final de la Sudamericana en Santa Cruz",
-      "summary": "El Instituto Cruceño de Estadística presentó las proyecciones económicas de la final de la Copa Sudamericana 2027, que se disputará en Santa Cruz y beneficiaría principalmente a los sectores turístico, hotelero y gastronómico.",
-      "url": "https://eldeber.com.bo/deportes/us-30-millones-30-000-turistas-impacto-dejaria-final-sudamericana-santa-cruz_1796849529",
-      "published": "Wed, 09 Dec 2026 20:52:11 GMT"
+      "title": "Emprendimientos: el talento femenino que convierte ideas en arte",
+      "summary": "La creatividad y la pasión por el trabajo hecho a mano unen las historias de dos emprendedoras que encontraron en sus habilidades una oportunidad para crear, compartir y aportar al cuidado del medioambiente",
+      "url": "https://eldeber.com.bo/para-ellas/emprendimientos-talento-femenino-convierte-ideas-arte_1796848094",
+      "published": "Wed, 09 Dec 2026 20:28:14 GMT"
     },
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Gobierno central y la Gobernación de Santa Cruz instalan mesas técnicas para descentralizar la educación",
-      "summary": "Son cuatro mesas técnicas que trabajarán durante dos días abordando temas como infraestructura, equipamiento, gestión institucional, formación académica y empleabilidad",
-      "url": "https://eldeber.com.bo/santa-cruz/gobierno-central-gobernacion-santa-cruz-instalan-mesas-tecnicas-descentralizar-educacion_1796849454",
-      "published": "Wed, 09 Dec 2026 20:50:54 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Sucre: el transporte público retoma operaciones, pero la Alcaldía ratifica licitación de líneas",
-      "summary": "Los micros volvieron a las calles desde la mañana de este miércoles para dar el servicio a la ciudadanía; sin embargo, la dirigencia aclaró que el sector continúa en emergencia porque aún no se llegó a una solución con el municipio para atender sus demandas",
-      "url": "https://eldeber.com.bo/pais/sucre-transporte-publico-retoma-operaciones-alcaldia-ratifica-licitacion-lineas_1796849291",
-      "published": "Wed, 09 Dec 2026 20:48:11 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Urubichá: anticipan intervención tras desmonte de más de 10.000 hectáreas en áreas protegidas",
-      "summary": "El ministro de Producción Sostenible, Medio Ambiente y Agua, Óscar Mario Justiniano aseguró que ya se identificó a los responsables de los desmontes en las áreas protegidas, quienes se habrían asegurado “150 años de explotación en la tierra”",
-      "url": "https://eldeber.com.bo/economia/urubicha-anticipan-intervencion-desmonte-10-000-hectareas-areas-protegidas_1796849140",
-      "published": "Wed, 09 Dec 2026 20:45:40 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Diésel: \"¡En el Beni seguimos bloqueados!\", reclama la expresidenta Áñez",
-      "summary": "¿De qué sirven los acuerdos si no se cumplen? ¿Dónde están las autoridades responsables de garantizar la libre circulación y hacer respetar las disposiciones vigentes?, cuestionó a través de las redes sociales la expresidenta",
-      "url": "https://eldeber.com.bo/pais/diesel-beni-seguimos-bloqueados-reclama-expresidenta-anez_1796848754",
-      "published": "Wed, 09 Dec 2026 20:39:14 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Tras conquistar el título con la reserva, Daniel Ribera sueña con jugar en la Primera de Talleres",
-      "summary": "",
-      "url": "https://eldeber.com.bo/deportes/conquistar-titulo-reserva-daniel-ribera-suena-jugar-primera-talleres_1796848169",
-      "published": "Wed, 09 Dec 2026 20:29:29 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Bolivia, Uruguay y Paraguay relanzarán el Grupo Urupabol en Tarija",
-      "summary": "Según el vicecanciller, la reunión trinacional se llevará a cabo en instalaciones de la Destilería Casa Real, ubicada en el poblado de Santa Ana, el próximo 14 de diciembre",
-      "url": "https://eldeber.com.bo/pais/bolivia-uruguay-paraguay-relanzaran-grupo-urupabol-tarija_1796847912",
-      "published": "Wed, 09 Dec 2026 20:25:12 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Autopsia revela que la joven embarazada recibió cuatro impactos de bala, mientras dormía",
-      "summary": "La víctima, de 21 años y con aproximadamente cinco meses de gestación, fue atacada por dos sujetos encapuchados que irrumpieron en su vivienda. La Fiscalía busca identificar a los responsables y establecer el móvil del crimen",
-      "url": "https://eldeber.com.bo/cochabamba/autopsia-revela-joven-embarazada-recibio-cuatro-impactos-bala-mientras-dormia_1796847670",
-      "published": "Wed, 09 Dec 2026 20:21:10 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Más de 8 mil personas ingresaron a la Feria Multisectorial \"Tarija Produce\"",
-      "summary": "Según el director de Fundación Exposur, en los dos primeros días de la muestra la asistencia fue menor a la que se proyectaba, pero en las últimas jornadas hubo un gran número de personas que mejoró el flujo de visitas al campo ferial de San Jacinto",
-      "url": "https://eldeber.com.bo/pais/8-mil-personas-ingresaron-feria-multisectorial-tarija-produce_1796847658",
-      "published": "Wed, 09 Dec 2026 20:20:58 GMT"
+      "title": "Beneficios de las frutas deshidratadas y frutos secos",
+      "summary": "Una mesa más nutritiva es una expresión de amor en familia, afirma una experta en nutrición",
+      "url": "https://eldeber.com.bo/para-ellas/beneficios-frutas-deshidratadas-frutos-secos_1796847556",
+      "published": "Wed, 09 Dec 2026 20:19:16 GMT"
     },
     {
       "category": "Mundo",
@@ -170,44 +226,12 @@
       "published": "Wed, 09 Dec 2026 20:11:01 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Las muertes por calor extremo se han duplicado en Latinoamérica en los últimos años",
-      "summary": "El estudio, realizado por 48 investigadores afiliados a 30 instituciones de la región, monitorea los vínculos entre salud y cambio climático en 17 países: Argentina, Bolivia, Brasil, Chile, Colombia, Costa Rica, Ecuador, El Salvador, Guatemala, Honduras, México, Nicaragua, Panamá, Paraguay, Perú, Uruguay y Venezuela",
-      "url": "https://eldeber.com.bo/mundo/muertes-calor-extremo-han-duplicado-latinoamerica-ultimos-anos_1796846937",
-      "published": "Wed, 09 Dec 2026 20:08:57 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "“Navidad mágica”, el agasajo adelantado que recibieron niños del Centro Terapéutico Municipal",
-      "summary": "Los niños con capacidades diferentes y sus familias vivieron una jornada de fiesta con música, regalos y otras sorpresas en vísperas de las fiestas de fin de año",
-      "url": "https://eldeber.com.bo/santa-cruz/navidad-magica-agasajo-adelantado-recibieron-ninos-centro-terapeutico-municipal_1796845849",
-      "published": "Wed, 09 Dec 2026 19:50:49 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "\"Tememos por nuestra vida\": los cubanos expulsados por EE.UU. que viven en un limbo en República Centroafricana",
-      "summary": "Los migrantes deportados desde Estados Unidos a países africanos con los que no tienen vínculos afirman que han quedado en un limbo sin saber qué estatus legal tienen en esos países",
-      "url": "https://eldeber.com.bo/bbc/tememos-nuestra-vida-cubanos-expulsados-ee-uu-viven-limbo-republica-centroafricana_1796844590",
-      "published": "Wed, 09 Dec 2026 19:29:50 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "\"Tememos por nuestra vida\": los cubanos expulsados por EE.UU. que viven en un limbo en República Centroafricana",
       "summary": "Ocho cubanos fueron entrevistados por la BBC después de que fueran expulsados desde EE.UU. a varios países africanos. Dicen que están en un \"limbo jurídico\".",
       "url": "https://www.bbc.com/mundo/articles/cjwy5202xv92o?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 09 Dec 2026 19:29:47 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Mi hijo murió por los consejos de la IA: la preocupación de padres y médicos por diagnósticos que parecen convincentes",
-      "summary": "Reconocidos médicos han expresado una \"preocupación genuina\" en lo que se refiere al uso de la inteligencia artificial para obtener consejos sobre salud física o mental.",
-      "url": "https://eldeber.com.bo/bbc/hijo-murio-consejos-ia-preocupacion-padres-medicos-diagnosticos-parecen-convincentes_1796842256",
-      "published": "Wed, 09 Dec 2026 18:50:56 GMT"
     },
     {
       "category": "Mundo",
@@ -240,14 +264,6 @@
       "summary": "La empresa, integrante del Grupo Saavedra, conmemora una década de trayectoria fortaleciendo su propuesta de valor, ampliando sus soluciones de seguros y apostando por una atención cada vez más especializada para personas y empresas",
       "url": "https://eldeber.com.bo/te-puede-interesar/tc-brokers-celebra-10-anos-proyecta-nueva-etapa-crecimiento-transformacion-mercado-asegurador_1796831543",
       "published": "Wed, 09 Dec 2026 15:52:23 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "\"Hay una niña muerta y otro desaparecido. Esto nunca se había visto aquí\": los desgarradores testimonios tras las inundaciones por El Niño en Ecuador",
-      "summary": "Rosa Zambrano pudo escapar de su vivienda y salió a buscar ayuda: sus cuatro hijos y una sobrina habían quedado sepultados por un alud de tierra este fin de semana, causado por un fuerte aguacero, en la localidad rural de Nuevo Israel, en el norte de Ecuador",
-      "url": "https://eldeber.com.bo/bbc/hay-nina-muerta-otro-desaparecido-esto-nunca-habia-visto-aqui-desgarradores-testimonios-inundaciones-nino-ecuador_1796829984",
-      "published": "Wed, 09 Dec 2026 15:26:24 GMT"
     },
     {
       "category": "Mundo",
@@ -312,14 +328,6 @@
       "summary": "Nacido en un pueblo cercano a Berlín poco después de la reunificación alemana, Ulrich Siegmund militó en la centroderecha y vendió fragancias para comercios antes de ganar por primera vez una elecciones estatales para la AfD.",
       "url": "https://www.bbc.com/mundo/articles/cmedqp2we1v4o?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 08 Dec 2026 21:10:21 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "¿Cómo pudo el hombre acusado de violarme alegar que consentí mantener relaciones sexuales si yo tenía 14 años?",
-      "summary": "A partir del próximo marzo, los adultos que mantengan relaciones sexuales con menores de 16 años podrán ser condenados por violación independientemente del consentimiento.",
-      "url": "https://www.bbc.com/mundo/articles/cxe89pv46rr2o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 08 Dec 2026 19:20:20 GMT"
     },
     {
       "category": "Mundo",
@@ -392,14 +400,6 @@
       "summary": "El principal consejo es beber menos alcohol si no quieres resaca. Pero en caso que eso sea inevitable, una buena alimentación puede reducir los efectos al día siguiente.",
       "url": "https://www.bbc.com/mundo/articles/cm20qdev2xqyo?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 05 Dec 2026 12:35:55 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "\"Dicen que soy la Alexander von Humboldt brasileña\": la científica que descubrió 6 especies de tamanduá, un oso hormiguero de América del Sur",
-      "summary": "La bióloga y médica veterinaria Flávia Miranda es una de las referentes internacionales en estudios sobre xenartros (osos hormigueros, perezosos y armadillos) y acaba de ganar un premio en el Reino Unido. En una entrevista con la BBC News Brasil, destaca las principales amenazas para estos animales.",
-      "url": "https://www.bbc.com/mundo/articles/c6kgr3jrkvy2o?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 05 Dec 2026 11:54:13 GMT"
     },
     {
       "category": "Mundo",
