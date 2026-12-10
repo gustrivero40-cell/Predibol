@@ -1,14 +1,6 @@
 {
-  "updated": "2026-12-10T16:39:16.096744+00:00",
+  "updated": "2026-12-10T18:26:31.120261+00:00",
   "items": [
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "Marco Rubio llama \"desagradecido\" al presidente Zelensky por cuestionar el apoyo de Trump a Ucrania",
-      "summary": "En una entrevista, Zelensky acusó al gobierno de Trump de no querer que Ucrania ganara la guerra contra Rusia.",
-      "url": "https://www.bbc.com/mundo/articles/cm2kl2kxw21vo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 09 Dec 2026 23:01:00 GMT"
-    },
     {
       "category": "Mundo",
       "source": "BBC Mundo",
@@ -34,6 +26,14 @@
       "published": "Wed, 09 Dec 2026 20:11:01 GMT"
     },
     {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Luxe Design: una visión empresarial que redefine el desarrollo inmobiliario",
+      "summary": "Con cuatro proyectos residenciales y cerca de 450 departamentos en su portafolio, Luxe Design consolida su crecimiento sobre una sólida cultura empresarial, gestión profesional y visión de largo plazo. La inauguración de Luxe Tower representa un nuevo hito en la trayectoria de la compañía",
+      "url": "https://eldeber.com.bo/te-puede-interesar/luxe-design-vision-empresarial-redefine-desarrollo-inmobiliario_1796846308",
+      "published": "Wed, 09 Dec 2026 19:58:28 GMT"
+    },
+    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "\"Tememos por nuestra vida\": los cubanos expulsados por EE.UU. que viven en un limbo en República Centroafricana",
@@ -56,22 +56,6 @@
       "summary": "Los líderes iraníes han advertido a la población de que este invierno será peor debido a los ataques estadounidenses contra sus infraestructuras de gas.",
       "url": "https://www.bbc.com/mundo/articles/c6wy92e1v297o?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 09 Dec 2026 17:09:08 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "TC Brokers celebra 10 años y proyecta una nueva etapa de crecimiento y transformación en el mercado asegurador",
-      "summary": "La empresa, integrante del Grupo Saavedra, conmemora una década de trayectoria fortaleciendo su propuesta de valor, ampliando sus soluciones de seguros y apostando por una atención cada vez más especializada para personas y empresas",
-      "url": "https://eldeber.com.bo/te-puede-interesar/tc-brokers-celebra-10-anos-proyecta-nueva-etapa-crecimiento-transformacion-mercado-asegurador_1796831543",
-      "published": "Wed, 09 Dec 2026 15:52:23 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "\"Hemos tenido el agua hasta arriba durante dos semanas\": las inundaciones por El Niño en Ecuador dejan al menos 47 muertos",
-      "summary": "La Secretaría de Gestión de Riesgo de Ecuador señaló que, desde agosto de este año, un total de 47 personas han muerto debido a las fuertes lluvias, que se han intensificado a causa de el súper El Niño.",
-      "url": "https://www.bbc.com/mundo/articles/c6d91p2w4597o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 09 Dec 2026 15:13:24 GMT"
     },
     {
       "category": "Mundo",
@@ -152,6 +136,78 @@
       "summary": "Echa un vistazo a las primeras fotos de nuestro universo captadas por el superpoderoso telescopio Nancy Grace Roman de la NASA.",
       "url": "https://www.bbc.com/mundo/articles/cmy861e5jye7o?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 08 Dec 2026 00:04:55 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Como el Ave Fénix, San José de Chiquitos remonta y avanza a la segunda fase de la Libobásquet",
+      "summary": "",
+      "url": "https://eldeber.com.bo/deportes/ave-fenix-san-jose-chiquitos-remonta-avanza-segunda-fase-libobasquet_1796926796",
+      "published": "Thu, 10 Dec 2026 18:19:56 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Policía está lista para intervenir los bloqueos en Santa Cruz si el diálogo no prospera",
+      "summary": "El comandante nacional de la Policía, Adrián Álvarez, informó que aguardan las determinaciones de los ampliados de los sectores movilizados en San Julián, Yapacaní y Guarayos, que exigen la abrogación del Decreto Supremo 5716.",
+      "url": "https://eldeber.com.bo/santa-cruz/policia-esta-lista-intervenir-bloqueos-santa-cruz-si-dialogo-no-prospera_1796926016",
+      "published": "Thu, 10 Dec 2026 18:06:56 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Medio millón de muertos, 130.000 desaparecidos y un país militarizado: el alto costo de la guerra contra el narco iniciada hace 20 años en México",
+      "summary": "Hace 20 años el gobierno mexicano puso al ejército en las calles para combatir el narcotráfico con resultados que todavía causan un fuerte debate en el país.",
+      "url": "https://www.bbc.com/mundo/articles/cq9vw2ggj2lno?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 10 Dec 2026 17:57:10 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "\"Vivo para pagar el alquiler y ahora me tengo que mudar a un lugar más barato\": los profesores universitarios que sufren los recortes del gobierno de Milei",
+      "summary": "Desde la asunción del economista libertario, autoridades universitarias, docentes y estudiantes han reclamado más recursos para las casas de estudio, que figuran entre las más prestigiosas de América Latina.",
+      "url": "https://www.bbc.com/mundo/articles/c6174z5q5q4do?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 10 Dec 2026 17:51:14 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Putin asegura que la conquista del este de Ucrania es \"inevitable\" pese al lento avance de la guerra",
+      "summary": "En su maratoniana intervención televisiva anual, el líder ruso prometió continuar la guerra hasta lograr la victoria.",
+      "url": "https://www.bbc.com/mundo/articles/c5x2wdxm0mkdo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 10 Dec 2026 17:38:37 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "\"Falta que vengan a matar a alguien a la Plaza 24 de Septiembre\": Gobernación presenta propuesta legislativa",
+      "summary": "Según Juan Pablo Velasco, en territorio cruceño operan impunemente más de 17 bandas criminales, mientras que en lo que va de 2026 se registraron más de 90 víctimas relacionadas con hechos de sicariato y se identificaron siete megacasos de crimen organizado",
+      "url": "https://eldeber.com.bo/santa-cruz/falta-vengan-matar-alguien-plaza-24-septiembre-gobernacion-presenta-propuesta-legislativa_1796922449",
+      "published": "Thu, 10 Dec 2026 17:08:13 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Envían a la cárcel al abogado de Junior de Almeida",
+      "summary": "Es investigado por el presunto delito de Legitimación de Ganancias Ilícitas (LGI). La justicia ordenó su reclusión en Palmasola, por 180 días. En su contra hay la factura de la clínica donde estuvo de Almeida, que asciende a Bs 900.000.",
+      "url": "https://eldeber.com.bo/santa-cruz/envian-carcel-abogado-junior-almeida_1796921822",
+      "published": "Thu, 10 Dec 2026 16:57:02 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Bolivia y el BID sellan acuerdo por hasta Bs 5.700 millones para obras e inversión",
+      "summary": "El Presidente destacó que esos recursos estarán orientados a infraestructura, energía, agroindustria, salud, educación y saneamiento. Ese acuerdo contempla una estrategia de desarrollo hasta 2030 y se complementa con reformas para atraer inversiones privadas.",
+      "url": "https://eldeber.com.bo/pais/bolivia-bid-sellan-acuerdo-bs-5-700-millones-obras-inversion_1796921456",
+      "published": "Thu, 10 Dec 2026 16:50:56 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Blooming alista una profunda reestructuración tras una temporada para el olvido",
+      "summary": "La dirigencia celeste reconoció que la campaña 2026 estuvo por debajo de las expectativas y anticipó a DIEZ una renovación importante del equipo. Además, casi todos los extranjeros dejarían el club, aunque Matías Abisab es una de las prioridades para continuar.",
+      "url": "https://eldeber.com.bo/deportes/blooming-alista-profunda-reestructuracion-temporada-olvido_1796920705",
+      "published": "Thu, 10 Dec 2026 16:38:25 GMT"
     },
     {
       "category": "Bolivia",
@@ -284,14 +340,6 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Bellingham: \"Queríamos vengar los tiros libres de Rice\"",
-      "summary": "El mediocampista inglés destacó la importancia del triunfo del Real Madrid ante el Arsenal y reconoció que el equipo tenía una motivación especial para tomarse revancha de lo ocurrido hace dos años.",
-      "url": "https://eldeber.com.bo/deportes/bellingham-queriamos-vengar-tiros-libres-rice_1796909565",
-      "published": "Thu, 10 Dec 2026 13:33:23 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
       "title": "Ministro de Educación pide a maestros sacar la política de las aulas",
       "summary": "El ministro de Educación respondió a las críticas por los resultados del examen de ascenso docente y pidió a los dirigentes del sector hacer una autocrítica. Aseguró que sus pronunciamientos se concentran en demandas sindicales y políticas, pero no plantean medidas pedagógicas para enfrentar la crisis educativa.",
       "url": "https://eldeber.com.bo/pais/ministro-educacion-pide-maestros-sacar-politica-aulas_1796909028",
@@ -300,58 +348,10 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Oriente se alista para despedir el año y varios jugadores pueden decir adiós",
-      "summary": "El equipo albiverde recibirá este viernes a Real Oruro, desde las 20:30, en el estadio Ramón Tahuichi Aguilera. El encuentro podría marcar la despedida de varios futbolistas que terminan contrato y no tienen asegurada su continuidad debido a la crisis económica e institucional del club.",
-      "url": "https://eldeber.com.bo/deportes/oriente-alista-despedir-ano-varios-jugadores-pueden-decir-adios_1796907996",
-      "published": "Thu, 10 Dec 2026 13:06:36 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "La FBF convoca a Congreso Extraordinario para tratar cuatro proyectos",
-      "summary": "La reunión se realizará este jueves 10 de diciembre, desde las 11:00, en el Hotel Europa de La Paz.",
-      "url": "https://eldeber.com.bo/deportes/fbf-convoca-congreso-extraordinario-tratar-cuatro-proyectos_1796907792",
-      "published": "Thu, 10 Dec 2026 13:03:12 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "La Justicia española ratifica la condena de cuatro años de prisión para Santi Mina",
-      "summary": "El exdelantero del Celta de Vigo ingresó en un centro penitenciario de Ourense para cumplir la pena por abuso sexual, después de que el Tribunal Supremo rechazara su último recurso.",
-      "url": "https://eldeber.com.bo/deportes/justicia-espanola-ratifica-condena-cuatro-anos-prision-santi-mina_1796907255",
-      "published": "Thu, 10 Dec 2026 12:54:15 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
       "title": "Un ex militar del Ejército de Brasil fue aprehendido tras ser vinculado al grupo armado de Junior de Almeida",
       "summary": "La Policía presentó al ex militar del Ejército de Brasil, junto a otros brasileños y bolivianos que fueron capturados durante los operativos de búsqueda de grupo armado que irrumpió la clínica donde se encontraba internado el líder del grupo criminal 'Amigos do Estado'",
       "url": "https://eldeber.com.bo/santa-cruz/ex-militar-ejercito-brasil-fue-aprehendido-ser-vinculado-grupo-armado-junior-almeida_1796906401",
       "published": "Thu, 10 Dec 2026 12:40:01 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Diputados aprueba ley para atraer inversiones con bonos de carbono y financiamiento climático",
-      "summary": "Esa iniciativa busca movilizar capital nacional y extranjero para proyectos de conservación de bosques, biodiversidad y acción climática. El proyecto de ley ahora pasa al Senado para su revisión.",
-      "url": "https://eldeber.com.bo/pais/diputados-aprueba-ley-atraer-inversiones-bonos-carbono-financiamiento-climatico_1796905531",
-      "published": "Thu, 10 Dec 2026 12:25:31 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "\"Con este costo de vida nuestro sueldo es irrisorio\": la profunda crisis que enfrentan los docentes e investigadores de las universidades argentinas por las medidas de Milei",
-      "summary": "Desde la asunción del economista libertario, autoridades universitarias, docentes y estudiantes han reclamado más recursos para las casas de estudio, que figuran entre las más prestigiosas de América Latina.",
-      "url": "https://www.bbc.com/mundo/articles/c6174z5q5q4do?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 10 Dec 2026 12:01:49 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Ministerio de Trabajo deja sin efecto tolerancia de 30 minutos y ordena restablecer horarios habituales",
-      "summary": "El Ministerio garantiza que los trabajadores no recibirán descuentos ni sanciones por atrasos durante los días en que estuvo vigente la tolerancia excepcional de 30 minutos debido al paro del transporte",
-      "url": "https://eldeber.com.bo/pais/ministerio-trabajo-deja-efecto-tolerancia-30-minutos-ordena-restablecer-horarios-habituales_1796903996",
-      "published": "Thu, 10 Dec 2026 11:59:56 GMT"
     },
     {
       "category": "Mundo",
@@ -380,7 +380,7 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "He cubierto la guerra en Ucrania desde el principio… este fue mi momento más aterrador",
+      "title": "He cubierto la guerra en Ucrania desde el principio y este fue el momento más aterrador",
       "summary": "Durante los últimos cinco años, desde que el presidente ruso Vladimir Putin lanzó su invasión a gran escala de Ucrania, la periodista de la BBC Daria Taradai ha vivido y trabajado tanto en Lviv como en la capital, Kyiv.",
       "url": "https://www.bbc.com/mundo/articles/cmglrpn4yp1do?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 10 Dec 2026 04:59:25 GMT"
