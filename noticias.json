@@ -1,38 +1,6 @@
 {
-  "updated": "2026-12-10T10:45:28.040241+00:00",
+  "updated": "2026-12-10T12:33:35.913999+00:00",
   "items": [
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Estados Unidos y Panamá defienden ante la OEA resolución sobre la Navidad y la libertad religiosa",
-      "summary": "El embajador estadounidense ante la OEA, Leandro Rizzuto, explicó que la propuesta surgió como una idea de la misión de Estados Unidos y contó posteriormente con la participación de los países del hemisferio en la elaboración y modificación del documento",
-      "url": "https://eldeber.com.bo/mundo/ee-uu-panama-defienden-oea-resolucion-navidad-libertad-religiosa_1796860570",
-      "published": "Wed, 09 Dec 2026 23:56:10 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Unicef expresa su preocupación ante el giro de la política exterior de Canadá",
-      "summary": "La presidenta y directora ejecutiva de Unicef Canadá, Sevaun Palvetzian, acogió favorablemente los compromisos de Ottawa con la reducción de la pobreza, el apoyo a mujeres y niñas, la salud mundial, la acción climática, la asistencia humanitaria y la cooperación multilateral",
-      "url": "https://eldeber.com.bo/mundo/unicef-expresa-preocupacion-giro-politica-exterior-canada_1796860296",
-      "published": "Wed, 09 Dec 2026 23:51:36 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Javier Milei, rodeado por sus seguidores, promulga reforma del Banco Central de Argentina",
-      "summary": "El mandatario ofreció un encendido discurso bajo la lluvia, rodeado por los principales integrantes de su gabinete, en un escenario sobre la calle frente a la puerta del BCRA, en el que aseguró: \"Estamos poniendo fin a una estafa de 91 años que le costó a los argentinos una inflación acumulada de casi trece trillones de puntos porcentuales\"",
-      "url": "https://eldeber.com.bo/mundo/javier-milei-rodeado-seguidores-promulga-reforma-banco-central-argentina_1796860070",
-      "published": "Wed, 09 Dec 2026 23:47:50 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Trabajos de mantenimiento y reparación de pavimento rígido contemplan un avance del 75%",
-      "summary": "La zona norte es una de las intervenciones más amplias, representando una ejecución de más de 3.000 metros cuadrados que ayudarán a mejorar las condiciones de circulación para conductores y vecinos",
-      "url": "https://eldeber.com.bo/santa-cruz/trabajos-mantenimiento-reparacion-pavimento-rigido-contemplan-avance-75_1796859524",
-      "published": "Wed, 09 Dec 2026 23:38:44 GMT"
-    },
     {
       "category": "Mundo",
       "source": "BBC Mundo",
@@ -48,14 +16,6 @@
       "summary": "Cuatro años después de la tragedia, Lesly habló públicamente por primera vez ante las cámaras de Noticias Caracol, junto a su tía y el esposo de esta, quienes recibieron la custodia de los cuatro hermanos luego de un complejo proceso legal.",
       "url": "https://www.bbc.com/mundo/articles/cm702vp288n2o?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 09 Dec 2026 22:57:45 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Por qué la Reserva Federal subió de nuevo las tasas de interés en EE.UU. pese a la firme oposición de Trump",
-      "summary": "La Reserva Federal de Estados Unidos subió las tasas de interés e indicó que es probable que se produzcan más aumentos, a pesar de la presión del presidente Donald Trump para que, por el contrario, las reduzca",
-      "url": "https://eldeber.com.bo/bbc/reserva-federal-subio-nuevo-tasas-interes-ee-uu-pese-firme-oposicion-trump_1796856482",
-      "published": "Wed, 09 Dec 2026 22:48:02 GMT"
     },
     {
       "category": "Mundo",
@@ -156,14 +116,6 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "El \"vestido de la venganza\": por qué se llama así la icónica prenda que lució la princesa Diana de Gales y que se subastó por US$5,8 millones",
-      "summary": "La casa de subastas Sotheby's esperaba que alcanzara un precio máximo de US$300.000, pero sumándole las comisiones, el compardor pagará un total de US$7,1 millones.",
-      "url": "https://www.bbc.com/mundo/articles/c624l137qypo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 09 Dec 2026 17:36:20 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
       "title": "Irán entra en confinamiento con cierre de escuelas y oficinas por un brote de gripe y escasez de combustible",
       "summary": "Los líderes iraníes han advertido a la población de que este invierno será peor debido a los ataques estadounidenses contra sus infraestructuras de gas.",
       "url": "https://www.bbc.com/mundo/articles/c6wy92e1v297o?at_medium=RSS&at_campaign=rss",
@@ -228,22 +180,6 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "\"Les molesta compartir el aire que respiran conmigo\": cómo el auge de la ultraderecha en Alemania está afectando a los migrantes latinoamericanos",
-      "summary": "Varios migrantes latinoamericanos en Alemania le contaron a BBC Mundo cómo la discriminación y el temor al avance de la ultraderecha en el país están afectando sus vidas.",
-      "url": "https://www.bbc.com/mundo/articles/c95yn80g6l72o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 08 Dec 2026 17:24:28 GMT"
-    },
-    {
-      "category": "Deportes",
-      "source": "BBC Mundo",
-      "title": "La extrema derecha gobernará en un estado de Alemania por primera vez desde el fin de la Segunda Guerra Mundial",
-      "summary": "Los opositores intentaron impedir que la AfD formara su primer gobierno regional en Sajonia-Anhalt, en Alemania oriental, pero los legisladores finalmente votaron a favor de que su líder, Ulrich Siegmund, se convirtiera en primer ministro estatal.",
-      "url": "https://www.bbc.com/mundo/articles/cm4gn07gwwpzo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 08 Dec 2026 12:51:34 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
       "title": "Luis Carlos Rúa, el senador colombiano que se disfraza de elefante blanco y al que la revista Time considera una \"estrella emergente\"",
       "summary": "Luis Carlos Rúa obtuvo un escaño en el Senado colombiano gracias a las denuncias que hace disfrazado de elefante blanco. Hablamos con él.",
       "url": "https://www.bbc.com/mundo/articles/ckd71xdq5pleo?at_medium=RSS&at_campaign=rss",
@@ -272,6 +208,94 @@
       "summary": "Echa un vistazo a las primeras fotos de nuestro universo captadas por el superpoderoso telescopio Nancy Grace Roman de la NASA.",
       "url": "https://www.bbc.com/mundo/articles/cmy861e5jye7o?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 08 Dec 2026 00:04:55 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Corre el Pacto de los salares, un proyecto de desarrollo integral para Oruro y Potosí",
+      "summary": "El plan contempla ejecutar proyectos conjuntos entre el Gobierno central y comunidades para impulsar el turismo, ganadería, agricultura, cuidar el medioambiente y agua. Perfilan reestructurar el proyecto del litio",
+      "url": "https://eldeber.com.bo/pais/corre-pacto-salares-proyecto-desarrollo-integral-oruro-potosi_1796904338",
+      "published": "Thu, 10 Dec 2026 12:06:25 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "\"Con este costo de vida nuestro sueldo es irrisorio\": la profunda crisis que enfrentan los docentes e investigadores de las universidades argentinas por las medidas de Milei",
+      "summary": "Desde la asunción del economista libertario, autoridades universitarias, docentes y estudiantes han reclamado más recursos para las casas de estudio, que figuran entre las más prestigiosas de América Latina.",
+      "url": "https://www.bbc.com/mundo/articles/c6174z5q5q4do?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 10 Dec 2026 12:01:49 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Intervendrán en áreas protegidas de Urubichá tras desmonte de 10.000 hectáreas",
+      "summary": "El ministro Óscar Mario Justiniano denunció que el grupo de avasalladores continúa desmontando. Está en marcha el Encuentro Nacional Forestal",
+      "url": "https://eldeber.com.bo/santa-cruz/intervendran-areas-protegidas-urubicha-desmonte-10-000-hectareas_1796903729",
+      "published": "Thu, 10 Dec 2026 11:55:29 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "La crítica de la BBC de \"Dune: Parte 3\": la última entrega de la trilogía es un éxito de taquilla \"sorprendentemente sombrío\" y \"superficial\"",
+      "summary": "\"Dune: Parte 3\" no trata de héroes y villanos, sino de villanos y de villanos aún peores, una apuesta arriesgada para una película tan colosalmente costosa.",
+      "url": "https://www.bbc.com/mundo/articles/c3rrg892wv7jo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 10 Dec 2026 11:51:54 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "BCB ratifica tipo de cambio  flexible del dólar “para evitar sobresaltos”",
+      "summary": "Los importadores, la industria manufacturera, el transporte y la construcción están entre los sectores más expuestos a las variaciones del dólar. El esquema cambiario flexible cumple más de cinco meses",
+      "url": "https://eldeber.com.bo/economia/bcb-ratifica-tipo-cambio-flexible-dolar-evitar-sobresaltos_1796903400",
+      "published": "Thu, 10 Dec 2026 11:50:06 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Alcaldía amplía ‘perdonazo’ hasta el 30 de diciembre y descarta nueva prórroga",
+      "summary": "La afluencia de contribuyentes a las cajas de la Quinta Municipal marcó las últimas jornadas del plazo inicial del beneficio, que ahora se extenderá hasta fin de año. Es la segunda vez en este año que se aumenta el plazo para pagar tributos en mora",
+      "url": "https://eldeber.com.bo/santa-cruz/alcaldia-amplia-perdonazo-30-diciembre-descarta-nueva-prorroga_1796903114",
+      "published": "Thu, 10 Dec 2026 11:45:14 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Brasileños van presos por la venta de armas a Junior de Almeida",
+      "summary": "Personas detenidas, vehículos secuestrados y casas intervenidas es el balance de las intervenciones de la Policía tras la expulsión a su país del jefe criminal",
+      "url": "https://eldeber.com.bo/santa-cruz/brasilenos-van-presos-venta-armas-junior-almeida_1796902493",
+      "published": "Thu, 10 Dec 2026 11:34:53 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "El Legislativo debatirá la elección del fiscal general sobre tres propuestas",
+      "summary": "En la Asamblea Legislativa nadie se hace responsable de que la tarea para designar al fiscal general del Estado esté paralizada. Surgen acusaciones y apuestan por sesiones maratónicas en la  semana previa al receso de fin de año",
+      "url": "https://eldeber.com.bo/pais/legislativo-debatira-eleccion-fiscal-general-tres-propuestas_1796902138",
+      "published": "Thu, 10 Dec 2026 11:28:58 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Entregan notificaciones a micros que no cambiaron su radicatoria",
+      "summary": "Mientras fiscaliza la radicatoria, la Alcaldía cruceña también ejecuta un plan para ordenar el transporte urbano en la zona de los mercados. La medida busca liberar carriles para los vehículos particulares",
+      "url": "https://eldeber.com.bo/santa-cruz/entregan-notificaciones-micros-no-cambiaron-radicatoria_1796901782",
+      "published": "Thu, 10 Dec 2026 11:23:02 GMT"
+    },
+    {
+      "category": "Deportes",
+      "source": "BBC Mundo",
+      "title": "¿Qué puede hacer el partido de extrema derecha AfD con su nuevo poder en el este de Alemania?",
+      "summary": "El AfD ya está al frente de un gobierno local en Alemania, lo que despierta las preguntas sobre su capacidad de influir en las políticas públicas de la región.",
+      "url": "https://www.bbc.com/mundo/articles/cqrlgwkwlen3o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 10 Dec 2026 11:16:27 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "A cuidar las obras que exigimos",
+      "summary": "",
+      "url": "https://eldeber.com.bo/opinion/cuidar-obras-exigimos_1796900965",
+      "published": "Thu, 10 Dec 2026 11:10:49 GMT"
     },
     {
       "category": "Mundo",
@@ -368,30 +392,6 @@
       "summary": "El Plan tiene por objetivo establecer los lineamientos del desarrollo nacional y garantizar la articulación de los planes sectoriales, institucionales y territoriales de los distintos niveles del Estado",
       "url": "https://eldeber.com.bo/pais/diputados-aprueban-plan-nacional-desarrollo-remiten-senado_1796863325",
       "published": "Thu, 10 Dec 2026 00:42:05 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Magistratura destituye a dos funcionarios denunciados por alterar una designación judicial",
-      "summary": "La denuncia alcanza a la secretaria permanente de Sala Plena y al director nacional de Recursos Humanos por los presuntos delitos de usurpación de funciones, uso indebido de influencias, falsedad material, falsedad ideológica y uso de instrumento falsificado",
-      "url": "https://eldeber.com.bo/chuquisaca/magistratura-destituye-dos-funcionarios-denunciados-alterar-designacion-judicial_1796862435",
-      "published": "Thu, 10 Dec 2026 00:27:15 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Inter Stars Rush cae ante River Plate y culmina una valiosa experiencia en España",
-      "summary": "El equipo femenino cruceño disputó tres encuentros internacionales, entre los que destacó su victoria por penales ante Madrid CFF.",
-      "url": "https://eldeber.com.bo/deportes/inter-stars-rush-cae-river-plate-culmina-valiosa-experiencia-espana_1796862077",
-      "published": "Thu, 10 Dec 2026 00:21:19 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Pensilvania lidera los contagios de sarampión en EE.UU. con más de 1.800 casos y 9 muertes",
-      "summary": "Los Centros para el Control y la Prevención de Enfermedades (CDC, en inglés) contabilizaron hasta la fecha 6.943 casos en el país, más del triple de los 2.289 registrados en todo 2025.",
-      "url": "https://eldeber.com.bo/mundo/pensilvania-lidera-contagios-sarampion-ee-uu-1-800-casos-9-muertes_1796860793",
-      "published": "Thu, 10 Dec 2026 00:00:01 GMT"
     },
     {
       "category": "Mundo",
