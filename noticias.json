@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T18:26:31.120261+00:00",
+  "updated": "2026-12-10T20:01:59.241468+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -16,14 +16,6 @@
       "summary": "La Reserva Federal de Estados Unidos subió las tasas de interés e indicó que es probable que se produzcan más aumentos, a pesar de la presión del presidente Donald Trump para que, por el contrario, las reduzca.",
       "url": "https://www.bbc.com/mundo/articles/cqgm3pmjd8ngo?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 09 Dec 2026 22:42:35 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "Por qué los dos adolescentes acusados de matar a golpes a un chef chino en el metro de Nueva York se enfrentan a castigos muy diferentes",
-      "summary": "El adolescente que es acusado de pisotear el cuello de la víctima podría quedar en libertad mucho antes que su coacusado.",
-      "url": "https://www.bbc.com/mundo/articles/cmkgvppj79jjo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 09 Dec 2026 20:11:01 GMT"
     },
     {
       "category": "Bolivia",
@@ -116,14 +108,6 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "Qué consecuencias puede tener para la humanidad la carrera armamentística que se está desarrollando en el espacio",
-      "summary": "EE.UU., China, Rusia e India han completado pruebas cinéticas antisatélite destructivas en órbita. Otros nueve países también están desarrollando sistemas similares de \"contramedidas espaciales\".",
-      "url": "https://www.bbc.com/mundo/articles/cqm2j57pgv1no?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 08 Dec 2026 10:40:42 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
       "title": "\"El gobierno está apoyando el terrorismo judío\": los exgenerales israelíes que protegen a los palestinos en Cisjordania de los ataques de colonos",
       "summary": "Excomandantes israelíes voluntarios están intentando detener los ataques contra los palestinos que recolectan aceitunas tras el aumento de la violencia de los colonos este año. Estuvimos allí.",
       "url": "https://www.bbc.com/mundo/articles/cxzd9gpg204qo?at_medium=RSS&at_campaign=rss",
@@ -136,6 +120,62 @@
       "summary": "Echa un vistazo a las primeras fotos de nuestro universo captadas por el superpoderoso telescopio Nancy Grace Roman de la NASA.",
       "url": "https://www.bbc.com/mundo/articles/cmy861e5jye7o?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 08 Dec 2026 00:04:55 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Del estiércol al fertilizante: el Zoológico de Santa Cruz apuesta por reciclar sus residuos orgánicos",
+      "summary": "El Zoológico de Santa Cruz producirá su propio fertilizante a partir de residuos orgánicos. Los restos de comida, heces de animales y vegetación serán transformados en abono natural para mantener sus jardines y áreas verdes",
+      "url": "https://eldeber.com.bo/santa-cruz/estiercol-fertilizante-zoologico-santa-cruz-apuesta-reciclar-residuos-organicos_1796930868",
+      "published": "Thu, 10 Dec 2026 19:27:48 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Llevan ante el juez a cinco brasileños y dos bolivianos vinculados al rescate fallido de Junior Almeida",
+      "summary": "El grupo capturado por la Policía e imputado por el Ministerio Público, comparece ante el juez, tras ser hallados en poder de armas, vehículos e indumentaria que presuntamente fue utilizada para el ataque armado registrado en una clínica donde pretentían rescatar al líder criminal Junior de Almeida Maia, alias 'Pablo Escobar de Goiás'",
+      "url": "https://eldeber.com.bo/santa-cruz/llevan-juez-cinco-brasilenos-dos-bolivianos-vinculados-rescate-fallido-junior-almeida_1796930261",
+      "published": "Thu, 10 Dec 2026 19:17:41 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Always Ready confirma a Bruno Sávio y Alex Cáceres y apunta a más refuerzos para 2027",
+      "summary": "Andrés Costa, presidente del conjunto alteño, anunció que ambos futbolistas ya están confirmados y que solo resta la revisión médica. Además, reveló que buscan el regreso de Adalid Terrazas y Héctor Cuéllar, y que pretenden incorporar un defensor central.",
+      "url": "https://eldeber.com.bo/deportes/always-ready-confirma-bruno-savio-alex-caceres-apunta-refuerzos-2027_1796929727",
+      "published": "Thu, 10 Dec 2026 19:08:47 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Velasco sobre el bloqueo en la ruta al Beni: ¿El estado de excepción solamente funciona para que no cerquen La Paz?",
+      "summary": "El gobernador de Santa Cruz advirtió que Beni enfrenta problemas de abastecimiento de combustibles por los cortes de ruta. Cuestionó que las restricciones constitucionales no se apliquen con la misma eficacia en todo el territorio nacional.",
+      "url": "https://eldeber.com.bo/pais/velasco-bloqueo-ruta-ben-estado-excepcion-solamente-funciona-no-cerquen-paz_1796929389",
+      "published": "Thu, 10 Dec 2026 19:03:09 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Conmovió a la población el asesinato de una comerciante de la tercera edad",
+      "summary": "La señora estaba en el suelo, con una bolsa de yute en la  cabeza, por lo que se presume que murió por asfixia mecánica.",
+      "url": "https://eldeber.com.bo/santa-cruz/conmovio-poblacion-acesinato-comerciante-tercera-edad_1796929139",
+      "published": "Thu, 10 Dec 2026 19:01:16 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "\"No han venido a hablar con nosotros\": campesinos mantienen 2 puntos de bloqueo en Guarayos",
+      "summary": "Las medidas de presión se mantienen en Santa María y Cerro Grande, pese al acuerdo alcanzado entre el Gobierno y los transportistas por el precio del diésel. La Policía advierte que está preparada para intervenir si el diálogo no prospera.",
+      "url": "https://eldeber.com.bo/santa-cruz/no-han-venido-hablar-nosotros-campesinos-mantienen-2-puntos-bloqueo-guarayos_1796927109",
+      "published": "Thu, 10 Dec 2026 18:34:12 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Un show de Truman real: el cómico danés al que le gastaron una elaborada broma en TV con casi 150 personas",
+      "summary": "Al humorista danés Rasmus Wallbridge le dijeron que iba a ser el protagonista de un documental, pero se trataba de una elaborada broma.",
+      "url": "https://www.bbc.com/mundo/articles/c6n904231lxvo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 10 Dec 2026 18:21:42 GMT"
     },
     {
       "category": "Bolivia",
@@ -154,6 +194,14 @@
       "published": "Thu, 10 Dec 2026 18:06:56 GMT"
     },
     {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Medio millón de muertos, 130.000 desaparecidos y un país militarizado: el alto costo de la guerra contra el narco iniciada hace 20 años en México",
+      "summary": "En dos décadas de la incesante violencia en México, en las que hasta 500.000 personas pueden haber sido asesinadas, un acto de brutalidad en particular quedó grabado en la memoria colectiva del país.",
+      "url": "https://eldeber.com.bo/bbc/medio-millon-muertos-130-000-desaparecidos-pais-militarizado-alto-costo-guerra-narco-iniciada-hace-20-anos-mexico_1796925434",
+      "published": "Thu, 10 Dec 2026 17:57:14 GMT"
+    },
+    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "Medio millón de muertos, 130.000 desaparecidos y un país militarizado: el alto costo de la guerra contra el narco iniciada hace 20 años en México",
@@ -170,12 +218,36 @@
       "published": "Thu, 10 Dec 2026 17:51:14 GMT"
     },
     {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Empresarios privados prevén cerrar el 2026 con decrecimiento del 3% y exigen eliminar el Impuesto a las Grandes Fortunas",
+      "summary": "El presidente de la Fepsc aseguró que es necesario avanzar en un proyecto de ley denominado Zona Económica Especial, presentado por el sector empresarial, que contempla impulsar las inversiones en los puertos con los que cuenta Santa Cruz",
+      "url": "https://eldeber.com.bo/economia/empresarios-privados-preven-cerrar-2026-decrecimiento-3-exigen-eliminar-impuesto-grandes-fortunas_1796924325",
+      "published": "Thu, 10 Dec 2026 17:38:45 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Putin asegura que la conquista del este de Ucrania es \"inevitable\" pese al lento avance de la guerra",
+      "summary": "El presidente Vladímir Putin les dijo a los rusos que el ritmo de la guerra en Ucrania se está \"acelerando\" y que la conquista de la región oriental del Donbás es \"inevitable\".",
+      "url": "https://eldeber.com.bo/bbc/putin-asegura-conquista-este-ucrania-inevitable-pese-lento-avance-guerra_1796924322",
+      "published": "Thu, 10 Dec 2026 17:38:42 GMT"
+    },
+    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "Putin asegura que la conquista del este de Ucrania es \"inevitable\" pese al lento avance de la guerra",
       "summary": "En su maratoniana intervención televisiva anual, el líder ruso prometió continuar la guerra hasta lograr la victoria.",
       "url": "https://www.bbc.com/mundo/articles/c5x2wdxm0mkdo?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 10 Dec 2026 17:38:37 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Cambian al director del INRA y posesionan a un abogado especializado en gestión territorial",
+      "summary": "Alejandro Aguilera Rodríguez reemplaza a Hernán Pereira Fernández con el desafío de encarar una etapa vinculada a los megaproyectos impulsados por el Ejecutivo.",
+      "url": "https://eldeber.com.bo/pais/cambian-director-inra-posesionan-abogado-especializado-gestion-territorial_1796923529",
+      "published": "Thu, 10 Dec 2026 17:25:29 GMT"
     },
     {
       "category": "Bolivia",
@@ -268,90 +340,10 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Dos personas mueren en un ataque que presuntamente tenía a De la Espriella como objetivo",
-      "summary": "\"A los delincuentes, bandidos, narcoterroristas que creen que me van a atemorizar con un atentado, vamos a hacer sobre ustedes todo el peso de la ley. Yo no retrocedo un segundo, no hay nada más difícil en la vida que enfrentarse a un hombre que no tiene miedo de morir por su país\", dijo el jefe de Estado.",
-      "url": "https://eldeber.com.bo/mundo/dos-personas-mueren-ataque-presuntamente-tenia-espriella-objetivo_1796915285",
-      "published": "Thu, 10 Dec 2026 15:08:34 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
       "title": "Envían a la cárcel a un hombre acusado de matar a su esposa y simular un suicidio",
       "summary": "Los dos hijos menores de la pareja revelaron durante una evaluación psicológica que fueron testigos del hecho violento.",
       "url": "https://eldeber.com.bo/pais/envian-carcel-hombre-acusado-matar-esposa-simular-suicidio_1796915245",
       "published": "Thu, 10 Dec 2026 15:07:25 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "La FBF suspende el Consejo Superior y el Comité Ejecutivo",
-      "summary": "Ambas reuniones debían realizarse en La Paz, pero fueron postergadas sin fecha definida. La Federación Boliviana de Fútbol (FBF) espera que concluya el torneo todos contra todos y se conozcan los 16 equipos que disputarán la División Profesional en 2027.",
-      "url": "https://eldeber.com.bo/deportes/fbf-suspende-consejo-superior-comite-ejecutivo_1796914300",
-      "published": "Thu, 10 Dec 2026 14:51:40 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "La deuda que frena a Blooming: cinco acreedores y 114.730 dólares pendientes",
-      "summary": "La academia cruceña tiene obligaciones pendientes con cinco futbolistas que, según el detalle económico, ascienden a 114.730,05 dólares, incluidos 9.000 dólares en multas al club. Mientras no regularice estas deudas, seguirá impedida de inscribir nuevos jugadores durante tres periodos de inscripción.",
-      "url": "https://eldeber.com.bo/deportes/deuda-frena-blooming-cinco-acreedores-114-730-dolares-pendientes_1796913695",
-      "published": "Thu, 10 Dec 2026 14:41:35 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Guabirá confirma al técnico Égüez para la temporada 2027",
-      "summary": "Es el único entrenador que dirigió de comienzo a fin en el Todos contra Todos y la Copa Bolivia. Comenzó el año en Nacional Potosí y en el Rojo reemplazó a Joaquín Monasterio",
-      "url": "https://eldeber.com.bo/deportes/guabira-confirma-tecnico-eguez-temporada-2027_1796912923",
-      "published": "Thu, 10 Dec 2026 14:28:43 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Sanjinés asegura que examen fue consensuado con los maestros",
-      "summary": "El ministro de Educación afirmó que tuvieron reuniones con la dirigencia del magisterio para acordar los contenidos, la bibliografía y la ponderación de las preguntas. También planteó incorporar psicólogos, psicopedagogos y especialistas en neurología a la formación de futuros maestros.",
-      "url": "https://eldeber.com.bo/pais/sanjines-asegura-examen-ascenso-fue-consensuado-maestros_1796912767",
-      "published": "Thu, 10 Dec 2026 14:26:07 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Fiscalía cita a dirigente que participó en ampliado en Lauca Ñ como testigo en la denuncia contra Evo por los 53 días de bloqueo",
-      "summary": "El dirigente debe presentarse este jueves a las 15:00 horas, en dependencias de la Unidad Anticorrupción de La Paz. La investigación fue iniciada a denuncia del diputado Manolo Rojas Paz contra el expresidente y otras personas.",
-      "url": "https://eldeber.com.bo/pais/fiscalia-cita-limberg-roca-testigo-denuncia-evo-terrorismo-instigacion-publica-delinquir_1796911439",
-      "published": "Thu, 10 Dec 2026 14:03:59 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "El precio del diésel bajó Bs 0,72 este jueves y aún así hay 5 bloqueos en Santa Cruz",
-      "summary": "Hasta el miércoles, el carburante se comercializaba a Bs 18,55 por litro y en las negociaciones del transporte se había acordado un precio de Bs 17,90. Sorpresivamente, la ANH comunicó hoy una rebaja mayor, de Bs 0,72.",
-      "url": "https://eldeber.com.bo/santa-cruz/precio-diesel-bs-0-72-este-jueves-aun-asi-hay-5-bloqueos-santa-cruz_1796911085",
-      "published": "Thu, 10 Dec 2026 13:58:05 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Lanzan la lista oficial de pavos, roscas y panetones",
-      "summary": "El Senasag habilitó un registro de empresas y productos autorizados para las fiestas de fin de año",
-      "url": "https://eldeber.com.bo/santa-cruz/lanzan-lista-oficial-pavos-roscas-panetones_1796909938",
-      "published": "Thu, 10 Dec 2026 13:38:58 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Ministro de Educación pide a maestros sacar la política de las aulas",
-      "summary": "El ministro de Educación respondió a las críticas por los resultados del examen de ascenso docente y pidió a los dirigentes del sector hacer una autocrítica. Aseguró que sus pronunciamientos se concentran en demandas sindicales y políticas, pero no plantean medidas pedagógicas para enfrentar la crisis educativa.",
-      "url": "https://eldeber.com.bo/pais/ministro-educacion-pide-maestros-sacar-politica-aulas_1796909028",
-      "published": "Thu, 10 Dec 2026 13:23:48 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Un ex militar del Ejército de Brasil fue aprehendido tras ser vinculado al grupo armado de Junior de Almeida",
-      "summary": "La Policía presentó al ex militar del Ejército de Brasil, junto a otros brasileños y bolivianos que fueron capturados durante los operativos de búsqueda de grupo armado que irrumpió la clínica donde se encontraba internado el líder del grupo criminal 'Amigos do Estado'",
-      "url": "https://eldeber.com.bo/santa-cruz/ex-militar-ejercito-brasil-fue-aprehendido-ser-vinculado-grupo-armado-junior-almeida_1796906401",
-      "published": "Thu, 10 Dec 2026 12:40:01 GMT"
     },
     {
       "category": "Mundo",
@@ -392,6 +384,14 @@
       "summary": "Los restos de un elefante gigante han proporcionado una visión excepcional sobre la vida y la alimentación de algunos de los primeros humanos.",
       "url": "https://www.bbc.com/mundo/articles/cv4gn0gykl3po?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 10 Dec 2026 01:11:46 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "\"Las empresas no están preparadas\": cómo la menopausia lleva a mujeres latinoamericanas a dejar sus empleos en la cima de sus carreras",
+      "summary": "\"No es el embarazo sino la menopausia donde las mujeres dejan de trabajar\", nos dice una trabajadora. Y la realidad es que ignorar la menopausia tiene un costo económico.",
+      "url": "https://www.bbc.com/mundo/articles/cm930n75gjgzo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 03 Dec 2026 12:12:26 GMT"
     },
     {
       "category": "Mundo",
