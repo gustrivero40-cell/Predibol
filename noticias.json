@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T19:22:55.967338+00:00",
+  "updated": "2026-12-11T20:46:55.811484+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -108,14 +108,6 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "Putin asegura que la conquista del este de Ucrania es \"inevitable\" pese al lento avance de la guerra",
-      "summary": "En su maratoniana intervención televisiva anual, el líder ruso prometió continuar la guerra hasta lograr la victoria.",
-      "url": "https://www.bbc.com/mundo/articles/c5x2wdxm0mkdo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 10 Dec 2026 17:38:37 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
       "title": "“Murió por los consejos de ChatGPT”: una madre habla sobre la sobredosis accidental de su hijo",
       "summary": "Leila y el padrastro de Sam revisaron cientos de chats y dijeron que el sistema repetidamente le aseveró el joven que la combinación de sustancias peligrosas esa segura.",
       "url": "https://www.bbc.com/mundo/watch/cmn9042x7rr8o?at_medium=RSS&at_campaign=rss",
@@ -162,6 +154,70 @@
       "published": "Mon, 07 Dec 2026 19:31:19 GMT"
     },
     {
+      "category": "Deportes",
+      "source": "BBC Mundo",
+      "title": "Así quedaron los grupos para el Mundial Femenino de Fútbol Brasil 2027: ¿contra quién se enfrenta tu selección?",
+      "summary": "Un total de 32 selecciones disputarán la edición femenina del Mundial FIFA del 24 de junio al 25 de julio del año que viene en Brasil.",
+      "url": "https://www.bbc.com/mundo/articles/c6kgv4gy2w31o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 11 Dec 2026 20:33:40 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "El Alto: rescatan 62 animales silvestres que iban a ser comercializados",
+      "summary": "El operativo logró la aprehensión de dos personas que iban al interior del motorizado, por el presunto delito de tráfico ilegal de vida silvestre. El caso ya fue puesto a conocimiento del Ministerio Público.",
+      "url": "https://eldeber.com.bo/pais/alto-rescatan-62-animales-silvestres-iban-ser-comercializados_1797020621",
+      "published": "Fri, 11 Dec 2026 20:23:41 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Aprueban la Ley Municipal contra el matrimonio y unión infantil en Santa Cruz de la Sierra",
+      "summary": "El objetivo de la normativa es proteger los derechos de la niñez y adolescencia y evitar que sus proyectos de vida queden truncados",
+      "url": "https://eldeber.com.bo/santa-cruz/aprueban-ley-municipal-matrimonio-union-infantil-santa-cruz-sierra_1797020245",
+      "published": "Fri, 11 Dec 2026 20:17:25 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Rodrigo Paz encomienda al nuevo mando militar de Bolivia combatir el crimen organizado",
+      "summary": "En una ceremonia en el Palacio de Gobierno, en La Paz, el mandatario tomó juramento al vicealmirante Ernesto Alfaro como nuevo comandante de las Fuerzas Armadas y a Marco Jaldín como jefe de Estado Mayor",
+      "url": "https://eldeber.com.bo/pais/rodrigo-paz-encomienda-nuevo-mando-militar-bolivia-combatir-crimen-organizado_1797019238",
+      "published": "Fri, 11 Dec 2026 20:00:38 GMT"
+    },
+    {
+      "category": "Deportes",
+      "source": "EL DEBER",
+      "title": "Hugo Lloris, campeón del mundo con Francia, anuncia su retiro del fútbol profesional",
+      "summary": "El guardameta francés puso fin a su carrera a los 39 años, tras tres temporadas en Los Angeles FC y una destacada trayectoria en el fútbol europeo.",
+      "url": "https://eldeber.com.bo/deportes/hugo-lloris-campeon-mundo-francia-anuncia-retiro-futbol-profesional_1797018971",
+      "published": "Fri, 11 Dec 2026 19:56:11 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Hospital Oncológico: pacientes ya podrán sacar su ficha médica por sistema digital",
+      "summary": "Este nuevo servicio permitirá ofrecer una mejor atención a los pacientes con cáncer, que podrán gestionar su ficha médica digital a través de la plataforma de salud de la Gobernación.",
+      "url": "https://eldeber.com.bo/santa-cruz/hospital-oncologico-pacientes-podran-sacar-ficha-medica-sistema-digital_1797018663",
+      "published": "Fri, 11 Dec 2026 19:51:03 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Benjamin Netanyahu: los momentos clave en la carrera del líder de Israel que más tiempo ha gobernado",
+      "summary": "Netanyahu deja el poder aún bajo la sombra de los ataques de Hamás del 7 de octubre de 2023.",
+      "url": "https://www.bbc.com/mundo/watch/c64gnj5ez9p1o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 11 Dec 2026 19:42:47 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Delegado de Brasil destaca a la Policía Boliviana tras la captura Tiago Da Cunha Klengues",
+      "summary": "João Paulo de Abreu, el delegado de Policía y director del Departamento Estatal de Investigaciones Criminales (DEIC) de Brasil, reaccionó en las redes de EL DEBER sobre la captura internacional de Tiago Da Cunha Klengues, considerado uno de los jefes criminales de ese país",
+      "url": "https://eldeber.com.bo/pais/delegado-brasil-destaca-policia-boliviana-captura-tiago-da-cunha-klengues_1797017069",
+      "published": "Fri, 11 Dec 2026 19:24:29 GMT"
+    },
+    {
       "category": "Bolivia",
       "source": "EL DEBER",
       "title": "Tigo certifica a 1.251 periodistas y creadores de contenido desde 2021",
@@ -176,14 +232,6 @@
       "summary": "El Fiscal Departamental de La Paz explicó que la esposa del exfiscal Roger Mariaca todavía no declaró, pero su audiencia fue reprogramada",
       "url": "https://eldeber.com.bo/pais/caso-roma-dnesde-fiscalia-anuncian-allanamientos-diferentes-municipios-pais_1797013817",
       "published": "Fri, 11 Dec 2026 18:30:17 GMT"
-    },
-    {
-      "category": "Deportes",
-      "source": "BBC Mundo",
-      "title": "Así quedaron los grupos para el Mundial Femenino de Fútbol Brasil 2027: ¿contra quién se enfrenta tu selección?",
-      "summary": "Un total de 32 selecciones disputarán la edición femenina del Mundial FIFA del 24 de junio al 25 de julio del año que viene en Brasil.",
-      "url": "https://www.bbc.com/mundo/articles/c6kgv4gy2w31o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 11 Dec 2026 18:04:01 GMT"
     },
     {
       "category": "Bolivia",
@@ -348,58 +396,10 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Tras denuncias vecinales, intervienen tres zonas de Santa Cruz de la Sierra y arrestan a 15 personas",
-      "summary": "Las intervenciones se realizaron en el Cordón Ecológico y los barrios San Silvestre y Ferbo. Cinco personas aceptaron ingresar a un centro de rehabilitación y dos fueron remitidas a la Felcn.",
-      "url": "https://eldeber.com.bo/santa-cruz/denuncias-vecinales-intervienen-tres-zonas-santa-cruz-sierra-arrestan-15-personas_1796998681",
-      "published": "Fri, 11 Dec 2026 14:18:01 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "De la economía a la descentralización: ¿Cuáles son los siete ejes del plan de desarrollo del Gobierno?",
-      "summary": "El vocero presidencial, José Luis Gálvez, afirmó que el proyecto de ley recoge aportes de más de 11.000 personas y 1.667 instituciones. Diputados aprobó los planes de desarrollo 2026-2030 y 2026-2035, que ahora deben ser revisados por la Cámara de Senadores",
-      "url": "https://eldeber.com.bo/pais/economia-descentralizacion-cuales-siete-ejes-plan-desarrollo-gobierno_1796997517",
-      "published": "Fri, 11 Dec 2026 13:58:37 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Richard Álvarez, el atleta boliviano que clasificó al Sudamericano U18, pero no podrá competir por falta de recursos",
-      "summary": "El deportista de 16 años, oriundo de la comunidad de Tierra Firme, en San Ignacio de Velasco, consiguió la marca mínima para representar al país en Cuenca, Ecuador. Sin embargo, las limitaciones económicas impidieron concretar su viaje, pese a las gestiones realizadas por su club y entrenador.",
-      "url": "https://eldeber.com.bo/deportes/richard-alvarez-atleta-boliviano-clasifico-sudamericano-u18-no-podra-competir-falta-recursos_1796996887",
-      "published": "Fri, 11 Dec 2026 13:48:32 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Florentín eliminó su posteo de despedida y abre interrogantes en Oriente",
-      "summary": "El entrenador paraguayo había anunciado el jueves su salida del conjunto refinero, pero este viernes por la mañana borró el mensaje de sus redes sociales. El movimiento genera incertidumbre sobre su futuro, justo en la jornada en la que dirigirá su último partido ante Real Oruro.",
-      "url": "https://eldeber.com.bo/deportes/florentin-elimino-posteo-despedida-abre-interrogantes-oriente_1796996516",
-      "published": "Fri, 11 Dec 2026 13:41:56 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Guabirá, que agarró “premio consuelo”, cierra el año ante el Tigre en La Paz",
-      "summary": "El equipo azucarero aseguró su clasificación a la Copa Sudamericana 2027, aunque el presidente Rafael Paz considera que el objetivo quedó corto en relación con la inversión realizada. Los dirigidos por Leonardo Égüez visitarán este viernes a The Strongest con la intención de despedir la temporada con una victoria.",
-      "url": "https://eldeber.com.bo/deportes/guabira-agarro-premio-consuelo-cierra-ano-tigre-paz_1796994548",
-      "published": "Fri, 11 Dec 2026 13:09:08 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Blooming le dice adiós a una temporada para el olvido visitando a Aurora",
-      "summary": "La academia cruceña afrontará este viernes su último partido del torneo todos contra todos en Cochabamba. Sin clasificación internacional, con deudas ante la FIFA y una renovación que alcanzaría al 80% del plantel, los celestes buscan cerrar un año marcado por los fracasos deportivos y la incertidumbre institucional.",
-      "url": "https://eldeber.com.bo/deportes/blooming-le-dice-adios-temporada-olvido-visitando-aurora_1796994227",
-      "published": "Fri, 11 Dec 2026 13:03:47 GMT"
-    },
-    {
-      "category": "Deportes",
-      "source": "EL DEBER",
-      "title": "Una noche de despedidas: Oriente juega su último partido del año",
-      "summary": "El equipo albiverde cerrará la temporada este viernes, desde las 20:30, en el estadio Ramón Tahuichi Aguilera. Será el último encuentro de Gustavo Florentín al mando del plantel y también podría marcar la despedida de varios futbolistas que no continuarán en el club.",
-      "url": "https://eldeber.com.bo/deportes/noche-despedidas-oriente-juega-ultimo-partido-ano_1796994002",
-      "published": "Fri, 11 Dec 2026 13:00:02 GMT"
+      "title": "Muere Punch, el mono que se hizo viral por las tiernas imágenes en las que aparecía abrazando un peluche tras ser abandonado por su madre",
+      "summary": "Murió Punch, el monito japonés que conquistó los corazones de millones de personas tras ser abandonado por su madre, según anunció el zoológico donde nació y vivía",
+      "url": "https://eldeber.com.bo/bbc/muere-punch-mono-hizo-viral-tiernas-imagenes-aparecia-abrazando-peluche-ser-abandonado-madre_1796993614",
+      "published": "Fri, 11 Dec 2026 12:53:34 GMT"
     },
     {
       "category": "Mundo",
