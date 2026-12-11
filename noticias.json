@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T16:00:08.251023+00:00",
+  "updated": "2026-12-11T17:59:07.692969+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -122,14 +122,6 @@
       "published": "Thu, 10 Dec 2026 16:14:35 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "El año 2027 será \"muy probablemente\" el más caluroso jamás registrado",
-      "summary": "El año 2027 será \"muy probablemente\" el más caluroso registrado en el mundo hasta ahora y superará el récord alcanzado en 2024, según las previsiones de la Met Office, la agencia meteorológica británica, publicadas este jueves.",
-      "url": "https://eldeber.com.bo/rfi/ano-2027-sera-probablemente-caluroso-jamas-registrado_1796903170",
-      "published": "Thu, 10 Dec 2026 11:46:10 GMT"
-    },
-    {
       "category": "Deportes",
       "source": "BBC Mundo",
       "title": "¿Qué puede hacer el partido de extrema derecha AfD con su nuevo poder en el este de Alemania?",
@@ -178,6 +170,86 @@
       "published": "Mon, 07 Dec 2026 19:31:19 GMT"
     },
     {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "\"La violencia de donde venga, se tiene que investigar\", advirtió la Casa de la Mujer tras la aprehensión de Spencer",
+      "summary": "El presidente del Consejo de la Magistratura fue aprehendido este viernes por presunta violencia familiar o doméstica. La deuncia fue presentrada por su esposa Kenia V.R.G.",
+      "url": "https://eldeber.com.bo/santa-cruz/violencia-donde-venga-tiene-investigar-advirtio-casa-mujer-aprehension-spencer_1797009400",
+      "published": "Fri, 11 Dec 2026 17:16:40 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "\"Una auténtica bestia\": ¿está el cambio climático haciendo más fuerte a El Niño?",
+      "summary": "Un fenómeno descomunal, un monstruo en esteroides. ¿Está el cambio climático haciendo más fuerte a El Niño? Expertos lo debaten.",
+      "url": "https://www.bbc.com/mundo/articles/cm2klynd5gpdo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 11 Dec 2026 16:56:34 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "El TSE anunció que se quitará la personería jurídica a partidos que vendan sus siglas o candidaturas",
+      "summary": "La propuesta busca frenar a los “taxipartidos” y establecer sanciones por comercializar espacios políticos. La reforma será presentada ante la Asamblea Legislativa.",
+      "url": "https://eldeber.com.bo/pais/tse-anuncio-quitara-personeria-juridica-partidos-vendan-siglas-candidaturas_1797008044",
+      "published": "Fri, 11 Dec 2026 16:54:24 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "El Inter Miami negocia la renovación de Luis Suárez para 2027",
+      "summary": "El actual contrato de Suárez, quien cumplirá 40 años en enero, expiraba a la conclusión de los 'playoffs' de esta temporada, en los que el equipo de Florida cayó eliminado en la primera ronda.",
+      "url": "https://eldeber.com.bo/deportes/inter-miami-negocia-renovacion-luis-suarez-2027_1797007910",
+      "published": "Fri, 11 Dec 2026 16:51:50 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Legislativo conforma comisión mixta y acuerda aprobar una ley corta para elegir Fiscal General",
+      "summary": "La Comisión Mixta quedó conformada por 13 legisladores, tres senadores y 10 diputados. Los legisladores acordaron aprobar una ley corta para la selección del nuevo Fiscal General.",
+      "url": "https://eldeber.com.bo/pais/legislativo-conforma-comision-mixta-acuerda-aprobar-ley-corta-elegir-fiscal-general_1797007618",
+      "published": "Fri, 11 Dec 2026 16:46:58 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Carlos Spencer, de fiscalizar la conducta de los jueces a enfrentar una denuncia por violencia doméstica",
+      "summary": "El presidente del Consejo de la Magistratura fue aprehendido en Viru Viru este viernes. Su esposa denunció años de violencia física, psicológica y económica, además de amenazas relacionadas con los cargos que ejerció en el Órgano Judicial.",
+      "url": "https://eldeber.com.bo/pais/spencer-fiscalizar-conducta-jueces-enfrentar-denuncia-violencia-domestica_1797007432",
+      "published": "Fri, 11 Dec 2026 16:43:52 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "El fallo sobre Óscar Villegas ya está definido y se conocerá antes de Navidad",
+      "summary": "El Tribunal de Ética de la Federación Boliviana de Fútbol resolvió el caso que involucra al entrenador de la selección boliviana y a Ronald Raldes. Marco Moscatelli, titular de esa instancia, explicó que todavía no pueden hacer públicos los resultados por disposiciones de la FIFA y la Conmebol.",
+      "url": "https://eldeber.com.bo/deportes/fallo-oscar-villegas-esta-definido-conocera-antes-navidad_1797007320",
+      "published": "Fri, 11 Dec 2026 16:42:00 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "La ALD denuncia abusos policiales con grúas y alista ley de la Guardia Cruceña",
+      "summary": "El legislador Luis Alberto Ruiz cuestionó el retiro de vehículos de la vía pública por parte de efectivos de Tránsito y denunció la vulneración de competencias municipales. La Asamblea remitirá notas a la Alcaldía y a la Policía.",
+      "url": "https://eldeber.com.bo/pais/ald-denuncia-abusos-policiales-gruas-alista-ley-guardia-crucena_1797005843",
+      "published": "Fri, 11 Dec 2026 16:17:23 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Aprehenden a Carlos Spencer, el presidente del Consejo de la Magistratura",
+      "summary": "El magistrado fue denunciado por presuntos hechos de violencia. La denuncia fue interpuesta en la Fiscalía de Santa Cruz",
+      "url": "https://eldeber.com.bo/santa-cruz/aprehenden-carlos-spencer-presidente-consejo-magistratura_1797005031",
+      "published": "Fri, 11 Dec 2026 16:03:51 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "El vocero presidencial afirma que el IGF afecta a todos y dice que la Asamblea debe definir su eliminación",
+      "summary": "José Luis Gálvez afirmó que las reglas no vienen por cobrarle más impuestos a unos u otros, sino por las reglas claras. El Impuesto a las Grandes Fortunas (IGF)  fue duramente cuestionado por el sector empresarial y actores políticos",
+      "url": "https://eldeber.com.bo/economia/vocero-presidencial-afirma-igf-afecta-todos-dice-asamblea-debe-definir-eliminacion_1797004630",
+      "published": "Fri, 11 Dec 2026 15:57:10 GMT"
+    },
+    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "Muere Punch, el mono que se hizo viral por abrazar un peluche tras ser abandonado por su madre",
@@ -208,6 +280,14 @@
       "summary": "Tiago Da Cunha Klengues, fue capturado en Cochabamba y expulsado desde el Aeropuerto Viru Viru, en Santa Cruz, a su país de origen, donde era buscado para cumplir una condena por delitos de organización criminal, lavado de dinero, tráfico de drogas y homicidios",
       "url": "https://eldeber.com.bo/santa-cruz/insultos-resistencia-expulsan-jefe-faccion-bala-na-cara-condenado-brasil-50-anos-carcel_1797001842",
       "published": "Fri, 11 Dec 2026 15:10:42 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Qué es la Operación Enjambre, la ofensiva del gobierno de Sheinbaum contra la narcopolítica que ya deja 138 funcionarios arrestados en México",
+      "summary": "No es solo que arrestar a la cabeza de la red sea limitado porque queda toda una estructura, sino que, como sostienen otros analistas, los grupos armados siguen operando, ahora sin el aval de las autoridades.",
+      "url": "https://eldeber.com.bo/bbc/operacion-enjambre-ofensiva-gobierno-sheinbaum-narcopolitica-deja-138-funcionarios-arrestados-mexico_1797000581",
+      "published": "Fri, 11 Dec 2026 14:49:41 GMT"
     },
     {
       "category": "Mundo",
@@ -300,14 +380,6 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Crece la presión por el diésel: Santa Cruz concentra seis puntos de bloqueo en sus carreteras",
-      "summary": "El nuevo punto de protesta en El Puente complica la circulación hacia Beni, mientras Yapacaní mantiene interrumpido el tránsito hacia Cochabamba. El Gobierno no descarta solicitar otro periodo de estado de excepción.",
-      "url": "https://eldeber.com.bo/santa-cruz/crece-presion-diesel-santa-cruz-concentra-seis-puntos-bloqueo-carreteras_1796992322",
-      "published": "Fri, 11 Dec 2026 12:32:02 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
       "title": "Caso AISEM: Fiscalía cita a Daniela Quiroga y la exdirectora decide guardar silencio",
       "summary": "La exdirectora afirmó que dejará de pronunciarse públicamente sobre el tema para proteger su integridad y recuperar su tranquilidad.",
       "url": "https://eldeber.com.bo/pais/caso-aisem-fiscalia-cita-daniela-quiroga-exdirectora-decide-guardar-silencio_1796991701",
@@ -324,34 +396,10 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Caen dos criminales brasileños en Cochabamba y Santa Cruz; uno es un líder vinculado al Comando Vermelho",
-      "summary": "Tiago Da Cunha Klengues y André Silva, son los dos peligrosos criminales con pedidos de captura internacional que fueron capturados en Bolivia. Ambos sujetos serán expulsados",
-      "url": "https://eldeber.com.bo/santa-cruz/caen-dos-criminales-brasilenos-cochabamba-santa-cruz-uno-lider-vinculado-comando-vermelho_1796990728",
-      "published": "Fri, 11 Dec 2026 12:05:28 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
       "title": "Por qué este súper El Niño está planteando nuevas preguntas sobre nuestro clima cambiante",
       "summary": "Están hablando de El Niño, uno de los fenómenos meteorológicos más importantes del planeta, que provoca temperaturas más altas y un mayor riesgo de sequías o inundaciones en muchas partes del mundo.",
       "url": "https://eldeber.com.bo/bbc/este-super-nino-esta-planteando-nuevas-preguntas-nuestro-clima-cambiante_1796990698",
       "published": "Fri, 11 Dec 2026 12:04:58 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "Por qué este súper El Niño está planteando nuevas preguntas sobre nuestro clima cambiante",
-      "summary": "Un fenómeno descomunal, un monstruo en esteroides. ¿Está el cambio climático haciendo más fuerte a El Niño? Expertos lo debaten.",
-      "url": "https://www.bbc.com/mundo/articles/cm2klynd5gpdo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 11 Dec 2026 12:04:51 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Fallece Punch, el monito japonés que encontró consuelo en un peluche y conmovió al mundo",
-      "summary": "Punch tenía apenas un año y medio. Su imagen abrazado a un peluche naranja dio la vuelta al mundo. El pequeño macaco había logrado integrarse a su grupo, pero una enfermedad terminó con su corta vida.",
-      "url": "https://eldeber.com.bo/mundo/fallece-punch-pequeno-mono-encontro-consuelo-peluche-conmovio-mundo_1796989589",
-      "published": "Fri, 11 Dec 2026 11:47:46 GMT"
     },
     {
       "category": "Bolivia",
@@ -370,60 +418,12 @@
       "published": "Fri, 11 Dec 2026 11:21:20 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "La ley de inversión avanza  con la ‘mochila’ del Impuesto a las Grandes Fortunas",
-      "summary": "La Federación de Empresarios Privados pidió que se apruebe la esperada norma sin ese tributo. Desde varios sectores consideran que esa carga desincentivará a nuevos emprendimientos. El debate ahora radicará en la Cámara de Senadores",
-      "url": "https://eldeber.com.bo/economia/ley-inversion-avanza-mochila-impuesto-grandes-fortunas_1796987934",
-      "published": "Fri, 11 Dec 2026 11:18:54 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Bolivia busca recursos externos con una ley de financiamiento climático",
-      "summary": "La norma contempla distintas formas de conseguir recursos para proyectos ambientales, desde incentivos económicos a quienes protegen los bosques y otros ecosistemas, hasta acuerdos con empresas y organismos internacionales",
-      "url": "https://eldeber.com.bo/economia/bolivia-busca-recursos-externos-ley-financiamiento-climatico_1796987696",
-      "published": "Fri, 11 Dec 2026 11:15:32 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "4 consejos de expertos para protegerte del \"apocalipsis de hackeos\" impulsado por la IA",
-      "summary": "Guarda efectivo, abandona las contraseñas y tira tu viejo router: la IA está haciendo saltar por los aires los sistemas de seguridad en línea, y la situación está empeorando. Hablé con veteranos de la ciberseguridad para saber cómo puedes protegerte.",
-      "url": "https://eldeber.com.bo/bbc/4-consejos-expertos-protegerte-apocalipsis-hackeos-impulsado-ia_1796985357",
-      "published": "Fri, 11 Dec 2026 10:35:57 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "4 consejos de expertos para protegerte del \"apocalipsis de hackeos\" impulsado por la IA",
       "summary": "Gracias a la IA, los sistemas que han permitido que nuestro mundo funcione sin grandes sobresaltos durante décadas están empezando a resquebrajarse. Te ofrecemos 4 consejos prácticos para que estés preparado.",
       "url": "https://www.bbc.com/mundo/articles/c6wy0lpxyl9jo?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 11 Dec 2026 10:35:52 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Francia cuenta con 340.000 personas sin hogar, más del doble en una década",
-      "summary": "",
-      "url": "https://eldeber.com.bo/rfi/francia-cuenta-340-000-personas-hogar-doble-decada_1796983467",
-      "published": "Fri, 11 Dec 2026 10:04:27 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Ecuador: Hallan centro de torturas de grupo criminal con cocodrilos para desaparecer cuerpos",
-      "summary": "Los diez caimanes de gran tamaño estaban en un estanque artificial en una plaza fortificada de Las Águilas en la provincia del Guayas. Los animales se encontraban en un conjunto de tres edificios donde las fuerzas armadas arrestaron a cuatro personas y decomisaron armas, municiones, vehículos y equipos de vigilancia.",
-      "url": "https://eldeber.com.bo/rfi/ecuador-hallan-centro-torturas-grupo-criminal-cocodrilos-desaparecer-cuerpos_1796979946",
-      "published": "Fri, 11 Dec 2026 09:05:46 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Gadi Eisenkot es el nuevo primer ministro de Israel: ¿cómo podría cambiar su país tras la salida de Netanyahu del poder?",
-      "summary": "El nuevo primer ministro de Israel, Gadi Eisenkot, ya ha logrado su primer objetivo: acabar con el gobierno de Benjamín Netanyahu, un hombre al que describió durante su campaña electoral como \"un antilíder\".",
-      "url": "https://eldeber.com.bo/bbc/gadi-eisenkot-nuevo-primer-ministro-israel-podria-cambiar-pais-salida-netanyahu-poder_1796964734",
-      "published": "Fri, 11 Dec 2026 04:52:14 GMT"
     },
     {
       "category": "Mundo",
