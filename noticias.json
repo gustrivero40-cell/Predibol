@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T20:46:55.811484+00:00",
+  "updated": "2026-12-11T22:04:37.326601+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -32,14 +32,6 @@
       "summary": "Los líderes iraníes han advertido a la población de que este invierno será peor debido a los ataques estadounidenses contra sus infraestructuras de gas.",
       "url": "https://www.bbc.com/mundo/articles/c6wy92e1v297o?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 09 Dec 2026 17:09:08 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "Qué se sabe sobre la muerte a golpes de un chef chino en el metro de Nueva York que conmociona a EE.UU.",
-      "summary": "Liang Jie Cai, un chef de 42 años e inmigrante chino, viajaba en metro de regreso a casa después del trabajo cuando tres adolescentes lo atacaron.",
-      "url": "https://www.bbc.com/mundo/articles/c6y4j20gd1vpo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 08 Dec 2026 23:55:55 GMT"
     },
     {
       "category": "Mundo",
@@ -148,10 +140,114 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
+      "title": "Qué debes comer si tomaste alcohol de más y quieres minimizar los síntomas de la resaca",
+      "summary": "El principal consejo es beber menos alcohol si no quieres resaca. Pero en caso que eso sea inevitable, una buena alimentación puede reducir los efectos al día siguiente.",
+      "url": "https://www.bbc.com/mundo/articles/cm20qdev2xqyo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 05 Dec 2026 12:35:55 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
       "title": "\"Tengo 21 años y me diagnosticaron un cáncer incurable en el intestino. Nunca se es demasiado joven para esta enfermedad\"",
       "summary": "Sophie es una de las personas jóvenes, cada vez más numerosas, a las que se les ha diagnosticado cáncer de intestino.",
       "url": "https://www.bbc.com/mundo/articles/c61wr4lr94jwo?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 07 Dec 2026 19:31:19 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "¿Es el final político de Netanyahu? Los momentos clave de la carrera del polémico \"rey Bibi\"",
+      "summary": "Netanyahu deja el poder aún bajo la sombra de los ataques de Hamás del 7 de octubre de 2023.",
+      "url": "https://www.bbc.com/mundo/watch/c64gnj5ez9p1o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 11 Dec 2026 21:47:10 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "'Junior Trindade' es trasladado a una cárcel de máxima seguridad de Brasil por temor a un nuevo intento de rescate",
+      "summary": "La decisión de trasladar a 'Junior Trindade' a una cárcel federal responde a una evaluación de la Policía Penitenciaria, que advirtió que su permanencia en una prisión estatal podía generar disputas entre grupos rivales y representar riesgos para internos y funcionarios, además de la posibilidad de nuevos intentos de rescate",
+      "url": "https://eldeber.com.bo/pais/junior-trindade-trasladado-carcel-maxima-seguridad-brasil-temor-nuevo-intento-rescate_1797025289",
+      "published": "Fri, 11 Dec 2026 21:41:29 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "¡Atención! Este fin de semana el termómetro llegará a los 38°C en Santa Cruz",
+      "summary": "De acuerdo con el pronóstico del señor del clima, se esperan fuertes vientos de dirección norte en todo el departamento",
+      "url": "https://eldeber.com.bo/santa-cruz/atencion-este-fin-semana-termometro-llegara-38-c-santa-cruz_1797025280",
+      "published": "Fri, 11 Dec 2026 21:41:20 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "\"El día que murió la música\": el verdadero significado de \"American Pie\", la críptica canción del fallecido Don McLean",
+      "summary": "La letra de la canción desató una intensa especulación, pero McLean reveló sus secretos hace varios años",
+      "url": "https://www.bbc.com/mundo/articles/cqrkg5dvr1yvo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 11 Dec 2026 21:28:02 GMT"
+    },
+    {
+      "category": "Deportes",
+      "source": "EL DEBER",
+      "title": "Así quedaron los grupos del Mundial femenino de Brasil 2027",
+      "summary": "El sorteo realizado en Río de Janeiro definió el camino de las selecciones que competirán por el título mundial entre el 24 de junio y el 25 de julio.",
+      "url": "https://eldeber.com.bo/deportes/asi-quedaron-grupos-mundial-femenino-brasil-2027_1797024120",
+      "published": "Fri, 11 Dec 2026 21:22:01 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Ministro de Defensa ratifica su respaldo al nuevo comandante en Jefe de las FFAA",
+      "summary": "El ministro destacó la transición ordenada entre el Alto Mando saliente, encabezado por el general Víctor Hugo Balderrama, y las nuevas autoridades militares, como una muestra de madurez e institucionalidad",
+      "url": "https://eldeber.com.bo/pais/ministro-defensa-ratifica-respaldo-nuevo-comandante-jefe-ffaa_1797023819",
+      "published": "Fri, 11 Dec 2026 21:16:59 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Flamengo anuncia al uruguayo Joaquín Papa como su nuevo entrenador",
+      "summary": "El estratega llega procedente de Independiente del Valle de Ecuador y firmó un contrato por dos temporadas con el vigente campeón brasileño.",
+      "url": "https://eldeber.com.bo/deportes/flamengo-anuncia-uruguayo-joaquin-papa-nuevo-entrenador_1797023179",
+      "published": "Fri, 11 Dec 2026 21:06:22 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Viru Viru pone a prueba su respuesta ante accidentes aéreos con un simulacro de emergencia",
+      "summary": "El simulacro recreó un escenario de emergencia lo más cercano posible a un accidente real, con intervención de ambulancias, personal de rescate y estudiantes que representaron a las víctimas",
+      "url": "https://eldeber.com.bo/santa-cruz/viru-viru-pone-prueba-respuesta-accidentes-aereos-simulacro-emergencia_1797022729",
+      "published": "Fri, 11 Dec 2026 20:58:49 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Plantan árboles nativos para crear corredores con belleza florística en la capital cruceña",
+      "summary": "En esta primera etapa se plantaron 32 árboles nativos como los alcornoques, que tienen la característica de florecer cada temporada, creando un espacio paisajístico e ideal para fotografías.",
+      "url": "https://eldeber.com.bo/santa-cruz/plantan-arboles-nativos-crear-corredores-belleza-floristica-capital-crucena_1797022715",
+      "published": "Fri, 11 Dec 2026 20:58:35 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "La Fiscalía abre investigación contra el expresidente Arce por la asonada militar del 2024",
+      "summary": "El fiscal departamental de La Paz, Gabriel Quiroga, confirmó que la investigación responde a una orden judicial emitida tras el proceso penal contra Zúñiga, condenado la semana pasada a 15 años de prisión por su participación en esos hechos",
+      "url": "https://eldeber.com.bo/pais/fiscalia-abre-investigacion-expresidente-arce-asonada-militar-2024_1797022702",
+      "published": "Fri, 11 Dec 2026 20:58:22 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Netflix adquiere los derechos de los Mundiales 2030 y 2034 por casi $us 4.000 millones",
+      "summary": "Según la revista Variety, la plataforma se quedó con los derechos de retransmisión en Estados Unidos y desplazó a la cadena Fox.",
+      "url": "https://eldeber.com.bo/deportes/netflix-adquiere-derechos-mundiales-2030-2034-casi-us-4-000-millones_1797022601",
+      "published": "Fri, 11 Dec 2026 20:56:41 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Carlos Spencer declara ante la Fiscalía como investigado por presunta violencia familiar",
+      "summary": "La denuncia contra el presidente del Consejo de la Magistratura fue presentada el 8 de diciembre por su esposa, quien lo acusa de presuntos episodios de violencia física, psicológica y económica",
+      "url": "https://eldeber.com.bo/santa-cruz/carlos-spencer-declara-fiscalia-investigado-presunta-violencia-familiar_1797021812",
+      "published": "Fri, 11 Dec 2026 20:43:32 GMT"
     },
     {
       "category": "Deportes",
@@ -200,14 +296,6 @@
       "summary": "Este nuevo servicio permitirá ofrecer una mejor atención a los pacientes con cáncer, que podrán gestionar su ficha médica digital a través de la plataforma de salud de la Gobernación.",
       "url": "https://eldeber.com.bo/santa-cruz/hospital-oncologico-pacientes-podran-sacar-ficha-medica-sistema-digital_1797018663",
       "published": "Fri, 11 Dec 2026 19:51:03 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "Benjamin Netanyahu: los momentos clave en la carrera del líder de Israel que más tiempo ha gobernado",
-      "summary": "Netanyahu deja el poder aún bajo la sombra de los ataques de Hamás del 7 de octubre de 2023.",
-      "url": "https://www.bbc.com/mundo/watch/c64gnj5ez9p1o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 11 Dec 2026 19:42:47 GMT"
     },
     {
       "category": "Bolivia",
@@ -260,26 +348,10 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "\"Una auténtica bestia\": ¿está el cambio climático haciendo más fuerte a El Niño?",
+      "title": "\"Un monstruo dopado con esteroides\": cómo el 'super El Niño' más fuerte jamás registrado está cambiando lo que sabemos sobre el clima",
       "summary": "Un fenómeno descomunal, un monstruo en esteroides. ¿Está el cambio climático haciendo más fuerte a El Niño? Expertos lo debaten.",
       "url": "https://www.bbc.com/mundo/articles/cm2klynd5gpdo?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 11 Dec 2026 16:56:34 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "El TSE anunció que se quitará la personería jurídica a partidos que vendan sus siglas o candidaturas",
-      "summary": "La propuesta busca frenar a los “taxipartidos” y establecer sanciones por comercializar espacios políticos. La reforma será presentada ante la Asamblea Legislativa.",
-      "url": "https://eldeber.com.bo/pais/tse-anuncio-quitara-personeria-juridica-partidos-vendan-siglas-candidaturas_1797008044",
-      "published": "Fri, 11 Dec 2026 16:54:24 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "El Inter Miami negocia la renovación de Luis Suárez para 2027",
-      "summary": "El actual contrato de Suárez, quien cumplirá 40 años en enero, expiraba a la conclusión de los 'playoffs' de esta temporada, en los que el equipo de Florida cayó eliminado en la primera ronda.",
-      "url": "https://eldeber.com.bo/deportes/inter-miami-negocia-renovacion-luis-suarez-2027_1797007910",
-      "published": "Fri, 11 Dec 2026 16:51:50 GMT"
     },
     {
       "category": "Bolivia",
@@ -296,38 +368,6 @@
       "summary": "El presidente del Consejo de la Magistratura fue aprehendido en Viru Viru este viernes. Su esposa denunció años de violencia física, psicológica y económica, además de amenazas relacionadas con los cargos que ejerció en el Órgano Judicial.",
       "url": "https://eldeber.com.bo/pais/spencer-fiscalizar-conducta-jueces-enfrentar-denuncia-violencia-domestica_1797007432",
       "published": "Fri, 11 Dec 2026 16:43:52 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "El fallo sobre Óscar Villegas ya está definido y se conocerá antes de Navidad",
-      "summary": "El Tribunal de Ética de la Federación Boliviana de Fútbol resolvió el caso que involucra al entrenador de la selección boliviana y a Ronald Raldes. Marco Moscatelli, titular de esa instancia, explicó que todavía no pueden hacer públicos los resultados por disposiciones de la FIFA y la Conmebol.",
-      "url": "https://eldeber.com.bo/deportes/fallo-oscar-villegas-esta-definido-conocera-antes-navidad_1797007320",
-      "published": "Fri, 11 Dec 2026 16:42:00 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "La ALD denuncia abusos policiales con grúas y alista ley de la Guardia Cruceña",
-      "summary": "El legislador Luis Alberto Ruiz cuestionó el retiro de vehículos de la vía pública por parte de efectivos de Tránsito y denunció la vulneración de competencias municipales. La Asamblea remitirá notas a la Alcaldía y a la Policía.",
-      "url": "https://eldeber.com.bo/pais/ald-denuncia-abusos-policiales-gruas-alista-ley-guardia-crucena_1797005843",
-      "published": "Fri, 11 Dec 2026 16:17:23 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Aprehenden a Carlos Spencer, el presidente del Consejo de la Magistratura",
-      "summary": "El magistrado fue denunciado por presuntos hechos de violencia. La denuncia fue interpuesta en la Fiscalía de Santa Cruz",
-      "url": "https://eldeber.com.bo/santa-cruz/aprehenden-carlos-spencer-presidente-consejo-magistratura_1797005031",
-      "published": "Fri, 11 Dec 2026 16:03:51 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "El vocero presidencial afirma que el IGF afecta a todos y dice que la Asamblea debe definir su eliminación",
-      "summary": "José Luis Gálvez afirmó que las reglas no vienen por cobrarle más impuestos a unos u otros, sino por las reglas claras. El Impuesto a las Grandes Fortunas (IGF)  fue duramente cuestionado por el sector empresarial y actores políticos",
-      "url": "https://eldeber.com.bo/economia/vocero-presidencial-afirma-igf-afecta-todos-dice-asamblea-debe-definir-eliminacion_1797004630",
-      "published": "Fri, 11 Dec 2026 15:57:10 GMT"
     },
     {
       "category": "Mundo",
@@ -348,22 +388,6 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Santa Cruz apunta a una cárcel al estilo de El Salvador: alejada de la ciudad y para reclusos de alta peligrosidad",
-      "summary": "A diferencia de la megacárcel de El Salvador, el proyecto en Santa Cruz tendrá una capacidad limitada, que no superará los 1.000 reclusos, y estará destinado a aislar a personas consideradas de alta peligrosidad.",
-      "url": "https://eldeber.com.bo/santa-cruz/santa-cruz-apunta-carcel-estilo-salvador-alejada-ciudad-reclusos-alta-peligrosidad_1797002902",
-      "published": "Fri, 11 Dec 2026 15:28:22 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Entre insultos y resistencia expulsan al jefe de la facción 'Bala na Cara', condenado en Brasil a 50 años de cárcel",
-      "summary": "Tiago Da Cunha Klengues, fue capturado en Cochabamba y expulsado desde el Aeropuerto Viru Viru, en Santa Cruz, a su país de origen, donde era buscado para cumplir una condena por delitos de organización criminal, lavado de dinero, tráfico de drogas y homicidios",
-      "url": "https://eldeber.com.bo/santa-cruz/insultos-resistencia-expulsan-jefe-faccion-bala-na-cara-condenado-brasil-50-anos-carcel_1797001842",
-      "published": "Fri, 11 Dec 2026 15:10:42 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
       "title": "Qué es la Operación Enjambre, la ofensiva del gobierno de Sheinbaum contra la narcopolítica que ya deja 138 funcionarios arrestados en México",
       "summary": "No es solo que arrestar a la cabeza de la red sea limitado porque queda toda una estructura, sino que, como sostienen otros analistas, los grupos armados siguen operando, ahora sin el aval de las autoridades.",
       "url": "https://eldeber.com.bo/bbc/operacion-enjambre-ofensiva-gobierno-sheinbaum-narcopolitica-deja-138-funcionarios-arrestados-mexico_1797000581",
@@ -376,22 +400,6 @@
       "summary": "Decenas de funcionarios han sido detenidos como parte de la iniciativa del gobierno de Claudia Sheinbaum para romper el nexo corrupto del crimen organizado con autoridades locales en México.",
       "url": "https://www.bbc.com/mundo/articles/c6evrl8vdzkro?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 11 Dec 2026 14:49:35 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Los bloqueos pierden fuerza en Santa Cruz: Cuatro Cañadas y Villa Paraíso levantan sus medidas",
-      "summary": "La Policía reporta cuatro puntos de conflicto, mientras que la ABC todavía registra cinco interrupciones en las carreteras. En Yapacaní, el bloqueo de carreteras se intensificó y hay largas filas de vehículos varados en la ruta.",
-      "url": "https://eldeber.com.bo/santa-cruz/bloqueos-pierden-fuerza-santa-cruz-cuatro-canadas-villa-paraiso-levantan-medidas_1797000503",
-      "published": "Fri, 11 Dec 2026 14:48:23 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Paz cambia la cúpula militar y Ernesto Alfaro jura como comandante general de las FFAA",
-      "summary": "El presidente, en su condición de Capitán General de las Fuerzas Armadas, encabezará la renovación de la cúpula castrense. La nueva conducción tendrá entre sus desafíos el fortalecimiento institucional, la modernización y la defensa de la soberanía nacional.",
-      "url": "https://eldeber.com.bo/pais/paz-cambia-cupula-militar-ernesto-alfaro-jura-comandante-general-ffaa_1797000413",
-      "published": "Fri, 11 Dec 2026 14:46:53 GMT"
     },
     {
       "category": "Bolivia",
@@ -432,14 +440,6 @@
       "summary": "El exjefe militar ha liderado la coalición más diversa de la historia de Israel para sacar a Benjamin Netanyahu del poder. ¿Qué puede cambiar en el país?",
       "url": "https://www.bbc.com/mundo/articles/cr8682vpv2w8o?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 11 Dec 2026 04:52:08 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "Netanyahu promete una \"lucha diaria\" para derribar al nuevo gobierno de Eisenkot en Israel",
-      "summary": "Netanyahu calificó como un \"gobierno de mentiras\" a la coalición de su sucesor y auguró que caerá \"mucho antes de lo que creen\".",
-      "url": "https://www.bbc.com/mundo/articles/c3kgd0n1qv55o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 11 Dec 2026 00:51:00 GMT"
     }
   ]
 }
