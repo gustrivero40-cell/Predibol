@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T23:16:28.096484+00:00",
+  "updated": "2026-12-11T00:39:01.453935+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -100,10 +100,42 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
+      "title": "La FBF aprueba nuevos proyectos y busca solucionar los problemas de transporte aéreo",
+      "summary": "El Congreso Extraordinario de la FBF dejó importantes determinaciones de cara a 2027, entre ellas la construcción de nuevas torres federativas, la entrega de vehículos a los clubes profesionales y la implementación de vuelos chárter para facilitar el traslado de los equipos.",
+      "url": "https://eldeber.com.bo/deportes/fbf-aprueba-nuevos-proyectos-busca-solucionar-problemas-transporte-aereo_1796946743",
+      "published": "Thu, 10 Dec 2026 23:52:23 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Gadi Eisenkot se convierte en el nuevo primer ministro de Israel en reemplazo de Netanyahu tras ganar la votación en el Parlamento",
+      "summary": "La investidura de Eisenkot pone fin al último mandato de Netanyahu, el primer ministro que más tiempo ha permanecido en el poder en Israel.",
+      "url": "https://www.bbc.com/mundo/articles/c5rmg0ewwl11o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 10 Dec 2026 23:51:09 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Barrios Pintudos rescata áreas que permanecían abandonadas",
+      "summary": "La iniciativa permitió además de embellecer y darle otra imagen a áreas abandonadas, generar unidad y solidaridad entre vecinos. El concurso realizó su 12° versión este 2026 después de una larga pausa tras 12 años sin actividades",
+      "url": "https://eldeber.com.bo/santa-cruz/barrios-pintudos-rescata-areas-permanecian-abandonadas_1796945967",
+      "published": "Thu, 10 Dec 2026 23:39:27 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
       "title": "La esposa de Mariaca acude a declarar ante la Fiscalía por el caso ROMA",
       "summary": "La mujer acudió a prestar su declaración informativa en el proceso que también involucra a su marido, Róger Mariaca, ex fiscal General del Estado.",
       "url": "https://eldeber.com.bo/pais/esposa-mariaca-acude-declarar-fiscalia-caso-roma_1796943631",
       "published": "Thu, 10 Dec 2026 23:00:31 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "El millonario chileno que compró el \"vestido de la venganza\" de la princesa Diana de Gales por US$5,8 millones",
+      "summary": "El Museo de la Moda de Santiago de Chile ha sido identificado como el comprador del \"vestido de la venganza\" que lució la princesa Diana de Gales hace tres décadas.",
+      "url": "https://eldeber.com.bo/bbc/millonario-chileno-compro-vestido-venganza-princesa-diana-gales-us-5-8-millones_1796943322",
+      "published": "Thu, 10 Dec 2026 22:55:22 GMT"
     },
     {
       "category": "Mundo",
@@ -138,12 +170,12 @@
       "published": "Thu, 10 Dec 2026 22:33:46 GMT"
     },
     {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "Gadi Eisenkot se convierte en el nuevo primer ministro de Israel en reemplazo de Netanyahu tras ganar la votación en el Parlamento",
-      "summary": "La investidura de Eisenkot pone fin al último mandato de Netanyahu, el primer ministro que más tiempo ha permanecido en el poder en Israel.",
-      "url": "https://www.bbc.com/mundo/articles/c5rmg0ewwl11o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 10 Dec 2026 22:25:51 GMT"
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Atropellan a un niño de 3 años y a su padre en Viacha",
+      "summary": "Un padre y su hijo fueron atropellados mientras transitaban una calle en Viacha. El conductor huyó sin prestar auxilio pero fue aprehendido horas más tarde.",
+      "url": "https://eldeber.com.bo/pais/atropellan-nino-3-anos-padre-viacha_1796941889",
+      "published": "Thu, 10 Dec 2026 22:31:29 GMT"
     },
     {
       "category": "Bolivia",
@@ -228,22 +260,6 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Filas kilométricas de vehículos varados por el bloqueo en Yapacaní",
-      "summary": "Los transportistas lamentan los perjuicios ocasionados por la medida de presión, debido a que muchos tenían como destino diferentes departamentos del país",
-      "url": "https://eldeber.com.bo/santa-cruz/filas-kilometricas-vehiculos-varados-bloqueo-yapacani_1796937521",
-      "published": "Thu, 10 Dec 2026 21:18:41 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Barrios 'Pintudos': hay 15 preseleccionados para la recta final",
-      "summary": "El concurso se encuentra en su etapa final y pronto presentará la lista de los ganadores en sus cuatro categorías",
-      "url": "https://eldeber.com.bo/santa-cruz/barrios-pintudos-hay-15-preseleccionados-recta-final_1796936311",
-      "published": "Thu, 10 Dec 2026 20:58:31 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
       "title": "Gadi Eisenkot reemplaza a Netanyahu como primer ministro de Israel tras ganar la votación en el Parlamento",
       "summary": "El exjefe del Ejército israelí Gadi Eisenkot juró este jueves el cargo de primer ministro de Israel después de que la Knéset aprobara en votación su gobierno en minoría",
       "url": "https://eldeber.com.bo/bbc/gadi-eisenkot-reemplaza-netanyahu-primer-ministro-israel-ganar-votacion-parlamento_1796936142",
@@ -252,18 +268,10 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Dictan detención preventiva para los implicados en el intento fallido de liberación de Junior Trindade",
-      "summary": "Los detenidos serán derivados a diferentes centro penitenciarios, porque se trataba de una organización criminal que puede reagruparse, argumentaron desde el Ministerio Público",
-      "url": "https://eldeber.com.bo/santa-cruz/dictan-detencion-preventiva-implicados-intento-fallido-liberacion-junior-trindade_1796935659",
-      "published": "Thu, 10 Dec 2026 20:47:39 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Persisten los trabajos para cerrar el boquete en el municipio de San Pedro y reencauzar el río Piraí",
-      "summary": "",
-      "url": "https://eldeber.com.bo/santa-cruz/persisten-trabajos-cerrar-boquete-municipio-san-pedro-reencauzar-rio-pirai_1796935281",
-      "published": "Thu, 10 Dec 2026 20:43:44 GMT"
+      "title": "Quién es Gadi Eisenkot, el general retirado que perdió un hijo en Gaza y ahora releva a Netanyahu como primer ministro de Israel",
+      "summary": "Gadi Eisenkot ha sido descrito como un \"no político\", un general que había tenido una carrera militar al lado de Benjamin Netanyahu hasta hace poco, y que ahora sucede en el cargo al poderoso primer ministro de Israel",
+      "url": "https://eldeber.com.bo/bbc/quien-gadi-eisenkot-general-retirado-perdio-hijo-gaza-ahora-releva-netanyahu-primer-ministro-israel_1796935674",
+      "published": "Thu, 10 Dec 2026 20:47:54 GMT"
     },
     {
       "category": "Mundo",
@@ -276,50 +284,10 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Cívicos de Yacuiba respaldan elección de directorio del Comité Pro Intereses de Tarija",
-      "summary": "El dirigente cívico dijo que el evento cumplió estatutariamente por la conformación de la Comisión de Poderes y del Presidium que encabezó el expresidente cívico, Adrián Ávila",
-      "url": "https://eldeber.com.bo/pais/civicos-yacuiba-respaldan-eleccion-directorio-comite-pro-intereses-tarija_1796934326",
-      "published": "Thu, 10 Dec 2026 20:25:32 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Tarija será protagonista del automovilismo sudamericano en 2027",
-      "summary": "La competencia se disputará del 15 al 18 de julio y reunirá en territorio tarijeño a pilotos de distintos países. Bolivia será la cuarta parada de un campeonato que recorrerá seis naciones en 2027.",
-      "url": "https://eldeber.com.bo/deportes/tarija-sera-protagonista-automovilismo-sudamericano-2027_1796933717",
-      "published": "Thu, 10 Dec 2026 20:15:17 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Ley de Inversiones: \"Más bolivianos siguiendo la sesión por internet que diputados presentes en sala\", dice la Cainco",
-      "summary": "Durante el debate por la Ley de Inversiones, varios diputados abandonaron momentáneamente la sala y pusieron en riesgo el cuórum. La norma fue aprobada en grande, pero aún está pendiente su tratamiento en detalle.",
-      "url": "https://eldeber.com.bo/pais/ley-inversiones-bolivianos-siguiendo-sesion-internet-diputados-presentes-sala-dice-cainco_1796933449",
-      "published": "Thu, 10 Dec 2026 20:10:49 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Solicitan que los siete implicados en el intento de rescate de ‘Junior Trindade’ vayan a diferentes cárceles",
-      "summary": "La Fiscalía solicitó 180 días de detención preventiva para los cinco brasileños y dos bolivianos investigados por el ataque armado en la clínica Las Américas.",
-      "url": "https://eldeber.com.bo/santa-cruz/solicitan-siete-implicados-intento-rescate-junior-trindade-vayan-diferentes-carceles_1796933274",
-      "published": "Thu, 10 Dec 2026 20:07:54 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
       "title": "Aseguradora Fortaleza impulsa campaña solidaria de recolección de tapitas durante el Carnaval cruceño",
       "summary": "La iniciativa, desarrollada junto a la fundación “Tapitas x los Chicos”, habilitará puntos de acopio en diferentes actividades carnavaleras para reunir tapitas plásticas en beneficio de los pacientes del Oncológico",
       "url": "https://eldeber.com.bo/te-puede-interesar/aseguradora-fortaleza-impulsa-campana-solidaria-recoleccion-tapitas-carnaval-cruceno_1796932133",
       "published": "Thu, 10 Dec 2026 19:48:53 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Un show de Truman real: el cómico danés al que le gastaron una elaborada broma en TV con casi 150 personas",
-      "summary": "Un danés que, sin saberlo, participó en un programa de televisión que recibió el apodo de \"El show de Truman de la vida real\" dijo que la experiencia lo dejó enojado y necesitado de ayuda profesional.",
-      "url": "https://eldeber.com.bo/bbc/show-truman-real-comico-danes-le-gastaron-elaborada-broma-tv-casi-150-personas_1796926907",
-      "published": "Thu, 10 Dec 2026 18:21:47 GMT"
     },
     {
       "category": "Mundo",
@@ -344,14 +312,6 @@
       "summary": "En su maratoniana intervención televisiva anual, el líder ruso prometió continuar la guerra hasta lograr la victoria.",
       "url": "https://www.bbc.com/mundo/articles/c5x2wdxm0mkdo?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 10 Dec 2026 17:38:37 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "\"Con este costo de vida nuestro sueldo es irrisorio\": la profunda crisis que enfrentan los docentes e investigadores de las universidades argentinas por las medidas de Milei",
-      "summary": "\"Yo vivo para pagar el alquiler\", dice Carolina Leal, profesora de Diseño Gráfico en la Universidad de Buenos Aires (UBA), desde el apartamento que renta en la capital argentina.",
-      "url": "https://eldeber.com.bo/bbc/este-costo-vida-nuestro-sueldo-irrisorio-profunda-crisis-enfrentan-docentes-investigadores-universidades-argentinas-medidas-milei_1796905749",
-      "published": "Thu, 10 Dec 2026 12:29:09 GMT"
     },
     {
       "category": "Mundo",
@@ -432,6 +392,46 @@
       "summary": "¿Podría un agente de IA hacerme sentir como un maestro zen de la administración de mi vida? Durante un mes, le di acceso a mi tecnología y mis datos para ver qué sucedía.",
       "url": "https://www.bbc.com/mundo/articles/c3x29r1750rxo?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 07 Dec 2026 10:37:46 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Zeballos y Arias se clasifican a las semifinales de dobles del La Paz Open",
+      "summary": "Ganaron las dos primeras rondas del torneo por parejas y están a la espera de conocer a sus siguientes contrincantes del certamen profesional",
+      "url": "https://eldeber.com.bo/deportes/zeballos-arias-clasifican-semifinales-dobles-paz-open_1796948564",
+      "published": "Fri, 11 Dec 2026 00:22:44 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Diputados aprueban en grande y en detalle el proyecto de ley de inversiones",
+      "summary": "La Comisión de Planificación, Política Económica y Finanzas de la Cámara de Diputados aprobó el proyecto de Ley de Inversiones en grande y en detalle, para remitirla al pleno",
+      "url": "https://eldeber.com.bo/pais/diputados-aprueban-grande-detalle-ley-inversiones_1796948542",
+      "published": "Fri, 11 Dec 2026 00:22:22 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Bolivia reconoce caso de desaparición durante la dictadura de 1980 y promete resolverlo",
+      "summary": "El acto de reconocimiento se realizó en el Parlamento, con la presencia del canciller boliviano, Héctor Huanca; el procurador del Estado, Hugo León, representantes del Ministerio de Defensa y familiares del desaparecido",
+      "url": "https://eldeber.com.bo/pais/bolivia-reconoce-caso-desaparicion-dictadura-1980-promete-resolverlo_1796948174",
+      "published": "Fri, 11 Dec 2026 00:16:14 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Europa League: una jornada de goleadas, sorpresas y cambios en la clasificación",
+      "summary": "Juventus asumió el liderato tras golear al Hapoel Beer-Sheva, mientras que Bournemouth perdió su invicto y Milan, Benfica y Bayer Leverkusen consiguieron importantes victorias.",
+      "url": "https://eldeber.com.bo/deportes/europa-league-jornada-goleadas-sorpresas-cambios-clasificacion_1796947867",
+      "published": "Fri, 11 Dec 2026 00:11:07 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Caso ROMA: Suspenden la declaración de la esposa de Mariaca y ella sostiene que es \"inocente\"",
+      "summary": "“Ella se declara absolutamente inocente”, sostuvo su abogado defensor, Jerjes Justiniano. El jurista también expresó su preocupación por el estado de salud del exfiscal general del Estado y cuestionó que se pretenda involucrar a su familia en la investigación por el denominado caso 'Roma'.",
+      "url": "https://eldeber.com.bo/pais/caso-roma-suspenden-declaracion-esposa-mariaca-ella-sostiene-inocente_1796947381",
+      "published": "Fri, 11 Dec 2026 00:03:01 GMT"
     },
     {
       "category": "Mundo",
