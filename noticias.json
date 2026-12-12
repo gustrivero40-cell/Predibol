@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T13:12:35.779177+00:00",
+  "updated": "2026-12-12T14:45:15.876288+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -116,6 +116,54 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
+      "title": "A no perderse la lluvia de estrellas fugaces",
+      "summary": "Para verlas hay que buscar un lugar alejado de las luces de la ciudad o del alumbrado público y tumbarse en el suelo boca arriba",
+      "url": "https://eldeber.com.bo/mundo/no-perderse-lluvia-estrellas-fugaces_1797086097",
+      "published": "Sat, 12 Dec 2026 14:34:57 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Senadores, empleo en Bolivia o fuera de Bolivia: ustedes deciden",
+      "summary": "Eliminar el Impuesto a las Grandes Fortunas no es defender a los ricos. Es darle coherencia a una ley que busca inversión y empleo.",
+      "url": "https://eldeber.com.bo/opinion/senadores-empleo-bolivia-fuera-bolivia-ustedes-deciden_1797085007",
+      "published": "Sat, 12 Dec 2026 14:16:47 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Presidir Bolivia o construir Estado: el desafío de una política exterior",
+      "summary": "",
+      "url": "https://eldeber.com.bo/opinion/presidir-bolivia-construir-estado-desafio-politica-exterior_1797084777",
+      "published": "Sat, 12 Dec 2026 14:12:57 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "\"Es una catástrofe\": una serie de explosiones en una fábrica en Serbia deja 11 muertos y más de 1.600 heridos",
+      "summary": "Las autoridades han evacuado a decenas de personas que viven cerca del complejo industrial Prva Iskra, especializado en la producción de explosivos.",
+      "url": "https://www.bbc.com/mundo/articles/c64gnd8d8kdlo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 12 Dec 2026 14:01:29 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Bolivia firma la Convención de la ONU contra la ciberdelincuencia",
+      "summary": "El tratado establece mecanismos de cooperación internacional para investigar delitos informáticos, intercambiar pruebas electrónicas y perseguir conductas como el fraude en línea y el acceso ilícito a sistemas informáticos",
+      "url": "https://eldeber.com.bo/economia/bolivia-firma-convencion-onu-ciberdelincuencia_1797082513",
+      "published": "Sat, 12 Dec 2026 13:35:13 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Aprehenden a 5 personas tras desbloqueo en Yapacaní y las trasladan a Montero",
+      "summary": "Los acusados fueron trasladados por seguridad hasta dependencias policiales de Montero, a la espera de su imputación y su audiencia de medidas cautelares. La ruta a Cochabamba se encuentra expedita",
+      "url": "https://eldeber.com.bo/santa-cruz/aprehenden-5-personas-desbloqueo-yapacani-trasladan-montero_1797080162",
+      "published": "Sat, 12 Dec 2026 12:56:02 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
       "title": "Tras desbloqueo en Yapacaní, Guarayos y San Julián anuncian cuartos intermedios y se despejan las rutas",
       "summary": "La Policía intervino en Yapacaní durante la madrugada y los campesinos de Guarayos levantaron los bloqueos en El Puente y Cerro Grande a las 08:00 de este sábado. En San Julián se anunció un cuarto intermedio, aunque se esperaba la comunicación oficial de la dirigencia. Las medidas de presión exigían la abrogación del DS 5716 y, en el caso de San Julián, también la renuncia del",
       "url": "https://eldeber.com.bo/economia/desbloqueo-yapacani-guarayos-san-julian-anuncian-cuartos-intermedios-despejan-rutas_1797079817",
@@ -136,14 +184,6 @@
       "summary": "Un antiguo instrumento de navegación marítima ha resultado ser una alternativa para los astronautas en sus misiones cada vez más lejanas y peligrosas.",
       "url": "https://www.bbc.com/mundo/articles/cr50vzm6e3no?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 12 Dec 2026 11:39:31 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "Una \"aterradora\" explosión en una fábrica de explosivos deja varios muertos y más de 1.000 heridos en Serbia",
-      "summary": "Las autoridades han evacuado a decenas de personas que viven cerca del complejo industrial Prva Iskra, especializado en la producción de explosivos.",
-      "url": "https://www.bbc.com/mundo/articles/c64gnd8d8kdlo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 12 Dec 2026 11:23:32 GMT"
     },
     {
       "category": "Bolivia",
@@ -168,6 +208,46 @@
       "summary": "La doctora italiana Giana Monami se dedica a aplicar la ciencia para poner a prueba las afirmaciones de curaciones instantáneas, inexplicables y permanentes.",
       "url": "https://www.bbc.com/mundo/articles/c539gd1dddj3o?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 12 Dec 2026 10:14:22 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Una serie de explosiones en una fábrica de explosivos cerca de Belgrado, capital de Serbia, deja al menos 700 heridos",
+      "summary": "Las detonaciones comenzaron poco después de las 02:00 GMT en la fábrica Prva Iskra, en Baric, una localidad de unos 6.600 habitantes situada a unos 30 kilómetros al suroeste de Belgrado.",
+      "url": "https://eldeber.com.bo/bbc/serie-explosiones-fabrica-explosivos-cerca-belgrado-capital-serbia-deja-menos-700-heridos_1797066250",
+      "published": "Sat, 12 Dec 2026 09:04:10 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "La continuidad de Paulucci divide a la dirigencia de Blooming",
+      "summary": "La dirigencia celeste todavía no tomó una decisión sobre el futuro del entrenador argentino. Hay opiniones divididas dentro del directorio, aunque en las últimas horas comenzó a tomar fuerza la posibilidad de que continúe al frente del equipo, pese a los resultados negativos.",
+      "url": "https://eldeber.com.bo/deportes/continuidad-paulucci-divide-dirigencia-blooming_1797054852",
+      "published": "Sat, 12 Dec 2026 05:54:12 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "\"Hay otros responsables\": Paulucci responde tras el fracaso de Blooming",
+      "summary": "El entrenador argentino fue cuestionado por un periodista tras la derrota por 2-1 ante Aurora, en Cochabamba. Paulucci reconoció que los resultados no fueron buenos, asumió la responsabilidad por las 10 fechas que dirigió y apuntó a otros responsables por lo sucedido durante la temporada.",
+      "url": "https://eldeber.com.bo/deportes/hay-otros-responsables-paulucci-responde-fracaso-blooming_1797054760",
+      "published": "Sat, 12 Dec 2026 05:52:40 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Florentín explica por qué publicó y eliminó su mensaje de despedida de Oriente Petrolero",
+      "summary": "El entrenador paraguayo habló en conferencia de prensa después de dirigir su último partido al frente del equipo albiverde, que venció por 2-1 a Real Oruro. También se refirió a una posible renovación y a la situación institucional que atraviesa el club.",
+      "url": "https://eldeber.com.bo/deportes/florentin-explica-publico-elimino-mensaje-despedida-oriente-petrolero_1797054666",
+      "published": "Sat, 12 Dec 2026 05:51:06 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Florentín revela las condiciones que puso para renovar con Oriente Petrolero",
+      "summary": "El entrenador paraguayo, que se despidió del plantel albiverde tras el triunfo por 2-1 ante Real Oruro, habló sobre las exigencias que había planteado a la dirigencia para continuar al frente del equipo. Su futuro todavía es incierto.",
+      "url": "https://eldeber.com.bo/deportes/florentin-revela-condiciones-puso-renovar-oriente-petrolero_1797054566",
+      "published": "Sat, 12 Dec 2026 05:49:26 GMT"
     },
     {
       "category": "Bolivia",
@@ -236,14 +316,6 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Habilitan tramos hacia la ruta a los valles cruceños tras restauración de vías",
-      "summary": "Los tramos revitalizados comprenden las zonas Vallegrande – Mataral, a la altura del ingreso a Moro Moro y el sector de Petacas del subtramo Bermejo – La Angostura. Piden a los conductores transitar con precaución",
-      "url": "https://eldeber.com.bo/santa-cruz/habilitan-tramos-ruta-valles-crucenos-restauracion-vias_1797040232",
-      "published": "Sat, 12 Dec 2026 01:50:32 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
       "title": "La economía más allá de las matemáticas: una reflexión para entender Bolivia",
       "summary": "",
       "url": "https://eldeber.com.bo/opinion/economia-alla-matematicas-reflexion-entender-bolivia_1797040194",
@@ -274,84 +346,12 @@
       "published": "Sat, 12 Dec 2026 01:38:33 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Tarija: CAF aprueba financiamiento de hasta $us 125,6 millones para proyecto de riego San Jacinto",
-      "summary": "Tras la aprobación del financiamiento por parte del organismo internacional, el Órgano Ejecutivo remitirá la operación a consideración de la Asamblea Legislativa Plurinacional para su correspondiente tratamiento, informó la cartera de Estado",
-      "url": "https://eldeber.com.bo/pais/tarija-caf-aprueba-financiamiento-us-125-6-millones-proyecto-riego-san-jacinto_1797039371",
-      "published": "Sat, 12 Dec 2026 01:36:24 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Una bacteria del altiplano triplica el rendimiento de la quinua frente a la sequía",
-      "summary": "El hallazgo corresponde a Virginia Gonzales Mamani, investigadora del Instituto de Investigaciones Fármaco Bioquímicas (IIFB) de la UMSA",
-      "url": "https://eldeber.com.bo/economia/bacteria-altiplano-triplica-rendimiento-quinua-frente-sequia_1797039006",
-      "published": "Sat, 12 Dec 2026 01:30:06 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "Esta psiquiatra condenada por asesinato escapó de prisión haciéndose pasar por su hija... después desapareció",
       "summary": "Jessica Lancini cumplía una condena de 30 años de prisión cerca de Bruselas por el asesinato de su marido en 2019.",
       "url": "https://www.bbc.com/mundo/articles/cqn0dnyk44x8o?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 12 Dec 2026 01:23:38 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Detectan explotación ilegal y avasallamiento en dos áreas mineras de Tupiza",
-      "summary": "La actividad, presuntamente dedicada a la extracción de zinc, se desarrollaba en dos áreas mineras con derechos otorgados y titulares registrados, de acuerdo con un reporte de la AJAM",
-      "url": "https://eldeber.com.bo/economia/detectan-explotacion-ilegal-avasallamiento-dos-areas-mineras-tupiza_1797038356",
-      "published": "Sat, 12 Dec 2026 01:19:16 GMT"
-    },
-    {
-      "category": "Deportes",
-      "source": "EL DEBER",
-      "title": "Senado aprueba en grande y en detalle el proceso de selección del nuevo Fiscal General del Estado",
-      "summary": "Cerca de las 22:00 la Cámara de Senadores aprobó en detalle la normativa que viabilizará la selección del nuevo Fiscal General del Estado. Se debe aclarar que el documento será remitido a los diputados para su tratamiento",
-      "url": "https://eldeber.com.bo/pais/senado-aprueba-grande-detalle-proceso-seleccion-nuevo-fiscal-general-estado_1797038133",
-      "published": "Sat, 12 Dec 2026 01:15:33 GMT"
-    },
-    {
-      "category": "Deportes",
-      "source": "EL DEBER",
-      "title": "Guabirá dio el golpe en La Paz y cerró el torneo con una victoria ante The Strongest",
-      "summary": "El equipo azucarero se impuso por 2-1 en el estadio Hernando Siles, por la última fecha del campeonato todos contra todos. El Tigre terminó tercero, mientras que el cuadro montereño aseguró su clasificación a la Copa Sudamericana.",
-      "url": "https://eldeber.com.bo/deportes/guabira-dio-golpe-paz-cerro-torneo-victoria-the-strongest_1797037893",
-      "published": "Sat, 12 Dec 2026 01:11:33 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Banco Unión destaca la seguridad de sus plataformas y llama a prevenir fraudes digitales",
-      "summary": "La entidad bancaria aseguró que no existen evidencias técnicas de una vulneración de su infraestructura tecnológica relacionada con los casos reportados y destacó las acciones que implementa para prevenir fraudes y proteger los recursos de sus clientes",
-      "url": "https://eldeber.com.bo/economia/banco-union-destaca-seguridad-plataformas-llama-prevenir-fraudes-digitales_1797037804",
-      "published": "Sat, 12 Dec 2026 01:10:04 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Bloqueos: ANH instruye a YPFB tomar medidas urgentes para evitar el desabastecimiento de combustible en Beni y Santa Cruz",
-      "summary": "La instructiva fue derivada a la estatal petrolera ante la amenaza de un posible desabastecimiento en ambos departamentos a causa de los bloqueos",
-      "url": "https://eldeber.com.bo/economia/bloqueos-anh-instruye-ypfb-tomar-medidas-urgentes-evitar-desabastecimiento-combustible-beni-santa-cruz_1797036820",
-      "published": "Sat, 12 Dec 2026 00:53:40 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Blooming termina el año con derrota y muchas cuentas pendientes",
-      "summary": "Sin premio internacional y con problemas económicos por resolver, la Academia cruceña cerró su participación en el campeonato con una caída por 2-1 ante Aurora.",
-      "url": "https://eldeber.com.bo/deportes/blooming-termina-ano-derrota-muchas-cuentas-pendientes_1797036217",
-      "published": "Sat, 12 Dec 2026 00:43:37 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Cainco celebra avance con la ley de inversiones y espera que Senado corrija “la distorsión” del IGF",
-      "summary": "El gerente de Relaciones señaló que el Impuesto a las Grandes Fortunas afectará a todos los trabajadores, debido a que la falta de inversión extranjera directa limita la generación de fuentes de empleo",
-      "url": "https://eldeber.com.bo/economia/cainco-celebra-avance-ley-inversiones-espera-senado-corrija-distorsion-igf_1797035821",
-      "published": "Sat, 12 Dec 2026 00:37:01 GMT"
     },
     {
       "category": "Mundo",
