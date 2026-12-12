@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T17:33:45.448536+00:00",
+  "updated": "2026-12-12T19:04:23.414833+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -106,6 +106,30 @@
       "published": "Thu, 10 Dec 2026 01:11:46 GMT"
     },
     {
+      "category": "Deportes",
+      "source": "EL DEBER",
+      "title": "Cristiano Ronaldo marca su gol 989 y se acerca a los mil tantos",
+      "summary": "El astro portugués anotó en la victoria por 2-1 del Al Nassr ante Al Shabab y quedó a solo 11 goles de alcanzar la histórica cifra.",
+      "url": "https://eldeber.com.bo/deportes/cristiano-ronaldo-marca-gol-989-acerca-mil-tantos_1797102083",
+      "published": "Sat, 12 Dec 2026 19:01:23 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "\"Es una catástrofe\": 11 muertos y más de 1.800 heridos tras explosión en fábrica de explosivos en Serbia",
+      "summary": "Las autoridades han evacuado a decenas de personas que viven cerca del complejo industrial Prva Iskra, especializado en la producción de explosivos.",
+      "url": "https://www.bbc.com/mundo/articles/c64gnd8d8kdlo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 12 Dec 2026 18:52:58 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Abogado de Carlos Spencer presenta acción de libertad y denuncia vulneración de sus derechos",
+      "summary": "La juez cautelar Carla Lorena Áñez ya fijó la audiencia para las 16:00 de este sábado, pero según se conoció primero tendrá que resolverse la acción de libertad",
+      "url": "https://eldeber.com.bo/santa-cruz/abogado-carlos-spencer-presenta-accion-libertad-denuncia-vulneracion-derechos_1797099017",
+      "published": "Sat, 12 Dec 2026 18:10:17 GMT"
+    },
+    {
       "category": "Bolivia",
       "source": "EL DEBER",
       "title": "Encuentro por la patria: Gobierno reconoce desafíos pendientes y fija prioridades para 2027",
@@ -202,14 +226,6 @@
       "published": "Sat, 12 Dec 2026 14:12:57 GMT"
     },
     {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "\"Es una catástrofe\": una serie de explosiones en una fábrica en Serbia deja 11 muertos y más de 1.600 heridos",
-      "summary": "Las autoridades han evacuado a decenas de personas que viven cerca del complejo industrial Prva Iskra, especializado en la producción de explosivos.",
-      "url": "https://www.bbc.com/mundo/articles/c64gnd8d8kdlo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 12 Dec 2026 14:01:29 GMT"
-    },
-    {
       "category": "Bolivia",
       "source": "EL DEBER",
       "title": "Bolivia firma la Convención de la ONU contra la ciberdelincuencia",
@@ -264,14 +280,6 @@
       "summary": "Un antiguo instrumento de navegación marítima ha resultado ser una alternativa para los astronautas en sus misiones cada vez más lejanas y peligrosas.",
       "url": "https://www.bbc.com/mundo/articles/cr50vzm6e3no?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 12 Dec 2026 11:39:31 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Giana Monami, la doctora que examina científicamente los milagros del santuario de Lourdes",
-      "summary": "La médica y farmacéutica italiana, con una sólida trayectoria en investigación oncológica y medicina interna, desempeña ahora una labor única en el mundo; una en la que la gente acude a ella cuando se cura, no cuando se enferma.",
-      "url": "https://eldeber.com.bo/bbc/giana-monami-doctora-examina-cientificamente-milagros-santuario-lourdes_1797070467",
-      "published": "Sat, 12 Dec 2026 10:14:27 GMT"
     },
     {
       "category": "Mundo",
@@ -336,14 +344,6 @@
       "summary": "Después de décadas en la política, el lema \"no renunciamos, luchamos\" sigue definiendo su espíritu de la época, escribe el corresponsal jefe internacional de la BBC.",
       "url": "https://www.bbc.com/mundo/articles/cmjeqgeyx5l7o?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 12 Dec 2026 04:44:06 GMT"
-    },
-    {
-      "category": "Deportes",
-      "source": "EL DEBER",
-      "title": "TSJ pide informes sobre viajes de Rómer Saucedo, incluyendo uno a México, durante el Mundial",
-      "summary": "La magistrada Miriam Rosell solicitó investigar los desplazamientos al exterior del ex presidente del TSJ. Entre los viajes identificados figuran destinos como México, España y Brasil; uno de ellos habría sido realizado junto a Quezada, quien declaró que Saucedo le habló de un supuesto negocio internacional de tráfico de marihuana",
-      "url": "https://eldeber.com.bo/pais/tsj-pide-informes-viajes-romer-saucedo-revelarse-visita-mexico-junto-aldo-quezada_1797043220",
-      "published": "Sat, 12 Dec 2026 02:40:20 GMT"
     },
     {
       "category": "Mundo",
