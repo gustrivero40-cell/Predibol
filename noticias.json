@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T23:36:12.778942+00:00",
+  "updated": "2026-12-12T01:27:59.312909+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -138,12 +138,92 @@
       "published": "Thu, 10 Dec 2026 01:11:46 GMT"
     },
     {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Detectan explotación ilegal y avasallamiento en dos áreas mineras de Tupiza",
+      "summary": "La actividad, presuntamente dedicada a la extracción de zinc, se desarrollaba en dos áreas mineras con derechos otorgados y titulares registrados, de acuerdo con un reporte de la AJAM",
+      "url": "https://eldeber.com.bo/economia/detectan-explotacion-ilegal-avasallamiento-dos-areas-mineras-tupiza_1797038356",
+      "published": "Sat, 12 Dec 2026 01:19:16 GMT"
+    },
+    {
+      "category": "Deportes",
+      "source": "EL DEBER",
+      "title": "Guabirá dio el golpe en La Paz y cerró el torneo con una victoria ante The Strongest",
+      "summary": "El equipo azucarero se impuso por 2-1 en el estadio Hernando Siles, por la última fecha del campeonato todos contra todos. El Tigre terminó tercero, mientras que el cuadro montereño aseguró su clasificación a la Copa Sudamericana.",
+      "url": "https://eldeber.com.bo/deportes/guabira-dio-golpe-paz-cerro-torneo-victoria-the-strongest_1797037893",
+      "published": "Sat, 12 Dec 2026 01:11:33 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Banco Unión destaca la seguridad de sus plataformas y llama a prevenir fraudes digitales",
+      "summary": "La entidad bancaria aseguró que no existen evidencias técnicas de una vulneración de su infraestructura tecnológica relacionada con los casos reportados y destacó las acciones que implementa para prevenir fraudes y proteger los recursos de sus clientes",
+      "url": "https://eldeber.com.bo/economia/banco-union-destaca-seguridad-plataformas-llama-prevenir-fraudes-digitales_1797037804",
+      "published": "Sat, 12 Dec 2026 01:10:04 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Bloqueos: ANH instruye a YPFB tomar medidas urgentes para evitar el desabastecimiento de combustible en Beni y Santa Cruz",
+      "summary": "La instructiva fue derivada a la estatal petrolera ante la amenaza de un posible desabastecimiento en ambos departamentos a causa de los bloqueos",
+      "url": "https://eldeber.com.bo/economia/bloqueos-anh-instruye-ypfb-tomar-medidas-urgentes-evitar-desabastecimiento-combustible-beni-santa-cruz_1797036820",
+      "published": "Sat, 12 Dec 2026 00:53:40 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Blooming termina el año con derrota y muchas cuentas pendientes",
+      "summary": "Sin premio internacional y con problemas económicos por resolver, la Academia cruceña cerró su participación en el campeonato con una caída por 2-1 ante Aurora.",
+      "url": "https://eldeber.com.bo/deportes/blooming-termina-ano-derrota-muchas-cuentas-pendientes_1797036217",
+      "published": "Sat, 12 Dec 2026 00:43:37 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Cainco celebra avance con la ley de inversiones y espera que Senado corrija “la distorsión” del IGF",
+      "summary": "El gerente de Relaciones señaló que el Impuesto a las Grandes Fortunas afectará a todos los trabajadores, debido a que la falta de inversión extranjera directa limita la generación de fuentes de empleo",
+      "url": "https://eldeber.com.bo/economia/cainco-celebra-avance-ley-inversiones-espera-senado-corrija-distorsion-igf_1797035821",
+      "published": "Sat, 12 Dec 2026 00:37:01 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Caso ROMA: aprehenden al exabogado de Sebastián Marset tras declarar en La Paz",
+      "summary": "Roberto Arana Suárez fue aprehendido este viernes luego de prestar su declaración ante la Fiscalía por sus presuntos vínculos con el exfiscal Róger Mariaca. El jurista ya había sido detenido en 2023, cuando fue señalado de ser el ‘tercer hombre al mando’ de la organización de Marset",
+      "url": "https://eldeber.com.bo/pais/caso-roma-aprehenden-exabogado-sebastian-marset-declarar-paz_1797035302",
+      "published": "Sat, 12 Dec 2026 00:28:22 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Putin advierte a Trump que responderá con firmeza si Ucrania ataca a Kaliningrado",
+      "summary": "\"Subrayo que en caso de que surja una amenaza real para la región de Kaliningrado por el uso de aparatos no tripulados ucranianos, se adoptarán las medidas de respuesta más duras y también se darán los pasos necesarios para la defensa de ese territorio\", dijo Yuri Ushakov, asesor presidencial para política internacional, durante una rueda de prensa telefónica.",
+      "url": "https://eldeber.com.bo/mundo/putin-advierte-trump-respondera-firmeza-si-ucrania-ataca-kaliningrado_1797035095",
+      "published": "Sat, 12 Dec 2026 00:24:55 GMT"
+    },
+    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "\"Tengo 21 años y me diagnosticaron un cáncer incurable en el intestino. Nunca se es demasiado joven para esta enfermedad\"",
       "summary": "Sophie es una de las personas jóvenes, cada vez más numerosas, a las que se les ha diagnosticado cáncer de intestino.",
       "url": "https://www.bbc.com/mundo/articles/c61wr4lr94jwo?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 07 Dec 2026 19:31:19 GMT"
+    },
+    {
+      "category": "Deportes",
+      "source": "EL DEBER",
+      "title": "Nuevo Fiscal General: Senadores retoman el tratamiento del proceso de selección",
+      "summary": "Casi una hora después, los miembros de la  Cámara Alta retoman el tratamiento de la normativa para la selección del nuevo Fiscal General del Estado",
+      "url": "https://eldeber.com.bo/pais/nuevo-fiscal-general-senadores-retoman-tratamiento-proceso-seleccion_1797033481",
+      "published": "Fri, 11 Dec 2026 23:58:01 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Terminal Bimodal: Policía refuerza controles ante la alta afluencia de viajeros",
+      "summary": "Los efectivos ampliaron sus horarios en diferentes puestos de la terminal, para atender hechos delictivos que se puedan suscitar.",
+      "url": "https://eldeber.com.bo/santa-cruz/terminal-bimodal-policia-refuerza-controles-alta-afluencia-viajeros_1797032744",
+      "published": "Fri, 11 Dec 2026 23:45:44 GMT"
     },
     {
       "category": "Bolivia",
@@ -164,7 +244,7 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Senadores entran en cuarto intermedio en el tratamiento de la elección de un nuevo fiscal General del Estado",
+      "title": "Senadores entran en cuarto intermedio en el tratamiento del proceso de elección de un nuevo fiscal General del Estado",
       "summary": "El tratamiento en detalle de la normativa, hasta el momento, ha dado luz verde para que en el plazo de 90 días la comisión especial de la Asamblea Legislativa Plurinacional (ALP) lleve adelante el proceso del nuevo Fiscal General del Estado",
       "url": "https://eldeber.com.bo/pais/senadores-entran-cuatro-intermedio-tratamiento-eleccion-nuevo-fiscal-general-estado_1797030499",
       "published": "Fri, 11 Dec 2026 23:08:19 GMT"
@@ -275,70 +355,6 @@
     },
     {
       "category": "Deportes",
-      "source": "EL DEBER",
-      "title": "Así quedaron los grupos del Mundial femenino de Brasil 2027",
-      "summary": "El sorteo realizado en Río de Janeiro definió el camino de las selecciones que competirán por el título mundial entre el 24 de junio y el 25 de julio.",
-      "url": "https://eldeber.com.bo/deportes/asi-quedaron-grupos-mundial-femenino-brasil-2027_1797024120",
-      "published": "Fri, 11 Dec 2026 21:22:01 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Ministro de Defensa ratifica su respaldo al nuevo comandante en Jefe de las FFAA",
-      "summary": "El ministro destacó la transición ordenada entre el Alto Mando saliente, encabezado por el general Víctor Hugo Balderrama, y las nuevas autoridades militares, como una muestra de madurez e institucionalidad",
-      "url": "https://eldeber.com.bo/pais/ministro-defensa-ratifica-respaldo-nuevo-comandante-jefe-ffaa_1797023819",
-      "published": "Fri, 11 Dec 2026 21:16:59 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Flamengo anuncia al uruguayo Joaquín Papa como su nuevo entrenador",
-      "summary": "El estratega llega procedente de Independiente del Valle de Ecuador y firmó un contrato por dos temporadas con el vigente campeón brasileño.",
-      "url": "https://eldeber.com.bo/deportes/flamengo-anuncia-uruguayo-joaquin-papa-nuevo-entrenador_1797023179",
-      "published": "Fri, 11 Dec 2026 21:06:22 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Viru Viru pone a prueba su respuesta ante accidentes aéreos con un simulacro de emergencia",
-      "summary": "El simulacro recreó un escenario de emergencia lo más cercano posible a un accidente real, con intervención de ambulancias, personal de rescate y estudiantes que representaron a las víctimas",
-      "url": "https://eldeber.com.bo/santa-cruz/viru-viru-pone-prueba-respuesta-accidentes-aereos-simulacro-emergencia_1797022729",
-      "published": "Fri, 11 Dec 2026 20:58:49 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Plantan árboles nativos para crear corredores con belleza florística en la capital cruceña",
-      "summary": "En esta primera etapa se plantaron 32 árboles nativos como los alcornoques, que tienen la característica de florecer cada temporada, creando un espacio paisajístico e ideal para fotografías.",
-      "url": "https://eldeber.com.bo/santa-cruz/plantan-arboles-nativos-crear-corredores-belleza-floristica-capital-crucena_1797022715",
-      "published": "Fri, 11 Dec 2026 20:58:35 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "La Fiscalía abre investigación contra el expresidente Arce por la asonada militar del 2024",
-      "summary": "El fiscal departamental de La Paz, Gabriel Quiroga, confirmó que la investigación responde a una orden judicial emitida tras el proceso penal contra Zúñiga, condenado la semana pasada a 15 años de prisión por su participación en esos hechos",
-      "url": "https://eldeber.com.bo/pais/fiscalia-abre-investigacion-expresidente-arce-asonada-militar-2024_1797022702",
-      "published": "Fri, 11 Dec 2026 20:58:22 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Netflix adquiere los derechos de los Mundiales 2030 y 2034 por casi $us 4.000 millones",
-      "summary": "Según la revista Variety, la plataforma se quedó con los derechos de retransmisión en Estados Unidos y desplazó a la cadena Fox.",
-      "url": "https://eldeber.com.bo/deportes/netflix-adquiere-derechos-mundiales-2030-2034-casi-us-4-000-millones_1797022601",
-      "published": "Fri, 11 Dec 2026 20:56:41 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Carlos Spencer declara ante la Fiscalía como investigado por presunta violencia familiar",
-      "summary": "La denuncia contra el presidente del Consejo de la Magistratura fue presentada el 8 de diciembre por su esposa, quien lo acusa de presuntos episodios de violencia física, psicológica y económica",
-      "url": "https://eldeber.com.bo/santa-cruz/carlos-spencer-declara-fiscalia-investigado-presunta-violencia-familiar_1797021812",
-      "published": "Fri, 11 Dec 2026 20:43:32 GMT"
-    },
-    {
-      "category": "Deportes",
       "source": "BBC Mundo",
       "title": "Así quedaron los grupos para el Mundial Femenino de Fútbol Brasil 2027: ¿contra quién se enfrenta tu selección?",
       "summary": "Un total de 32 selecciones disputarán la edición femenina del Mundial FIFA del 24 de junio al 25 de julio del año que viene en Brasil.",
@@ -352,14 +368,6 @@
       "summary": "La Primera Cumbre Industrial de La Paz “IMPARABLE” concluyó con la suscripción de una declaración conjunta que establece compromisos en cuatro ejes estratégicos y sienta las bases para construir una Agenda Industrial Departamental",
       "url": "https://eldeber.com.bo/te-puede-interesar/industriales-gobierno-nacional-autoridades-subnacionales-acuerdan-21-lineamientos-impulsar-industria-pacena-2027_1797020629",
       "published": "Fri, 11 Dec 2026 20:23:49 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "El Alto: rescatan 62 animales silvestres que iban a ser comercializados",
-      "summary": "El operativo logró la aprehensión de dos personas que iban al interior del motorizado, por el presunto delito de tráfico ilegal de vida silvestre. El caso ya fue puesto a conocimiento del Ministerio Público.",
-      "url": "https://eldeber.com.bo/pais/alto-rescatan-62-animales-silvestres-iban-ser-comercializados_1797020621",
-      "published": "Fri, 11 Dec 2026 20:23:41 GMT"
     },
     {
       "category": "Mundo",
@@ -392,14 +400,6 @@
       "summary": "Decenas de funcionarios han sido detenidos como parte de la iniciativa del gobierno de Claudia Sheinbaum para romper el nexo corrupto del crimen organizado con autoridades locales en México.",
       "url": "https://www.bbc.com/mundo/articles/c6evrl8vdzkro?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 11 Dec 2026 14:49:35 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Muere Punch, el mono que se hizo viral por las tiernas imágenes en las que aparecía abrazando un peluche tras ser abandonado por su madre",
-      "summary": "Murió Punch, el monito japonés que conquistó los corazones de millones de personas tras ser abandonado por su madre, según anunció el zoológico donde nació y vivía",
-      "url": "https://eldeber.com.bo/bbc/muere-punch-mono-hizo-viral-tiernas-imagenes-aparecia-abrazando-peluche-ser-abandonado-madre_1796993614",
-      "published": "Fri, 11 Dec 2026 12:53:34 GMT"
     },
     {
       "category": "Mundo",
