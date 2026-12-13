@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T10:55:23.655613+00:00",
+  "updated": "2026-12-13T12:04:38.118749+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -44,14 +44,6 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "Gadi Eisenkot se convierte en el nuevo primer ministro de Israel en reemplazo de Netanyahu tras ganar la votación en el Parlamento",
-      "summary": "La investidura de Eisenkot pone fin al último mandato de Netanyahu, el primer ministro que más tiempo ha permanecido en el poder en Israel.",
-      "url": "https://www.bbc.com/mundo/articles/c5rmg0ewwl11o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 10 Dec 2026 23:51:09 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
       "title": "Jorge Yarur, el millonario chileno que compró el \"vestido de la venganza\" de la princesa Diana de Gales por US$5,8 millones",
       "summary": "El comprador planea exhibir el icónico vestido que la princesa Diana lució en 1994 como parte de una exposición en París el próximo año.",
       "url": "https://www.bbc.com/mundo/articles/cqwy4evk4dl9o?at_medium=RSS&at_campaign=rss",
@@ -90,12 +82,28 @@
       "published": "Thu, 10 Dec 2026 01:11:46 GMT"
     },
     {
+      "category": "Deportes",
+      "source": "EL DEBER",
+      "title": "Méritos y entrevistas definirán la selección del nuevo fiscal general",
+      "summary": "La normativa establece evaluación de 200 puntos, un mínimo de 130 para seguir en carrera y una comisión de 13 integrantes para seleccionar a los postulantes",
+      "url": "https://eldeber.com.bo/pais/meritos-entrevistas-definiran-seleccion-nuevo-fiscal-general_1797162636",
+      "published": "Sun, 13 Dec 2026 11:50:36 GMT"
+    },
+    {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "\"Es una catástrofe\": al menos 11 muertos y más de 1.800 heridos tras una serie de explosiones en una fábrica de municiones en Serbia",
+      "title": "\"Me estoy borrando uno a uno los 250 tatuajes que mi abusiva expareja me hizo en todo el cuerpo\"",
+      "summary": "Según Joke, los cerca de 250 tatuajes que tenía en la cara y el cuerpo la hacían sentir como \"una especie de propiedad\" y \"sucia\".",
+      "url": "https://www.bbc.com/mundo/articles/c3qj51nw5k4jo?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 13 Dec 2026 11:04:09 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "\"Es una catástrofe\": al menos 13 muertos y más de 1.800 heridos tras una serie de explosiones en una fábrica de municiones en Serbia",
       "summary": "Las autoridades han evacuado a decenas de personas que viven cerca del complejo industrial Prva Iskra, especializado en la producción de explosivos.",
       "url": "https://www.bbc.com/mundo/articles/c64gnd8d8kdlo?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 13 Dec 2026 07:11:28 GMT"
+      "published": "Sun, 13 Dec 2026 10:55:14 GMT"
     },
     {
       "category": "Mundo",
@@ -292,10 +300,10 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Paz dice que “la ideología no da de comer” y apuesta por inversiones para reactivar la economía",
-      "summary": "El Presidente definió a su administración como un Gobierno de centro y pragmático, que busca incorporar propuestas de diferentes sectores políticos cuando contribuyan a mejorar las condiciones de vida de la población.",
-      "url": "https://eldeber.com.bo/economia/paz-dice-ideologia-no-da-comer-apuesta-inversiones-reactivar-economia_1797116133",
-      "published": "Sat, 12 Dec 2026 22:55:33 GMT"
+      "title": "Por qué viven células de otros seres humanos en nuestro cuerpo y cómo están moldeando nuestra salud",
+      "summary": "En 2002, Lydia Fairchild tuvo que demostrar el parentesco con sus dos hijos para poder acceder a prestaciones sociales.",
+      "url": "https://eldeber.com.bo/bbc/viven-celulas-otros-seres-humanos-nuestro-cuerpo-estan-moldeando-nuestra-salud_1797116805",
+      "published": "Sat, 12 Dec 2026 23:06:45 GMT"
     },
     {
       "category": "Mundo",
@@ -304,14 +312,6 @@
       "summary": "Las llamadas células quiméricas podrían dar nuevas pistas sobre nuestra herencia genética y sobre cómo funcionan nuestros cuerpos",
       "url": "https://www.bbc.com/mundo/articles/c62kl721y3eko?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 12 Dec 2026 22:51:53 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Paz asegura estabilidad del dólar y los combustibles, además plantea pasar a una etapa de crecimiento",
-      "summary": "Durante el Encuentro por la Patria, el mandatario sostuvo que su administración concentró sus primeros esfuerzos en ordenar las principales variables económicas, después de recibir un país afectado por la escasez de divisas, los problemas de abastecimiento de combustibles y el incremento de los precios.",
-      "url": "https://eldeber.com.bo/economia/paz-asegura-estabilidad-dolar-combustibles-ademas-plantea-pasar-etapa-crecimiento_1797115046",
-      "published": "Sat, 12 Dec 2026 22:37:26 GMT"
     },
     {
       "category": "Mundo",
