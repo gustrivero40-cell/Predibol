@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T22:00:29.237778+00:00",
+  "updated": "2026-12-13T23:29:48.666255+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -66,6 +66,46 @@
       "published": "Thu, 10 Dec 2026 01:11:46 GMT"
     },
     {
+      "category": "Deportes",
+      "source": "EL DEBER",
+      "title": "De la ilusión a la frustración: Bolívar deja escapar el título en Cochabamba",
+      "summary": "La Academia paceña no pudo sostener su ventaja ante San Antonio y terminó igualando 1-1, resultado que le permitió a Always Ready conquistar el campeonato.",
+      "url": "https://eldeber.com.bo/deportes/ilusion-frustracion-bolivar-deja-escapar-titulo-cochabamba_1797200603",
+      "published": "Sun, 13 Dec 2026 22:23:23 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Justicia envía a la cárcel a 14 personas por los bloqueos en Yapacaní",
+      "summary": "En total, 16 personas comparecieron ante un juez este domingo, luego de ser capturados durante el desbloqueo en Yapacaní",
+      "url": "https://eldeber.com.bo/santa-cruz/justicia-envia-carcel-14-personas-bloqueos-yapacani_1797200455",
+      "published": "Sun, 13 Dec 2026 22:20:55 GMT"
+    },
+    {
+      "category": "Deportes",
+      "source": "EL DEBER",
+      "title": "Always Ready se corona campeón de la Liga boliviana",
+      "summary": "El conjunto alteño derrotó por 3-1 a Real Potosí en la Villa Imperial y terminó como líder del torneo todos contra todos. El empate de Bolívar ante San Antonio le permitió asegurar la corona por segundo año consecutivo.",
+      "url": "https://eldeber.com.bo/deportes/always-ready-corona-campeon-liga-boliviana_1797200406",
+      "published": "Sun, 13 Dec 2026 22:20:06 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Más de 5.300 profesionales de salud envían sus solicitudes al Municipio tras convocatoria de contratación",
+      "summary": "El sistema estará habilitado hasta el miércoles, 16 de diciembre. De los más de 5.300 trámites ingresados a la plataforma, 2.300 completaron todos los requisitos",
+      "url": "https://eldeber.com.bo/santa-cruz/5-300-profesionales-salud-envian-solicitudes-municipio-convocatoria-contratacion_1797199967",
+      "published": "Sun, 13 Dec 2026 22:12:47 GMT"
+    },
+    {
+      "category": "Deportes",
+      "source": "EL DEBER",
+      "title": "Polémica decisión de Ivo Méndez: no cobra un penal a favor de Bolívar en los últimos minutos; Always Ready es campeón",
+      "summary": "Always Ready venció por 3-1 a Real Potosí y se consagró campeón del torneo Todos contra Todos con 70 puntos, mientras que Bolívar igualó 1-1 ante San Antonio Bulo Bulo en un partido marcado por una polémica decisión arbitral en los últimos minutos.",
+      "url": "https://eldeber.com.bo/deportes/define-campeon-bolivar-always-ready-juegan-todo_1797191702",
+      "published": "Sun, 13 Dec 2026 22:06:53 GMT"
+    },
+    {
       "category": "Bolivia",
       "source": "EL DEBER",
       "title": "Manchester United cae ante Crystal Palace y toca fondo en la Premier",
@@ -128,14 +168,6 @@
       "summary": "La selección italiana se impuso por 1-3 en Doha y logró su primer título en la categoría, completando el doblete tras consagrarse campeona de Europa. España perdió su quinta final y sigue sin levantar el trofeo",
       "url": "https://eldeber.com.bo/deportes/italia-conquista-primer-mundial-sub-17-vencer-espana-final_1797195094",
       "published": "Sun, 13 Dec 2026 20:51:34 GMT"
-    },
-    {
-      "category": "Deportes",
-      "source": "EL DEBER",
-      "title": "Definición del campeonato: Bolívar gana, recupera la punta y a Always Ready no le alcanza",
-      "summary": "San Antonio Bulo Bulo recibe a Bolívar, mientras que Always Ready visita a Real Potosí en el cierre del torneo Todos contra Todos. Ambos encuentros se disputarán en simultáneo desde las 16:00 y definirán al campeón del fútbol boliviano. ¡Seguí la transmisión de DIEZ y viví minuto a minuto la definición del título!",
-      "url": "https://eldeber.com.bo/deportes/define-campeon-bolivar-always-ready-juegan-todo_1797191702",
-      "published": "Sun, 13 Dec 2026 20:42:26 GMT"
     },
     {
       "category": "Bolivia",
@@ -218,14 +250,6 @@
       "published": "Sun, 13 Dec 2026 16:50:36 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Paz, tras el envío de Spencer a Palmasola: “La Justicia es para todos y no debe haber privilegios\"",
-      "summary": "El presidente, Rodrigo Paz, se pronunció sobre la detención preventiva del titular del Consejo de la Magistratura, Carlos Spencer, procesado por un caso de presunta violencia familiar. Con esta determinación, suman tres las figuras relevantes del sistema de justicia boliviano que se encuentran privadas de libertad.",
-      "url": "https://eldeber.com.bo/pais/paz-envio-spencer-palmasola-justicia-todos-no-debe-haber-privilegios_1797180377",
-      "published": "Sun, 13 Dec 2026 16:47:06 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "Por qué viven células de otros seres humanos en nuestro cuerpo y cómo pueden estar moldeando nuestra salud",
@@ -248,30 +272,6 @@
       "summary": "Los críticos de cine de la BBC Caryn James y Nicholas Barber eligen lo más destacado del año en el ámbito cinematográfico: desde una comedia dramática con Julianne Moore que ha cautivado al público, hasta una épica histórica española de temática gay y el audaz \"documental\" del que todo el mundo habla.",
       "url": "https://www.bbc.com/mundo/articles/c6j9mg9ermrdo?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 13 Dec 2026 16:30:21 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Fallece a los 87 años Lee Majors, icono televisivo de 'The Six Million Dollar Man'",
-      "summary": "Alcanzó el estatus de ícono internacional en la década de 1970 al dar vida al coronel Steve Austin, un exastronauta reconstruido con implantes biónicos en 'The Six Million Dollar Man' (1974-1978), papel que le valió una nominación al Globo de Oro.",
-      "url": "https://eldeber.com.bo/cultura-y-entretenimiento/allece-87-anos-lee-majors-icono-televisivo-the-six-million-dollar-man_1797178255",
-      "published": "Sun, 13 Dec 2026 16:11:07 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Avioneta con antecedentes judiciales se estrella en el Chaco paraguayo; la Senad presume que se dirigía a Bolivia",
-      "summary": "Según los datos difundidos por medios paraguayos, la aeronave habría caído poco después de despegar de una pista clandestina, en un sector ubicado entre Mariscal Estigarribia y Filadelfia.",
-      "url": "https://eldeber.com.bo/pais/avioneta-antecedentes-judiciales-estrella-chaco-paraguayo-senad-confirma-dirigia-bolivia_1797177624",
-      "published": "Sun, 13 Dec 2026 16:02:32 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Qué era la xenía, la obligación griega de tratar bien a los extraños que se contrapone a la xenofobia",
-      "summary": "La xenía, además, exigía reprocidad: el visitante debía cumplir tres normas inviolables. No podía vulnerar el hogar, los bienes ni la familia de quien le dio cobijo.",
-      "url": "https://eldeber.com.bo/bbc/era-xenia-obligacion-griega-tratar-bien-extranos-contrapone-xenofobia_1797163421",
-      "published": "Sun, 13 Dec 2026 12:03:41 GMT"
     },
     {
       "category": "Mundo",
