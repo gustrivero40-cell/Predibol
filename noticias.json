@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T04:48:51.136900+00:00",
+  "updated": "2026-12-13T07:02:14.782640+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -8,14 +8,6 @@
       "summary": "Cuatro años después de la tragedia, Lesly habló públicamente por primera vez ante las cámaras de Noticias Caracol, junto a su tía y el esposo de esta, quienes recibieron la custodia de los cuatro hermanos luego de un complejo proceso legal.",
       "url": "https://www.bbc.com/mundo/articles/cm702vp288n2o?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 09 Dec 2026 22:57:45 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "\"Tememos por nuestra vida\": los cubanos expulsados por EE.UU. que viven en un limbo en República Centroafricana",
-      "summary": "Ocho cubanos fueron entrevistados por la BBC después de que fueran expulsados desde EE.UU. a varios países africanos. Dicen que están en un \"limbo jurídico\".",
-      "url": "https://www.bbc.com/mundo/articles/cjwy5202xv92o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 09 Dec 2026 19:29:47 GMT"
     },
     {
       "category": "Mundo",
@@ -96,6 +88,14 @@
       "summary": "Los restos de un elefante gigante han proporcionado una visión excepcional sobre la vida y la alimentación de algunos de los primeros humanos.",
       "url": "https://www.bbc.com/mundo/articles/cv4gn0gykl3po?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 10 Dec 2026 01:11:46 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Nicosia, la última capital del mundo que sigue dividida y separada por alambres de púas y torres de vigilancia",
+      "summary": "Décadas después de la caída del Muro de Berlín, la capital de Chipre sigue dividida en dos... ¿qué pasó y qué sigue pasando?",
+      "url": "https://www.bbc.com/mundo/articles/c5vgjzk3d0nmo?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 13 Dec 2026 05:19:41 GMT"
     },
     {
       "category": "Bolivia",
@@ -316,7 +316,7 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "\"Es una catástrofe\": al menos 11 muertos y cerca de 1.700 heridos tras una serie de explosiones en una fábrica de municiones en Serbia",
+      "title": "\"Es una catástrofe\": al menos 11 muertos y más de 1.700 heridos tras una serie de explosiones en una fábrica de municiones en Serbia",
       "summary": "Las autoridades han evacuado a decenas de personas que viven cerca del complejo industrial Prva Iskra, especializado en la producción de explosivos.",
       "url": "https://www.bbc.com/mundo/articles/c64gnd8d8kdlo?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 12 Dec 2026 18:52:58 GMT"
