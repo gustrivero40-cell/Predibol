@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T16:35:59.481581+00:00",
+  "updated": "2026-12-13T18:02:03.384087+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -64,6 +64,30 @@
       "summary": "Los restos de un elefante gigante han proporcionado una visión excepcional sobre la vida y la alimentación de algunos de los primeros humanos.",
       "url": "https://www.bbc.com/mundo/articles/cv4gn0gykl3po?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 10 Dec 2026 01:11:46 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Paz dice que el país cerrará 2026 con más de $us 2.000 millones “líquidos” en reservas internacionales",
+      "summary": "El presidente afirmó que el país recibió apenas $us 52 millones líquidos al inicio de su gestión y que espera superar los $us 4.500 millones al sumar las reservas internacionales, el oro y otros activos del Banco Central. También aseguró que el déficit fiscal se redujo en un 30%",
+      "url": "https://eldeber.com.bo/economia/paz-dice-pais-cerrara-2026-us-2-000-millones-liquidos-reservas-internacionales_1797180636",
+      "published": "Sun, 13 Dec 2026 16:50:36 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Paz, tras el envío de Spencer a Palmasola: “La Justicia es para todos y no debe haber privilegios\"",
+      "summary": "El presidente, Rodrigo Paz, se pronunció sobre la detención preventiva del titular del Consejo de la Magistratura, Carlos Spencer, procesado por un caso de presunta violencia familiar. Con esta determinación, suman tres las figuras relevantes del sistema de justicia boliviano que se encuentran privadas de libertad.",
+      "url": "https://eldeber.com.bo/pais/paz-envio-spencer-palmasola-justicia-todos-no-debe-haber-privilegios_1797180377",
+      "published": "Sun, 13 Dec 2026 16:47:06 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Por qué viven células de otros seres humanos en nuestro cuerpo y cómo pueden estar moldeando nuestra salud",
+      "summary": "Las llamadas células quiméricas podrían dar nuevas pistas sobre nuestra herencia genética y sobre cómo funcionan nuestros cuerpos.",
+      "url": "https://www.bbc.com/mundo/articles/c62kl721y3eko?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 13 Dec 2026 16:43:57 GMT"
     },
     {
       "category": "Mundo",
@@ -202,14 +226,6 @@
       "published": "Sun, 13 Dec 2026 12:03:36 GMT"
     },
     {
-      "category": "Deportes",
-      "source": "EL DEBER",
-      "title": "Méritos y entrevistas definirán la selección del nuevo fiscal general",
-      "summary": "La normativa establece evaluación de 200 puntos, un mínimo de 130 para seguir en carrera y una comisión de 13 integrantes para seleccionar a los postulantes",
-      "url": "https://eldeber.com.bo/pais/meritos-entrevistas-definiran-seleccion-nuevo-fiscal-general_1797162636",
-      "published": "Sun, 13 Dec 2026 11:50:36 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "\"Me estoy borrando uno a uno los 250 tatuajes que mi abusiva expareja me hizo en todo el cuerpo\"",
@@ -252,14 +268,6 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Orsi y Barrios llegan este lunes a Tarija para relanzar Urupabol",
-      "summary": "El presidente de Uruguay, Yamandú Orsi, y el vicepresidente de Paraguay, Antonio Barrios, arribarán entre las 6 y las 10 de la mañana del lunes al aeropuerto Oriel Lea Plaza para el encuentro trinacional",
-      "url": "https://eldeber.com.bo/pais/orsi-barrios-llegan-este-lunes-tarija-relanzar-urupabol_1797121697",
-      "published": "Sun, 13 Dec 2026 00:28:17 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
       "title": "Tour del Ahorro de Tiendas 3B: el ahorro llega a tu barrio",
       "summary": "Miles de personas en Santa Cruz ya bailaron, jugaron y probaron las marcas propias de 3B en las activaciones de la chiva rumbera del Ahorro, y el Tour ya alcanzó a + de 1 millón de personas entre redes sociales y quienes la vieron en nuestras calles. Y todavía queda camino por recorrer",
       "url": "https://eldeber.com.bo/te-puede-interesar/tour-ahorro-tiendas-3b-ahorro-llega-barrio_1797120754",
@@ -272,14 +280,6 @@
       "summary": "En 2002, Lydia Fairchild tuvo que demostrar el parentesco con sus dos hijos para poder acceder a prestaciones sociales.",
       "url": "https://eldeber.com.bo/bbc/viven-celulas-otros-seres-humanos-nuestro-cuerpo-estan-moldeando-nuestra-salud_1797116805",
       "published": "Sat, 12 Dec 2026 23:06:45 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "Por qué viven células de otros seres humanos en nuestro cuerpo y cómo pueden estar moldeando nuestra salud",
-      "summary": "Las llamadas células quiméricas podrían dar nuevas pistas sobre nuestra herencia genética y sobre cómo funcionan nuestros cuerpos",
-      "url": "https://www.bbc.com/mundo/articles/c62kl721y3eko?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 12 Dec 2026 22:51:53 GMT"
     },
     {
       "category": "Mundo",
@@ -364,18 +364,18 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "\"Tengo 21 años y me diagnosticaron un cáncer incurable en el intestino. Nunca se es demasiado joven para esta enfermedad\"",
-      "summary": "Sophie es una de las personas jóvenes, cada vez más numerosas, a las que se les ha diagnosticado cáncer de intestino.",
-      "url": "https://www.bbc.com/mundo/articles/c61wr4lr94jwo?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 07 Dec 2026 19:31:19 GMT"
+      "title": "Qué debes comer si tomaste alcohol de más y quieres minimizar los síntomas de la resaca",
+      "summary": "El principal consejo es beber menos alcohol si no quieres resaca. Pero en caso que eso sea inevitable, una buena alimentación puede reducir los efectos al día siguiente.",
+      "url": "https://www.bbc.com/mundo/articles/cm20qdev2xqyo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 05 Dec 2026 12:35:55 GMT"
     },
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "¿Es el final político de Netanyahu? Los momentos clave de la carrera del polémico \"rey Bibi\"",
-      "summary": "Netanyahu deja el poder aún bajo la sombra de los ataques de Hamás del 7 de octubre de 2023.",
-      "url": "https://www.bbc.com/mundo/watch/c64gnj5ez9p1o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 11 Dec 2026 21:47:10 GMT"
+      "title": "\"Tengo 21 años y me diagnosticaron un cáncer incurable en el intestino. Nunca se es demasiado joven para esta enfermedad\"",
+      "summary": "Sophie es una de las personas jóvenes, cada vez más numerosas, a las que se les ha diagnosticado cáncer de intestino.",
+      "url": "https://www.bbc.com/mundo/articles/c61wr4lr94jwo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 07 Dec 2026 19:31:19 GMT"
     },
     {
       "category": "Mundo",
