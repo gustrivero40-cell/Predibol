@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T12:04:38.118749+00:00",
+  "updated": "2026-12-13T13:57:58.760146+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -44,14 +44,6 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "Jorge Yarur, el millonario chileno que compró el \"vestido de la venganza\" de la princesa Diana de Gales por US$5,8 millones",
-      "summary": "El comprador planea exhibir el icónico vestido que la princesa Diana lució en 1994 como parte de una exposición en París el próximo año.",
-      "url": "https://www.bbc.com/mundo/articles/cqwy4evk4dl9o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 10 Dec 2026 22:55:15 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
       "title": "Quién es Gadi Eisenkot, el general retirado cuyo hijo murió en Gaza y que ahora releva a Netanyahu como primer ministro de Israel",
       "summary": "Apenas cuatro años después de entrar en política, el exjefe del Estado Mayor del ejército israelí fue investido este jueves por el Parlamento israelí como primer ministro.",
       "url": "https://www.bbc.com/mundo/articles/cm4gnjx0g7ypo?at_medium=RSS&at_campaign=rss",
@@ -82,6 +74,46 @@
       "published": "Thu, 10 Dec 2026 01:11:46 GMT"
     },
     {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "A poco más de 10 días de la Nochebuena, la Iglesia llama a dejar atrás las divisiones, los bloqueos y recuperar la esperanza",
+      "summary": "Monseñor Estanislao Dowlaszewicz exhortó a los bolivianos a preparar sus corazones para la llegada de Jesús, más allá de los regalos y las celebraciones, en medio de un escenario mundial marcado por las guerras y de un contexto nacional de división, odio y conflictos sociales.",
+      "url": "https://eldeber.com.bo/santa-cruz/poco-10-dias-nochebuena-iglesia-llama-dejar-atras-divisiones-perdonar-recuperar-esperanza_1797169373",
+      "published": "Sun, 13 Dec 2026 13:43:49 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Los nuevos créditos reavivan el debate sobre la deuda y el gasto público",
+      "summary": "El empresario y político Samuel Doria Medina advirtió que el país vuelve a depender del financiamiento externo sin resolver sus problemas estructurales. En Diputados, legisladores cuestionaron el destino de los recursos y el sostenimiento de empresas deficitarias, mientras otros defendieron la necesidad de viabilizar inversiones.",
+      "url": "https://eldeber.com.bo/economia/nuevos-creditos-reavivan-debate-deuda-gasto-publico_1797168489",
+      "published": "Sun, 13 Dec 2026 13:28:09 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Grupo de Puebla: Loza pide trabajar por la \"liberación\" de Evo y luchar contra las divisiones internas",
+      "summary": "El gobernador de Cochabamba participó en el XI Encuentro del Grupo de Puebla, en La Rioja, Argentina, donde llamó a defender a los dirigentes que considera víctimas de persecución política. También exaltó el triunfo de Lula en Brasil.",
+      "url": "https://eldeber.com.bo/pais/grupo-puebla-loza-pide-trabajar-liberacion-evo-luchar-divisiones-internas_1797166557",
+      "published": "Sun, 13 Dec 2026 12:55:57 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Qué se sabe de las explosiones en una fábrica de municiones en Serbia que dejaron 13 muertos y 1.800 heridos",
+      "summary": "Las autoridades no han descartado que un acto de sabotaje haya provocado las múltiples explosiones que arrasaron la planta y la localidad vecina.",
+      "url": "https://www.bbc.com/mundo/articles/cjx2rz47d2qyo?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 13 Dec 2026 12:55:43 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Qué era la xenía, la obligación griega de tratar bien a los extraños que se contrapone a la xenofobia",
+      "summary": "La ley sagrada de la hospitalidad, pasó de desatar la guerra de Troya en Homero a convertirse en pilar de la ciudad ideal de Platón.",
+      "url": "https://www.bbc.com/mundo/articles/c7839k9rydpo?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 13 Dec 2026 12:03:36 GMT"
+    },
+    {
       "category": "Deportes",
       "source": "EL DEBER",
       "title": "Méritos y entrevistas definirán la selección del nuevo fiscal general",
@@ -100,10 +132,26 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "\"Es una catástrofe\": al menos 13 muertos y más de 1.800 heridos tras una serie de explosiones en una fábrica de municiones en Serbia",
+      "title": "\"Es una catástrofe\": al menos 13 muertos y casi 1.800 heridos tras una serie de explosiones en una fábrica de municiones en Serbia",
       "summary": "Las autoridades han evacuado a decenas de personas que viven cerca del complejo industrial Prva Iskra, especializado en la producción de explosivos.",
       "url": "https://www.bbc.com/mundo/articles/c64gnd8d8kdlo?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 13 Dec 2026 10:55:14 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "River Plate, campeón en Argentina tras vencer a Rosario Central en la tanda de penales",
+      "summary": "En un intenso partido disputado en el Estadio Tricampeones del Mundo Diego Armando Maradona de La Plata, el Millonario sumó su primera conquista del año de la mano de Leonardo Ponzio como entrenador y con el portero juvenil Santiago Beltrán como gran figura.",
+      "url": "https://eldeber.com.bo/deportes/river-plate-campeon-argentina-vencer-rosario-central-tanda-penales_1797140186",
+      "published": "Sun, 13 Dec 2026 05:36:26 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Vaca, Banegas y cuatro más: Guabirá ya tiene seis refuerzos para 2027",
+      "summary": "El equipo azucarero ya anunció cinco incorporaciones: Henry Vaca, José Carlos Martínez, Luis Rodrigo Banegas, Teodoro Junio Barbosa, Rodrigo Salvador y Damián Villalba. La dirigencia busca conformar una plantilla competitiva para afrontar el torneo nacional y la Copa Sudamericana 2027.",
+      "url": "https://eldeber.com.bo/deportes/vaca-banegas-tres-guabira-tiene-cinco-refuerzos-2027_1797140018",
+      "published": "Sun, 13 Dec 2026 05:33:38 GMT"
     },
     {
       "category": "Mundo",
@@ -116,34 +164,18 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Concejales aprueban perdonar 60% de impuestos al sector hotelero de La Paz",
-      "summary": "El sector hotelero formal de La Paz tendrá un alivio tributario del 60% en el pago del Impuesto Municipal a la Propiedad de Bienes Inmuebles (IMPBI), luego de que el Concejo Municipal aprobó una ley que extiende ese beneficio hasta la gestión fiscal 2029.",
-      "url": "https://eldeber.com.bo/pais/concejales-aprueban-perdonar-60-impuestos-sector-hotelero-paz_1797130124",
-      "published": "Sun, 13 Dec 2026 02:48:44 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "La Paz se llena de color y música con su “Navidad en Familia”",
-      "summary": "El recorrido contó con 23 bloques, en el que desfilaron  clubes de mascotas, y diferentes instituciones, universidades y agrupaciones folklóricas.",
-      "url": "https://eldeber.com.bo/pais/paz-llena-color-musica-navidad-familia_1797128618",
-      "published": "Sun, 13 Dec 2026 02:23:38 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Diputados aprueba cuatro créditos externos por $us 1.345 millones",
-      "summary": "El pleno de la Cámara de Diputados aprobó cuatro créditos, dos del BID, uno de la CAF y otro del Banco Mundial",
-      "url": "https://eldeber.com.bo/pais/diputados-aprueba-credito-banco-mundial-us-500-millones_1797127235",
-      "published": "Sun, 13 Dec 2026 02:00:35 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
       "title": "Orsi y Barrios llegan este lunes a Tarija para relanzar Urupabol",
       "summary": "El presidente de Uruguay, Yamandú Orsi, y el vicepresidente de Paraguay, Antonio Barrios, arribarán entre las 6 y las 10 de la mañana del lunes al aeropuerto Oriel Lea Plaza para el encuentro trinacional",
       "url": "https://eldeber.com.bo/pais/orsi-barrios-llegan-este-lunes-tarija-relanzar-urupabol_1797121697",
       "published": "Sun, 13 Dec 2026 00:28:17 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Tour del Ahorro de Tiendas 3B: el ahorro llega a tu barrio",
+      "summary": "Miles de personas en Santa Cruz ya bailaron, jugaron y probaron las marcas propias de 3B en las activaciones de la chiva rumbera del Ahorro, y el Tour ya alcanzó a + de 1 millón de personas entre redes sociales y quienes la vieron en nuestras calles. Y todavía queda camino por recorrer",
+      "url": "https://eldeber.com.bo/te-puede-interesar/tour-ahorro-tiendas-3b-ahorro-llega-barrio_1797120754",
+      "published": "Sun, 13 Dec 2026 00:28:12 GMT"
     },
     {
       "category": "Bolivia",
@@ -156,14 +188,6 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "ABB pone en duda su participación en el indirecto y pide la destitución de José Jordán",
-      "summary": "El club paceño denunció un supuesto gol en posición adelantada en la victoria de Real Tomayapo por 2-1 ante FC Universitario y exigió la salida de José Jordán, encargado de la Comisión de Árbitros. Por su parte, el conjunto cochabambino anunció que recusará a Gabriel Mendoza, árbitro del encuentro.",
-      "url": "https://eldeber.com.bo/deportes/abb-pone-duda-participacion-indirecto-pide-destitucion-jose-jordan_1797120470",
-      "published": "Sun, 13 Dec 2026 00:07:50 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
       "title": "Santa Cruz y su apuesta por el futuro",
       "summary": "",
       "url": "https://eldeber.com.bo/opinion/santa-cruz-apuesta-futuro_1797120423",
@@ -172,26 +196,10 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "¿Quieres que el Carnaval cruceño sea declarado Patrimonio por la Unesco? Puedes votar aquí",
-      "summary": "Son tres sencillos pasos que se ejecutan en la plataforma web habilitada, donde se tiene ya miles de firmas",
-      "url": "https://eldeber.com.bo/santa-cruz/quieres-carnaval-cruceno-sea-declarado-patrimonio-unesco-puedes-votar-aqui_1797120393",
-      "published": "Sun, 13 Dec 2026 00:06:33 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
       "title": "Cara a cara",
       "summary": "",
       "url": "https://eldeber.com.bo/opinion/cara-cara_1797120277",
       "published": "Sun, 13 Dec 2026 00:04:37 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "\"Vamos a seguir luchando\", afirma Carlos Spencer, antes de ser trasladado a Palmasola",
-      "summary": "El presidente del Consejo de la Magistratura evitó referirse a su cargo en el Órgano Judicial; sin embargo afirmó sentirse sorprendido por el caso por el que ha sido detenido",
-      "url": "https://eldeber.com.bo/santa-cruz/vamos-seguir-luchando-afirma-carlos-spencer-antes-ser-trasladado-palmasola_1797120111",
-      "published": "Sun, 13 Dec 2026 00:01:51 GMT"
     },
     {
       "category": "Bolivia",
@@ -216,22 +224,6 @@
       "summary": "",
       "url": "https://eldeber.com.bo/opinion/gobernar-esperando-godot_1797119498",
       "published": "Sat, 12 Dec 2026 23:51:38 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Envían a Palmasola con detención preventiva por 180 días a Carlos Spencer",
-      "summary": "El presidente del Consejo de la Magistratura enfrenta un caso de violencia intrafamiliar y doméstica interpuesto por su exesposa",
-      "url": "https://eldeber.com.bo/santa-cruz/envia-palmasola-detencion-preventiva-180-dias-carlos-spencer_1797119367",
-      "published": "Sat, 12 Dec 2026 23:49:27 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Presidente advierte que quien intente un golpe de Estado irá a la cárcel",
-      "summary": "Paz reivindicó la memoria de quienes sufrieron persecución, exilio y violencia durante los periodos dictatoriales y sostuvo que la democracia debe ser defendida como una conquista de los bolivianos.",
-      "url": "https://eldeber.com.bo/pais/presidente-advierte-quien-intente-golpe-estado-ira-carcel_1797118794",
-      "published": "Sat, 12 Dec 2026 23:39:54 GMT"
     },
     {
       "category": "Bolivia",
@@ -284,22 +276,6 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Nuba inaugura en Ventura Sur con una propuesta renovada de belleza y tendencias",
-      "summary": "La nueva  tienda ofrece más marcas, exhibidores, probadores y espejos, en un espacio diseñado para brindar una experiencia de compra renovada pensada para acompañar las tendencias y preferencias de las mujeres",
-      "url": "https://eldeber.com.bo/te-puede-interesar/nuba-inaugura-ventura-sur-propuesta-renovada-belleza-tendencias_1797117653",
-      "published": "Sat, 12 Dec 2026 23:21:27 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Combustibles: Paz afirma que terminaron las filas por gasolina y diésel",
-      "summary": "En su discurso en el Encuentro por la Patria, realizado en La Paz, el mandatario afirmó que su administración logró recuperar los volúmenes de distribución de carburantes y recordó las dificultades que atravesaron los conductores y sectores productivos por la falta de combustible.",
-      "url": "https://eldeber.com.bo/pais/combustibles-paz-afirma-terminaron-filas-gasolina-diesel_1797117535",
-      "published": "Sat, 12 Dec 2026 23:18:55 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
       "title": "Por qué viven células de otros seres humanos en nuestro cuerpo y cómo están moldeando nuestra salud",
       "summary": "En 2002, Lydia Fairchild tuvo que demostrar el parentesco con sus dos hijos para poder acceder a prestaciones sociales.",
       "url": "https://eldeber.com.bo/bbc/viven-celulas-otros-seres-humanos-nuestro-cuerpo-estan-moldeando-nuestra-salud_1797116805",
@@ -328,6 +304,38 @@
       "summary": "Deportado por Francia y vetado por Reino Unido, el académico y activista sueco Andreas Malm aboga por la idea controversial de que los grupos ambientalistas incorporen actos de sabotaje contra instalaciones o bienes que sirvan a la industria de los combustibles fósiles.",
       "url": "https://www.bbc.com/mundo/articles/c6regpx42zd8o?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 12 Dec 2026 16:21:35 GMT"
+    },
+    {
+      "category": "Deportes",
+      "source": "EL DEBER",
+      "title": "Always Ready está obligado a ganar y esperar una caída de Bolívar",
+      "summary": "El conjunto alteño visitará este domingo a Real Potosí, desde las 16:00, en la Villa Imperial. Los dirigidos  por Pablo Godoy llegan con plantel completo y están obligados a ganar para mantener sus aspiraciones de campeonato, aunque ya no dependen de sí mismos y deberán esperar que Bolívar no consiga una victoria ante San Antonio.",
+      "url": "https://eldeber.com.bo/deportes/always-ready-esta-obligado-ganar-esperar-caida-bolivar_1797089793",
+      "published": "Sat, 12 Dec 2026 15:36:33 GMT"
+    },
+    {
+      "category": "Deportes",
+      "source": "EL DEBER",
+      "title": "Bolívar va por su estrella 32: depende de sí mismo para ser campeón",
+      "summary": "La academia paceña visitará este domingo a San Antonio de Bulo Bulo, desde las 16:00, en el estadio Félix Capriles de Cochabamba. Los dirigidos por Alejandro Restrepo llegan como líderes con 67 puntos y tienen todo a favor para conquistar el título del torneo todos contra todos, aunque Always Ready también pelea por la corona.",
+      "url": "https://eldeber.com.bo/deportes/bolivar-va-estrella-32-depende-si-mismo-ser-campeon_1797089618",
+      "published": "Sat, 12 Dec 2026 15:33:38 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Oriente Petrolero: los números de un 2026 que terminó con premio internacional",
+      "summary": "El equipo albiverde cerró la temporada con una victoria por 2-1 ante Real Oruro y consiguió el objetivo de volver a una competición internacional después de cuatro años. En 2027 disputará la Copa Sudamericana, aunque todavía tiene pendiente resolver varias cuestiones institucionales y definir la continuidad de su entrenador.",
+      "url": "https://eldeber.com.bo/deportes/oriente-petrolero-numeros-2026-termino-premio-internacional_1797089488",
+      "published": "Sat, 12 Dec 2026 15:31:28 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Blooming y un 2026 para el olvido: los números de una temporada irregular",
+      "summary": "La academia cruceña terminó el año sin conseguir la clasificación a un torneo internacional, quedó eliminada en la fase de grupos de la Copa Bolivia y tuvo una pobre participación en la Copa Sudamericana. Además, cuatro entrenadores pasaron por el banquillo celeste durante una temporada marcada por los malos resultados.",
+      "url": "https://eldeber.com.bo/deportes/blooming-2026-olvido-numeros-temporada-irregular_1797089381",
+      "published": "Sat, 12 Dec 2026 15:29:41 GMT"
     },
     {
       "category": "Mundo",
@@ -384,14 +392,6 @@
       "summary": "La letra de la canción desató una intensa especulación, pero McLean reveló sus secretos hace varios años",
       "url": "https://www.bbc.com/mundo/articles/cqrkg5dvr1yvo?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 11 Dec 2026 21:28:02 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "\"Un monstruo con esteroides\": cómo el 'super El Niño' más fuerte jamás registrado está cambiando lo que sabemos sobre el clima",
-      "summary": "Un fenómeno descomunal, un monstruo en esteroides. ¿Está el cambio climático haciendo más fuerte a El Niño? Expertos lo debaten.",
-      "url": "https://www.bbc.com/mundo/articles/cm2klynd5gpdo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 11 Dec 2026 16:56:34 GMT"
     },
     {
       "category": "Mundo",
