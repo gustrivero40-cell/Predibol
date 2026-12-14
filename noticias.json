@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T13:53:49.883659+00:00",
+  "updated": "2026-12-14T15:53:34.661132+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -24,38 +24,6 @@
       "summary": "Hace 20 años el gobierno mexicano puso al ejército en las calles para combatir el narcotráfico con resultados que todavía causan un fuerte debate en el país.",
       "url": "https://www.bbc.com/mundo/articles/cq9vw2ggj2lno?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 10 Dec 2026 17:57:10 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "Las ingeniosas mantas con las que se busca frenar la creciente amenaza de los socavones en el Ártico",
-      "summary": "Los socavones pueden causar estragos, ya que no solo destruyen infraestructuras sino que liberan toxinas, patógenos y gases de efecto invernadero que calientan aún más el clima.",
-      "url": "https://www.bbc.com/mundo/articles/cmp3vp53kdwqo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 10 Dec 2026 10:42:04 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "A gobernar con los mejores",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/gobernar-mejores_1797200100",
-      "published": "Sun, 13 Dec 2026 22:15:00 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Cara a cara",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/cara-cara_1797199916",
-      "published": "Sun, 13 Dec 2026 22:11:56 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Entre la defensa penal y el lavado de dinero",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/defensa-penal-lavado-dinero_1797199672",
-      "published": "Sun, 13 Dec 2026 22:07:52 GMT"
     },
     {
       "category": "Mundo",
@@ -162,12 +130,92 @@
       "published": "Sat, 12 Dec 2026 01:23:38 GMT"
     },
     {
-      "category": "Mundo",
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Orsi aterriza en Bolivia para impulsar la integración comercial del Cono Sur",
+      "summary": "La agenda de la cumbre de Urupabol apunta a fortalecer la Hidrovía Paraguay-Paraná, mejorar la conexión portuaria y ampliar las oportunidades de comercio entre los países.",
+      "url": "https://eldeber.com.bo/tarija/orsi-aterriza-bolivia-impulsar-integracion-comercial-cono-sur_1797262368",
+      "published": "Mon, 14 Dec 2026 15:32:48 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Oriente y Guabirá apuntan a la Sudamericana",
+      "summary": "El club albiverde vuelve a la Copa apretado por deudas, pero recibirá un alivio económico y le urge tener un plantel más competitivo. El azucarero no logró superar la primera fase en sus últimas tres presentaciones",
+      "url": "https://eldeber.com.bo/deportes/oriente-guabira-apuntan-sudamericana_1797261550",
+      "published": "Mon, 14 Dec 2026 15:19:10 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "El agro logra una producción récord, pero los costos reducen la rentabilidad",
+      "summary": "La producción de granos creció un 23% en 2026, con apenas un 6% más de superficie cultivada. Sin embargo, el encarecimiento del diésel, los insumos y el transporte elevó entre un 30% y 40% los costos, según Anapo.",
+      "url": "https://eldeber.com.bo/economia/agro-logra-produccion-record-costos-reducen-rentabilidad_1797259976",
+      "published": "Mon, 14 Dec 2026 14:52:56 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Vicepresidente de Paraguay llega a Tarija para relanzar Urupabol y fortalecer el comercio regional",
+      "summary": "Antonio Barrios participará en representación del presidente paraguayo, Pedro Alliana, en la cumbre trinacional que reúne a Bolivia, Uruguay y Paraguay. La agenda apunta a potenciar la Hidrovía Paraguay-Paraná y abrir nuevas oportunidades de conexión comercial hacia el Atlántico.",
+      "url": "https://eldeber.com.bo/tarija/antonio-barrios-llega-tarija-relanzar-urupabol-fortalecer-comercio-regional_1797259416",
+      "published": "Mon, 14 Dec 2026 14:43:36 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Dos hombres muertos y un herido es el saldo de un ataque armado por sicarios en San Matías",
+      "summary": "La cifra de fallecidos se eleva a dos, mientras que se reporta una tercera herida. El hecho violento se registró la jornada del domingo en el municipio cruceño fronterizo entre Bolivia y Santa Cruz",
+      "url": "https://eldeber.com.bo/santa-cruz/dos-hombres-muertos-herido-saldo-ataque-armado-sicarios-san-matias_1797258182",
+      "published": "Mon, 14 Dec 2026 14:23:02 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Tarija plantea 3 corredores para conectar a Bolivia con los océanos Atlántico y Pacífico",
+      "summary": "El alcalde de Tarija también retomó su proyecto de habilitar el río Bermejo como una salida fluvial al Atlántico, una iniciativa que expuso en 2021 y que busca reactivar en el marco de Urupabol.",
+      "url": "https://eldeber.com.bo/tarija/tarija-plantea-3-corredores-conectar-bolivia-oceanos-atlantico-pacifico_1797258079",
+      "published": "Mon, 14 Dec 2026 14:21:19 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "La Policía recauda hasta Bs 4,5 millones al mes por grúas y multas en Santa Cruz, según asambleísta",
+      "summary": "El secretario general de la Asamblea Legislativa Departamental de Santa Cruz, Luis Ruiz, estima que la Policía recauda entre Bs 3 y 4,5 millones mensuales por el retiro de vehículos con grúas y el cobro de multas. Según sus cálculos, en los últimos tres años los recursos superarían los Bs 100 millones.",
+      "url": "https://eldeber.com.bo/santa-cruz/policia-recauda-bs-4-5-millones-mes-gruas-multas-santa-cruz-asambleista_1797257978",
+      "published": "Mon, 14 Dec 2026 14:19:38 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Terremoto en Ferrari: Vasseur deja la dirección de la escudería",
+      "summary": "Ferrari anunció este lunes que el francés Frédéric Vasseur dimitió de sus cargos como director general y como jefe de equipo de la escudería italiana después de casi cuatro años al frente.",
+      "url": "https://eldeber.com.bo/deportes/terremoto-ferrari-vasseur-deja-direccion-escuderia_1797257808",
+      "published": "Mon, 14 Dec 2026 14:17:48 GMT"
+    },
+    {
+      "category": "Deportes",
       "source": "BBC Mundo",
-      "title": "Qué debes comer si tomaste alcohol de más y quieres minimizar los síntomas de la resaca",
-      "summary": "El principal consejo es beber menos alcohol si no quieres resaca. Pero en caso que eso sea inevitable, una buena alimentación puede reducir los efectos al día siguiente.",
-      "url": "https://www.bbc.com/mundo/articles/cm20qdev2xqyo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 05 Dec 2026 12:35:55 GMT"
+      "title": "Cómo Trump convirtió a Miami en el centro de la política mundial",
+      "summary": "Desde el regreso de Trump a la Casa Blanca, el sur de Florida se ha convertido en un centro del poder político y diplomático estadounidense.",
+      "url": "https://www.bbc.com/mundo/articles/c61742jl2l8yo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 14 Dec 2026 14:13:25 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "¡Aliste el paraguas! Habrá lluvias intensas y un descenso de temperaturas en Santa Cruz",
+      "summary": "El departamento tendrá un cambio brusco del clima. Las lluvias más intensas se esperan durante este martes 15 de diciembre.",
+      "url": "https://eldeber.com.bo/santa-cruz/aliste-paraguas-habra-lluvias-intensas-descenso-temperaturas-santa-cruz_1797256372",
+      "published": "Mon, 14 Dec 2026 13:52:52 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "'Caso ROMA': exabogado de Marset se enfrenta a la Justicia en audiencia virtual",
+      "summary": "Roberto Arana quedó aprehendido el pasado viernes, luego de presentarse a declarar dentro de las investigaciones del 'caso ROMA', por presuntos vínculos con el exfiscal Róger Mariaca",
+      "url": "https://eldeber.com.bo/pais/caso-roma-exabogado-marset-enfrenta-justicia-audiencia-virtual_1797256355",
+      "published": "Mon, 14 Dec 2026 13:52:35 GMT"
     },
     {
       "category": "Bolivia",
@@ -245,7 +293,7 @@
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "Intenté reducir 10 años de mi edad biológica en 10 semanas: esto fue lo que pasó",
-      "summary": "La periodista de la BBC Chloe Hayward se sometió a diversos tratamientos durante 10 semanas y también cambió su alimentación y hábitos para ver si podía reducir su edad biológica.",
+      "summary": "La periodista de la BBC Chloe Hayward se sometió a diversos tratamientos y modificó su alimentación y sus hábitos durante 10 semanas para comprobar si podía reducir su edad biológica.",
       "url": "https://www.bbc.com/mundo/articles/cm752gw3n0wno?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 14 Dec 2026 12:40:38 GMT"
     },
@@ -276,7 +324,7 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "\"Los niños no deben morir en guerras de adultos\": el nuevo canciller de Israel admite que el sufrimiento de los palestinos en Gaza es una tragedia humana",
+      "title": "El nuevo gobierno de Israel reconoce la \"tragedia humana\" en Gaza y anuncia una investigación sobre los fallos de seguridad en los ataques del 7 de octubre",
       "summary": "En su primer discurso importante, Yair Lapid afirma que la difícil situación de los palestinos en la Franja \"no contribuyó en nada a la seguridad de Israel\".",
       "url": "https://www.bbc.com/mundo/articles/c6g7lkym5gvvo?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 14 Dec 2026 12:27:08 GMT"
@@ -308,14 +356,6 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Mandatarios abordarán cuatro ejes en el relanzamiento de Urupabol",
-      "summary": "Uruguay, Paraguay y Bolivia retoman la alianza trinacional en un encuentro clave en Tarija, para impulsar la salida al Atlántico, la integración aérea y energética, y la digitalización de pasos fronterizos",
-      "url": "https://eldeber.com.bo/pais/mandatarios-abordaran-cuatro-ejes-relanzamiento-urupabol_1797245513",
-      "published": "Mon, 14 Dec 2026 10:51:53 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
       "title": "Ohitorisama: el arte japonés de comer a solas y por qué es algo que merece la pena disfrutar",
       "summary": "En Japón, sentirse bienvenido en un restaurante cuando se acude sin compañía suele empezar en la puerta. El personal, al recibir a un cliente que llega solo, suele preguntar: Ohitorisama desu ka? (\"¿Viene solo?\"). Hitori significa \"una persona\", mientras que el sufijo honorífico sama añade un matiz de respeto a la expresión.",
       "url": "https://eldeber.com.bo/bbc/ohitorisama-arte-japones-comer-solas-algo-merece-pena-disfrutar_1797245284",
@@ -328,14 +368,6 @@
       "summary": "En Japón, sentirse bienvenido en un restaurante cuando se acude sin compañía suele empezar en la puerta.",
       "url": "https://www.bbc.com/mundo/articles/c6z74g1850q2o?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 14 Dec 2026 10:47:59 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Mueren al menos 61 personas tras un terremoto de magnitud 5,8 en China",
-      "summary": "La emergencia tiene su epicentro en el condado de Huining, en la ciudad de Baiyin, y ocurrió a las 05:13 hora local de este lunes",
-      "url": "https://eldeber.com.bo/bbc/mueren-menos-61-personas-terremoto-magnitud-5-8-china_1797244977",
-      "published": "Mon, 14 Dec 2026 10:42:57 GMT"
     },
     {
       "category": "Mundo",
@@ -354,44 +386,12 @@
       "published": "Mon, 14 Dec 2026 04:36:41 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Contrabando de alimentos y productos de limpieza mueve más de $us 634 millones al año",
-      "summary": "Más allá de la evasión tributaria, estimada en $us 94,8 millones, los productos de contrabando o falsificados pueden llegar al consumidor sin garantías sanitarias y provocar desde irritaciones y lesiones en la piel hasta intoxicaciones alimentarias",
-      "url": "https://eldeber.com.bo/economia/contrabando-alimentos-productos-limpieza-mueve-us-634-millones-ano_1797210937",
-      "published": "Mon, 14 Dec 2026 01:15:37 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Bolivia busca fondos externos para proteger sus bosques y biodiversidad",
-      "summary": "Dos iniciativas legislativas plantean regular el financiamiento climático y los créditos de carbono, mientras surgen cuestionamientos sobre la participación y los derechos de los pueblos indígenas",
-      "url": "https://eldeber.com.bo/pais/bolivia-busca-fondos-externos-proteger-bosques-biodiversidad_1797210620",
-      "published": "Mon, 14 Dec 2026 01:10:20 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "En tres meses, Bolivia expulsó a más de 46 extranjeros ligados al crimen organizado",
-      "summary": "Autoridades de Brasil y EEUU destacan la cooperación internacional, mientras el Gobierno admite que las organizaciones criminales superan sus previsiones, pero presiona a estas organizaciones. En 2025 sólo un capo del PCC había sido expulsado",
-      "url": "https://eldeber.com.bo/pais/tres-meses-bolivia-expulso-46-extranjeros-ligados-crimen-organizado_1797210123",
-      "published": "Mon, 14 Dec 2026 01:02:03 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Vecinos y autoridades combaten la inseguridad en la zona norte",
-      "summary": "Personas que se refugian en el cordón ecológico, canales de drenaje y puentes vehiculares generan zozobra. Ante esta situación, hay juntas vecinales que apoyan con recursos para reforzar patrullajes",
-      "url": "https://eldeber.com.bo/santa-cruz/vecinos-autoridades-combaten-inseguridad-zona-norte_1797209663",
-      "published": "Mon, 14 Dec 2026 00:54:23 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Ferias navideñas llegan con demora pero con amplia oferta para armar el pesebre",
-      "summary": "Los comerciantes tienen productos para decorar las fachadas de los hogares, también novedades en luces y esferas, con precios que se ajustan a los diversos presupuestos. La Feria de Barrio Lindo comenzó con la atención todos los días",
-      "url": "https://eldeber.com.bo/santa-cruz/ferias-navidenas-llegan-demora-amplia-oferta-armar-pesebre_1797209335",
-      "published": "Mon, 14 Dec 2026 00:48:55 GMT"
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "500 aplicaciones y cero ofertas: el drama de los jóvenes chinos que no encuentran trabajo tras acabar la universidad",
+      "summary": "Para los graduados chinos, la creencia de que un título universitario les brindará una vida mejor se está desmoronando en una economía en plena desaceleración.",
+      "url": "https://www.bbc.com/mundo/articles/cjy5xzrz0kygo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 14 Dec 2026 01:43:39 GMT"
     },
     {
       "category": "Mundo",
