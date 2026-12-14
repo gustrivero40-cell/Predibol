@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T22:00:18.763311+00:00",
+  "updated": "2026-12-14T23:44:33.825363+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -60,26 +60,10 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "Qué era la xenía, la obligación griega de tratar bien a los extraños que se contrapone a la xenofobia",
-      "summary": "La ley sagrada de la hospitalidad, pasó de desatar la guerra de Troya en Homero a convertirse en pilar de la ciudad ideal de Platón.",
-      "url": "https://www.bbc.com/mundo/articles/c7839k9rydpo?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 13 Dec 2026 12:03:36 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
       "title": "\"Me estoy borrando uno a uno los 250 tatuajes que mi abusiva expareja me hizo en todo el cuerpo\"",
       "summary": "Según Joke, los cerca de 250 tatuajes que tenía en la cara y el cuerpo la hacían sentir como \"una especie de propiedad\" y \"sucia\".",
       "url": "https://www.bbc.com/mundo/articles/c3qj51nw5k4jo?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 13 Dec 2026 11:04:09 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "\"Es una catástrofe\": al menos 13 muertos y casi 1.800 heridos tras una serie de explosiones en una fábrica de municiones en Serbia",
-      "summary": "Las autoridades han evacuado a decenas de personas que viven cerca del complejo industrial Prva Iskra, especializado en la producción de explosivos.",
-      "url": "https://www.bbc.com/mundo/articles/c64gnd8d8kdlo?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 13 Dec 2026 10:55:14 GMT"
     },
     {
       "category": "Mundo",
@@ -132,6 +116,126 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
+      "title": "Este martes se prevé definir la situación de Carlos Spencer en el Consejo de la Magistratura",
+      "summary": "El sábado pasado, la justicia determinó enviar a Palmasola a Carlos Spencer, presidente del Consejo de la Magistratura",
+      "url": "https://eldeber.com.bo/pais/este-martes-preve-definir-situacion-carlos-spencer-consejo-magistratura_1797291155",
+      "published": "Mon, 14 Dec 2026 23:32:35 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "¡Orgullo boliviano! María José Morales sube al podio sudamericano de esgrima",
+      "summary": "La joven deportista de 12 años consiguió la medalla de bronce en el Campeonato Sudamericano Infantil de Esgrima, celebrado en territorio paraguayo.",
+      "url": "https://eldeber.com.bo/deportes/orgullo-boliviano-maria-jose-morales-sube-podio-sudamericano-esgrima_1797290887",
+      "published": "Mon, 14 Dec 2026 23:28:07 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Un conflicto por 48 kilómetros de tierras mantiene paralizado el proyecto de Puerto Busch",
+      "summary": "El ingeniero José Padilla afirma que una resolución del INRA impide ejecutar proyectos que cuentan con diseños de ingeniería, licencias ambientales y alternativas de financiamiento. Sostiene que resolver el conflicto jurídico es indispensable para aprovechar la Hidrovía Paraguay-Paraná",
+      "url": "https://eldeber.com.bo/pais/conflicto-48-kilometros-tierras-mantiene-paralizado-proyecto-puerto-busch_1797289868",
+      "published": "Mon, 14 Dec 2026 23:11:08 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "La Paz: imputan al exalcalde Arias por dos delitos en caso de construcción de un puente",
+      "summary": "El municipio informó que la investigación se sigue por los presuntos delitos de incumplimiento de deberes y contratos lesivos al Estado; y la Fiscalía solicitó la aplicación de medidas cautelares, incluida la detención preventiva de los involucrados.",
+      "url": "https://eldeber.com.bo/pais/paz-imputan-exalcalde-arias-dos-delitos-caso-construccion-puente_1797288310",
+      "published": "Mon, 14 Dec 2026 22:45:10 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Ruta a los Valles cruceños: refuerzan la calzada entre La Angostura - Bermejo",
+      "summary": "Ante los pronósticos de precipitaciones pluviales en el departamento, la ABC ha intensificado estas intervenciones preventivas para estabilizar la calzada",
+      "url": "https://eldeber.com.bo/santa-cruz/ruta-valles-crucenos-refuerzan-calzada-angostura-bermejo_1797287637",
+      "published": "Mon, 14 Dec 2026 22:33:57 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Pablo Arenas y Natalia Bayá conquistan el escenario musical",
+      "summary": "Se incorporaron como parte del apoyo coral de Grease, el musical, su talento, compromiso y dedicación les permitieron ganarse un lugar en la producción de Angola Producciones y CODA",
+      "url": "https://eldeber.com.bo/sociales/pablo-arenas-natalia-baya-conquistan-escenario-musical_1797287259",
+      "published": "Mon, 14 Dec 2026 22:27:39 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Paz anuncia reunión con Fujimori en paso fronterizo el próximo martes",
+      "summary": "El mandatario boliviano precisó que la cita con su homóloga peruana será en la línea fronteriza entre la población boliviana de Extrema, en el departamento norteño de Pando, y la localidad peruana de San Lorenzo",
+      "url": "https://eldeber.com.bo/pais/paz-anuncia-reunion-fujimori-paso-fronterizo-proximo-martes_1797287090",
+      "published": "Mon, 14 Dec 2026 22:24:50 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Putin asegura que la guerra de Ucrania \"no es una invasión ilegal\" en una desafiante intervención en la cumbre del G-20",
+      "summary": "El presidente Vladimir Putin negó que Rusia hubiera invadido Ucrania, en una desafiante intervención durante la cumbre del G-20, organizada por Trump en su complejo de golf en Florida",
+      "url": "https://eldeber.com.bo/bbc/putin-asegura-guerra-ucrania-no-invasion-ilegal-desafiante-intervencion-cumbre-g-20_1797286548",
+      "published": "Mon, 14 Dec 2026 22:15:48 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Putin asegura que la guerra de Ucrania \"no es una invasión ilegal\" en una desafiante intervención en la cumbre del G-20",
+      "summary": "El presidente Vladimir Putin negó que Rusia hubiera invadido Ucrania, en una desafiante intervención durante la cumbre del G-20, organizada por Trump en su complejo de golf en Florida.",
+      "url": "https://www.bbc.com/mundo/articles/c6z0kzvm27dyo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 14 Dec 2026 22:15:43 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "ALD aprueba Ley de creación de la Guardia Cruceña Autonómica",
+      "summary": "La norma fue tratada por el pleno del legislativo en su última sesión del año, y responde a la propuesta planteada el pasado 2023, en uno de los cabildos cruceños",
+      "url": "https://eldeber.com.bo/santa-cruz/ald-aprueba-ley-creacion-guardia-crucena-autonomica_1797286265",
+      "published": "Mon, 14 Dec 2026 22:11:05 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Muere a los 94 años el cacique Raoni Metuktire, el líder indígena que hizo que al mundo le importara la Amazonía",
+      "summary": "Raoni Metuktire, cacique del pueblo kayapó de la Amazonía brasileña y uno de los líderes más reconocidos de la lucha de las comunidades indígenas por su territorio y su cultura, falleció este lunes a los 94 años",
+      "url": "https://eldeber.com.bo/bbc/muere-94-anos-cacique-raoni-metuktire-lider-indigena-hizo-mundo-le-importara-amazonia_1797286134",
+      "published": "Mon, 14 Dec 2026 22:08:54 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Muere a los 94 años el cacique Raoni Metuktire, el líder indígena que hizo que al mundo le importara la Amazonía",
+      "summary": "Raoni se convirtió en un ícono dentro y fuera de Brasil de la lucha de las comunidades indígenas por su territorio.",
+      "url": "https://www.bbc.com/mundo/articles/ckz74zzxgrpno?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 14 Dec 2026 22:08:49 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "El jefe de Anthropic dice que \"no sabemos cómo funcionan\" los modelos de IA",
+      "summary": "\"Se parece un poco más a cultivar una planta que a diseñar un puente\", le dijo Amodei a CBS, socio informativo estadounidense de la BBC.",
+      "url": "https://www.bbc.com/mundo/articles/c6074lld43xgo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 14 Dec 2026 21:58:28 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Pronostican vientos del sur y lluvias intensas para esta noche, tome sus previsiones",
+      "summary": "Hay que destacar que esta situación puede provocar crecidas con riesgo de desborde en los siguientes afluentes: río Piraí, río Grande, río Yapacaní, río Ichilo",
+      "url": "https://eldeber.com.bo/santa-cruz/pronostican-vientos-sur-lluvias-intensas-esta-noche-tome-previsiones_1797285460",
+      "published": "Mon, 14 Dec 2026 21:57:40 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "El arma no disparó y un librecambista se salvó de un asalto en La Ramada",
+      "summary": "Un testigo relató que un hombre armado amenazó a un librecambista en inmediaciones de La Ramada. Sin embargo, el robo no se concretó porque el arma del atacante se trabó",
+      "url": "https://eldeber.com.bo/santa-cruz/arma-no-disparo-librecambista-salvo-asalto-ramada_1797285275",
+      "published": "Mon, 14 Dec 2026 21:54:35 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
       "title": "Pau Cubarsí se corona como Golden Boy 2026: estos son todos los ganadores",
       "summary": "El defensor del Barcelona encabezó la lista de premiados en una ceremonia en la que también destacaron Felicia Schröder, Erling Haaland y Joan Laporta.",
       "url": "https://eldeber.com.bo/deportes/pau-cubarsi-corona-golden-boy-2026-estos-todos-ganadores_1797285177",
@@ -144,6 +248,14 @@
       "summary": "El presidente Paz destacó la voluntad férrea de Urupabol de querer crecer y subrayó que Bolivia tiene un rol integrador y es una potencia por descubrir junto a las “naciones hermanas”, Uruguay y Paraguay",
       "url": "https://eldeber.com.bo/economia/urupabol-santa-cruz-sera-sede-encuentro-empresarial-marzo-2027_1797283703",
       "published": "Mon, 14 Dec 2026 21:28:23 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Zeballos y Arias brillan en casa: son subcampeones de dobles del La Paz Open",
+      "summary": "Cumplieron con una gran semana en las canchas del CTLP, donde llegaron a ser finalistas en la competencia por parejas y sumaron 30 puntos para el ranking ATP",
+      "url": "https://eldeber.com.bo/deportes/zeballos-arias-brillan-casa-subcampeones-dobles-paz-open_1797283594",
+      "published": "Mon, 14 Dec 2026 21:26:34 GMT"
     },
     {
       "category": "Bolivia",
@@ -226,100 +338,12 @@
       "published": "Mon, 14 Dec 2026 20:33:15 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Conrrado Moscoso cierra el 2026 como número uno del mundo y va por más en 2027",
-      "summary": "El raquetbolista boliviano, vigente campeón mundial, busca mantenerse en la cima del ranking profesional y conquistar nuevas medallas en los Juegos Panamericanos de Lima.",
-      "url": "https://eldeber.com.bo/deportes/conrrado-moscoso-cierra-2026-numero-uno-mundo-va-2027_1797280219",
-      "published": "Mon, 14 Dec 2026 20:30:20 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Emiten avisos hidrológicos en seis departamentos por posibles desbordes de ríos",
-      "summary": "Los departamentos que se verán afectados son Beni, Cochabamba, La Paz, Santa Cruz y Tarija",
-      "url": "https://eldeber.com.bo/pais/emiten-avisos-hidrologicos-seis-departamentos-posibles-desbordes-rios_1797279502",
-      "published": "Mon, 14 Dec 2026 20:18:22 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "El mayor decomiso de marihuana de 2026: incautan 4,2 toneladas en Oruro",
-      "summary": "El cargamento fue interceptado en Challapata cuando era transportado en un camión con destino a Chile. La Policía reportó que se trata de la mayor incautación de marihuana registrada en Bolivia durante 2026",
-      "url": "https://eldeber.com.bo/oruro/mayor-decomiso-marihuana-2026-incautan-4-2-toneladas-oruro_1797278590",
-      "published": "Mon, 14 Dec 2026 20:03:10 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Urupabol: ministro de Defensa plantea prioridades de navegabilidad y seguridad",
-      "summary": "El planteamiento fue expuesto durante el encuentro de Urupabol, realizado este lunes en Tarija, al que Justiniano asistió junto al presidente Rodrigo Paz.",
-      "url": "https://eldeber.com.bo/pais/urupabol-ministro-defensa-plantea-prioridades-navegabilidad-seguridad_1797277683",
-      "published": "Mon, 14 Dec 2026 19:48:03 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "La amistad China-Bolivia tiene un brillante futuro compartido",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/amistad-china-bolivia-tiene-brillante-futuro-compartido_1797276502",
-      "published": "Mon, 14 Dec 2026 19:28:22 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Paz busca sumar a Argentina a la integración regional y anuncia reunión con Milei para 2027",
-      "summary": "El presidente boliviano planteó ampliar la cooperación en torno a la hidrovía Paraguay-Paraná con Argentina, Brasil y los demás países que comparten este corredor.",
-      "url": "https://eldeber.com.bo/pais/paz-busca-sumar-argentina-integracion-regional-anuncia-reunion-milei-2027_1797276149",
-      "published": "Mon, 14 Dec 2026 19:22:29 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Bolivia busca convertirse en el puente ferroviario de Brasil hacia el Pacífico",
-      "summary": "Ambos países acordaron una hoja de ruta para avanzar en la integración de sus redes ferroviarias y fortalecer la salida de mercancías hacia los mercados del Pacífico.",
-      "url": "https://eldeber.com.bo/tarija/bolivia-busca-convertirse-puente-ferroviario-brasil-pacifico_1797275097",
-      "published": "Mon, 14 Dec 2026 19:04:57 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Envían a la cárcel al ex abogado de Marset vinculado en el 'caso ROMA'",
-      "summary": "Roberto Arana cumplirá seis meses de detención preventiva en la cárcel de San Pedro en La Paz. El abogado es sindicado de tener vínculos con el ex fiscal general Róger Mariaca y de presuntamente favorecer y dar protección al narcotraficante uruguayo",
-      "url": "https://eldeber.com.bo/pais/envian-carcel-ex-abogado-marset-vinculado-caso-roma_1797274223",
-      "published": "Mon, 14 Dec 2026 18:50:23 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Paraguay apuesta por la hidrovía para conectar a Bolivia y atraer inversiones",
-      "summary": "El vicepresidente Antonio Barrios destacó la complementariedad entre los dos países sin litoral y la infraestructura portuaria uruguaya como una oportunidad para fortalecer el comercio con el Atlántico.",
-      "url": "https://eldeber.com.bo/tarija/paraguay-apuesta-hidrovia-conectar-bolivia-atraer-inversiones_1797274090",
-      "published": "Mon, 14 Dec 2026 18:48:10 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Me infectaron con VIH en el hospital cuando tenía 7 años y ahora me quedan semanas de vida",
-      "summary": "Andy Gunn, de 51 años, se sienta a observar cómo el sol de invierno entra por las ventanas de su apartamento en un nuevo y lujoso complejo residencial de Edimburgo, Escocia.",
-      "url": "https://eldeber.com.bo/bbc/me-infectaron-vih-hospital-cuando-tenia-7-anos-ahora-me-quedan-semanas-vida_1797273693",
-      "published": "Mon, 14 Dec 2026 18:41:33 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "Me infectaron con VIH en el hospital cuando tenía 7 años y ahora me quedan semanas de vida",
       "summary": "El músico y activista escocés recibió una transfusión de sangre infectada en un hospital infantil cuando tenía 7 años.",
       "url": "https://www.bbc.com/mundo/articles/cky86z246d6go?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 14 Dec 2026 18:41:28 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "El nuevo gobierno de Israel aprueba investigar posibles fallas de seguridad en el ataque de Hamás del 7 de octubre de 2023",
-      "summary": "El nuevo gobierno de Israel aprobó por unanimidad crear una comisión para investigar al más alto nivel el ataque perpetrado por Hamás el 7 de octubre de 2023.",
-      "url": "https://eldeber.com.bo/bbc/nuevo-gobierno-israel-aprueba-investigar-posibles-fallas-seguridad-ataque-hamas-7-octubre-2023_1797272370",
-      "published": "Mon, 14 Dec 2026 18:19:30 GMT"
     },
     {
       "category": "Mundo",
@@ -338,14 +362,6 @@
       "published": "Mon, 14 Dec 2026 14:13:25 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Intenté reducir 10 años de mi edad biológica en 10 semanas: esto fue lo que pasó",
-      "summary": "Hace poco más de 10 semanas, un análisis de sangre me dio una edad biológica de 47 años, pero aún no había cumplido los 43.",
-      "url": "https://eldeber.com.bo/bbc/intente-reducir-10-anos-edad-biologica-10-semanas-esto-fue-paso_1797252045",
-      "published": "Mon, 14 Dec 2026 12:40:45 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "Intenté reducir 10 años de mi edad biológica en 10 semanas: esto fue lo que pasó",
@@ -360,14 +376,6 @@
       "summary": "El deterioro del mercado laboral argentino y una mayor movilidad de personas entre los países figuran entre las causas señaladas por expertos consultados por la BBC.",
       "url": "https://www.bbc.com/mundo/articles/c9vg2jgrj4l6o?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 14 Dec 2026 12:28:23 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "\"Los niños no deben morir en guerras de adultos\": el nuevo canciller de Israel admite que el sufrimiento de los palestinos en Gaza es una tragedia humana",
-      "summary": "El nuevo ministro de Asuntos Exteriores de Israel, Yair Lapid, dijo que el sufrimiento del pueblo de Gaza es una \"tragedia humana\".",
-      "url": "https://eldeber.com.bo/bbc/ninos-no-deben-morir-guerras-adultos-nuevo-canciller-israel-admite-sufrimiento-palestinos-gaza-tragedia-humana_1797251232",
-      "published": "Mon, 14 Dec 2026 12:27:12 GMT"
     },
     {
       "category": "Mundo",
@@ -432,14 +440,6 @@
       "summary": "Gracias a la IA, los sistemas que han permitido que nuestro mundo funcione sin grandes sobresaltos durante décadas están empezando a resquebrajarse. Te ofrecemos 4 consejos prácticos para que estés preparado.",
       "url": "https://www.bbc.com/mundo/articles/c6wy0lpxyl9jo?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 11 Dec 2026 10:35:52 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "Gadi Eisenkot es el nuevo primer ministro de Israel: ¿cómo podría cambiar su país tras la salida de Netanyahu del poder?",
-      "summary": "El exjefe militar ha liderado la coalición más diversa de la historia de Israel para sacar a Benjamin Netanyahu del poder. ¿Qué puede cambiar en el país?",
-      "url": "https://www.bbc.com/mundo/articles/cr8682vpv2w8o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 11 Dec 2026 04:52:08 GMT"
     }
   ]
 }
