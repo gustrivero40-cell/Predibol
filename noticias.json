@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T17:35:47.815442+00:00",
+  "updated": "2026-12-14T19:23:32.051894+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -132,6 +132,78 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
+      "title": "Bolivia busca convertirse en el puente ferroviario de Brasil hacia el Pacífico",
+      "summary": "Ambos países acordaron una hoja de ruta para avanzar en la integración de sus redes ferroviarias y fortalecer la salida de mercancías hacia los mercados del Pacífico.",
+      "url": "https://eldeber.com.bo/tarija/bolivia-busca-convertirse-puente-ferroviario-brasil-pacifico_1797275097",
+      "published": "Mon, 14 Dec 2026 19:04:57 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Envían a la cárcel al ex abogado de Marset vinculado en el 'caso ROMA'",
+      "summary": "Roberto Arana cumplirá seis meses de detención preventiva en la cárcel de San Pedro en La Paz. El abogado es sindicado de tener vínculos con el ex fiscal general Róger Mariaca y de presuntamente favorecer y dar protección al narcotraficante uruguayo",
+      "url": "https://eldeber.com.bo/pais/envian-carcel-ex-abogado-marset-vinculado-caso-roma_1797274223",
+      "published": "Mon, 14 Dec 2026 18:50:23 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Paraguay apuesta por la hidrovía para conectar a Bolivia y atraer inversiones",
+      "summary": "El vicepresidente Antonio Barrios destacó la complementariedad entre los dos países sin litoral y la infraestructura portuaria uruguaya como una oportunidad para fortalecer el comercio con el Atlántico.",
+      "url": "https://eldeber.com.bo/tarija/paraguay-apuesta-hidrovia-conectar-bolivia-atraer-inversiones_1797274090",
+      "published": "Mon, 14 Dec 2026 18:48:10 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Me infectaron con VIH en el hospital cuando tenía 7 años y ahora me quedan semanas de vida",
+      "summary": "El músico y activista escocés recibió una transfusión de sangre infectada en un hospital infantil cuando tenía 7 años.",
+      "url": "https://www.bbc.com/mundo/articles/cky86z246d6go?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 14 Dec 2026 18:41:28 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Uruguay apunta a que la integración regional genere empleo y bienestar para Urupabol",
+      "summary": "El presidente de Uruguay propuso fortalecer la hidrovía Paraguay-Paraná, aprovechar la infraestructura portuaria de su país y modernizar los acuerdos de cooperación para impulsar el comercio y el desarrollo.",
+      "url": "https://eldeber.com.bo/pais/uruguay-apunta-integracion-regional-genere-empleo-bienestar-urupabol_1797272830",
+      "published": "Mon, 14 Dec 2026 18:27:10 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "El nuevo gobierno de Israel aprueba investigar posibles fallas de seguridad en el ataque de Hamás del 7 de octubre de 2023",
+      "summary": "Es la primera vez que Israel investigará los errores de las autoridades que no lograron impedir el mortal ataque liderado por Hamás.",
+      "url": "https://www.bbc.com/mundo/articles/cw5y1mednv51o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 14 Dec 2026 18:19:26 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "La sorpresa de 'JP' Velasco para Santa Cruz: telemedicina gratuita, un nuevo servicio de salud",
+      "summary": "El gobernador de Santa Cruz explicó que la iniciativa permitirá acceder a consultas médicas desde casa y busca reducir la saturación de los hospitales de tercer nivel. El proyecto comenzará con atención general y prevé incorporar especialidades como salud mental.",
+      "url": "https://eldeber.com.bo/santa-cruz/sorpresa-jp-velasco-santa-cruz-telemedicina-gratuita-nuevo-servicio-salud_1797272275",
+      "published": "Mon, 14 Dec 2026 18:17:55 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "1xBet.TV despide la temporada y agradece a los más de 1,000 hinchas que se sumaron a sus juegos",
+      "summary": "A todos los que se tomaron un momento para jugar el día que fueron a alentar a su equipo, 1xBet.TV les da las gracias de corazón",
+      "url": "https://eldeber.com.bo/te-puede-interesar/1xbet-tv-despide-temporada-agradece-1-000-hinchas-sumaron-juegos_1797271902",
+      "published": "Mon, 14 Dec 2026 18:11:42 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Paz exige en Urupabol metas, responsables y plazos para que la integración se traduzca en resultados",
+      "summary": "En la cumbre de Tarija, el presidente planteó que cada acuerdo regional tenga indicadores verificables, inversiones identificadas y responsables de cumplimiento. La agenda apunta a multiplicar la carga boliviana por la hidrovía, exportar hierro del Mutún desde 2027 y abrir nuevos mercados.",
+      "url": "https://eldeber.com.bo/tarija/paz-exige-urupabol-metas-responsables-plazos-integracion-traduzca-resultados_1797270648",
+      "published": "Mon, 14 Dec 2026 17:50:48 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
       "title": "Los reclamos por operaciones bancarias no reconocidas suben 129% en Bolivia",
       "summary": "La ASFI registró 1.201 reclamos entre enero y septiembre de 2026, frente a 524 en el mismo periodo de 2025. El economista Fernando Romero advierte que la expansión de los pagos digitales no estuvo acompañada por mecanismos suficientes para prevenir fraudes y recuperar el dinero sustraído.",
       "url": "https://eldeber.com.bo/economia/reclamos-operaciones-bancarias-no-reconocidas-suben-129-bolivia_1797268537",
@@ -252,14 +324,6 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Anapo reporta 132 predios productivos avasallados durante 2026",
-      "summary": "El sector soyero advierte que los conflictos por tierras ponen en riesgo las inversiones y la continuidad de las actividades productivas. El caso Santa Rita, que habría sido avasallado cinco veces en dos años, refleja las dificultades para hacer cumplir las resoluciones judiciales.",
-      "url": "https://eldeber.com.bo/economia/anapo-reporta-132-predios-productivos-avasallados-2026_1797263816",
-      "published": "Mon, 14 Dec 2026 15:56:56 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
       "title": "Dos personas mueren calcinadas tras colisión entre dos vehículos de alto tonelaje en San José",
       "summary": "El aparatoso accidente se registró la madrugada de este lunes, en la carretera Bioceánica en el acceso a las vías que conectan San Ignacio y Roboré",
       "url": "https://eldeber.com.bo/santa-cruz/dos-personas-mueren-calcinadas-colision-dos-vehiculos-alto-tonelaje-san-jose_1797263392",
@@ -268,58 +332,10 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Avicultores pierden Bs 2.700 millones pese a producir más pollo en 2026",
-      "summary": "La producción pasó de 276 millones a 289 millones de aves, pero el precio promedio recibido por los productores cayó de Bs 14,87 a Bs 10,14 por kilo. ADA advierte que el incremento de los costos y los bajos precios redujeron la rentabilidad del sector.",
-      "url": "https://eldeber.com.bo/economia/avicultores-pierden-bs-2-700-millones-pese-producir-pollo-2026_1797263351",
-      "published": "Mon, 14 Dec 2026 15:49:11 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Orsi aterriza en Bolivia para impulsar la integración comercial del Cono Sur",
-      "summary": "La agenda de la cumbre de Urupabol apunta a fortalecer la Hidrovía Paraguay-Paraná, mejorar la conexión portuaria y ampliar las oportunidades de comercio entre los países.",
-      "url": "https://eldeber.com.bo/tarija/orsi-aterriza-bolivia-impulsar-integracion-comercial-cono-sur_1797262368",
-      "published": "Mon, 14 Dec 2026 15:32:48 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
       "title": "De Puerto Busch al biodiésel: los proyectos que 'JP' Velasco llevará ante inversionistas en Miami",
       "summary": "El gobernador participa en un foro vinculado al G20, en Miami. Tiene reuniones previstas con empresarios y fondos internacionales para explorar financiamiento destinado a infraestructura, biodiésel y energías renovables.",
       "url": "https://eldeber.com.bo/santa-cruz/puerto-busch-biodiesel-proyectos-jp-velasco-llevara-inversionistas-miami_1797261648",
       "published": "Mon, 14 Dec 2026 15:20:48 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Oriente y Guabirá apuntan a la Sudamericana",
-      "summary": "El club albiverde vuelve a la Copa apretado por deudas, pero recibirá un alivio económico y le urge tener un plantel más competitivo. El azucarero no logró superar la primera fase en sus últimas tres presentaciones",
-      "url": "https://eldeber.com.bo/deportes/oriente-guabira-apuntan-sudamericana_1797261550",
-      "published": "Mon, 14 Dec 2026 15:19:10 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "El agro logra una producción récord, pero los costos reducen la rentabilidad",
-      "summary": "La producción de granos creció un 23% en 2026, con apenas un 6% más de superficie cultivada. Sin embargo, el encarecimiento del diésel, los insumos y el transporte elevó entre un 30% y 40% los costos, según Anapo.",
-      "url": "https://eldeber.com.bo/economia/agro-logra-produccion-record-costos-reducen-rentabilidad_1797259976",
-      "published": "Mon, 14 Dec 2026 14:52:56 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Vicepresidente de Paraguay llega a Tarija para relanzar Urupabol y fortalecer el comercio regional",
-      "summary": "Antonio Barrios participará en representación del presidente paraguayo, Pedro Alliana, en la cumbre trinacional que reúne a Bolivia, Uruguay y Paraguay. La agenda apunta a potenciar la Hidrovía Paraguay-Paraná y abrir nuevas oportunidades de conexión comercial hacia el Atlántico.",
-      "url": "https://eldeber.com.bo/tarija/antonio-barrios-llega-tarija-relanzar-urupabol-fortalecer-comercio-regional_1797259416",
-      "published": "Mon, 14 Dec 2026 14:43:36 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "La Policía recauda hasta Bs 4,5 millones al mes por grúas y multas en Santa Cruz, según asambleísta",
-      "summary": "El secretario general de la Asamblea Legislativa Departamental de Santa Cruz, Luis Ruiz, estima que la Policía recauda entre Bs 3 y 4,5 millones mensuales por el retiro de vehículos con grúas y el cobro de multas. Según sus cálculos, en los últimos tres años los recursos superarían los Bs 100 millones.",
-      "url": "https://eldeber.com.bo/santa-cruz/policia-recauda-bs-4-5-millones-mes-gruas-multas-santa-cruz-asambleista_1797257978",
-      "published": "Mon, 14 Dec 2026 14:19:38 GMT"
     },
     {
       "category": "Deportes",
@@ -332,7 +348,7 @@
     {
       "category": "Deportes",
       "source": "BBC Mundo",
-      "title": "Cómo Trump convirtió a Miami en el centro de la política mundial",
+      "title": "Cumbre del G-20: cómo Trump convirtió a Miami en el centro de la política mundial",
       "summary": "Desde el regreso de Trump a la Casa Blanca, el sur de Florida se ha convertido en un centro del poder político y diplomático estadounidense.",
       "url": "https://www.bbc.com/mundo/articles/c61742jl2l8yo?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 14 Dec 2026 14:13:25 GMT"
@@ -356,7 +372,7 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "El nuevo gobierno de Israel reconoce la \"tragedia humana\" en Gaza",
+      "title": "\"Los niños no deben morir en guerras de adultos\": el nuevo canciller de Israel reconoce la \"tragedia humana\" en Gaza",
       "summary": "En su primer discurso importante, Yair Lapid afirma que la difícil situación de los palestinos en la Franja \"no contribuyó en nada a la seguridad de Israel\".",
       "url": "https://www.bbc.com/mundo/articles/c6g7lkym5gvvo?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 14 Dec 2026 12:27:08 GMT"
@@ -392,22 +408,6 @@
       "summary": "Para los graduados chinos, la creencia de que un título universitario les brindará una vida mejor se está desmoronando en una economía en plena desaceleración.",
       "url": "https://www.bbc.com/mundo/articles/cjy5xzrz0kygo?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 14 Dec 2026 01:43:39 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "\"Tengo 21 años y me diagnosticaron un cáncer incurable en el intestino. Nunca se es demasiado joven para esta enfermedad\"",
-      "summary": "Sophie es una de las personas jóvenes, cada vez más numerosas, a las que se les ha diagnosticado cáncer de intestino.",
-      "url": "https://www.bbc.com/mundo/articles/c61wr4lr94jwo?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 07 Dec 2026 19:31:19 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "Muere Punch, el mono que se hizo viral por abrazar un peluche tras ser abandonado por su madre",
-      "summary": "Según los responsables del zoológico japonés donde nació, el animal murió a causa de una infección.",
-      "url": "https://www.bbc.com/mundo/articles/c65y1zn090v4o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 11 Dec 2026 15:41:57 GMT"
     },
     {
       "category": "Mundo",
