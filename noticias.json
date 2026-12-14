@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T09:57:57.576563+00:00",
+  "updated": "2026-12-14T11:56:18.921176+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -16,6 +16,14 @@
       "summary": "Las familias de dos adolescentes quieren crear conciencia sobre los riesgos a los que se pueden enfrentar los jóvenes si tratan a la IA como una amiga, mentora o terapeuta.",
       "url": "https://www.bbc.com/mundo/articles/cwdd1pjnz1j0o?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 09 Dec 2026 18:50:50 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "La controvertida clínica pública en Suecia que reevalúa diagnósticos de autismo y déficit de atención",
+      "summary": "Si bien muchos encuentran reconfortante un diagnóstico de TDAH o autismo, una clínica financiada por el gobierno en Suecia está reevaluando a aquellos que sienten que ese diagnóstico no los representa.",
+      "url": "https://www.bbc.com/mundo/articles/cqx2x7xzdeero?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 02 Dec 2026 10:45:52 GMT"
     },
     {
       "category": "Mundo",
@@ -40,14 +48,6 @@
       "summary": "Los socavones pueden causar estragos, ya que no solo destruyen infraestructuras sino que liberan toxinas, patógenos y gases de efecto invernadero que calientan aún más el clima.",
       "url": "https://www.bbc.com/mundo/articles/cmp3vp53kdwqo?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 10 Dec 2026 10:42:04 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "El cementerio de elefantes prehistórico que ayuda a entender el comportamiento de los primeros humanos",
-      "summary": "Los restos de un elefante gigante han proporcionado una visión excepcional sobre la vida y la alimentación de algunos de los primeros humanos.",
-      "url": "https://www.bbc.com/mundo/articles/cv4gn0gykl3po?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 10 Dec 2026 01:11:46 GMT"
     },
     {
       "category": "Deportes",
@@ -92,34 +92,10 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Justicia envía a la cárcel a 14 personas por los bloqueos en Yapacaní",
-      "summary": "En total, 16 personas comparecieron ante un juez este domingo, luego de ser capturados durante el desbloqueo en Yapacaní",
-      "url": "https://eldeber.com.bo/santa-cruz/justicia-envia-carcel-14-personas-bloqueos-yapacani_1797200455",
-      "published": "Sun, 13 Dec 2026 22:20:55 GMT"
-    },
-    {
-      "category": "Deportes",
-      "source": "EL DEBER",
-      "title": "Always Ready se corona campeón de la Liga boliviana",
-      "summary": "El conjunto alteño derrotó por 3-1 a Real Potosí en la Villa Imperial y terminó como líder del torneo todos contra todos. El empate de Bolívar ante San Antonio le permitió asegurar la corona por segundo año consecutivo.",
-      "url": "https://eldeber.com.bo/deportes/always-ready-corona-campeon-liga-boliviana_1797200406",
-      "published": "Sun, 13 Dec 2026 22:20:06 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
       "title": "A gobernar con los mejores",
       "summary": "",
       "url": "https://eldeber.com.bo/opinion/gobernar-mejores_1797200100",
       "published": "Sun, 13 Dec 2026 22:15:00 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Más de 5.300 profesionales de salud envían sus solicitudes al Municipio tras convocatoria de contratación",
-      "summary": "El sistema estará habilitado hasta el miércoles, 16 de diciembre. De los más de 5.300 trámites ingresados a la plataforma, 2.300 completaron todos los requisitos",
-      "url": "https://eldeber.com.bo/santa-cruz/5-300-profesionales-salud-envian-solicitudes-municipio-convocatoria-contratacion_1797199967",
-      "published": "Sun, 13 Dec 2026 22:12:47 GMT"
     },
     {
       "category": "Bolivia",
@@ -162,36 +138,12 @@
       "published": "Sun, 13 Dec 2026 21:58:09 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Manchester United cae ante Crystal Palace y toca fondo en la Premier",
-      "summary": "Los 'Red Devils' perdieron por 2-1 ante Crystal Palace, sumaron otro tropiezo en la Premier League y quedaron penúltimos, empatados en puntos con el último de la tabla.",
-      "url": "https://eldeber.com.bo/deportes/manchester-united-cae-crystal-palace-toca-fondo-premier_1797198787",
-      "published": "Sun, 13 Dec 2026 21:53:07 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "Qué se sabe de las explosiones en una fábrica de municiones en Serbia que dejaron 14 muertos y más de 1.700 heridos",
       "summary": "El suceso sigue bajo investigación y autoridades no han descartado que un acto de sabotaje haya provocado las múltiples explosiones que arrasaron la planta y la localidad vecina.",
       "url": "https://www.bbc.com/mundo/articles/cjx2rz47d2qyo?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 13 Dec 2026 21:36:14 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Bayern Múnich pierde su invicto ante Hoffenheim",
-      "summary": "Los bávaros cayó por 3-1 como visitante, sufrió su primera derrota en el torneo y quedó tercero en la tabla, a cuatro puntos del líder Borussia Dortmund.",
-      "url": "https://eldeber.com.bo/deportes/bayern-munich-pierde-invicto-hoffenheim_1797197739",
-      "published": "Sun, 13 Dec 2026 21:35:39 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Bolivia y Chile avanzan en la reversión del oleoducto Arica-Charaña",
-      "summary": "Autoridades de ambos países se reunieron en La Paz, en el marco de la VI Reunión de la Mesa de Trabajo Binacional sobre el Sistema Arica de YPFB",
-      "url": "https://eldeber.com.bo/pais/bolivia-chile-avanzan-reversion-oleoducto-arica-charana_1797196745",
-      "published": "Sun, 13 Dec 2026 21:19:08 GMT"
     },
     {
       "category": "Bolivia",
@@ -260,14 +212,6 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "Gene Savoy, el \"verdadero Indiana Jones\" que descubrió Vilcabamba, el refugio del último rey inca",
-      "summary": "En 1911, un profesor estadounidense afirmó haber descubierto la antigua fortaleza de montaña del último rey inca. 53 años después, otro explorador demostró que estaba equivocado.",
-      "url": "https://www.bbc.com/mundo/articles/cly8k34d2vvo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 12 Dec 2026 19:03:33 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
       "title": "\"Es más fácil imaginar el fin del mundo que el fin del capitalismo\": el activista medioambiental para el que la protesta pacífica ya no es suficiente",
       "summary": "Deportado por Francia y vetado por Reino Unido, el académico y activista sueco Andreas Malm aboga por la idea controversial de que los grupos ambientalistas incorporen actos de sabotaje contra instalaciones o bienes que sirvan a la industria de los combustibles fósiles.",
       "url": "https://www.bbc.com/mundo/articles/c6regpx42zd8o?at_medium=RSS&at_campaign=rss",
@@ -312,6 +256,46 @@
       "summary": "El principal consejo es beber menos alcohol si no quieres resaca. Pero en caso que eso sea inevitable, una buena alimentación puede reducir los efectos al día siguiente.",
       "url": "https://www.bbc.com/mundo/articles/cm20qdev2xqyo?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 05 Dec 2026 12:35:55 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Mandatarios abordarán cuatro ejes en el relanzamiento de Urupabol",
+      "summary": "Uruguay, Paraguay y Bolivia retoman la alianza trinacional en un encuentro clave en Tarija, para impulsar la salida al Atlántico, la integración aérea y energética, y la digitalización de pasos fronterizos",
+      "url": "https://eldeber.com.bo/pais/mandatarios-abordaran-cuatro-ejes-relanzamiento-urupabol_1797245513",
+      "published": "Mon, 14 Dec 2026 10:51:53 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Ohitorisama: el arte japonés de comer a solas y por qué es algo que merece la pena disfrutar",
+      "summary": "En Japón, sentirse bienvenido en un restaurante cuando se acude sin compañía suele empezar en la puerta. El personal, al recibir a un cliente que llega solo, suele preguntar: Ohitorisama desu ka? (\"¿Viene solo?\"). Hitori significa \"una persona\", mientras que el sufijo honorífico sama añade un matiz de respeto a la expresión.",
+      "url": "https://eldeber.com.bo/bbc/ohitorisama-arte-japones-comer-solas-algo-merece-pena-disfrutar_1797245284",
+      "published": "Mon, 14 Dec 2026 10:48:04 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Ohitorisama: el arte japonés de comer a solas y por qué es algo que merece la pena disfrutar",
+      "summary": "En Japón, sentirse bienvenido en un restaurante cuando se acude sin compañía suele empezar en la puerta.",
+      "url": "https://www.bbc.com/mundo/articles/c6z74g1850q2o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 14 Dec 2026 10:47:59 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Mueren al menos 61 personas tras un terremoto de magnitud 5,8 en China",
+      "summary": "La emergencia tiene su epicentro en el condado de Huining, en la ciudad de Baiyin, y ocurrió a las 05:13 hora local de este lunes",
+      "url": "https://eldeber.com.bo/bbc/mueren-menos-61-personas-terremoto-magnitud-5-8-china_1797244977",
+      "published": "Mon, 14 Dec 2026 10:42:57 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Mueren al menos 61 personas tras un terremoto de magnitud 5,8 en China",
+      "summary": "Se cree que decenas de personas quedaron atrapadas tras el derrumbe de edificios y viviendas provocado por el terremoto en Gansu.",
+      "url": "https://www.bbc.com/mundo/articles/cr894j8jv35eo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 14 Dec 2026 10:42:52 GMT"
     },
     {
       "category": "Mundo",
@@ -364,10 +348,34 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
+      "title": "Bolivia busca fondos externos para proteger sus bosques y biodiversidad",
+      "summary": "Dos iniciativas legislativas plantean regular el financiamiento climático y los créditos de carbono, mientras surgen cuestionamientos sobre la participación y los derechos de los pueblos indígenas",
+      "url": "https://eldeber.com.bo/pais/bolivia-busca-fondos-externos-proteger-bosques-biodiversidad_1797210620",
+      "published": "Mon, 14 Dec 2026 01:10:20 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
       "title": "Urupabol: ministro brasileño arribó a Tarija para asistir al encuentro tripartito",
       "summary": "George Santoro y su comitiva llegaron a Tarija para participar del encuentro tripartito en el que Brasil, es invitado especial. El evento se realizará el mañana lunes",
       "url": "https://eldeber.com.bo/pais/urupabol-ministro-brasileno-arribo-tarija-asistir-encuentro-tripartito_1797210146",
       "published": "Mon, 14 Dec 2026 01:02:26 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "En tres meses, Bolivia expulsó a más de 46 extranjeros ligados al crimen organizado",
+      "summary": "Autoridades de Brasil y EEUU destacan la cooperación internacional, mientras el Gobierno admite que las organizaciones criminales superan sus previsiones, pero presiona a estas organizaciones. En 2025 sólo un capo del PCC había sido expulsado",
+      "url": "https://eldeber.com.bo/pais/tres-meses-bolivia-expulso-46-extranjeros-ligados-crimen-organizado_1797210123",
+      "published": "Mon, 14 Dec 2026 01:02:03 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Vecinos y autoridades combaten la inseguridad en la zona norte",
+      "summary": "Personas que se refugian en el cordón ecológico, canales de drenaje y puentes vehiculares generan zozobra. Ante esta situación, hay juntas vecinales que apoyan con recursos para reforzar patrullajes",
+      "url": "https://eldeber.com.bo/santa-cruz/vecinos-autoridades-combaten-inseguridad-zona-norte_1797209663",
+      "published": "Mon, 14 Dec 2026 00:54:23 GMT"
     },
     {
       "category": "Bolivia",
@@ -392,14 +400,6 @@
       "summary": "Sophie es una de las personas jóvenes, cada vez más numerosas, a las que se les ha diagnosticado cáncer de intestino.",
       "url": "https://www.bbc.com/mundo/articles/c61wr4lr94jwo?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 07 Dec 2026 19:31:19 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "\"El día que murió la música\": el verdadero significado de \"American Pie\", la críptica canción del fallecido Don McLean",
-      "summary": "La letra de la canción desató una intensa especulación, pero McLean reveló sus secretos hace varios años",
-      "url": "https://www.bbc.com/mundo/articles/cqrkg5dvr1yvo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 11 Dec 2026 21:28:02 GMT"
     },
     {
       "category": "Mundo",
