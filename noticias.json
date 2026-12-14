@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T11:56:18.921176+00:00",
+  "updated": "2026-12-14T13:53:49.883659+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -20,22 +20,6 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "La controvertida clínica pública en Suecia que reevalúa diagnósticos de autismo y déficit de atención",
-      "summary": "Si bien muchos encuentran reconfortante un diagnóstico de TDAH o autismo, una clínica financiada por el gobierno en Suecia está reevaluando a aquellos que sienten que ese diagnóstico no los representa.",
-      "url": "https://www.bbc.com/mundo/articles/cqx2x7xzdeero?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 02 Dec 2026 10:45:52 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "Quién es Gadi Eisenkot, el general retirado cuyo hijo murió en Gaza y que ahora releva a Netanyahu como primer ministro de Israel",
-      "summary": "Apenas cuatro años después de entrar en política, el exjefe del Estado Mayor del ejército israelí fue investido este jueves por el Parlamento israelí como primer ministro.",
-      "url": "https://www.bbc.com/mundo/articles/cm4gnjx0g7ypo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 10 Dec 2026 20:30:11 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
       "title": "Medio millón de muertos, 130.000 desaparecidos y un país militarizado: el alto costo de la guerra contra el narco iniciada hace 20 años en México",
       "summary": "Hace 20 años el gobierno mexicano puso al ejército en las calles para combatir el narcotráfico con resultados que todavía causan un fuerte debate en el país.",
       "url": "https://www.bbc.com/mundo/articles/cq9vw2ggj2lno?at_medium=RSS&at_campaign=rss",
@@ -48,46 +32,6 @@
       "summary": "Los socavones pueden causar estragos, ya que no solo destruyen infraestructuras sino que liberan toxinas, patógenos y gases de efecto invernadero que calientan aún más el clima.",
       "url": "https://www.bbc.com/mundo/articles/cmp3vp53kdwqo?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 10 Dec 2026 10:42:04 GMT"
-    },
-    {
-      "category": "Deportes",
-      "source": "EL DEBER",
-      "title": "Enrique Triverio, el goleador que llevó a Always Ready a la cima del fútbol boliviano",
-      "summary": "El delantero argentino cerró la temporada 2026 como máximo artillero del campeonato, con 24 goles en 30 partidos disputados. Además, celebró el título nacional con Always Ready, que se consagró campeón del torneo todos contra todos.",
-      "url": "https://eldeber.com.bo/deportes/enrique-triverio-goleador-llevo-always-ready-cima-futbol-boliviano_1797205377",
-      "published": "Sun, 13 Dec 2026 23:46:59 GMT"
-    },
-    {
-      "category": "Deportes",
-      "source": "EL DEBER",
-      "title": "Una mano, el VAR y una decisión de Ivo Méndez que hizo estallar a Bolívar",
-      "summary": "La Academia paceña reclamó un penal en el tiempo de adición ante San Antonio, cuando necesitaba un gol para conquistar el título nacional.",
-      "url": "https://eldeber.com.bo/deportes/mano-var-decision-ivo-mendez-hizo-estallar-bolivar_1797205083",
-      "published": "Sun, 13 Dec 2026 23:38:03 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Always Ready fue el mejor: 70 puntos y una diferencia de +58",
-      "summary": "El equipo alteño se quedó con el título nacional después de vencer por 3-1 a Real Potosí en la Villa Imperial y aprovechar el empate 1-1 de Bolívar ante San Antonio en Cochabamba. Always Ready terminó la competencia con 70 puntos, dos más que la Academia paceña, y una campaña que lo convirtió en el mejor equipo del campeonato.",
-      "url": "https://eldeber.com.bo/deportes/always-ready-fue-mejor-70-puntos-diferencia-58_1797205011",
-      "published": "Sun, 13 Dec 2026 23:37:05 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Urupabol: \"Seguimos abriendo puertas para que Bolivia llegue al mundo\", afirma el presidente Paz",
-      "summary": "Las máximas autoridades de Bolivia, Paraguay y Uruguay se reunirán este lunes en la ciudad de Tarija, en el sur del país, para activar la plataforma de integración Urupabol",
-      "url": "https://eldeber.com.bo/pais/urupabol-seguimos-abriendo-puertas-bolivia-llegue-mundo-afirma-presidente-paz_1797204352",
-      "published": "Sun, 13 Dec 2026 23:26:00 GMT"
-    },
-    {
-      "category": "Deportes",
-      "source": "EL DEBER",
-      "title": "De la ilusión a la frustración: Bolívar deja escapar el título en Cochabamba",
-      "summary": "La Academia paceña no pudo sostener su ventaja ante San Antonio y terminó igualando 1-1, resultado que le permitió a Always Ready conquistar el campeonato.",
-      "url": "https://eldeber.com.bo/deportes/ilusion-frustracion-bolivar-deja-escapar-titulo-cochabamba_1797200603",
-      "published": "Sun, 13 Dec 2026 22:23:23 GMT"
     },
     {
       "category": "Bolivia",
@@ -114,44 +58,12 @@
       "published": "Sun, 13 Dec 2026 22:07:52 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "La fábrica de mentiras del poder",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/fabrica-mentiras-poder_1797199446",
-      "published": "Sun, 13 Dec 2026 22:04:06 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "La Constitución fue otro fraude del MAS",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/constitucion-fue-otro-fraude_1797199250",
-      "published": "Sun, 13 Dec 2026 22:00:50 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "La diáspora política y civil boliviana, el gran tema a abordar el 2027",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/diaspora-politica-civil-boliviana-gran-tema-abordar-2027_1797199089",
-      "published": "Sun, 13 Dec 2026 21:58:09 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "Qué se sabe de las explosiones en una fábrica de municiones en Serbia que dejaron 14 muertos y más de 1.700 heridos",
       "summary": "El suceso sigue bajo investigación y autoridades no han descartado que un acto de sabotaje haya provocado las múltiples explosiones que arrasaron la planta y la localidad vecina.",
       "url": "https://www.bbc.com/mundo/articles/cjx2rz47d2qyo?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 13 Dec 2026 21:36:14 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Detectan a traficantes bolivianos de hachís en cápsulas",
-      "summary": "Las autoridades advierten que no solo trasladan cocaína, sino que, ahora también lo hacen con la marihuana. Una pareja fue aprehendida tras detectar que traficaban 149 cápsulas",
-      "url": "https://eldeber.com.bo/santa-cruz/detectan-traficantes-bolivianos-hachis-capsulas_1797194692",
-      "published": "Sun, 13 Dec 2026 20:44:52 GMT"
     },
     {
       "category": "Mundo",
@@ -260,6 +172,142 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
+      "title": "Urupabol: Aladi se ofrece a facilitar acuerdos para impulsar hidrovía y abrir nuevas rutas comerciales para Bolivia",
+      "summary": "El representante de la Aladi destacó el interés de ese organismo en el relanzamiento de Urupabol. El desarrollo de Puerto Busch dependerá de inversiones en infraestructura ferroviaria, carretera y portuaria.",
+      "url": "https://eldeber.com.bo/tarija/urupabol-aladi-ofrece-facilitar-acuerdos-impulsar-hidrovia-abrir-nuevas-rutas-comerciales-bolivia_1797255592",
+      "published": "Mon, 14 Dec 2026 13:39:52 GMT"
+    },
+    {
+      "category": "Deportes",
+      "source": "EL DEBER",
+      "title": "Godoy y una frase con destinatarios tras la consagración: \"Hoy ganó el fútbol\"",
+      "summary": "Tras vencer 3-1 a Real Potosí y conquistar el título con Always Ready, el entrenador destacó el esfuerzo de su plantel y dejó una frase que no pasó desapercibida, en medio de los cuestionamientos que marcaron la definición del campeonato.",
+      "url": "https://eldeber.com.bo/deportes/godoy-frase-destinatarios-consagracion-hoy-gano-futbol_1797255285",
+      "published": "Mon, 14 Dec 2026 13:34:45 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Los gráficos que muestran cómo el número de argentinos viviendo en Brasil se duplicó durante el gobierno de Javier Milei",
+      "summary": "Según los datos de octubre del Sistema de Registro Nacional de Migraciones de la Policía Federal, 12.331 argentinos registraron residencia en Brasil en 2026",
+      "url": "https://eldeber.com.bo/bbc/graficos-muestran-numero-argentinos-viviendo-brasil-duplico-gobierno-javier-milei_1797254167",
+      "published": "Mon, 14 Dec 2026 13:16:07 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "La vuelta de Rubén Cordano a Blooming está encaminada",
+      "summary": "El arquero de 28 años, formado en la academia y con reciente paso por Aurora, aparece como la principal opción para reforzar el arco celeste de cara a la temporada 2027. Las negociaciones avanzan favorablemente, aunque todavía no existe un anuncio oficial.",
+      "url": "https://eldeber.com.bo/deportes/vuelta-ruben-cordano-blooming-esta-encaminada_1797253699",
+      "published": "Mon, 14 Dec 2026 13:08:19 GMT"
+    },
+    {
+      "category": "Deportes",
+      "source": "EL DEBER",
+      "title": "Blooming negocia con un entrenador extranjero con pasado en el fútbol boliviano",
+      "summary": "La salida de Cristian Paulucci es inminente y la dirigencia celeste ya trabaja en la búsqueda de su reemplazante. Las negociaciones con un profesional extranjero avanzan favorablemente y esta semana podría haber una nueva reunión para intentar cerrar detalles.",
+      "url": "https://eldeber.com.bo/deportes/blooming-negocia-entrenador-extranjero-pasado-futbol-boliviano_1797253558",
+      "published": "Mon, 14 Dec 2026 13:05:58 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "¿Se queda o se va? Nabil Nacif termina contrato con Oriente",
+      "summary": "El joven atacante de 17 años finaliza su vínculo con el conjunto albiverde en los próximos días y todavía no conversó con la dirigencia sobre una posible renovación. Su deseo es continuar en el club y disputar la Copa Sudamericana 2027, aunque su futuro es incierto.",
+      "url": "https://eldeber.com.bo/deportes/queda-va-nabil-nacif-termina-contrato-oriente_1797253359",
+      "published": "Mon, 14 Dec 2026 13:02:39 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Lovera dice adiós a Oriente después de convertirse en uno de sus referentes",
+      "summary": "El volante de 29 años anunció su salida del conjunto albiverde, donde fue uno de los jugadores más destacados de la temporada. Disputó 36 partidos, marcó cuatro goles y dio nueve asistencias. Su rendimiento también le permitió recibir su primera convocatoria a la selección boliviana.",
+      "url": "https://eldeber.com.bo/deportes/lovera-dice-adios-oriente-despues-convertirse-uno-referentes_1797253070",
+      "published": "Mon, 14 Dec 2026 12:57:50 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Más de 50 personas fueron retiradas de plazas y parques durante operativos municipales en Santa Cruz",
+      "summary": "Los controles se realizaron en el mercado Los Pozos, la plaza Blascut, la plaza del Avión Pirata, el Parque Urbano Central y El Arenal.",
+      "url": "https://eldeber.com.bo/santa-cruz/50-personas-fueron-retiradas-plazas-parques-operativos-municipales-santa-cruz_1797252489",
+      "published": "Mon, 14 Dec 2026 12:48:09 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Silvio Rojas: “Tenemos buenos jugadores, pero falta organización”",
+      "summary": "Era inalcanzable cuando tomaba el balón y encaraba por la banda izquierda. Se destacó como figura de Blooming. Hoy enfrenta una enfermedad de la vista",
+      "url": "https://eldeber.com.bo/deportes/silvio-rojas-tenemos-buenos-jugadores-falta-organizacion_1797252156",
+      "published": "Mon, 14 Dec 2026 12:42:36 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Intenté reducir 10 años de mi edad biológica en 10 semanas: esto fue lo que pasó",
+      "summary": "La periodista de la BBC Chloe Hayward se sometió a diversos tratamientos durante 10 semanas y también cambió su alimentación y hábitos para ver si podía reducir su edad biológica.",
+      "url": "https://www.bbc.com/mundo/articles/cm752gw3n0wno?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 14 Dec 2026 12:40:38 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Putin intervendrá este lunes en la cumbre del G20 de modo telemático",
+      "summary": "El tema central de la cumbre del G20 será la economía global, pero no se podrá evitar que se aborde el tema del conflicto ucraniano, ya que de un modo u otro incide en la economía global.",
+      "url": "https://eldeber.com.bo/mundo/putin-intervendra-este-lunes-cumbre-g20-modo-telematico_1797251693",
+      "published": "Mon, 14 Dec 2026 12:34:53 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "\"Prefiero pagarle a mis trabajadores”: empresario vende su auto último modelo para cubrir sueldos y aguinaldos",
+      "summary": "El empresario de Carpatecc, de Sucre, aseguró que \"le duele desprenderse de su vehículo\", pero que prefiere garantizar el pago de sus trabajadores.",
+      "url": "https://eldeber.com.bo/pais/prefiero-pagarle-trabajadores-emperesario-vende-auto-ultimo-modelo-cubrir-sueldos-aguinaldos_1797251461",
+      "published": "Mon, 14 Dec 2026 12:31:01 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Los gráficos que muestran cómo el número de argentinos viviendo en Brasil se duplicó durante el gobierno de Javier Milei",
+      "summary": "El deterioro del mercado laboral argentino y una mayor movilidad de personas entre los países figuran entre las causas señaladas por expertos consultados por la BBC.",
+      "url": "https://www.bbc.com/mundo/articles/c9vg2jgrj4l6o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 14 Dec 2026 12:28:23 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "\"Los niños no deben morir en guerras de adultos\": el nuevo canciller de Israel admite que el sufrimiento de los palestinos en Gaza es una tragedia humana",
+      "summary": "En su primer discurso importante, Yair Lapid afirma que la difícil situación de los palestinos en la Franja \"no contribuyó en nada a la seguridad de Israel\".",
+      "url": "https://www.bbc.com/mundo/articles/c6g7lkym5gvvo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 14 Dec 2026 12:27:08 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Reportan un fallecido y un herido tras un nuevo hecho violento en San Matías",
+      "summary": "Dos personas fueron heridas de bala, una de ellas falleció. Preliminarmente se informó que se produjo un enfrentamiento armado la jornada del domingo",
+      "url": "https://eldeber.com.bo/santa-cruz/reportan-fallecido-herido-nuevo-hecho-violento-san-matias_1797251032",
+      "published": "Mon, 14 Dec 2026 12:23:52 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "¿Está bajando el dólar? Así se movió la cotización en la última semana",
+      "summary": "La cotización del dólar flexible vuelve a situarse por debajo de los Bs 12.",
+      "url": "https://eldeber.com.bo/economia/esta-bajando-dolar-asi-movio-cotizacion-ultima-semana_1797249463",
+      "published": "Mon, 14 Dec 2026 11:57:43 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Gobierno israelí aprueba por unanimidad crear la comisión de investigación del 7 octubre",
+      "summary": "La comisión tendrá cinco miembros y un presupuesto de 25 millones de séqueles, y examinará también el desarrollo de la guerra y el regreso de los rehenes, según los borradores de la decisión publicados por medios israelíes.",
+      "url": "https://eldeber.com.bo/mundo/gobierno-israeli-aprueba-unanimidad-crear-comision-investigacion-7-octubre_1797249444",
+      "published": "Mon, 14 Dec 2026 11:57:24 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
       "title": "Mandatarios abordarán cuatro ejes en el relanzamiento de Urupabol",
       "summary": "Uruguay, Paraguay y Bolivia retoman la alianza trinacional en un encuentro clave en Tarija, para impulsar la salida al Atlántico, la integración aérea y energética, y la digitalización de pasos fronterizos",
       "url": "https://eldeber.com.bo/pais/mandatarios-abordaran-cuatro-ejes-relanzamiento-urupabol_1797245513",
@@ -308,38 +356,6 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Aumenta a 39 el número de muertos por el terremoto de magnitud 5,8 en el noroeste de China",
-      "summary": "El sismo se registró a las 05:13 hora local (21:13 GMT del domingo) en el condado de Huining, perteneciente a la ciudad de Baiyin, en la provincia de Gansu, con epicentro a diez kilómetros de profundidad, según el Centro de Redes Sismológicas de China",
-      "url": "https://eldeber.com.bo/mundo/aumenta-39-numero-muertos-terremoto-magnitud-5-8-noroeste-china_1797216403",
-      "published": "Mon, 14 Dec 2026 02:46:43 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "¡Atención! Pronostican lluvias para esta semana en Santa Cruz",
-      "summary": "Durante la semana predominarán mayoritariamente los vientos del norte en todo el departamento, alcanzando una intensidad muy fuerte este lunes y a partir del viernes",
-      "url": "https://eldeber.com.bo/santa-cruz/atencion-pronostican-lluvias-esta-semana-santa-cruz_1797215594",
-      "published": "Mon, 14 Dec 2026 02:33:26 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Justicia revoca prisión de ex fiscales de Beni y los beneficia con detención domiciliaria",
-      "summary": "El Ministerio Público cuestionó la determinación de la justicia, puesto que en la misma audiencia de apelación incidental, ratificaron su probabilidad de autoría por el presunto delito de prevaricato",
-      "url": "https://eldeber.com.bo/pais/justicia-revoca-prision-ex-fiscales-beni-beneficia-detencion-domiciliaria_1797215295",
-      "published": "Mon, 14 Dec 2026 02:28:15 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "500 aplicaciones y cero ofertas: el drama de los jóvenes chinos que no encuentran trabajo tras acabar la universidad",
-      "summary": "Para los graduados chinos, la creencia de que un título universitario les brindará una vida mejor se está desmoronando en una economía en plena desaceleración.",
-      "url": "https://www.bbc.com/mundo/articles/cjy5xzrz0kygo?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 14 Dec 2026 01:43:39 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
       "title": "Contrabando de alimentos y productos de limpieza mueve más de $us 634 millones al año",
       "summary": "Más allá de la evasión tributaria, estimada en $us 94,8 millones, los productos de contrabando o falsificados pueden llegar al consumidor sin garantías sanitarias y provocar desde irritaciones y lesiones en la piel hasta intoxicaciones alimentarias",
       "url": "https://eldeber.com.bo/economia/contrabando-alimentos-productos-limpieza-mueve-us-634-millones-ano_1797210937",
@@ -352,14 +368,6 @@
       "summary": "Dos iniciativas legislativas plantean regular el financiamiento climático y los créditos de carbono, mientras surgen cuestionamientos sobre la participación y los derechos de los pueblos indígenas",
       "url": "https://eldeber.com.bo/pais/bolivia-busca-fondos-externos-proteger-bosques-biodiversidad_1797210620",
       "published": "Mon, 14 Dec 2026 01:10:20 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Urupabol: ministro brasileño arribó a Tarija para asistir al encuentro tripartito",
-      "summary": "George Santoro y su comitiva llegaron a Tarija para participar del encuentro tripartito en el que Brasil, es invitado especial. El evento se realizará el mañana lunes",
-      "url": "https://eldeber.com.bo/pais/urupabol-ministro-brasileno-arribo-tarija-asistir-encuentro-tripartito_1797210146",
-      "published": "Mon, 14 Dec 2026 01:02:26 GMT"
     },
     {
       "category": "Bolivia",
@@ -384,14 +392,6 @@
       "summary": "Los comerciantes tienen productos para decorar las fachadas de los hogares, también novedades en luces y esferas, con precios que se ajustan a los diversos presupuestos. La Feria de Barrio Lindo comenzó con la atención todos los días",
       "url": "https://eldeber.com.bo/santa-cruz/ferias-navidenas-llegan-demora-amplia-oferta-armar-pesebre_1797209335",
       "published": "Mon, 14 Dec 2026 00:48:55 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Dos adolescentes aprehendidos por el bloqueo en Yapacaní aguardan ser puestos ante un juez",
-      "summary": "Los otros aprehendidos ya comparecieron ante la justicia, dos quedaron en libertad con medidas sustitutivas y 15, fueron enviados a la cárcel. Son investigados por los presuntos delitos de atentado contra los medios de transporte, asociación delictuosa, instigación pública a delinquir y atentado contra la seguridad del Estado",
-      "url": "https://eldeber.com.bo/santa-cruz/dos-adolescentes-aprehendidos-bloqueo-yapacani-aguardan-ser-puestos-juez_1797209170",
-      "published": "Mon, 14 Dec 2026 00:46:10 GMT"
     },
     {
       "category": "Mundo",
