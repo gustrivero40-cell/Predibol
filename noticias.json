@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T01:31:19.257898+00:00",
+  "updated": "2026-12-15T03:36:43.666737+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -18,12 +18,108 @@
       "published": "Wed, 09 Dec 2026 18:50:50 GMT"
     },
     {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "De la Espriella rompe relaciones con Cuba y Nicaragua, y pide a sus diplomáticos abandonar Colombia",
+      "summary": "De la Espriella acusó a los gobiernos de ambos países de violar los derechos humanos y refugiar a criminales.",
+      "url": "https://www.bbc.com/mundo/articles/cr62py335jvxo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 15 Dec 2026 03:07:18 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Laura Rojas acusa corrupción judicial tras no poder asistir a la graduación de su hija",
+      "summary": "La exdiputada comparó su caso con el permiso otorgado al exministro Javier Zavaleta y anunció que denunciará con pruebas a jueces por presuntos cobros a su familia",
+      "url": "https://eldeber.com.bo/santa-cruz/laura-rojas-acusa-corrupcion-judicial-no-poder-asistir-graduacion-hija_1797301767",
+      "published": "Tue, 15 Dec 2026 02:29:27 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Romería a Cotoca: cientos de fieles llegan al santuario con la fe puesta en la 'Mamita'",
+      "summary": "Las celebraciones religiosas iniciaron a las 19:00 horas de este lunes, y desde la media noche del martes habrá misa cada dos horas de manera ininterrumpida hasta las 10:00 de la mañana.",
+      "url": "https://eldeber.com.bo/santa-cruz/romeria-cotoca-cientos-fieles-llegan-santuario-fe-puesta-mamita_1797300150",
+      "published": "Tue, 15 Dec 2026 02:02:30 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Colombia rompe formalmente relaciones diplomáticas con Cuba y Nicaragua",
+      "summary": "\"He tomado la decisión de romper formalmente las relaciones diplomáticas de nuestro país con los Gobiernos de Cuba y Nicaragua\", afirmó el mandatario durante una alocución presidencial en televisión.",
+      "url": "https://eldeber.com.bo/mundo/colombia-rompe-formalmente-relaciones-diplomaticas-cuba-nicaragua_1797300018",
+      "published": "Tue, 15 Dec 2026 02:00:18 GMT"
+    },
+    {
+      "category": "Deportes",
+      "source": "EL DEBER",
+      "title": "Unicef: Tasa de homicidios de menores en Latinoamérica supera tres veces la media mundial",
+      "summary": "En el informe 'La Infancia en Peligro', con estimaciones sanitarias de la Organización Mundial de la Salud (OMS) y cifras y datos nacionales, Unicef da cuenta de la crisis en la región, con rasgos que varían de un país a otro",
+      "url": "https://eldeber.com.bo/mundo/unicef-tasa-homicidios-menores-latinoamerica-supera-tres-veces-media-mundial_1797299694",
+      "published": "Tue, 15 Dec 2026 01:54:54 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Lima marca por segunda vez en 3 días récord de noche más cálida, con 26,1 grados de mínima",
+      "summary": "Las calurosas noches que atraviesa la capital peruana son a raíz del fenómeno climático de El Niño, que este año presenta una magnitud extraordinaria y cuyo pronóstico es que se extienda hasta el primer trimestre de 2027",
+      "url": "https://eldeber.com.bo/mundo/lima-marca-segunda-vez-3-dias-record-noche-calida-26-1-grados-minima_1797299176",
+      "published": "Tue, 15 Dec 2026 01:46:16 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Policía busca a cinco sujetos armados que protagonizaron una balacera en el Urubó",
+      "summary": "De manera preliminar, se conoce que sicarios intentaron atentar contra la vida de una persona. Hasta el momento no se reportaron heridos ni fallecidos",
+      "url": "https://eldeber.com.bo/santa-cruz/policia-moviliza-urubo-reporte-balacera_1797299132",
+      "published": "Tue, 15 Dec 2026 01:45:32 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "La baja profundidad y la hora del terremoto con 62 muertos en China agravaron sus efectos",
+      "summary": "La Oficina de Terremotos de Gansu, citada por medios oficiales, identificó tres factores que contribuyeron a la gravedad del siniestro: la poca profundidad del seísmo, un mecanismo de falla inversa que concentró la liberación de energía y la hora a la que se produjo, cuando buena parte de la población se encontraba durmiendo y tuvo dificultades para ponerse a salvo",
+      "url": "https://eldeber.com.bo/mundo/baja-profundidad-hora-terremoto-62-muertos-china-agravaron-efectos_1797299048",
+      "published": "Tue, 15 Dec 2026 01:44:08 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "¿Cuál es el siguiente paso después de la aprobación de la Guardia Cruceña Autonómica en la ALD?",
+      "summary": "La norma que contempla 15 artículos, detalla aspectos esenciales como su implementación, dependencia, obligaciones y limitaciones en sus actuaciones",
+      "url": "https://eldeber.com.bo/santa-cruz/cual-siguiente-paso-despues-aprobacion-guardia-crucena-autonomica-ald_1797298413",
+      "published": "Tue, 15 Dec 2026 01:33:33 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Denuncian construcción irregular de un puerto en laguna Cáceres",
+      "summary": "De acuerdo a los datos reportados por un lugareño, a las orillas de la laguna se observa movimiento de tierra y presencia de maquinaria. Piden la intervención del Sernap.",
+      "url": "https://eldeber.com.bo/santa-cruz/denuncian-construccion-irregular-puerto-laguna-caceres_1797297972",
+      "published": "Tue, 15 Dec 2026 01:26:12 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Delcy Rodríguez anuncia el indulto de más de 1.000 personas en Venezuela vinculadas al \"conflicto político de las últimas dos décadas\"",
+      "summary": "La presidenta encargada de Venezuela, Delcy Rodríguez, anunció este lunes que firmó un decreto de indulto para más de 1.000 personas procesadas o condenadas por lo que calificó como \"hechos de violencia y desestabilización política\"",
+      "url": "https://eldeber.com.bo/bbc/delcy-rodriguez-anuncia-indulto-1-000-personas-venezuela-vinculadas-conflicto-politico-ultimas-dos-decadas_1797297476",
+      "published": "Tue, 15 Dec 2026 01:17:56 GMT"
+    },
+    {
       "category": "Bolivia",
       "source": "EL DEBER",
       "title": "Comienzan las primeras liberaciones tras el anuncio de más de 1.000 indultos en Venezuela",
       "summary": "\"En efecto se están produciendo en este momento algunas liberaciones que estamos verificando. El proceso es complejo, y deben evitarse errores y falsas noticias\", reportó Gonzalo Himiob, vicepresidente de la ONG Foro Penal, líder en la defensa legal de los presos políticos, que contabiliza en el país 319 de estos detenidos",
       "url": "https://eldeber.com.bo/mundo/comienzan-primeras-liberaciones-anuncio-1-000-indultos-venezuela_1797297331",
       "published": "Tue, 15 Dec 2026 01:15:31 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "La Cidob ve oportunidades en los bonos de carbono y pide garantías territoriales",
+      "summary": "El proyecto de ley se socializó con indígenas en distintos encuentros celebrados en La Paz y otras 15 regiones. La dirigencia pide una campaña intensiva para llegar a las comunidades más lejanas.",
+      "url": "https://eldeber.com.bo/pais/cidob-ve-oportunidades-bonos-carbono-pide-garantias-territoriales_1797296667",
+      "published": "Tue, 15 Dec 2026 01:04:27 GMT"
     },
     {
       "category": "Mundo",
@@ -36,10 +132,18 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Chuquisaca: Alcalá reporta intensa granizada este lunes",
+      "title": "Chuquisaca: Alcalá, Azurduy y Padilla reportan intensa granizada este lunes",
       "summary": "De acuerdo con el informe preliminar de la comuna en Alcalá, este fenómeno natural afectó severamente los cultivos de nuestros productores, ocasionando la pérdida de gran parte de su producción, además de provocar daños en viviendas, infraestructura, movilidades y afectar a los animales, dejando a numerosas familias en una situación de preocupación e incertidumbre",
       "url": "https://eldeber.com.bo/pais/chuquisaca-alcala-reporta-intensa-granizada-este-lunes_1797294331",
       "published": "Tue, 15 Dec 2026 00:25:31 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "El testamento de Warren Buffett revela cómo se distribuirá la fortuna del fallecido multimillonario",
+      "summary": "El inversor multimillonario y filántropo Warren Buffett dejó millones de dólares a algunos de sus empleados más veteranos en su testamento, incluidos US$3 millones para su asistente personal.",
+      "url": "https://eldeber.com.bo/bbc/testamento-warren-buffett-revela-distribuira-fortuna-fallecido-multimillonario_1797293171",
+      "published": "Tue, 15 Dec 2026 00:06:11 GMT"
     },
     {
       "category": "Mundo",
@@ -204,14 +308,6 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Paz anuncia reunión con Fujimori en paso fronterizo el próximo martes",
-      "summary": "El mandatario boliviano precisó que la cita con su homóloga peruana será en la línea fronteriza entre la población boliviana de Extrema, en el departamento norteño de Pando, y la localidad peruana de San Lorenzo",
-      "url": "https://eldeber.com.bo/pais/paz-anuncia-reunion-fujimori-paso-fronterizo-proximo-martes_1797287090",
-      "published": "Mon, 14 Dec 2026 22:24:50 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
       "title": "Putin asegura que la guerra de Ucrania \"no es una invasión ilegal\" en una desafiante intervención en la cumbre del G-20",
       "summary": "El presidente Vladimir Putin negó que Rusia hubiera invadido Ucrania, en una desafiante intervención durante la cumbre del G-20, organizada por Trump en su complejo de golf en Florida",
       "url": "https://eldeber.com.bo/bbc/putin-asegura-guerra-ucrania-no-invasion-ilegal-desafiante-intervencion-cumbre-g-20_1797286548",
@@ -224,14 +320,6 @@
       "summary": "El presidente Vladimir Putin negó que Rusia hubiera invadido Ucrania, en una desafiante intervención durante la cumbre del G-20, organizada por Trump en su complejo de golf en Florida.",
       "url": "https://www.bbc.com/mundo/articles/c6z0kzvm27dyo?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 14 Dec 2026 22:15:43 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "ALD aprueba Ley de creación de la Guardia Cruceña Autonómica",
-      "summary": "La norma fue tratada por el pleno del legislativo en su última sesión del año, y responde a la propuesta planteada el pasado 2023, en uno de los cabildos cruceños",
-      "url": "https://eldeber.com.bo/santa-cruz/ald-aprueba-ley-creacion-guardia-crucena-autonomica_1797286265",
-      "published": "Mon, 14 Dec 2026 22:11:05 GMT"
     },
     {
       "category": "Bolivia",
@@ -256,86 +344,6 @@
       "summary": "\"Se parece un poco más a cultivar una planta que a diseñar un puente\", le dijo Amodei a CBS, socio informativo estadounidense de la BBC.",
       "url": "https://www.bbc.com/mundo/articles/c6074lld43xgo?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 14 Dec 2026 21:58:28 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Pronostican vientos del sur y lluvias intensas para esta noche, tome sus previsiones",
-      "summary": "Hay que destacar que esta situación puede provocar crecidas con riesgo de desborde en los siguientes afluentes: río Piraí, río Grande, río Yapacaní, río Ichilo",
-      "url": "https://eldeber.com.bo/santa-cruz/pronostican-vientos-sur-lluvias-intensas-esta-noche-tome-previsiones_1797285460",
-      "published": "Mon, 14 Dec 2026 21:57:40 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "El arma no disparó y un librecambista se salvó de un asalto en La Ramada",
-      "summary": "Un testigo relató que un hombre armado amenazó a un librecambista en inmediaciones de La Ramada. Sin embargo, el robo no se concretó porque el arma del atacante se trabó",
-      "url": "https://eldeber.com.bo/santa-cruz/arma-no-disparo-librecambista-salvo-asalto-ramada_1797285275",
-      "published": "Mon, 14 Dec 2026 21:54:35 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Pau Cubarsí se corona como Golden Boy 2026: estos son todos los ganadores",
-      "summary": "El defensor del Barcelona encabezó la lista de premiados en una ceremonia en la que también destacaron Felicia Schröder, Erling Haaland y Joan Laporta.",
-      "url": "https://eldeber.com.bo/deportes/pau-cubarsi-corona-golden-boy-2026-estos-todos-ganadores_1797285177",
-      "published": "Mon, 14 Dec 2026 21:52:57 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Urupabol: Santa Cruz será sede del encuentro empresarial, en marzo de 2027",
-      "summary": "El presidente Paz destacó la voluntad férrea de Urupabol de querer crecer y subrayó que Bolivia tiene un rol integrador y es una potencia por descubrir junto a las “naciones hermanas”, Uruguay y Paraguay",
-      "url": "https://eldeber.com.bo/economia/urupabol-santa-cruz-sera-sede-encuentro-empresarial-marzo-2027_1797283703",
-      "published": "Mon, 14 Dec 2026 21:28:23 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Zeballos y Arias brillan en casa: son subcampeones de dobles del La Paz Open",
-      "summary": "Cumplieron con una gran semana en las canchas del CTLP, donde llegaron a ser finalistas en la competencia por parejas y sumaron 30 puntos para el ranking ATP",
-      "url": "https://eldeber.com.bo/deportes/zeballos-arias-brillan-casa-subcampeones-dobles-paz-open_1797283594",
-      "published": "Mon, 14 Dec 2026 21:26:34 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Advierten riesgos climáticos por ‘super niño’ para la producción agrícola de 2027",
-      "summary": "El sector activará planes de contingencia ante posibles sequías, inundaciones e incendios. También pide al Gobierno garantizar combustible, mejorar los caminos y ejecutar obras de drenaje para reducir el impacto de los fenómenos climáticos.",
-      "url": "https://eldeber.com.bo/economia/advierten-riesgos-climaticos-super-nino-produccion-agricola-2027_1797283577",
-      "published": "Mon, 14 Dec 2026 21:26:17 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Los datos más destacados que dejó el torneo Todos contra Todos 2026",
-      "summary": "Con Always Ready como bicampeón, el campeonato boliviano registró 739 goles en 240 partidos. Goleadores, asistencias, récords y otros datos que marcaron la temporada.",
-      "url": "https://eldeber.com.bo/deportes/datos-destacados-dejo-torneo-todos-todos-2026_1797283175",
-      "published": "Mon, 14 Dec 2026 21:19:35 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Senad confirma que avioneta siniestrada en Paraguay tenía rumbo a Bolivia y estaba vinculada al narcotráfico",
-      "summary": "La Senad confirmó que la aeronave estaba bajo seguimiento, por sospechas de vínculos con el narcotráfico y que tenía como destino territorio boliviano",
-      "url": "https://eldeber.com.bo/pais/senad-confirma-avioneta-siniestrada-paraguay-tenia-rumbo-bolivia-estaba-vinculada-narcotrafico_1797282984",
-      "published": "Mon, 14 Dec 2026 21:16:24 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Belinda denuncia por segunda vez el robo de sus joyas en París",
-      "summary": "La artista compartió lo ocurrido a través de una historia de Instagram, donde expresó su sorpresa y tristeza",
-      "url": "https://eldeber.com.bo/para-ellas/belinda-denuncia-segunda-vez-robo-joyas-paris_1797282961",
-      "published": "Mon, 14 Dec 2026 21:16:01 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Cifabol advierte que la industria farmacéutica podría reducir su abastecimiento hasta en 50% en 2027",
-      "summary": "La industria reporta una caída del 22% en su abastecimiento y advierte que las importaciones directas que acordó el Gobierno pueden desplazar a los fabricantes nacionales.",
-      "url": "https://eldeber.com.bo/economia/cifabol-advierte-industria-farmaceutica-podria-reducir-abastecimiento-50-2027_1797282733",
-      "published": "Mon, 14 Dec 2026 21:12:13 GMT"
     },
     {
       "category": "Mundo",
@@ -424,14 +432,6 @@
       "summary": "Un grupo de dirigentes sindicales dicen que fue detenido por hombres armados y encapuchados en medio de una huelga en Ferrominera Orinoco.",
       "url": "https://www.bbc.com/mundo/articles/cw0k6y1453k0o?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 11 Dec 2026 12:20:21 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "Cómo se reconfigura el cerebro tras el parto y cómo esos cambios se mantienen durante años",
-      "summary": "Las madres experimentan profundos cambios en su cerebro durante el embarazo y después del parto, que despejan su materia gris para prepararlas para la maternidad.",
-      "url": "https://www.bbc.com/mundo/articles/cmy0xdw90q0wo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 11 Dec 2026 11:21:20 GMT"
     },
     {
       "category": "Mundo",
