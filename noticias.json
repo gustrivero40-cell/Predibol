@@ -1,6 +1,86 @@
 {
-  "updated": "2026-12-15T20:17:12.372490+00:00",
+  "updated": "2026-12-15T21:43:55.563222+00:00",
   "items": [
+    {
+      "category": "Deportes",
+      "source": "EL DEBER",
+      "title": "Gabriel Villamil, sin espacio en Liga de Quito y con un futuro incierto",
+      "summary": "El mediocampista nacional perdió protagonismo durante la última temporada y figura entre los jugadores que no continuarían en el conjunto albo.",
+      "url": "https://eldeber.com.bo/deportes/gabriel-villamil-espacio-liga-quito-futuro-incierto_1797370291",
+      "published": "Tue, 15 Dec 2026 21:31:31 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Trump acepta responder a preguntas bajo juramento en su demanda por difamación contra la BBC",
+      "summary": "Se espera que el presidente de Estados Unidos realice una declaración bajo juramento a partir del 19 de enero.",
+      "url": "https://www.bbc.com/mundo/articles/cqwy4r3w0z8xo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 15 Dec 2026 21:22:29 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "El Consejo de la Magistratura instala Sala Plena para definir la situación de Carlos Spencer",
+      "summary": "La sesión fue convocada por el decano de la institución, Manuel Baptista, y comenzó a las 10:00 con la participación de la consejera Gabriela Araoz",
+      "url": "https://eldeber.com.bo/pais/consejo-magistratura-instala-sala-plena-definir-situacion-carlos-spencer_1797368528",
+      "published": "Tue, 15 Dec 2026 21:02:08 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Líderes cívicos coinciden que la lucha continúa por la consolidación de la autonomía departamental",
+      "summary": "En conmemoración a los 20 años de la autonomía departamental en Tarija, cívicos organizan un cabildo en el centro político de la chapaca",
+      "url": "https://eldeber.com.bo/pais/lideres-civicos-coinciden-lucha-continua-consolidacion-autonomia-departamental_1797368176",
+      "published": "Tue, 15 Dec 2026 20:56:16 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "BID aprueba crédito de $us 400 millones para proteger el consumo de gas en Bolivia",
+      "summary": "El financiamiento busca garantizar el acceso al GLP mediante un bono por familia al momento de la compra. El programa prevé beneficiar a cerca de 2,1 millones de hogares",
+      "url": "https://eldeber.com.bo/economia/bid-aprueba-credito-us-400-millones-proteger-consumo-gas-bolivia_1797368141",
+      "published": "Tue, 15 Dec 2026 20:55:41 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Oriente Petrolero tiene 24 horas para pagar a Henry Vaca y evitar una sanción deportiva",
+      "summary": "El Tribunal de Disciplina Deportiva de la FBF rechazó el incidente presentado por el club refinero, que buscaba postergar la aplicación de las medidas disciplinarias. La institución deberá cancelar USD 15.000 y Bs 210.000 en un plazo excepcional de 24 horas. Si no cumple, se expone a una prohibición de inscribir jugadores y a la quita de tres puntos.",
+      "url": "https://eldeber.com.bo/deportes/oriente-petrolero-tiene-24-horas-pagar-henry-vaca-evitar-sancion-deportiva_1797367108",
+      "published": "Tue, 15 Dec 2026 20:38:28 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Pablo Camacho, exdirigente de los industriales, asume el Ministerio de Trabajo y plantea reducir el costo de la formalidad",
+      "summary": "El nuevo ministro fue presidente de la Cámara Nacional de Industrias y director de la OFEP. Anunció una gestión orientada a digitalizar los trámites laborales, simplificar las normas y promover el empleo formal. Rodrigo Paz sostuvo que Bolivia necesita abaratar los costos para formalizar empresas y contratar trabajadores",
+      "url": "https://eldeber.com.bo/economia/pablo-camacho-exdirigente-industriales-asume-ministerio-trabajo-plantea-reducir-costo-formalidad_1797367040",
+      "published": "Tue, 15 Dec 2026 20:37:20 GMT"
+    },
+    {
+      "category": "Deportes",
+      "source": "EL DEBER",
+      "title": "Richet Gómez deja Always Ready y se suma al proyecto de Bolívar para 2027",
+      "summary": "El defensor nacional llegó a un acuerdo con la Academia paceña para reforzar su plantel de cara a la próxima temporada.",
+      "url": "https://eldeber.com.bo/deportes/richet-gomez-deja-always-ready-suma-proyecto-bolivar-2027_1797366179",
+      "published": "Tue, 15 Dec 2026 20:22:59 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Concepción: artesanos intercambian saberes para realzar el patrimonio cultural",
+      "summary": "Del encuentro participaron representantes de ocho territorios chiquitanos donde intercambiaron técnicas tradicionales y prácticas vinculadas al tallado, la cerámica y el tejido.",
+      "url": "https://eldeber.com.bo/santa-cruz/concepcion-artesanos-intercambian-saberes-realzar-patrimonio-cultural_1797365718",
+      "published": "Tue, 15 Dec 2026 20:15:18 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Gobierno despliega a militares y policías en Oruro y Santa Cruz tras dos ataques armados",
+      "summary": "El ministro Marco Antonio Oviedo anunció operativos conjuntos, controles en carreteras y movilización de fuerzas especiales en Challapata y Porongo",
+      "url": "https://eldeber.com.bo/pais/gobierno-despliega-militares-policias-oruro-santa-cruz-dos-ataques-armados_1797365609",
+      "published": "Tue, 15 Dec 2026 20:13:29 GMT"
+    },
     {
       "category": "Bolivia",
       "source": "EL DEBER",
@@ -24,14 +104,6 @@
       "summary": "La compradora ofreció a la madre hacerse cargo de su último mes de gestación y ayudarla a dar a luz, luego se quedó con la bebé, pero la madre intentó recuperar a su hija y se lo negaron. El caso fue denunciado en la Policía y se logró su rescate",
       "url": "https://eldeber.com.bo/oruro/oruro-joven-recupera-bebe-fue-vendida-tiktok_1797361808",
       "published": "Tue, 15 Dec 2026 19:10:08 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Farmacorp, Amarket y Farmacias Dr. Osvaldo llevan los “Domingos de ahorro” a sus clientes junto a Yape",
-      "summary": "La campaña tiene alcance nacional y está vigente desde noviembre de 2026, promoviendo el ahorro familiar y acceso a medicamentos a través de pagos digitales",
-      "url": "https://eldeber.com.bo/te-puede-interesar/farmacorp-amarket-farmacias-dr-osvaldo-llevan-domingos-ahorro-clientes-junto-yape_1797361470",
-      "published": "Tue, 15 Dec 2026 19:04:30 GMT"
     },
     {
       "category": "Bolivia",
@@ -154,76 +226,12 @@
       "published": "Tue, 15 Dec 2026 16:58:43 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Condecoran a 7 policías que frustraron rescate de líder criminal Junior de Almeida",
-      "summary": "Los agentes de dos unidades policiales que custodiaban a Junior de Almeida en una clínica frenaron el avance del grupo armado que irrumpió el centro privado y tras un cruce de fuego, evitaron el rescate del líder de la facción 'Amigos do Estado'",
-      "url": "https://eldeber.com.bo/la-paz/condecoran-7-policias-frustraron-rescate-lider-criminal-junior-almeida_1797353212",
-      "published": "Tue, 15 Dec 2026 16:46:52 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "US$3 millones para su asistente y sus acciones a obras benéficas: cómo se distribuirá la fortuna del fallecido multimillonario Warren Buffett",
       "summary": "Buffett deja una fortuna estimada en US$157.000 millones y sus tres hijos heredarán solo una fracción.",
       "url": "https://www.bbc.com/mundo/articles/c62klwlg5y5ko?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 15 Dec 2026 16:30:35 GMT"
-    },
-    {
-      "category": "Deportes",
-      "source": "EL DEBER",
-      "title": "Valverde admite su reacción y pone en duda su continuidad en el fútbol",
-      "summary": "El defensor de Blooming habló con DIEZ, pidió disculpas a Ángel Flores y negó haberlo amenazado de muerte. Además, cuestionó el arbitraje y espera la determinación de la Federación sobre su caso.",
-      "url": "https://eldeber.com.bo/deportes/valverde-admite-reaccion-pone-duda-continuidad-futbol_1797351640",
-      "published": "Tue, 15 Dec 2026 16:20:40 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Advierten que el PGE 2027 elimina un incentivo tributario creado hace cuatro meses",
-      "summary": "La Cámara Nacional de Industrias pide a la Asamblea Legislativa excluir la derogación de una exención del IVA y del Gravamen Arancelario para importar maquinaria, equipos e insumos. El beneficio fue establecido en julio de 2026 por un plazo de cinco años.",
-      "url": "https://eldeber.com.bo/economia/advierten-pge-2027-elimina-incentivo-tributario-creado-hace-cuatro-meses_1797351548",
-      "published": "Tue, 15 Dec 2026 16:19:08 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "El Gobierno convoca a reunión a la institucionalidad cruceña tras atentado armado en contra de un empresario",
-      "summary": "La autoridad del Gobierno adelantó que se convocó a los políticos y representantes de la Institucionalidad cruceña para trabajar en conjunto en la lucha contra el crimen organizado, el narcoterrorismo y otros delitos",
-      "url": "https://eldeber.com.bo/pais/gobierno-convoca-reunion-institucionalidad-crucena-atentado-armado-empresario_1797351190",
-      "published": "Tue, 15 Dec 2026 16:13:10 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Censo 2024: denuncian a Humberto Arandia por compra excedentaria de 2,5 millones de cartillas",
-      "summary": "Transparencia calcula un daño económico de más de 4 millones de bolivianos por la adquisición de material que no se necesitaba para el Censo 2024. La denuncia también alcanza a otros tres e xfuncionarios del INE por presuntos delitos contra el Estado.",
-      "url": "https://eldeber.com.bo/pais/censo-2024-denuncian-humberto-arandia-compra-excedentaria-2-5-millones-cartillas_1797350782",
-      "published": "Tue, 15 Dec 2026 16:06:22 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "El Torno vive “con el Jesús en la boca” a un año de la tragedia que dejó 39 víctimas",
-      "summary": "Nueve cuerpos aún no fueron encontrados. La Alcaldía advierte que no se construyó ningún defensivo y que la población no está preparada para enfrentar una riada de la magnitud de la registrada en diciembre de 2025.",
-      "url": "https://eldeber.com.bo/santa-cruz/torno-vive-jesus-boca-ano-tragedia-dejo-39-victimas_1797350334",
-      "published": "Tue, 15 Dec 2026 15:58:54 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Oviedo señala que sujetos armados intentaron \"victimar\" al empresario cruceño y que aún no identifican a los atacantes",
-      "summary": "El ministro de Gobierno aseguró que, la Policía Militar y grupos especiales se encuentran movilizados en busca de los sujetos que atentaron en contra de un empresario en el Urubó",
-      "url": "https://eldeber.com.bo/santa-cruz/oviedo-senala-sujetos-armados-intentaron-victimar-empresario-cruceno-aun-no-identifican-atacantes_1797350286",
-      "published": "Tue, 15 Dec 2026 15:58:06 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Falta de recursos frena el traslado a Palmasola de exfuncionaria implicada en secuestro",
-      "summary": "Según la Fiscalía, Régimen Penitenciario carece de recursos económicos para efectuar el traslado de detenidos hasta Palmasola.",
-      "url": "https://eldeber.com.bo/pais/falta-recursos-frena-traslado-palmasola-exfuncionaria-implicada-secuestro_1797347462",
-      "published": "Tue, 15 Dec 2026 15:11:02 GMT"
     },
     {
       "category": "Bolivia",
@@ -256,14 +264,6 @@
       "summary": "En una entrevista exclusiva con el programa de la BBC Newsnight, Joanne Young, que fue violada por su esposo y otros hombres, afirma que antes pensaba que su matrimonio de 20 años era \"feliz\".",
       "url": "https://www.bbc.com/mundo/articles/cm0qjx3d4d5jo?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 15 Dec 2026 11:51:20 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "Cómo la nueva serie de \"Orgullo y prejuicio\" reinventa la obra clásica y por qué divide a los fans",
-      "summary": "La nueva serie de Netlfix se enfrenta a críticas por reescribir algunos de los personajes, alejándose de la versión original.",
-      "url": "https://www.bbc.com/mundo/articles/crkgvw180qw5o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 15 Dec 2026 11:02:03 GMT"
     },
     {
       "category": "Mundo",
