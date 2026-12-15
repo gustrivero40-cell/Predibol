@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T17:23:54.637887+00:00",
+  "updated": "2026-12-15T18:45:04.597323+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -8,6 +8,94 @@
       "summary": "Cuatro años después de la tragedia, Lesly habló públicamente por primera vez ante las cámaras de Noticias Caracol, junto a su tía y el esposo de esta, quienes recibieron la custodia de los cuatro hermanos luego de un complejo proceso legal.",
       "url": "https://www.bbc.com/mundo/articles/cm702vp288n2o?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 09 Dec 2026 22:57:45 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Alcaldía pide extremar medidas de seguridad personal ante las lluvias en Santa Cruz",
+      "summary": "El Departamento de Emergencia Municipal recomendó a la población evitar permanecer debajo de árboles frondosos, gigantografías y estructuras inestables durante las precipitaciones. Asimismo, instó a los trabajadores de la construcción a utilizar equipos de protección personal y activó el monitoreo en sectores del río Piraí.",
+      "url": "https://eldeber.com.bo/santa-cruz/alcaldia-pide-extremar-medidas-seguridad-personal-lluvias-santa-cruz_1797359504",
+      "published": "Tue, 15 Dec 2026 18:32:02 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Lluvias provocan grandes crecidas en tres ríos de Santa Cruz y el Searpi pide extremar precauciones",
+      "summary": "Las precipitaciones registradas durante la noche del lunes y la mañana de este martes provocaron grandes crecidas en los ríos Surutú, Yapacaní e Ichilo, además de incrementos en los niveles del Piraí y Chané. El Searpi mantiene un monitoreo permanente ante la persistencia de las lluvias y recomienda a la población que habita y trabaja en las riberas tomar medidas de precaución.",
+      "url": "https://eldeber.com.bo/santa-cruz/lluvias-provocan-grandes-crecidas-tres-rios-santa-cruz-searpi-pide-extremar-precauciones_1797358688",
+      "published": "Tue, 15 Dec 2026 18:18:08 GMT"
+    },
+    {
+      "category": "Deportes",
+      "source": "EL DEBER",
+      "title": "Con solo un partido (con polémica) en el año, Porfidio Serrano dirigirá la ida del indirecto",
+      "summary": "El juez designado estuvo en el lance entre San Antonio y Guabirá del 7 de febrero de 2026 por el Torneo Amistoso. El club de Montero le abrió proceso porque en tiempo reglamentario no cobró al menos tres penales. Mineros y ABB jugarán este miércoles (19.00) en Potosí.",
+      "url": "https://eldeber.com.bo/futbol/solo-partido-polemica-ano-porfidio-serrano-dirigira-ida-indirecto_1797357859",
+      "published": "Tue, 15 Dec 2026 18:04:19 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "De la Espriella rompe relaciones con Cuba y Nicaragua, y pide a sus diplomáticos abandonar Colombia",
+      "summary": "De la Espriella acusó a los gobiernos de ambos países de violar los derechos humanos y refugiar a criminales.",
+      "url": "https://www.bbc.com/mundo/articles/cr62py335jvxo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 15 Dec 2026 18:02:52 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Gálvez abre la puerta a otro estado de excepción en 2027 si persisten los bloqueos",
+      "summary": "El Gobierno de Rodrigo Paz no cierra la posibilidad de recurrir nuevamente al estado de excepción en 2027 si persisten los conflictos sociales y las acciones que afecten los derechos de la población.",
+      "url": "https://eldeber.com.bo/pais/galvez-abre-puerta-otro-estado-excepcion-2027-si-persisten-bloqueos_1797357691",
+      "published": "Tue, 15 Dec 2026 18:01:31 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Velasco gestiona apoyo de EEUU en inteligencia contra el crimen organizado: “No podemos permitir que el miedo se apodere de nuestra gente”",
+      "summary": "El frustrado intento de secuestro del empresario Rafael Paz Aguilera generó una serie de pronunciamientos de autoridades departamentales y dirigentes cívicos de Santa Cruz, quienes demandaron acciones concretas contra la creciente criminalidad.",
+      "url": "https://eldeber.com.bo/santa-cruz/velasco-gestiona-apoyo-eeuu-inteligencia-crimen-organizado-no-podemos-permitir-miedo-apodere-nuestra-gente_1797357414",
+      "published": "Tue, 15 Dec 2026 17:56:54 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Más venezolanos regresando que saliendo de su país: qué hay detrás de esta nueva tendencia",
+      "summary": "Por segundo año consecutivo, fueron más los venezolanos que retornaron al país que los que se fueron.",
+      "url": "https://www.bbc.com/mundo/watch/cmz74xl3x7eeo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 15 Dec 2026 17:46:56 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Anuncian la construcción de 132 viviendas sociales y Bs 40 millones para pavimentación",
+      "summary": "Durante una visita del presidente Rodrigo Paz a Warnes se entregó 88 casas y anunció nuevos proyectos de infraestructura. El alcalde Mario Cronenbold también informó sobre recursos para concluir e iluminar la autopista Santa Cruz-Warnes.",
+      "url": "https://eldeber.com.bo/economia/anuncian-construccion-132-viviendas-sociales-bs-40-millones-pavimentacion_1797356322",
+      "published": "Tue, 15 Dec 2026 17:38:42 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "La familia Ford Ranger crece en Bolivia: Christian Automotors presentó las camionetas Ranger XL y Ranger XLT Automáticas",
+      "summary": "Las nuevas Ford Ranger XL y XLT incorporan un motor 2.3L Turbo EcoBoost de cuatro cilindros, capaz de desarrollar 270 HP, asociado a una transmisión automática de 10 velocidades",
+      "url": "https://eldeber.com.bo/te-puede-interesar/familia-ford-ranger-crece-bolivia-christian-automotors-presento-camionetas-ranger-xl-ranger-xlt-automaticas_1797355682",
+      "published": "Tue, 15 Dec 2026 17:28:02 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Comisión de Árbitros sanciona al equipo del VAR y a un asistente por favorecer a Tomayapo",
+      "summary": "Hubo posición adelantada en el inicio del ataque que concluyó con el gol de la victoria sobre Universitario. Con ese resultado, el conjunto tarijeño salió de la zona del descenso.",
+      "url": "https://eldeber.com.bo/futbol/comision-arbitros-sanciona-equipo-var-asistente-favorecer-tomayapo_1797355506",
+      "published": "Tue, 15 Dec 2026 17:25:06 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Paz defiende los créditos externos y afirma que Bolivia necesita endeudarse para reactivar la economía",
+      "summary": "El presidente justificó la contratación de préstamos para financiar obras e inversiones que generen producción, empleo e ingresos. Sostuvo que es preferible tener varios acreedores para negociar el pago de la deuda y pidió al Parlamento respaldar los créditos.",
+      "url": "https://eldeber.com.bo/economia/paz-defiende-creditos-externos-afirma-bolivia-necesita-endeudarse-reactivar-economia_1797355045",
+      "published": "Tue, 15 Dec 2026 17:17:25 GMT"
     },
     {
       "category": "Bolivia",
@@ -140,50 +228,10 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Arce y Patty salen enmanillados de la cárcel para una inspección al Fondo Indígena",
-      "summary": "El expresidente cumplió un año de detención preventiva. Es procesado por presuntas irregularidades cometidas durante su gestión como ministro de Economía de Evo Morales.",
-      "url": "https://eldeber.com.bo/la-paz/arce-sale-enmanillado-san-pedro-inspeccion-fondo-indigena_1797346522",
-      "published": "Tue, 15 Dec 2026 14:55:22 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
       "title": "Vaca Guzmán Siles consolida su proyección internacional en The Legal 500",
       "summary": "La firma boliviana integra por segundo año consecutivo el prestigioso ranking internacional, que destaca su experiencia en derecho corporativo y en la resolución de controversias vinculadas con la libre competencia.",
       "url": "https://eldeber.com.bo/economia/vaca-guzman-siles-consolida-proyeccion-internacional-the-legal-500_1797346140",
       "published": "Tue, 15 Dec 2026 14:49:00 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Del frío al calor en Santa Cruz: tras las lluvias, la sensación térmica será de 35 °C este miércoles",
-      "summary": "Las precipitaciones persistirán hasta la madrugada del miércoles, cuando comenzarán a retornar los vientos del norte y volverá el calor. En Andrés Ibáñez, se anticipa un calor de 30 °C y una sensación térmica adicional de hasta 5 °C.",
-      "url": "https://eldeber.com.bo/santa-cruz/frio-calor-santa-cruz-lluvias-sensacion-termica-sera-35-c-este-miercoles_1797345574",
-      "published": "Tue, 15 Dec 2026 14:39:34 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Volvió a bajar el diésel y el transporte pesado exige al Gobierno transparentar el cálculo del precio",
-      "summary": "El dirigente Juan Yujra considera insuficiente la reducción de 16 centavos por litro y pide explicar cómo se trasladan las variaciones del mercado internacional al precio final. La ANH sostiene que la tarifa responde a un mecanismo de actualización ordinario",
-      "url": "https://eldeber.com.bo/economia/transporte-pesado-exige-gobierno-transparentar-calculo-precio-diesel_1797345085",
-      "published": "Tue, 15 Dec 2026 14:31:25 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "ABB deja atrás la amenaza y confirma que jugará el indirecto",
-      "summary": "El club alteño había condicionado su participación a la salida del presidente de la Comisión de Árbitros de la FBF, tras la polémica en el triunfo de Real Tomayapo. El partido de ida ante Mineros de Potosí se disputará este miércoles, a las 19:00, en el estadio Víctor Agustín Ugarte.",
-      "url": "https://eldeber.com.bo/deportes/abb-cambia-postura-confirma-jugara-indirecto_1797344100",
-      "published": "Tue, 15 Dec 2026 14:16:19 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Santa Cruz, Beni y Cochabamba tendrán las lluvias más intensas, según el Senamhi",
-      "summary": "El aviso meteorológico estará vigente hasta el miércoles 16 de diciembre y contempla a seis departamentos del país, con precipitaciones acumuladas de hasta 90 milímetros en algunas zonas.",
-      "url": "https://eldeber.com.bo/pais/santa-cruz-beni-cochabamba-tendran-lluvias-intensas-senamhi_1797343311",
-      "published": "Tue, 15 Dec 2026 14:01:51 GMT"
     },
     {
       "category": "Mundo",
@@ -192,30 +240,6 @@
       "summary": "La deuda pública alcanzó un máximo en 35 años que ha encendido alertas sobre qué puede pasar en el futuro si el endeudamiento continúa creciendo.",
       "url": "https://www.bbc.com/mundo/articles/cq0k6lx8nl1ro?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 15 Dec 2026 13:40:47 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Gustavo Díaz, Cristian Díaz y Román Cuello fueron ofrecidos a Blooming",
-      "summary": "La dirigencia de la academia analiza distintas carpetas para elegir al entrenador que estará al frente del equipo en la temporada 2027. Los tres técnicos extranjeros aparecen entre las opciones que fueron acercadas al club, aunque todavía no existe una decisión. Mientras tanto, continúa pendiente la negociación para resolver la salida de Cristian Paulucci.",
-      "url": "https://eldeber.com.bo/deportes/gustavo-diaz-cristian-diaz-roman-cuello-fueron-ofrecidos-blooming_1797341980",
-      "published": "Tue, 15 Dec 2026 13:40:05 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Hugo Rojas fue el futbolista con más partidos disputados en la División Profesional",
-      "summary": "El delantero lidera el registro con 40 encuentros oficiales, según los datos del estadista Víctor Quispe Perca. Detrás aparecen cuatro futbolistas con 39 partidos, todos pertenecientes a distintos clubes, aunque tres de ellos jugaron para Always Ready.",
-      "url": "https://eldeber.com.bo/deportes/hugo-rojas-fue-futbolista-partidos-disputados-division-profesional_1797341686",
-      "published": "Tue, 15 Dec 2026 13:35:00 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Montero: tras persecución policial capturan a dos ladrones que huían en una camioneta robada",
-      "summary": "Los antisociales se enfrentaron a tiros con los policías en busca de frustrar su captura. Los agentes aprehendieron a los sujetos e iniciaron las investigaciones",
-      "url": "https://eldeber.com.bo/santa-cruz/montero-persecucion-policial-capturan-dos-ladrones-huian-camioneta-robada_1797341335",
-      "published": "Tue, 15 Dec 2026 13:28:55 GMT"
     },
     {
       "category": "Mundo",
@@ -242,14 +266,6 @@
       "published": "Tue, 15 Dec 2026 11:02:03 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "La indignación en un pueblo de Oklahoma por el uso de una pistola táser contra una mujer de 70 años durante un control de tráfico",
-      "summary": "Las imágenes grabadas por la cámara corporal del agente se han vuelto virales.",
-      "url": "https://eldeber.com.bo/bbc/indignacion-pueblo-oklahoma-uso-pistola-taser-mujer-70-anos-control-trafico_1797332146",
-      "published": "Tue, 15 Dec 2026 10:55:46 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "Renuncia toda la policía de un pueblo de EE.UU. tras el violento arresto de una mujer de 70 años con una pistola táser",
@@ -272,14 +288,6 @@
       "summary": "La política de \"máxima presión\" del gobierno de Trump sobre Cuba ha empeorado una crisis energética que ya era grave.",
       "url": "https://www.bbc.com/mundo/articles/c64gnjx5yw25o?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 15 Dec 2026 04:29:32 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "De la Espriella rompe relaciones con Cuba y Nicaragua, y pide a sus diplomáticos abandonar Colombia",
-      "summary": "De la Espriella acusó a los gobiernos de ambos países de violar los derechos humanos y refugiar a criminales.",
-      "url": "https://www.bbc.com/mundo/articles/cr62py335jvxo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 15 Dec 2026 04:12:33 GMT"
     },
     {
       "category": "Mundo",
@@ -320,14 +328,6 @@
       "summary": "Décadas después de la caída del Muro de Berlín, la capital de Chipre sigue dividida en dos... ¿qué pasó y qué sigue pasando?",
       "url": "https://www.bbc.com/mundo/articles/c5vgjzk3d0nmo?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 13 Dec 2026 05:19:41 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "El sextante, el utensilio de hace 300 años clave en el espacio si falla la tecnología más sofisticada",
-      "summary": "Un antiguo instrumento de navegación marítima ha resultado ser una alternativa para los astronautas en sus misiones cada vez más lejanas y peligrosas.",
-      "url": "https://www.bbc.com/mundo/articles/cr50vzm6e3no?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 12 Dec 2026 11:39:31 GMT"
     },
     {
       "category": "Mundo",
