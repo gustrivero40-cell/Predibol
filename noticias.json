@@ -1,6 +1,62 @@
 {
-  "updated": "2026-12-16T12:49:59.456040+00:00",
+  "updated": "2026-12-16T13:53:33.260214+00:00",
   "items": [
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Marset conocerá formalmente este miércoles los cargos que enfrenta en la Justicia de Estados Unidos",
+      "summary": "El narcotraficante uruguayo Sebastián Marset comparecerá ante el tribunal americano para la lectura formal de los cargos incluidos en la tercera acusación sustitutiva presentada por la Fiscalía",
+      "url": "https://eldeber.com.bo/pais/marset-conocera-formalmente-este-miercoles-cargos-enfrenta-justicia-estados-unidos_1797428397",
+      "published": "Wed, 16 Dec 2026 13:39:57 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "¿La Guardia Departamental de Santa Cruz sustituirá a la Policía? Estas serán sus atribuciones",
+      "summary": "La nueva institución tendrá funciones de vigilancia, monitoreo y prevención en las 15 provincias y 56 municipios.",
+      "url": "https://eldeber.com.bo/santa-cruz/guardia-departamental-santa-cruz-sustituira-policia-estas-seran-atribuciones_1797427679",
+      "published": "Wed, 16 Dec 2026 13:27:59 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Blooming quiere renovar con Matías Abisab para el 2027",
+      "summary": "La dirigencia busca mantener al mediocampista uruguayo en el plantel, aunque todavía debe resolver las deudas pendientes. Además, José María Carrasco compartió una autocrítica sobre el rendimiento del equipo durante la temporada.",
+      "url": "https://eldeber.com.bo/deportes/blooming-quiere-renovar-matias-abisab-2027_1797427584",
+      "published": "Wed, 16 Dec 2026 13:26:24 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Blooming acelera los trabajos para ordenar la casa y encarar el 2027",
+      "summary": "La dirigencia celeste tiene varios asuntos pendientes para encarar la próxima temporada. Levantar la sanción de la FIFA, definir al nuevo entrenador y reestructurar el plantel son algunas de las prioridades de una academia que no tendrá competencia internacional.",
+      "url": "https://eldeber.com.bo/deportes/blooming-acelera-trabajos-ordenar-casa-encarar-2027_1797427395",
+      "published": "Wed, 16 Dec 2026 13:23:18 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Oriente empieza a blindar a sus jugadores",
+      "summary": "El refinero asegura a Flores, Vaca y Berdecio, además negocia con Torres, el regreso de Dani Rojas y la llegada de Adalid Terrazas",
+      "url": "https://eldeber.com.bo/deportes/oriente-empieza-blindar-jugadores_1797426993",
+      "published": "Wed, 16 Dec 2026 13:16:33 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Mineros y ABB, el primer asalto por el indirecto",
+      "summary": "El subcampeón de la Copa Simón Bolívar recibirá este miércoles al conjunto paceño en el estadio Víctor Agustín Ugarte, desde las 19:00, por el partido de ida del ascenso-descenso indirecto. La revancha se disputará el domingo en Villa Ingenio.",
+      "url": "https://eldeber.com.bo/deportes/mineros-abb-primer-asalto-indirecto_1797426094",
+      "published": "Wed, 16 Dec 2026 13:01:34 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Expulsan a una mujer condenada a 16 años de prisión en Brasil por lavado de activos y vínculos con el PCC",
+      "summary": "La brasileña es pareja de un integrante de la facción criminal del PCC. Fue capturada en Santa Cruz y expulsada tras verificarse su notificación roja en Interpol",
+      "url": "https://eldeber.com.bo/santa-cruz/expulsan-mujer-condenada-16-anos-prision-brasil-lavado-activos-vinculos-pcc_1797425182",
+      "published": "Wed, 16 Dec 2026 12:46:22 GMT"
+    },
     {
       "category": "Deportes",
       "source": "EL DEBER",
@@ -16,6 +72,14 @@
       "summary": "Durante 20 años, los médicos acusaron a la colombiana Melisa Gaona de exagerar o fingir su dolor.",
       "url": "https://www.bbc.com/mundo/articles/cr1ewj62n0eeo?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 16 Dec 2026 12:22:28 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Dos jóvenes menonitas marcan un hito al convertirse en las primeras bachilleres de su colonia",
+      "summary": "Ambas estudiantes se convirtieron en las primeras bachilleres de la Unidad Educativa Esperanza Viva Campo 7, en el municipio de Pailón.",
+      "url": "https://eldeber.com.bo/santa-cruz/dos-jovenes-menonitas-marcan-hito-convertirse-primeras-bachilleres-colonia_1797423630",
+      "published": "Wed, 16 Dec 2026 12:20:30 GMT"
     },
     {
       "category": "Bolivia",
@@ -156,42 +220,10 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Sugieren siete medidas para evitar que los estafadores digitales accedan a tu cuenta bancaria",
-      "summary": "Un experto alertó sobre el aumento de fraudes mediante enlaces falsos, suplantación de identidad y videos creados con inteligencia artificial. Recomendó evitar compartir códigos, activar la autenticación biométrica y establecer límites de transferencias para proteger las cuentas bancarias",
-      "url": "https://eldeber.com.bo/pais/sugieren-siete-medidas-evitar-estafadores-digitales-accedan-cuenta-bancaria_1797388503",
-      "published": "Wed, 16 Dec 2026 02:35:03 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Ahora la Gobernación apunta a la Inteligencia Sanitaria, afirma Antelo",
-      "summary": "El sistema innovador aplica tecnología que ya se usa en otros espacios empresariales",
-      "url": "https://eldeber.com.bo/santa-cruz/digitalizacion-hospitales-telemedicina-inteligencia-sanitaria_1797387908",
-      "published": "Wed, 16 Dec 2026 02:25:08 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Santa Cruz: CRE inaugura la 'plaza de la luz'",
-      "summary": "Como un regalo navideño para Santa Cruz, la Cooperativa Rural de Electrificación R.L. (CRE) inauguró la noche de este martes, 15 de diciembre, la 'plaza de la luz'",
-      "url": "https://eldeber.com.bo/santa-cruz/santa-cruz-cre-inaugura-plaza-luz_1797387095",
-      "published": "Wed, 16 Dec 2026 02:11:35 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
       "title": "Cuba anuncia el indulto de 709 presos por Navidad en plena tensión con EEUU",
       "summary": "El gobierno del presidente Miguel Díaz-Canel comunicó la decisión al papa León XIV como parte de las \"relaciones respetuosas y fluidas\" que mantiene con la Santa Sede, según un comunicado difundido por Granma, órgano oficial del Partido Comunista de Cuba.",
       "url": "https://eldeber.com.bo/bbc/cuba-anuncia-indulto-709-presos-navidad-plena-tension-ee-uu_1797386364",
       "published": "Wed, 16 Dec 2026 01:59:24 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Dictan 20 años de cárcel para autor del homicidio de un hombre hallado en un tanque de agua",
-      "summary": "El sospechoso trabajaba como cuidador de una granja en Santa Ana de Yacuma. Tras el crimen, escapó a Trinidad y luego viajó en bus hasta Santa Cruz, donde fue localizado por la Policía",
-      "url": "https://eldeber.com.bo/beni/dictan-20-anos-carcel-autor-homicidio-hombre-hallado-tanque-agua_1797386282",
-      "published": "Wed, 16 Dec 2026 01:58:02 GMT"
     },
     {
       "category": "Mundo",
@@ -242,46 +274,6 @@
       "published": "Tue, 15 Dec 2026 22:22:16 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Cara a cara",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/cara-cara_1797371313",
-      "published": "Tue, 15 Dec 2026 21:48:33 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "¿Sabe usted lo que realmente está comprando?",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/sabe-usted-realmente-esta-comprando_1797371110",
-      "published": "Tue, 15 Dec 2026 21:45:10 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "El derecho a imaginar el mañana",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/derecho-imaginar-manana_1797370750",
-      "published": "Tue, 15 Dec 2026 21:39:10 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "No necesitamos ser iguales para tener una identidad común",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/no-necesitamos-ser-iguales-tener-identidad-comun_1797370545",
-      "published": "Tue, 15 Dec 2026 21:35:45 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "¿Qué relación existe entre la educación y la democracia?",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/relacion-existe-educacion-democracia_1797370291",
-      "published": "Tue, 15 Dec 2026 21:31:31 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "Trump acepta responder a preguntas bajo juramento en su demanda por difamación contra la BBC",
@@ -296,6 +288,14 @@
       "summary": "El alto comisionado de la ONU para los derechos humanos condena a las poderosas bandas criminales de Haití, pero pide una investigación sobre las tácticas utilizadas para combatirlas.",
       "url": "https://www.bbc.com/mundo/articles/cx1l03evlqgmo?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 15 Dec 2026 21:08:35 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Más allá del gimnasio: qué dice la ciencia sobre la creatina, desde el rendimiento físico hasta la función cognitiva",
+      "summary": "Su aporte al rendimiento físico, la salud muscular y la recuperación despierta interés entre deportistas y personas que buscan mantenerse activas en distintas etapas de la vida",
+      "url": "https://eldeber.com.bo/te-puede-interesar/alla-gimnasio-dice-ciencia-creatina-rendimiento-fisico-funcion-cognitiva_1797368172",
+      "published": "Tue, 15 Dec 2026 20:56:12 GMT"
     },
     {
       "category": "Mundo",
