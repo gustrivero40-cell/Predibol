@@ -1,6 +1,46 @@
 {
-  "updated": "2026-12-16T19:36:16.827815+00:00",
+  "updated": "2026-12-16T20:38:36.237815+00:00",
   "items": [
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Plantean reasignar policías que remolcan vehículos a tareas de patrullaje",
+      "summary": "Según la vicegobernadora Santa Cruz es el departamento más poblado del país; sin embargo, cuenta con una asignación de efectivos policiales inferior a la de La Paz",
+      "url": "https://eldeber.com.bo/santa-cruz/plantean-reasignar-policias-remolcan-vehiculos-tareas-patrullaje_1797451508",
+      "published": "Wed, 16 Dec 2026 20:05:08 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Incertidumbre en Oriente: el plantel sigue sin respuestas sobre sus salarios",
+      "summary": "El plantel refinero asegura que no recibió ninguna comunicación de la dirigencia sobre el pago de sus sueldos pendientes. Mientras tanto, el futuro de José ‘Pollo’ Flores está lejos de estar asegurado, ya que recibió una propuesta del fútbol europeo y analiza sus opciones.",
+      "url": "https://eldeber.com.bo/deportes/incertidumbre-oriente-plantel-sigue-respuestas-salarios_1797451417",
+      "published": "Wed, 16 Dec 2026 20:03:39 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Emprendimientos con sabor y espíritu navideño",
+      "summary": "Es tiempo de Navidad que inspira a las emprendedoras cruceñas a compartir sus talentos y tradiciones a través de sus nuevas propuestas gastronómicas elaboradas con amor y dedicación.",
+      "url": "https://eldeber.com.bo/para-ellas/emprendimientos-sabor-espiritu-navideno_1797451379",
+      "published": "Wed, 16 Dec 2026 20:02:59 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Cómo la Argentina de Milei acabó entrando en recesión en medio de una economía \"a dos velocidades\"",
+      "summary": "Argentina entró oficialmente en recesión técnica en el segundo trimestre de 2026, según los datos oficiales divulgados este miércoles. ¿Qué está pasando con la economía del país y cuál es la perspectiva para 2027?",
+      "url": "https://www.bbc.com/mundo/articles/cmy49x9py384o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 16 Dec 2026 19:52:10 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Dircabi pone en subasta cuatro avionetas incautadas al narcotráfico",
+      "summary": "Dircabi destacó que por primera vez, desde 1977, se subastará avionetas. Además, próximamente se venderán los vehículos de Sebastián Marset y del exfiscal Róger Mariaca",
+      "url": "https://eldeber.com.bo/pais/dircabi-pone-subasta-cuatro-avionetas-incautadas-narcotrafico_1797450727",
+      "published": "Wed, 16 Dec 2026 19:52:07 GMT"
+    },
     {
       "category": "Bolivia",
       "source": "EL DEBER",
@@ -24,6 +64,14 @@
       "summary": "Se decomisaron motocicletas, camiones, vehículos y productos alimenticios en operativos realizados en cinco departamentos del país",
       "url": "https://eldeber.com.bo/pais/operativos-afectan-contrabando-bs-5-5-millones-menos-semana_1797446501",
       "published": "Wed, 16 Dec 2026 18:41:41 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Por qué el gobierno de De la Espriella en Colombia corta ahora relaciones con Cuba y Nicaragua",
+      "summary": "En una de sus decisiones más significativas como presidente de Colombia, Abelardo de la Espriella anunció el lunes 14 de diciembre la ruptura de relaciones diplomáticas con Cuba y Nicaragua.",
+      "url": "https://eldeber.com.bo/bbc/gobierno-espriella-colombia-corta-ahora-relaciones-cuba-nicaragua_1797446305",
+      "published": "Wed, 16 Dec 2026 18:38:25 GMT"
     },
     {
       "category": "Mundo",
@@ -84,7 +132,7 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "\"Un chico de 14 años mató a mi hija y fue absuelto por problemas de salud mental. Ahora lucho por conseguir justicia\"",
+      "title": "\"Un chico de 14 años mató a mi hija en su escuela y fue absuelto. Ahora lucho por conseguir justicia\"",
       "summary": "Aapple Wong, la madre de la adolescente asesinada, ha demandado al niño, a sus padres, a los funcionarios escolares y al gobierno malasio.",
       "url": "https://www.bbc.com/mundo/articles/cqgm3020y14do?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 16 Dec 2026 17:32:16 GMT"
@@ -156,22 +204,6 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Secuestran armas de fuego y visores nocturnos tras allanamiento en Beni",
-      "summary": "La Policía y la Fiscalía allanaron un inmueble en la ciudad de Trinidad, donde una persona fue aprehendida luego de hallar en su inmueble, armas de fuego",
-      "url": "https://eldeber.com.bo/beni/secuestran-armas-fuego-visores-nocturnos-allanamiento-beni_1797436628",
-      "published": "Wed, 16 Dec 2026 15:57:08 GMT"
-    },
-    {
-      "category": "Deportes",
-      "source": "EL DEBER",
-      "title": "Cotoca tiene una cita con las ‘Estrellas’ del fútbol",
-      "summary": "El encuentro reunirá este jueves en Cotoca a reconocidas figuras del fútbol nacional, entre exjugadores y futbolistas en actividad. El ingreso será a cambio de juguetes, que serán destinados a los niños del municipio.",
-      "url": "https://eldeber.com.bo/deportes/cotoca-tiene-cita-estrellas-futbol_1797436327",
-      "published": "Wed, 16 Dec 2026 15:52:07 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
       "title": "Lo que debe contener la “mochila de emergencia” ante los riesgos de El Niño",
       "summary": "Además de las medidas de prevención individual para evitar la proliferación de mosquitos, la Organización Panamericana de la Salud (OPS) recordó que existe una vacuna contra el dengue que previene los casos graves, pero cuya producción “es muy limitada”",
       "url": "https://eldeber.com.bo/rfi/debe-contener-mochila-emergencia-riesgos-nino_1797435746",
@@ -180,34 +212,10 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Uno de los tres policías heridos en ataque armado en Challapata fue sometido a cirugía; los tres están estables",
-      "summary": "El ataque armado se produjo después de un operativo antidroga que permitió la incautación de aproximadamente 4,2 toneladas de marihuana.",
-      "url": "https://eldeber.com.bo/pais/uno-tres-policias-heridos-ataque-armado-challapata-fue-sometido-cirugia-tres-estan-estables_1797435389",
-      "published": "Wed, 16 Dec 2026 15:36:29 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Pueblos indígenas de Beni ven en las leyes de carbono y financiamiento climático una oportunidad para generar ingresos",
-      "summary": "El representante de la CPIB cuestionó a las ONG que rechazaron las leyes de Bonos de Carbono y de Financiamiento Climático y Biodiversidad, al señalar que, pese a sus años de trabajo en los territorios indígenas, no se evidenciaron resultados concretos.",
-      "url": "https://eldeber.com.bo/economia/pueblos-indigenas-beni-ven-leyes-carbono-oportunidad-generar-ingresos_1797435251",
-      "published": "Wed, 16 Dec 2026 15:34:11 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Tras atentado armado a un empresario, la Policía intensifica los controles en los 2 puentes de acceso al Urubó",
-      "summary": "Los operativos se instalaron en las vías que conectan la capital cruceña con el Urubó, zona donde el pasado lunes sujetos armados arremetieron con disparos un vehículo en el que viajaba un empresario cruceño",
-      "url": "https://eldeber.com.bo/santa-cruz/atentado-armado-empresario-policia-intensifica-controles-2-puentes-acceso-urubo_1797434141",
-      "published": "Wed, 16 Dec 2026 15:15:41 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "La Policía advierte que responderá con fuerza letal ante nuevos ataques en Oruro",
-      "summary": "El comandante departamental, Miguel Ángel Zambrana, afirmó que la respuesta policial y militar será proporcional a la amenaza del crimen organizado. Las investigaciones apuntan a la región denominada ‘México Chico’.",
-      "url": "https://eldeber.com.bo/oruro/policia-advierte-respondera-fuerza-letal-nuevos-ataques-oruro_1797434051",
-      "published": "Wed, 16 Dec 2026 15:14:11 GMT"
+      "title": "Llegué a tener tanto dolor por mi endometriosis que pedí la eutanasia en Colombia",
+      "summary": "Casi nadie tomó en serio el dolor de Melisa Gaona. En más de una ocasión, los médicos la rechazaron en urgencias, insistiendo en que la punzada en la pelvis no ponía en peligro su vida",
+      "url": "https://eldeber.com.bo/bbc/llegue-tener-tanto-dolor-endometriosis-pedi-eutanasia-colombia_1797423752",
+      "published": "Wed, 16 Dec 2026 12:22:32 GMT"
     },
     {
       "category": "Mundo",
@@ -296,14 +304,6 @@
       "summary": "Los homicidios, el reclutamiento, la violencia sexual, el desplazamiento y el miedo se han intensificado en Latinoamérica con devastadoras consecuencias para la infancia.",
       "url": "https://www.bbc.com/mundo/articles/cmlye0d48d78o?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 15 Dec 2026 22:22:16 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "Trump acepta responder a preguntas bajo juramento en su demanda por difamación contra la BBC",
-      "summary": "Se espera que el presidente de Estados Unidos realice una declaración bajo juramento a partir del 19 de enero.",
-      "url": "https://www.bbc.com/mundo/articles/cqwy4r3w0z8xo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 15 Dec 2026 21:22:29 GMT"
     },
     {
       "category": "Mundo",
