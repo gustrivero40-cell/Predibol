@@ -1,6 +1,38 @@
 {
-  "updated": "2026-12-16T02:44:53.277020+00:00",
+  "updated": "2026-12-16T03:39:38.019355+00:00",
   "items": [
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "De la Espriella rompe relaciones con Cuba y Nicaragua, y pide a sus diplomáticos abandonar Colombia",
+      "summary": "De la Espriella acusó a los gobiernos de ambos países de violar los derechos humanos y refugiar a criminales.",
+      "url": "https://www.bbc.com/mundo/articles/cr62py335jvxo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 16 Dec 2026 03:38:59 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Cuba anuncia el indulto de 709 presos por Navidad en plena tensión con EE.UU.",
+      "summary": "El gobierno de Miguel Díaz-Canel no divulgó los nombres de los beneficiarios, pero dos medios reportaron la liberación de al menos cuatro presos políticos, entre ellos manifestantes del 11 de julio de 2021.",
+      "url": "https://www.bbc.com/mundo/articles/c893rzn12x30o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 16 Dec 2026 03:08:45 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Sugieren siete medidas para evitar que los estafadores digitales accedan a tu cuenta bancaria",
+      "summary": "Un experto alertó sobre el aumento de fraudes mediante enlaces falsos, suplantación de identidad y videos creados con inteligencia artificial. Recomendó evitar compartir códigos, activar la autenticación biométrica y establecer límites de transferencias para proteger las cuentas bancarias",
+      "url": "https://eldeber.com.bo/pais/sugieren-siete-medidas-evitar-estafadores-digitales-accedan-cuenta-bancaria_1797388503",
+      "published": "Wed, 16 Dec 2026 02:35:03 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Ahora la Gobernación apunta a la Inteligencia Sanitaria, afirma Antelo",
+      "summary": "El sistema innovador aplica tecnología que ya se usa en otros espacios empresariales",
+      "url": "https://eldeber.com.bo/santa-cruz/digitalizacion-hospitales-telemedicina-inteligencia-sanitaria_1797387908",
+      "published": "Wed, 16 Dec 2026 02:25:08 GMT"
+    },
     {
       "category": "Bolivia",
       "source": "EL DEBER",
@@ -32,14 +64,6 @@
       "summary": "La medida se aprobó en la sesión plenaria del Legislativo Departamental, instalada la mañana de este martes",
       "url": "https://eldeber.com.bo/pais/chuquisaca-cancelan-receso-fin-ano-ald-emergencia-climatica_1797385727",
       "published": "Wed, 16 Dec 2026 01:48:47 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "Cuba anuncia el indulto de 709 presos por Navidad en plena tensión con EE.UU.",
-      "summary": "El gobierno de Miguel Díaz-Canel no divulgó los nombres de los beneficiarios, pero dos medios reportaron la liberación de al menos cuatro presos políticos, entre ellos manifestantes del 11 de julio de 2021.",
-      "url": "https://www.bbc.com/mundo/articles/c893rzn12x30o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 16 Dec 2026 01:42:01 GMT"
     },
     {
       "category": "Bolivia",
@@ -194,22 +218,6 @@
       "published": "Tue, 15 Dec 2026 22:48:59 GMT"
     },
     {
-      "category": "Deportes",
-      "source": "EL DEBER",
-      "title": "La FIFA ya vendió un millón de entradas para el Mundial femenino Brasil 2027",
-      "summary": "La FIFA alcanzó este lunes la venta de un millón de entradas para el Mundial de fútbol femenino Brasil 2027 tras dos ofertas, la última lanzada hoy, luego de que el sorteo del viernes definiera los grupos de la competición, así como las fechas y ciudades en que jugará cada selección.",
-      "url": "https://eldeber.com.bo/deportes/fifa-vendio-millon-entradas-mundial-femenino-brasil-2027_1797374934",
-      "published": "Tue, 15 Dec 2026 22:48:54 GMT"
-    },
-    {
-      "category": "Deportes",
-      "source": "EL DEBER",
-      "title": "Manchester City aplasta al Bradford y avanza a semifinales de la Copa de la Liga",
-      "summary": "El conjunto dirigido por Enzo Maresca se impuso por 5-0 y continúa en carrera por revalidar el título.",
-      "url": "https://eldeber.com.bo/deportes/manchester-city-aplasta-bradford-avanza-semifinales-copa-liga_1797374786",
-      "published": "Tue, 15 Dec 2026 22:46:26 GMT"
-    },
-    {
       "category": "Bolivia",
       "source": "EL DEBER",
       "title": "5 datos que revela el devastador informe de Unicef sobre la violencia que sufren niños y adolescentes en América Latina",
@@ -248,14 +256,6 @@
       "summary": "Un agente de policía utilizó una pistola eléctrica contra una mujer de 70 años, lo que provocó una serie de incidentes que",
       "url": "https://www.bbc.com/mundo/articles/cv36g951erkpo?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 15 Dec 2026 18:39:28 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "De la Espriella rompe relaciones con Cuba y Nicaragua, y pide a sus diplomáticos abandonar Colombia",
-      "summary": "De la Espriella acusó a los gobiernos de ambos países de violar los derechos humanos y refugiar a criminales.",
-      "url": "https://www.bbc.com/mundo/articles/cr62py335jvxo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 15 Dec 2026 18:02:52 GMT"
     },
     {
       "category": "Mundo",
