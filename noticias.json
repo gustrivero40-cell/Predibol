@@ -1,6 +1,86 @@
 {
-  "updated": "2026-12-16T21:36:24.823810+00:00",
+  "updated": "2026-12-16T22:32:38.812436+00:00",
   "items": [
+    {
+      "category": "Deportes",
+      "source": "EL DEBER",
+      "title": "Atlético de Madrid golea al Arosa y sella su clasificación a octavos de final de la Copa del Rey",
+      "summary": "",
+      "url": "https://eldeber.com.bo/deportes/atletico-madrid-golea-arosa-sella-clasificacion-octavos-final-copa-rey_1797460161",
+      "published": "Wed, 16 Dec 2026 22:29:21 GMT"
+    },
+    {
+      "category": "Deportes",
+      "source": "EL DEBER",
+      "title": "Liverpool vence al Bournemouth y se instala en semifinales de la Copa de la Liga",
+      "summary": "Víctor Muñoz, por partida doble, James McConnell y Trey Nyoni marcaron los goles del triunfo por 4-2 ante el Bournemouth.",
+      "url": "https://eldeber.com.bo/deportes/liverpool-vence-bournemouth-instala-semifinales-copa-liga_1797459813",
+      "published": "Wed, 16 Dec 2026 22:23:33 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "La Fiscalía Anticorrupción ordena aprehender a jueza que liberó a cuatro brasileños vinculados al PCC",
+      "summary": "Uno de los extranjeros tenía en su celular un presunto pacto de sangre con la organización criminal, del que “solo se sale muerto” del PCC. La jueza no fue encontrada en su despacho y la Fiscalía gestiona una alerta migratoria para impedir su salida del país",
+      "url": "https://eldeber.com.bo/santa-cruz/fiscalia-anticorrupcion-ordena-aprehender-jueza-libero-cuatro-brasilenos-vinculados-pcc_1797459494",
+      "published": "Wed, 16 Dec 2026 22:18:14 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Terminado el estado de excepción, el Gobierno analizará en enero una nueva ampliación",
+      "summary": "El ministro de Defensa recordó que la medida concluye este jueves, luego de una primera ampliación de 90 días. Sin embargo, anunció que el Ejecutivo y el Legislativo podrían evaluar su continuidad en 2027.",
+      "url": "https://eldeber.com.bo/pais/terminado-estado-excepcion-gobierno-analizara-enero-nueva-ampliacion_1797459418",
+      "published": "Wed, 16 Dec 2026 22:16:58 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Anuncian minga para este sábado, en el distrito municipal 10 de la capital cruceña",
+      "summary": "El secretario municipal de Desarrollo Humano y Salud, José Carlos Gutiérrez Klinsky, informó que el operativo contará con el trabajo coordinado de las secretarías de Salud y Obras Públicas, junto a la Empresa Municipal de Aseo Urbano (Emacruz)",
+      "url": "https://eldeber.com.bo/santa-cruz/anuncian-minga-este-sabado-distrito-municipal-10-capital-crucena_1797459369",
+      "published": "Wed, 16 Dec 2026 22:16:32 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Alcaldía de Santa Cruz de la Sierra: ya rige el 20% de descuento para los contribuyentes puntuales",
+      "summary": "El Gobierno Autónomo Municipal de Santa Cruz de la Sierra recordó a los contribuyentes que el Perdonazo Tributario se encuentra vigente hasta el próximo miércoles 30 de diciembre",
+      "url": "https://eldeber.com.bo/santa-cruz/premian-contribuyentes-puntuales-alcaldia-santa-cruz-sierra_1797458958",
+      "published": "Wed, 16 Dec 2026 22:10:22 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "La CBF oficializa su apoyo a la reelección de Infantino como presidente de la FIFA",
+      "summary": "La Confederación Brasileña de Fútbol (CBF) anunció este miércoles su apoyo oficial a la reelección del suizo Gianni Infantino como presidente de la FIFA para el periodo 2027-2031, en una carta en la que destacó el fortalecimiento de las relaciones institucionales entre ambas entidades.",
+      "url": "https://eldeber.com.bo/deportes/cbf-oficializa-apoyo-reeleccion-infantino-presidente-fifa_1797458885",
+      "published": "Wed, 16 Dec 2026 22:08:07 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Operativos contra el contrabando dejan una afectación de Bs 5,5 millones en menos de una semana",
+      "summary": "Los operativos en distintos puntos del país permitieron el secuestro de motocicletas, camiones, vehículos pequeños, además de alimentos",
+      "url": "https://eldeber.com.bo/economia/operativos-contrabando-dejan-afectacion-bs-5-5-millones-menos-semana_1797458388",
+      "published": "Wed, 16 Dec 2026 21:59:48 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Marset rechaza negociar con la Fiscalía de EEUU y se encamina a un juicio en enero",
+      "summary": "La negativa de Marset implica que la Fiscalía deberá presentar ante el jurado los argumentos que sustenten cada uno de los cargos, entre ellos las pruebas obtenidas en Bolivia",
+      "url": "https://eldeber.com.bo/pais/marset-rechaza-acuerdos-fiscalia-eeuu-juez-le-advierte-posibles-consecuencias-economicas_1797457718",
+      "published": "Wed, 16 Dec 2026 21:49:32 GMT"
+    },
+    {
+      "category": "Deportes",
+      "source": "EL DEBER",
+      "title": "45 técnicos en 16 clubes: así se movieron los banquillos del fútbol boliviano en 2026",
+      "summary": "Ningún club de la División Profesional mantuvo al mismo entrenador durante toda la temporada 2026. GV San José fue el equipo que más técnicos utilizó, con seis. Conocé cuántos y cuáles fueron los DT que pasaron por cada club del fútbol boliviano.",
+      "url": "https://eldeber.com.bo/deportes/45-tecnicos-16-clubes-asi-movieron-banquillos-futbol-boliviano-2026_1797457370",
+      "published": "Wed, 16 Dec 2026 21:42:51 GMT"
+    },
     {
       "category": "Bolivia",
       "source": "EL DEBER",
@@ -116,14 +196,6 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "La Cancillería lanza una plataforma digital para trámites de bolivianos en el exterior",
-      "summary": "La herramienta, denominada Apolo, permitirá gestionar solicitudes de asistencia consular, emergencias y repatriaciones. Cancillería también amplía los servicios notariales digitales y coordina acciones con el Tribunal Supremo Electoral.",
-      "url": "https://eldeber.com.bo/pais/cancilleria-lanza-plataforma-digital-tramites-bolivianos-exterior_1797446628",
-      "published": "Wed, 16 Dec 2026 18:43:48 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
       "title": "Operativos afectan al contrabando en más de Bs 5,5 millones en menos de una semana",
       "summary": "Se decomisaron motocicletas, camiones, vehículos y productos alimenticios en operativos realizados en cinco departamentos del país",
       "url": "https://eldeber.com.bo/pais/operativos-afectan-contrabando-bs-5-5-millones-menos-semana_1797446501",
@@ -146,84 +218,12 @@
       "published": "Wed, 16 Dec 2026 18:38:21 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Estragos por temporal y lluvias asociadas a El Niño dejan ya 20 fallecidos en Paraguay",
-      "summary": "Paraguay sufre los efectos de El Niño, que ha traído lluvias intensas y se agravó por el temporal de hace una semana, el cual ocasionó la caída de más de 1.500 árboles en Asunción y dejó sin luz y agua a miles de usuarios capitalinos y de ciudades vecinas.",
-      "url": "https://eldeber.com.bo/mundo/estragos-temporal-lluvias-asociadas-nino-dejan-20-fallecidos-paraguay_1797446275",
-      "published": "Wed, 16 Dec 2026 18:37:55 GMT"
-    },
-    {
-      "category": "Deportes",
-      "source": "EL DEBER",
-      "title": "PSG derrota al Mamelodi y revalida la Copa Intercontinental",
-      "summary": "El equipo dirigido por Luis Enrique venció por 2-0 al Mamelodi Sundowns de Sudáfrica, con goles de Ferran Torres y Quentin Ndjantou. Los franceses sumaron su segundo título consecutivo y se unieron al Real Madrid y al Milan como los únicos clubes que revalidaron el trofeo.",
-      "url": "https://eldeber.com.bo/deportes/psg-derrota-mamelodi-revalida-copa-intercontinental_1797445337",
-      "published": "Wed, 16 Dec 2026 18:22:17 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Rodrigo Paz: \"Este año hemos tenido que ajustar cosas, pero ya empiezan las obras\"",
-      "summary": "El mandatario anunció que en enero comenzarán obras en Charaña. Adelantó proyecctos de electrificación y comprometió un tinglado, una posta de salud, losetas y puentes para el municipio fronterizo.",
-      "url": "https://eldeber.com.bo/pais/rodrigo-paz-este-ano-hemos-tenido-ajustar-cosas-empiezan-obras_1797444367",
-      "published": "Wed, 16 Dec 2026 18:06:07 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "\"Un chico de 14 años mató a mi hija y fue absuelto por problemas de salud mental. Ahora lucho por conseguir justicia\"",
-      "summary": "El gobierno de Malasia ha declarado que permitirá que el \"debido proceso\" siga su curso.",
-      "url": "https://eldeber.com.bo/bbc/chico-14-anos-mato-hija-fue-absuelto-problemas-salud-mental-ahora-lucho-conseguir-justicia_1797443840",
-      "published": "Wed, 16 Dec 2026 17:57:20 GMT"
-    },
-    {
-      "category": "Deportes",
-      "source": "EL DEBER",
-      "title": "Libertadores: Real Potosí comenzará de local; The Strongest, de visitante",
-      "summary": "El Lila puede enfrentar en fase uno a Nacional de Uruguay, Melgar de Perú o Universidad Católica de Ecuador. El Tigre, por su parte, se libró en la segunda etapa de los brasileños Athletico Paranaense y Santos.",
-      "url": "https://eldeber.com.bo/futbol/libertadores-real-potosi-comenzara-local-the-strongest-visitante_1797443716",
-      "published": "Wed, 16 Dec 2026 17:55:16 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Senado sanciona la Ley del financiamiento climático",
-      "summary": "La iniciativa fue sancionada por el presidente del Senado, Diego Ávila, tras recibir el respaldo por la mayoría de los legisladores. La propuesta pasa al Ejecutivo para su promulgación",
-      "url": "https://eldeber.com.bo/economia/senado-aprueba-grande-detalle-proyecto-ley-financiamiento-climatico_1797442503",
-      "published": "Wed, 16 Dec 2026 17:35:03 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "\"Un chico de 14 años mató a mi hija en su escuela y fue absuelto. Ahora lucho por conseguir justicia\"",
       "summary": "Aapple Wong, la madre de la adolescente asesinada, ha demandado al niño, a sus padres, a los funcionarios escolares y al gobierno malasio.",
       "url": "https://www.bbc.com/mundo/articles/cqgm3020y14do?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 16 Dec 2026 17:32:16 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Tres personas se presentarán a declarar en calidad de testigos por el ataque armado en contra de un empresario",
-      "summary": "Brindarán declaración en la fiscalía del municipio de Porongo. Mientras tanto, siguen los operativos y la estricta vigilancia en los dos puentes del Urubó",
-      "url": "https://eldeber.com.bo/santa-cruz/tres-personas-presentaran-declarar-calidad-testigos-ataque-armado-empresario_1797441722",
-      "published": "Wed, 16 Dec 2026 17:22:02 GMT"
-    },
-    {
-      "category": "Deportes",
-      "source": "EL DEBER",
-      "title": "The Strongest incorpora al defensor brasileño Klaidher Macedo",
-      "summary": "Tiene perfil zurdo y en la segunda mitad del año estuvo en el fútbol e Kazajistán. El Tigre anunció oficialmente las partidas de Rodrigo Banegas, Víctor Cuéllar y Carlos Roca.",
-      "url": "https://eldeber.com.bo/futbol/the-strongest-incorpora-defensor-brasileno-klaidher-macedo_1797441040",
-      "published": "Wed, 16 Dec 2026 17:10:40 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Lo que debe contener la “mochila de emergencia” ante los riesgos de El Niño",
-      "summary": "Además de las medidas de prevención individual para evitar la proliferación de mosquitos, la Organización Panamericana de la Salud (OPS) recordó que existe una vacuna contra el dengue que previene los casos graves, pero cuya producción “es muy limitada”",
-      "url": "https://eldeber.com.bo/rfi/debe-contener-mochila-emergencia-riesgos-nino_1797435746",
-      "published": "Wed, 16 Dec 2026 15:42:26 GMT"
     },
     {
       "category": "Bolivia",
