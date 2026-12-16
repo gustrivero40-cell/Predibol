@@ -1,6 +1,78 @@
 {
-  "updated": "2026-12-16T00:35:35.242403+00:00",
+  "updated": "2026-12-16T01:58:31.170955+00:00",
   "items": [
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Chuquisaca: cancelan el receso de fin de año en la ALD ante la emergencia climática",
+      "summary": "La medida se aprobó en la sesión plenaria del Legislativo Departamental, instalada la mañana de este martes",
+      "url": "https://eldeber.com.bo/pais/chuquisaca-cancelan-receso-fin-ano-ald-emergencia-climatica_1797385727",
+      "published": "Wed, 16 Dec 2026 01:48:47 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Cuba anuncia el indulto de 709 presos en plena tensión con EE.UU.",
+      "summary": "El gobierno de Miguel Díaz-Canel no divulgó los nombres de los beneficiarios, pero dos medios reportaron la liberación de al menos cuatro presos políticos, entre ellos manifestantes del 11 de julio de 2021.",
+      "url": "https://www.bbc.com/mundo/articles/c893rzn12x30o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 16 Dec 2026 01:42:01 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Nuevo Fiscal General: la comisión de diputados aprueba modificaciones al proyecto remitido del Senado",
+      "summary": "Una vez aprobada la normativa en grande y en detalle en la Cámara de Senadores, el documento fue remitido a la comisión en Diputados",
+      "url": "https://eldeber.com.bo/pais/nuevo-fiscal-general-comision-diputados-aprueba-modificaciones-proyecto-remitido-senado_1797384414",
+      "published": "Wed, 16 Dec 2026 01:26:54 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Telemedicina: van 105 pacientes atendidos en sus primeras 24 horas de aplicación",
+      "summary": "Velasco señaló que la implementación de esta herramienta tecnológica busca contribuir a la descongestión hospitalaria, optimizar los recursos públicos y ampliar el acceso a los servicios de salud",
+      "url": "https://eldeber.com.bo/santa-cruz/telemedicina-van-105-pacientes-atendidos-primeras-24-horas-aplicacion_1797384372",
+      "published": "Wed, 16 Dec 2026 01:26:12 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Delcy Rodríguez anuncia el indulto de más de 1.000 personas en Venezuela vinculadas al \"conflicto político de las últimas dos décadas\"",
+      "summary": "Más de 300 de los beneficiarios están en prisión, según la presidenta encargada de Venezuela, quien calificó la medida como \"el indulto más grande de la historia\" del país.",
+      "url": "https://www.bbc.com/mundo/articles/cmp3eke9ek73o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 16 Dec 2026 01:17:25 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Caso Fondioc: reactivan investigación de 10 proyectos productivos",
+      "summary": "El fiscal Miguel Cardozo informó que se secuestró documentación relacionada con 10 proyectos que forman parte de la investigación actual, debido a que la anterior comisión de fiscales “no ha entrado al fondo de la investigación”",
+      "url": "https://eldeber.com.bo/pais/caso-fondioc-reactivan-investigacion-10-proyectos-productivos_1797383719",
+      "published": "Wed, 16 Dec 2026 01:15:31 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Más de 200 liberados tras indulto de Delcy Rodríguez en Venezuela, confirma ONG Foro Penal",
+      "summary": "En una lista, publicada por el director vicepresidente de la ONG, Gonzalo Himiob, actualizada hasta las 18:25 hora local (22:25 GMT), figuran nombres como Jorge Alayeto Bigott, un comerciante venezolano con nacionalidad española que fue detenido en agosto de 2017, acusado de participar en el asalto al fuerte militar Paramacay",
+      "url": "https://eldeber.com.bo/mundo/200-liberados-indulto-delcy-rodriguez-venezuela-confirma-ong-foro-penal_1797382234",
+      "published": "Wed, 16 Dec 2026 00:50:34 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Trump, sobre los indultos en Venezuela: \"Nadie pensaba que fuese posible\"",
+      "summary": "Delcy Rodríguez anunció el lunes \"el indulto más grande de la historia\" de Venezuela, que alcanzará a un millar de personas procesadas por el \"conflicto político\" en el país, incluidos 300 presos",
+      "url": "https://eldeber.com.bo/mundo/trump-indultos-venezuela-nadie-pensaba-fuese-posible_1797382060",
+      "published": "Wed, 16 Dec 2026 00:47:40 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Las lluvias no dan tregua a Paraguay y suben a 18 los fallecidos por el fenómeno El Niño",
+      "summary": "El gobernador del departamento de Amambay (norte), Juan Acosta, confirmó al medio ABC TV la muerte de una mujer de la comunidad indígena Itá Jeguaka, que fue arrastrada por un alud de tierra provocado por las lluvias que caen desde anoche en la región",
+      "url": "https://eldeber.com.bo/mundo/lluvias-no-dan-tregua-paraguay-suben-18-fallecidos-fenomeno-nino_1797381778",
+      "published": "Wed, 16 Dec 2026 00:42:58 GMT"
+    },
     {
       "category": "Bolivia",
       "source": "EL DEBER",
@@ -56,6 +128,14 @@
       "summary": "El presidente del Senado, Diego Ávila, anunció la convocatoria para tratar el receso parlamentario, en cumplimiento de los artículos 153 y 154 de la Constitución Política del Estado",
       "url": "https://eldeber.com.bo/pais/senado-anuncia-sesion-legislativa-jueves-tratara-receso-parlamentario_1797377434",
       "published": "Tue, 15 Dec 2026 23:30:34 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "El cofundador de Anthropic asegura que comenzó la \"singularidad\", la etapa en la que los seres humanos ya no pueden seguir el ritmo de la IA",
+      "summary": "La singularidad —un momento hipotético en el que la tecnología se vuelve más inteligente que los seres humanos— ha llegado, según Jack Clark, cofundador británico del gigante de la inteligencia artificial Anthropic.",
+      "url": "https://eldeber.com.bo/bbc/cofundador-anthropic-asegura-comenzo-singularidad-etapa-seres-humanos-no-pueden-seguir-ritmo-ia_1797376554",
+      "published": "Tue, 15 Dec 2026 23:15:54 GMT"
     },
     {
       "category": "Mundo",
@@ -130,22 +210,6 @@
       "published": "Tue, 15 Dec 2026 22:35:33 GMT"
     },
     {
-      "category": "Deportes",
-      "source": "EL DEBER",
-      "title": "Sandra Straube vuelve a subir a Bolivia al podio mundial y proyecta un nuevo desafío en aguas abiertas",
-      "summary": "La nadadora boliviana obtuvo el tercer lugar en el Mundial OCEANMAN 2026, sumando su quinto podio internacional y consolidando una trayectoria deportiva que lleva el nombre del país a competencias de aguas abiertas en distintos continentes.",
-      "url": "https://eldeber.com.bo/deportes/sandra-straube-vuelve-subir-bolivia-podio-mundial-proyecta-nuevo-desafio-aguas-abiertas_1797373848",
-      "published": "Tue, 15 Dec 2026 22:30:50 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Destacan la construcción de un nuevo puerto en Santa Cruz",
-      "summary": "Se tratará del primer puerto internacional de efectivo uso mixto en el país; es decir, podrá sacar carga del sector público tanto como del privado en forma abierta",
-      "url": "https://eldeber.com.bo/santa-cruz/destacan-construccion-nuevo-puerto-santa-cruz_1797373645",
-      "published": "Tue, 15 Dec 2026 22:27:25 GMT"
-    },
-    {
       "category": "Bolivia",
       "source": "EL DEBER",
       "title": "5 datos que revela el devastador informe de Unicef sobre la violencia que sufren niños y adolescentes en América Latina",
@@ -162,46 +226,6 @@
       "published": "Tue, 15 Dec 2026 22:22:16 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Aprehenden a un juez por liberar a tres hombres detenidos con armas y droga",
-      "summary": "El administrador de justicia fue aprehendido este martes tras un allanamiento en su domicilio. La Fiscalía también desvinculó al fiscal asignado al caso que investiga el secuestro de armas y marihuana",
-      "url": "https://eldeber.com.bo/beni/aprehenden-juez-liberar-tres-hombres-detenidos-armas-droga_1797373085",
-      "published": "Tue, 15 Dec 2026 22:18:05 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Urupabol se solidariza con el pueblo de Paraguay tras el fuerte temporal",
-      "summary": "A consecuencia del fenómeno meteorológico en Paraguay, el presidente Pedro Alliana, no asistió al encuentro y delegó esa misión al vicepresidente Antonio Carlos Barrios.",
-      "url": "https://eldeber.com.bo/pais/urupabol-solidariza-pueblo-paraguay-fuerte-temporal_1797372377",
-      "published": "Tue, 15 Dec 2026 22:06:17 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Brasil podría financiar la compra de micros eléctricos para el transporte",
-      "summary": "La gestión fue realizada por el presidente de la FAM y alcalde de Tarija, para sustituir la matriz energética del servicio público de transporte",
-      "url": "https://eldeber.com.bo/pais/brasil-podria-financiar-compra-micros-electricos-transporte_1797371804",
-      "published": "Tue, 15 Dec 2026 21:56:44 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Parlamentarios presentan ley corta ante Diputados para eliminar el Impuesto a las Grandes Fortunas",
-      "summary": "La iniciativa busca que la propuesta ingrese con dispensación de trámite y sea tratada de manera independiente en el Senado",
-      "url": "https://eldeber.com.bo/economia/parlamentarios-presentan-ley-corta-diputados-eliminar-impuesto-grandes-fortunas_1797371505",
-      "published": "Tue, 15 Dec 2026 21:51:45 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "La FBF inspeccionará el estadio de Warnes con miras a la temporada 2027",
-      "summary": "El escenario deportivo será evaluado este miércoles para determinar si reúne las condiciones necesarias para albergar los partidos de San Juan en la División Profesional.",
-      "url": "https://eldeber.com.bo/deportes/fbf-inspeccionara-estadio-warnes-miras-temporada-2027_1797371298",
-      "published": "Tue, 15 Dec 2026 21:48:20 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "Trump acepta responder a preguntas bajo juramento en su demanda por difamación contra la BBC",
@@ -216,14 +240,6 @@
       "summary": "El alto comisionado de la ONU para los derechos humanos condena a las poderosas bandas criminales de Haití, pero pide una investigación sobre las tácticas utilizadas para combatirlas.",
       "url": "https://www.bbc.com/mundo/articles/cx1l03evlqgmo?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 15 Dec 2026 21:08:35 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Asoban atribuye al descuido de usuarios la vulnerabilidad ante las estafas digitales",
-      "summary": "El secretario ejecutivo de la entidad, Nelson Villalobos, aseguró que los bancos operan en entornos de alta seguridad y que los ciberdelincuentes buscan obtener las credenciales de los clientes mediante engaños, enlaces y aplicaciones fraudulentas.",
-      "url": "https://eldeber.com.bo/economia/asoban-atribuye-descuido-usuarios-vulnerabilidad-estafas-digitales_1797368842",
-      "published": "Tue, 15 Dec 2026 21:07:22 GMT"
     },
     {
       "category": "Mundo",
@@ -300,14 +316,6 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "Delcy Rodríguez anuncia el indulto de más de 1.000 personas en Venezuela vinculadas al \"conflicto político de las últimas dos décadas\"",
-      "summary": "Más de 300 de los beneficiarios están en prisión, según la presidenta encargada de Venezuela, quien calificó la medida como \"el indulto más grande de la historia\" del país.",
-      "url": "https://www.bbc.com/mundo/articles/cmp3eke9ek73o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 15 Dec 2026 04:52:15 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
       "title": "\"Los cubanos viven en un estado continuo de alerta y supervivencia\": la crisis de salud mental que está provocando el colapso económico de la isla",
       "summary": "La política de \"máxima presión\" del gobierno de Trump sobre Cuba ha empeorado una crisis energética que ya era grave.",
       "url": "https://www.bbc.com/mundo/articles/c64gnjx5yw25o?at_medium=RSS&at_campaign=rss",
@@ -320,14 +328,6 @@
       "summary": "McCarthy imaginó máquinas capaces de razonar y aprender; hoy, en plena revolución de la IA, una de sus grandes preguntas sigue sin respuesta: ¿qué significa realmente ser inteligente?",
       "url": "https://www.bbc.com/mundo/articles/cqm2dml7xv2wo?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 13 Dec 2026 18:11:56 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "Por qué viven células de otros seres humanos en nuestro cuerpo y cómo pueden estar moldeando nuestra salud",
-      "summary": "Las llamadas células quiméricas podrían dar nuevas pistas sobre nuestra herencia genética y sobre cómo funcionan nuestros cuerpos.",
-      "url": "https://www.bbc.com/mundo/articles/c62kl721y3eko?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 13 Dec 2026 16:43:57 GMT"
     },
     {
       "category": "Mundo",
