@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-16T16:36:21.274100+00:00",
+  "updated": "2026-12-16T17:31:30.569378+00:00",
   "items": [
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Militares realizan operativos en las calles de San Matías tras el asesinato de dos hombres",
+      "summary": "Los dos hechos violentos donde dos hombres fueron asesinados y un niño de dos años resultó herido de bala, llevó a las Fuerzas Armadas a sumarse a los patrullajes de forma conjunta con la Policía",
+      "url": "https://eldeber.com.bo/santa-cruz/militares-realizan-operativos-calles-san-matias-asesinato-dos-hombres_1797438897",
+      "published": "Wed, 16 Dec 2026 16:34:57 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "¿Le robaron dinero de su cuenta? Esta es la ruta para reclamar",
+      "summary": "La ASFI recibió 2.229 reclamos por transferencias no reconocidas entre enero y noviembre. La prevención comienza por no compartir claves, verificar los destinatarios y desconfiar de mensajes urgentes.",
+      "url": "https://eldeber.com.bo/economia/le-robaron-dinero-cuenta-esta-ruta-reclamar_1797438657",
+      "published": "Wed, 16 Dec 2026 16:30:57 GMT"
+    },
     {
       "category": "Bolivia",
       "source": "EL DEBER",
@@ -24,6 +40,14 @@
       "summary": "El DT de Mineros respaldó el pedido de su dirigencia para contar con asistencia tecnológica en la serie ante ABB, que comienza este martes a las 19:00. Además, recordó que la expulsión en la final de la Simón Bolívar condicionó a su equipo.",
       "url": "https://eldeber.com.bo/deportes/illanes-reclama-var-definicion-ascenso-abb_1797438020",
       "published": "Wed, 16 Dec 2026 16:20:20 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Marcaba asistencia y se iba: destituyen a una funcionaria de salud en el municipio cruceño",
+      "summary": "La trabajadora registraba su ingreso y salida en el biométrico del centro de salud, pero abandonaba su puesto. El alcalde descubrió su caso y aseguró que había otras personas que la encubrían.",
+      "url": "https://eldeber.com.bo/santa-cruz/marcaba-asistencia-iba-destituyen-funcionaria-salud-municipio-cruceno_1797437192",
+      "published": "Wed, 16 Dec 2026 16:06:32 GMT"
     },
     {
       "category": "Bolivia",
@@ -138,36 +162,20 @@
       "published": "Wed, 16 Dec 2026 13:26:24 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Blooming acelera los trabajos para ordenar la casa y encarar el 2027",
-      "summary": "La dirigencia celeste tiene varios asuntos pendientes para encarar la próxima temporada. Levantar la sanción de la FIFA, definir al nuevo entrenador y reestructurar el plantel son algunas de las prioridades de una academia que no tendrá competencia internacional.",
-      "url": "https://eldeber.com.bo/deportes/blooming-acelera-trabajos-ordenar-casa-encarar-2027_1797427395",
-      "published": "Wed, 16 Dec 2026 13:23:18 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Mineros y ABB, el primer asalto por el indirecto",
-      "summary": "El subcampeón de la Copa Simón Bolívar recibirá este miércoles al conjunto paceño en el estadio Víctor Agustín Ugarte, desde las 19:00, por el partido de ida del ascenso-descenso indirecto. La revancha se disputará el domingo en Villa Ingenio.",
-      "url": "https://eldeber.com.bo/deportes/mineros-abb-primer-asalto-indirecto_1797426094",
-      "published": "Wed, 16 Dec 2026 13:01:34 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Expulsan a una mujer condenada a 16 años de prisión en Brasil por lavado de activos y vínculos con el PCC",
-      "summary": "La brasileña es pareja de un integrante de la facción criminal del PCC. Fue capturada en Santa Cruz y expulsada tras verificarse su notificación roja en Interpol",
-      "url": "https://eldeber.com.bo/santa-cruz/expulsan-mujer-condenada-16-anos-prision-brasil-lavado-activos-vinculos-pcc_1797425182",
-      "published": "Wed, 16 Dec 2026 12:46:22 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "Llegué a tener tanto dolor por mi endometriosis que pedí la eutanasia en Colombia",
       "summary": "Durante 20 años, los médicos acusaron a la colombiana Melisa Gaona de exagerar o fingir su dolor.",
       "url": "https://www.bbc.com/mundo/articles/cr1ewj62n0eeo?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 16 Dec 2026 12:22:28 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "\"Avengers Doomsday es una película perezosa, pero ofrece a los fans justo lo que quieren\": la crítica de la BBC sobre la nueva entrega de Marvel",
+      "summary": "Quienes esperen ver a Robert Downey Jr. en su papel de nuevo villano en Avengers: Doomsday tal vez deban replantearse el significado de la palabra \"ver\".",
+      "url": "https://eldeber.com.bo/bbc/avengers-doomsday-pelicula-perezosa-ofrece-fans-justo-quieren-critica-bbc-nueva-entrega-marvel_1797422085",
+      "published": "Wed, 16 Dec 2026 11:54:45 GMT"
     },
     {
       "category": "Mundo",
@@ -236,7 +244,7 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Francisco Arce: Vestido de lujo",
+      "title": "Francisco Arce: puro lujo",
       "summary": "“Que el diseño no solamente acompañe al cuerpo, sino que cobre vida con él”",
       "url": "https://eldeber.com.bo/para-ellas/francisco-arce-vestido-lujo_1797378097",
       "published": "Tue, 15 Dec 2026 23:41:37 GMT"
@@ -244,8 +252,8 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Artecampo: El 95% son mujeres artesanas del Oriente boliviano",
-      "summary": "Elaboran hamacas tejidas a mano, cerámica, tallados en madera y textiles que fusiona las técnicas tradicionales con el diseño contemporáneo",
+      "title": "Artecampo: el 95% son mujeres artesanas del Oriente boliviano",
+      "summary": "Elaboran hamacas tejidas a mano, cerámica, tallados en madera y textiles que fusionan las técnicas tradicionales con el diseño contemporáneo",
       "url": "https://eldeber.com.bo/para-ellas/artecampo-95-mujeres-artesanas-oriente-boliviano_1797377714",
       "published": "Tue, 15 Dec 2026 23:35:14 GMT"
     },
@@ -288,14 +296,6 @@
       "summary": "El alto comisionado de la ONU para los derechos humanos condena a las poderosas bandas criminales de Haití, pero pide una investigación sobre las tácticas utilizadas para combatirlas.",
       "url": "https://www.bbc.com/mundo/articles/cx1l03evlqgmo?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 15 Dec 2026 21:08:35 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Más allá del gimnasio: qué dice la ciencia sobre la creatina, desde el rendimiento físico hasta la función cognitiva",
-      "summary": "Su aporte al rendimiento físico, la salud muscular y la recuperación despierta interés entre deportistas y personas que buscan mantenerse activas en distintas etapas de la vida",
-      "url": "https://eldeber.com.bo/te-puede-interesar/alla-gimnasio-dice-ciencia-creatina-rendimiento-fisico-funcion-cognitiva_1797368172",
-      "published": "Tue, 15 Dec 2026 20:56:12 GMT"
     },
     {
       "category": "Mundo",
