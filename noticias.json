@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T08:54:27.038685+00:00",
+  "updated": "2026-12-16T09:50:15.345270+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -172,18 +172,18 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Beni: asesinan a un brasileño con dos disparos en la cabeza en San Joaquín",
-      "summary": "La Fiscalía del Beni inició una investigación para esclarecer el crimen del brasileño de 35 años, cuyo cuerpo fue encontrado en inmediaciones de la avenida Circunvalación",
-      "url": "https://eldeber.com.bo/beni/beni-asesinan-brasileno-dos-disparos-cabeza-san-joaquin_1797378043",
-      "published": "Tue, 15 Dec 2026 23:40:43 GMT"
+      "title": "Bolivia, bajo el ataque del crimen organizado",
+      "summary": "",
+      "url": "https://eldeber.com.bo/opinion/bolivia-ataque-crimen-organizado_1797378864",
+      "published": "Tue, 15 Dec 2026 23:54:24 GMT"
     },
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Senado anuncia sesión legislativa para el jueves en la que se tratará el receso parlamentario",
-      "summary": "El presidente del Senado, Diego Ávila, anunció la convocatoria para tratar el receso parlamentario, en cumplimiento de los artículos 153 y 154 de la Constitución Política del Estado",
-      "url": "https://eldeber.com.bo/pais/senado-anuncia-sesion-legislativa-jueves-tratara-receso-parlamentario_1797377434",
-      "published": "Tue, 15 Dec 2026 23:30:34 GMT"
+      "title": "El cuarto de hora para que la Cenicienta sueñe en grande",
+      "summary": "Santa Cruz necesita un centro de artes escénicas",
+      "url": "https://eldeber.com.bo/opinion/cuarto-hora-cenicienta-suene-grande_1797378580",
+      "published": "Tue, 15 Dec 2026 23:49:40 GMT"
     },
     {
       "category": "Bolivia",
@@ -202,44 +202,52 @@
       "published": "Tue, 15 Dec 2026 23:15:48 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Chuquisaca: reportan más de 600 familias afectadas por la granizada en Alcalá",
-      "summary": "El alcalde de Alcalá mencionó que la granizada que cayó el lunes fue de gran magnitud, una situación que ocurrió por primera vez en el municipio",
-      "url": "https://eldeber.com.bo/pais/chuquisaca-reportan-600-familias-afectadas-granizada-alcala_1797376360",
-      "published": "Tue, 15 Dec 2026 23:12:40 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "La Paz: Modifican Ley de Alivio Tributario y fijan tope de Bs 125.000 para acceder al beneficio",
-      "summary": "El concejal Fernando Ruiz Saldias informó que las modificaciones fueron incorporadas al proyecto tras la revisión de las nueve observaciones presentadas por el alcalde César Dockweiler. Dos fueron aceptadas totalmente y siete de manera parcial, lo que derivó en 36 cambios al texto original",
-      "url": "https://eldeber.com.bo/pais/paz-modifican-ley-alivio-tributario-fijan-tope-bs-125-000-acceder-beneficio_1797376221",
-      "published": "Tue, 15 Dec 2026 23:10:21 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "¿De qué hablaron el gobernador cruceño y el presidente del BID?",
-      "summary": "El encuentro se suscitó en Miami, como parte de la agenda de Velasco, que participa en la Cumbre del G-20",
-      "url": "https://eldeber.com.bo/pais/hablaron-gobernador-cruceno-presidente-bid_1797374939",
-      "published": "Tue, 15 Dec 2026 22:48:59 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "5 datos que revela el devastador informe de Unicef sobre la violencia que sufren niños y adolescentes en América Latina",
-      "summary": "A sus 12 años, Bento soñaba con llegar a ser jugador de fútbol, pertenecer a un gran club y conocer a sus ídolos",
-      "url": "https://eldeber.com.bo/bbc/5-datos-revela-devastador-informe-unicef-violencia-sufren-ninos-adolescentes-america-latina_1797373342",
-      "published": "Tue, 15 Dec 2026 22:22:22 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "5 datos que revela el devastador informe de Unicef sobre la violencia que sufren niños y adolescentes en América Latina",
       "summary": "Los homicidios, el reclutamiento, la violencia sexual, el desplazamiento y el miedo se han intensificado en Latinoamérica con devastadoras consecuencias para la infancia.",
       "url": "https://www.bbc.com/mundo/articles/cmlye0d48d78o?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 15 Dec 2026 22:22:16 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Cara a cara",
+      "summary": "",
+      "url": "https://eldeber.com.bo/opinion/cara-cara_1797371313",
+      "published": "Tue, 15 Dec 2026 21:48:33 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "¿Sabe usted lo que realmente está comprando?",
+      "summary": "",
+      "url": "https://eldeber.com.bo/opinion/sabe-usted-realmente-esta-comprando_1797371110",
+      "published": "Tue, 15 Dec 2026 21:45:10 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "El derecho a imaginar el mañana",
+      "summary": "",
+      "url": "https://eldeber.com.bo/opinion/derecho-imaginar-manana_1797370750",
+      "published": "Tue, 15 Dec 2026 21:39:10 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "No necesitamos ser iguales para tener una identidad común",
+      "summary": "",
+      "url": "https://eldeber.com.bo/opinion/no-necesitamos-ser-iguales-tener-identidad-comun_1797370545",
+      "published": "Tue, 15 Dec 2026 21:35:45 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "¿Qué relación existe entre la educación y la democracia?",
+      "summary": "",
+      "url": "https://eldeber.com.bo/opinion/relacion-existe-educacion-democracia_1797370291",
+      "published": "Tue, 15 Dec 2026 21:31:31 GMT"
     },
     {
       "category": "Mundo",
@@ -288,14 +296,6 @@
       "summary": "La deuda pública alcanzó un máximo en 35 años que ha encendido alertas sobre qué puede pasar en el futuro si el endeudamiento continúa creciendo.",
       "url": "https://www.bbc.com/mundo/articles/cq0k6lx8nl1ro?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 15 Dec 2026 13:40:47 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Chery presenta la nueva Tiggo 4 Pro Max con transmisión automática y anuncia promociones navideñas",
-      "summary": "Con este lanzamiento, Chery amplía su oferta en el segmento de vagonetas, respondiendo a la creciente demanda de vehículos automáticos que brindan mayor comodidad y facilidad de manejo",
-      "url": "https://eldeber.com.bo/te-puede-interesar/chery-presenta-nueva-tiggo-4-pro-max-transmision-automatica-anuncia-promociones-navidenas_1797340823",
-      "published": "Tue, 15 Dec 2026 13:20:23 GMT"
     },
     {
       "category": "Mundo",
