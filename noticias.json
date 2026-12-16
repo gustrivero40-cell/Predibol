@@ -1,6 +1,46 @@
 {
-  "updated": "2026-12-16T22:32:38.812436+00:00",
+  "updated": "2026-12-16T23:30:01.536107+00:00",
   "items": [
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "4 cascos azules de la ONU mueren en los Altos del Golán por disparos del ejército israelí",
+      "summary": "Los cascos azules nepalíes murieron cuando un disparo de artillería alcanzó \"involuntariamente\" una posición de la ONU en los Altos del Golán.",
+      "url": "https://www.bbc.com/mundo/articles/c67422ldpxw3o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 16 Dec 2026 23:28:39 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Cochabamba: desbordes de ríos afectan a comunidades del Trópico",
+      "summary": "De acuerdo con el reporte, el agua ingresó a viviendas, anegó sembradíos y cubrió calles y avenidas, dificultando la circulación vehicular y peatonal",
+      "url": "https://eldeber.com.bo/pais/cochabamba-desbordes-rios-afectan-comunidades-tropico_1797463068",
+      "published": "Wed, 16 Dec 2026 23:17:48 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Bolivia ve como retos de OEA para 2027 situaciones en Cuba, Venezuela, Nicaragua y Haití",
+      "summary": "Áñez se refirió a estos temas tras jurar el cargo ante el canciller boliviano, Héctor Huanca, en un acto en La Paz. Su designación como embajador fue aprobada previamente a principios de diciembre por el Senado nacional",
+      "url": "https://eldeber.com.bo/pais/bolivia-ve-retos-oea-2027-situaciones-cuba-venezuela-nicaragua-haiti_1797462807",
+      "published": "Wed, 16 Dec 2026 23:13:27 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "EEUU convocará a testigos de Bolivia para juicio de Marset, que inicia en enero de 2027",
+      "summary": "Durante la audiencia ante el Tribunal Federal de Virginia, la Fiscalía anunció que convocará a testigos de los países sudamericanos que tienen procesos contra Marset, entre ellos Bolivia, Colombia y Paraguay",
+      "url": "https://eldeber.com.bo/pais/eeuu-convocara-testigos-bolivia-juicio-marset-inicia-enero-2027_1797461079",
+      "published": "Wed, 16 Dec 2026 22:44:39 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "YPFB descarta el traslado de la Gerencia Nacional de Redes de Gas y Ductos de Sucre a Santa Cruz",
+      "summary": "YPFB reafirma que la sede oficial de la Gerencia Nacional de Redes de Gas y Ductos se mantiene en la ciudad de Sucre, en estricto cumplimiento de Ley N° 3058 que establece a la capital del país",
+      "url": "https://eldeber.com.bo/economia/ypfb-descarta-traslado-gerencia-nacional-redes-gas-ductos-sucre-santa-cruz_1797460493",
+      "published": "Wed, 16 Dec 2026 22:34:53 GMT"
+    },
     {
       "category": "Deportes",
       "source": "EL DEBER",
@@ -8,6 +48,14 @@
       "summary": "",
       "url": "https://eldeber.com.bo/deportes/atletico-madrid-golea-arosa-sella-clasificacion-octavos-final-copa-rey_1797460161",
       "published": "Wed, 16 Dec 2026 22:29:21 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Proyecto de ley plantea que bancos devuelvan el 100% del dinero robado en fraudes digitales",
+      "summary": "La iniciativa propone que, ante una denuncia de fraude, se congelen preventivamente los fondos en el banco receptor durante un periodo de hasta 24 horas",
+      "url": "https://eldeber.com.bo/economia/proyecto-ley-plantea-bancos-devuelvan-100-dinero-robado-fraudes-digitales_1797459910",
+      "published": "Wed, 16 Dec 2026 22:25:10 GMT"
     },
     {
       "category": "Deportes",
@@ -108,6 +156,14 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
+      "title": "“Tenemos un plan de inversión de alrededor de Bs 10 millones”, afirma Raúl Strauss, gerente de Fexpocruz",
+      "summary": "El gerente general de Fexpocruz destaca la importancia de conectar empresas, compradores y proveedores. Para la próxima gestión, la institución prepara 30 ferias especializadas y más de 500 eventos",
+      "url": "https://eldeber.com.bo/dinero/tenemos-plan-inversion-alrededor-bs-10-millones-afirma-raul-strauss-gerente-fexpocruz_1797455428",
+      "published": "Wed, 16 Dec 2026 21:10:28 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
       "title": "Guido Áñez jura como embajador ante la OEA con la tarea de recuperar el protagonismo de Bolivia",
       "summary": "El canciller Héctor Huanca afirmó que la misión del nuevo representante permanente será contribuir a recuperar la confianza internacional y fortalecer la presencia del país en los espacios multilaterales.",
       "url": "https://eldeber.com.bo/pais/guido-anez-jura-embajador-oea-tarea-recuperar-protagonismo-bolivia_1797455167",
@@ -156,14 +212,6 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Incertidumbre en Oriente: el plantel sigue sin respuestas sobre sus salarios",
-      "summary": "El plantel refinero asegura que no recibió ninguna comunicación de la dirigencia sobre el pago de sus sueldos pendientes. Mientras tanto, el futuro de José ‘Pollo’ Flores está lejos de estar asegurado, ya que recibió una propuesta del fútbol europeo y analiza sus opciones.",
-      "url": "https://eldeber.com.bo/deportes/incertidumbre-oriente-plantel-sigue-respuestas-salarios_1797451417",
-      "published": "Wed, 16 Dec 2026 20:03:39 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
       "title": "Emprendimientos con sabor y espíritu navideño",
       "summary": "Es tiempo de Navidad que inspira a las emprendedoras cruceñas a compartir sus talentos y tradiciones a través de sus nuevas propuestas gastronómicas elaboradas con amor y dedicación.",
       "url": "https://eldeber.com.bo/para-ellas/emprendimientos-sabor-espiritu-navideno_1797451379",
@@ -176,38 +224,6 @@
       "summary": "Argentina entró oficialmente en recesión técnica en el segundo trimestre de 2026, según los datos oficiales divulgados este miércoles. ¿Qué está pasando con la economía del país y cuál es la perspectiva para 2027?",
       "url": "https://www.bbc.com/mundo/articles/cmy49x9py384o?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 16 Dec 2026 19:52:10 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Dircabi pone en subasta cuatro avionetas incautadas al narcotráfico",
-      "summary": "Dircabi destacó que por primera vez, desde 1977, se subastará avionetas. Además, próximamente se venderán los vehículos de Sebastián Marset y del exfiscal Róger Mariaca",
-      "url": "https://eldeber.com.bo/pais/dircabi-pone-subasta-cuatro-avionetas-incautadas-narcotrafico_1797450727",
-      "published": "Wed, 16 Dec 2026 19:52:07 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Investigan como feminicidio la muerte de una mujer hallada en un motel; un hombre fue aprehendido",
-      "summary": "Las pericias permitieron descubrir que la mujer fue victimada producto de golpes. La autopsia determinó como causa de muerte hemorragia, fractura y traumatismo craneoencefálico cerrado",
-      "url": "https://eldeber.com.bo/pais/investigan-feminicidio-muerte-mujer-hallada-motel-hombre-fue-aprehendido_1797447935",
-      "published": "Wed, 16 Dec 2026 19:05:35 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Operativos afectan al contrabando en más de Bs 5,5 millones en menos de una semana",
-      "summary": "Se decomisaron motocicletas, camiones, vehículos y productos alimenticios en operativos realizados en cinco departamentos del país",
-      "url": "https://eldeber.com.bo/pais/operativos-afectan-contrabando-bs-5-5-millones-menos-semana_1797446501",
-      "published": "Wed, 16 Dec 2026 18:41:41 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Por qué el gobierno de De la Espriella en Colombia corta ahora relaciones con Cuba y Nicaragua",
-      "summary": "En una de sus decisiones más significativas como presidente de Colombia, Abelardo de la Espriella anunció el lunes 14 de diciembre la ruptura de relaciones diplomáticas con Cuba y Nicaragua.",
-      "url": "https://eldeber.com.bo/bbc/gobierno-espriella-colombia-corta-ahora-relaciones-cuba-nicaragua_1797446305",
-      "published": "Wed, 16 Dec 2026 18:38:25 GMT"
     },
     {
       "category": "Mundo",
@@ -224,14 +240,6 @@
       "summary": "Aapple Wong, la madre de la adolescente asesinada, ha demandado al niño, a sus padres, a los funcionarios escolares y al gobierno malasio.",
       "url": "https://www.bbc.com/mundo/articles/cqgm3020y14do?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 16 Dec 2026 17:32:16 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Llegué a tener tanto dolor por mi endometriosis que pedí la eutanasia en Colombia",
-      "summary": "Casi nadie tomó en serio el dolor de Melisa Gaona. En más de una ocasión, los médicos la rechazaron en urgencias, insistiendo en que la punzada en la pelvis no ponía en peligro su vida",
-      "url": "https://eldeber.com.bo/bbc/llegue-tener-tanto-dolor-endometriosis-pedi-eutanasia-colombia_1797423752",
-      "published": "Wed, 16 Dec 2026 12:22:32 GMT"
     },
     {
       "category": "Mundo",
@@ -360,14 +368,6 @@
       "summary": "De él depende buena parte de la vida de Antártida: sostiene una cadena alimentaria esencial y desempeña un papel clave en el equilibrio del planeta.",
       "url": "https://www.bbc.com/mundo/articles/cmn0dg9jxk86o?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 15 Dec 2026 12:22:51 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "\"Mi esposo me drogó y permitió que otros hombres abusaran de mí. Es algo que le puede pasar a cualquier persona\"",
-      "summary": "En una entrevista exclusiva con el programa de la BBC Newsnight, Joanne Young, que fue violada por su esposo y otros hombres, afirma que antes pensaba que su matrimonio de 20 años era \"feliz\".",
-      "url": "https://www.bbc.com/mundo/articles/cm0qjx3d4d5jo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 15 Dec 2026 11:51:20 GMT"
     },
     {
       "category": "Mundo",
