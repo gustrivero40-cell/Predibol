@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-16T09:50:15.345270+00:00",
+  "updated": "2026-12-16T10:48:03.355346+00:00",
   "items": [
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Acusan de homicidio a un agente de inmigración de EE.UU. por la muerte a tiros del enfermero Alex Pretti en Mineápolis",
+      "summary": "El agente de la Patrulla Fronteriza, Jesús Ochoa, enfrenta dos cargos de asesinato en segundo grado, cuyas penas máximas son de 40 años de prisión.",
+      "url": "https://www.bbc.com/mundo/articles/cv5y1nx4801lo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 16 Dec 2026 10:43:30 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Influenza y covid copan las consultas y escasean las vacunas en centros de salud",
+      "summary": "Médicos y autoridades aconsejan buscar atención oportuna, retomar las medidas de bioseguridad y evitar la automedicación. En la última semana se confirmaron 15 casos de covid y hasta el 3 diciembre se registraron casi 2.000 casos de gripe",
+      "url": "https://eldeber.com.bo/santa-cruz/influenza-covid-copan-consultas-escasean-vacunas-centros-salud_1797417488",
+      "published": "Wed, 16 Dec 2026 10:38:08 GMT"
+    },
     {
       "category": "Mundo",
       "source": "BBC Mundo",
@@ -152,14 +168,6 @@
       "summary": "Su padre fue asesinado en un ataque atribuido a sicarios. En otro hecho violento murió un hombre de 80 años. La Policía y la Fiscalía investigan ambos crímenes.",
       "url": "https://eldeber.com.bo/santa-cruz/nino-sobrevivio-ataque-armado-san-matias-sale-terapia-intensiva_1797379226",
       "published": "Wed, 16 Dec 2026 00:00:26 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Caso Motacucito: Danilo Drakic confirma que irá ante el Ministerio Público este jueves",
-      "summary": "Danilo Drakic y José Luis Ortiz, los dos investigadores responsables del hallazgo de fósiles con casi 600 millones de años enfrentan un proceso abierto por la Alcaldía de Puerto Suárez",
-      "url": "https://eldeber.com.bo/santa-cruz/caso-motacucito-danilo-confirma-ira-ministerio-publico-este-jueves_1797379225",
-      "published": "Wed, 16 Dec 2026 00:00:25 GMT"
     },
     {
       "category": "Bolivia",
@@ -416,14 +424,6 @@
       "summary": "En la isla indonesia de Sumba, muchos sufren abusos horribles debido a un antiguo sistema de creencias que hace que algunos sean tratados como poco más que posesiones de los ricos.",
       "url": "https://www.bbc.com/mundo/articles/cmze76j0518jo?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 14 Dec 2026 04:36:41 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "500 aplicaciones y cero ofertas: el drama de los jóvenes chinos que no encuentran trabajo tras acabar la universidad",
-      "summary": "Para los graduados chinos, la creencia de que un título universitario les brindará una vida mejor se está desmoronando en una economía en plena desaceleración.",
-      "url": "https://www.bbc.com/mundo/articles/cjy5xzrz0kygo?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 14 Dec 2026 01:43:39 GMT"
     },
     {
       "category": "Mundo",
