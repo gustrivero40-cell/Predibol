@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-16T01:58:31.170955+00:00",
+  "updated": "2026-12-16T02:44:53.277020+00:00",
   "items": [
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Santa Cruz: CRE inaugura la 'plaza de la luz'",
+      "summary": "Como un regalo navideño para Santa Cruz, la Cooperativa Rural de Electrificación R.L. (CRE) inauguró la noche de este martes, 15 de diciembre, la 'plaza de la luz'",
+      "url": "https://eldeber.com.bo/santa-cruz/santa-cruz-cre-inaugura-plaza-luz_1797387095",
+      "published": "Wed, 16 Dec 2026 02:11:35 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Legisladores trabajan contrarreloj en los proyectos de ley: de inversiones y de elección del nuevo Fiscal General",
+      "summary": "La Comisión de Justicia Plural de la Cámara de Diputados aprobó, este martes, con modificaciones, el proyecto de ley de convocatoria para la selección y designación del Fiscal General del Estado",
+      "url": "https://eldeber.com.bo/pais/legisladores-trabajan-contrarreloj-proyectos-leyes-inversiones-eleccion-nuevo-fiscal-general_1797386402",
+      "published": "Wed, 16 Dec 2026 02:00:02 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Dictan 20 años de cárcel para autor del homicidio de un hombre hallado en un tanque de agua",
+      "summary": "El sospechoso trabajaba como cuidador de una granja en Santa Ana de Yacuma. Tras el crimen, escapó a Trinidad y luego viajó en bus hasta Santa Cruz, donde fue localizado por la Policía",
+      "url": "https://eldeber.com.bo/beni/dictan-20-anos-carcel-autor-homicidio-hombre-hallado-tanque-agua_1797386282",
+      "published": "Wed, 16 Dec 2026 01:58:02 GMT"
+    },
     {
       "category": "Bolivia",
       "source": "EL DEBER",
@@ -12,7 +36,7 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "Cuba anuncia el indulto de 709 presos en plena tensión con EE.UU.",
+      "title": "Cuba anuncia el indulto de 709 presos por Navidad en plena tensión con EE.UU.",
       "summary": "El gobierno de Miguel Díaz-Canel no divulgó los nombres de los beneficiarios, pero dos medios reportaron la liberación de al menos cuatro presos políticos, entre ellos manifestantes del 11 de julio de 2021.",
       "url": "https://www.bbc.com/mundo/articles/c893rzn12x30o?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 16 Dec 2026 01:42:01 GMT"
@@ -184,30 +208,6 @@
       "summary": "El conjunto dirigido por Enzo Maresca se impuso por 5-0 y continúa en carrera por revalidar el título.",
       "url": "https://eldeber.com.bo/deportes/manchester-city-aplasta-bradford-avanza-semifinales-copa-liga_1797374786",
       "published": "Tue, 15 Dec 2026 22:46:26 GMT"
-    },
-    {
-      "category": "Deportes",
-      "source": "EL DEBER",
-      "title": "Barcelona golea al Zaragoza y avanza a octavos de final de la Copa del Rey",
-      "summary": "Con un doblete de Gabriel Jesús y un tanto de Karim Adeyemi, el conjunto azulgrana se impuso por 3-0 en una noche en la que João Cancelo fue protagonista.",
-      "url": "https://eldeber.com.bo/deportes/barcelona-golea-zaragoza-avanza-octavos-final-copa-rey_1797374536",
-      "published": "Tue, 15 Dec 2026 22:42:16 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Baptista asume la presidencia del Consejo de la Magistratura y rechaza licencia de 180 días para Spencer",
-      "summary": "Baptista asumió la presidencia del Consejo de la Magistratura ante la ausencia de Carlos Spencer, quien cumple detención preventiva en la cárcel de Palmasola",
-      "url": "https://eldeber.com.bo/pais/manuel-baptista-asume-presidencia-consejo-magistratura_1797374293",
-      "published": "Tue, 15 Dec 2026 22:38:13 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "El Banco Central devuelve $us 30,1 millones a la banca para restituir ahorros",
-      "summary": "Los recursos permitirán a las entidades financieras atender depósitos de entre $us 20.001 y $us 50.000. La devolución forma parte del cronograma establecido para restituir los dólares que quedaron retenidos en el sistema financiero durante la crisis de divisas.",
-      "url": "https://eldeber.com.bo/economia/banco-central-devuelve-us-30-1-millones-banca-restituir-ahorros_1797374133",
-      "published": "Tue, 15 Dec 2026 22:35:33 GMT"
     },
     {
       "category": "Bolivia",
