@@ -1,6 +1,86 @@
 {
-  "updated": "2026-12-15T23:13:47.494189+00:00",
+  "updated": "2026-12-16T00:35:35.242403+00:00",
   "items": [
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "¿Serán guardabosques?: Paz pregunta por el alcance de la guardia autonómica de Santa Cruz",
+      "summary": "El mandatario dijo desconocer las atribuciones de la iniciativa cruceña, pidió dejar de lado los intereses políticos y admitió que existen regiones del país donde el Estado no ejerce plenamente su soberanía.",
+      "url": "https://eldeber.com.bo/santa-cruz/seran-guardabosques-paz-pregunta-alcance-guardia-autonomica-santa-cruz_1797380588",
+      "published": "Wed, 16 Dec 2026 00:23:08 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Alertan posibles desbordes en ríos Ichilo y Yapacaní, piden a comunarios precaución",
+      "summary": "Ambos ríos superaron su nivel normal ante las persistentes lluvias. Piden a los comunarios suspender toda actividad cerca a estos afluentes para evitar tragedias",
+      "url": "https://eldeber.com.bo/santa-cruz/alertan-posibles-desbordes-rios-ichilo-yapacani-piden-comunarios-precaucion_1797379394",
+      "published": "Wed, 16 Dec 2026 00:03:14 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Niño que sobrevivió a un ataque armado en San Matías sale de terapia intensiva",
+      "summary": "Su padre fue asesinado en un ataque atribuido a sicarios. En otro hecho violento murió un hombre de 80 años. La Policía y la Fiscalía investigan ambos crímenes.",
+      "url": "https://eldeber.com.bo/santa-cruz/nino-sobrevivio-ataque-armado-san-matias-sale-terapia-intensiva_1797379226",
+      "published": "Wed, 16 Dec 2026 00:00:26 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Caso Motacucito: Danilo Drakic confirma que irá ante el Ministerio Público este jueves",
+      "summary": "Danilo Drakic y José Luis Ortiz, los dos investigadores responsables del hallazgo de fósiles con casi 600 millones de años enfrentan un proceso abierto por la Alcaldía de Puerto Suárez",
+      "url": "https://eldeber.com.bo/santa-cruz/caso-motacucito-danilo-confirma-ira-ministerio-publico-este-jueves_1797379225",
+      "published": "Wed, 16 Dec 2026 00:00:25 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Magistratura despide a funcionarios de confianza de Carlos Spencer",
+      "summary": "El presidente temporal, Julio Baptista, confirmó la desvinculación y reasignación de funcionarios nombrados durante la gestión de Carlos Spencer, con el argumento de garantizar la continuidad institucional",
+      "url": "https://eldeber.com.bo/chuquisaca/magistratura-despide-funcionarios-confianza-carlos-spencer_1797379097",
+      "published": "Tue, 15 Dec 2026 23:58:17 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Beni: asesinan a un brasileño con dos disparos en la cabeza en San Joaquín",
+      "summary": "La Fiscalía del Beni inició una investigación para esclarecer el crimen del brasileño de 35 años, cuyo cuerpo fue encontrado en inmediaciones de la avenida Circunvalación",
+      "url": "https://eldeber.com.bo/beni/beni-asesinan-brasileno-dos-disparos-cabeza-san-joaquin_1797378043",
+      "published": "Tue, 15 Dec 2026 23:40:43 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Senado anuncia sesión legislativa para el jueves en la que se tratará el receso parlamentario",
+      "summary": "El presidente del Senado, Diego Ávila, anunció la convocatoria para tratar el receso parlamentario, en cumplimiento de los artículos 153 y 154 de la Constitución Política del Estado",
+      "url": "https://eldeber.com.bo/pais/senado-anuncia-sesion-legislativa-jueves-tratara-receso-parlamentario_1797377434",
+      "published": "Tue, 15 Dec 2026 23:30:34 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "El cofundador de Anthropic asegura que comenzó la \"singularidad\", la etapa en la que los seres humanos ya no pueden seguir el ritmo de la IA",
+      "summary": "Los comentarios de Jack Clark fueron recibidos con escepticismo por otros expertos en inteligencia artificial.",
+      "url": "https://www.bbc.com/mundo/articles/ck7v2p8d02y0o?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 15 Dec 2026 23:15:48 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Chuquisaca: reportan más de 600 familias afectadas por la granizada en Alcalá",
+      "summary": "El alcalde de Alcalá mencionó que la granizada que cayó el lunes fue de gran magnitud, una situación que ocurrió por primera vez en el municipio",
+      "url": "https://eldeber.com.bo/pais/chuquisaca-reportan-600-familias-afectadas-granizada-alcala_1797376360",
+      "published": "Tue, 15 Dec 2026 23:12:40 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "La Paz: Modifican Ley de Alivio Tributario y fijan tope de Bs 125.000 para acceder al beneficio",
+      "summary": "El concejal Fernando Ruiz Saldias informó que las modificaciones fueron incorporadas al proyecto tras la revisión de las nueve observaciones presentadas por el alcalde César Dockweiler. Dos fueron aceptadas totalmente y siete de manera parcial, lo que derivó en 36 cambios al texto original",
+      "url": "https://eldeber.com.bo/pais/paz-modifican-ley-alivio-tributario-fijan-tope-bs-125-000-acceder-beneficio_1797376221",
+      "published": "Tue, 15 Dec 2026 23:10:21 GMT"
+    },
     {
       "category": "Bolivia",
       "source": "EL DEBER",
@@ -36,7 +116,7 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Manuel Baptista asume la presidencia del Consejo de la Magistratura",
+      "title": "Baptista asume la presidencia del Consejo de la Magistratura y rechaza licencia de 180 días para Spencer",
       "summary": "Baptista asumió la presidencia del Consejo de la Magistratura ante la ausencia de Carlos Spencer, quien cumple detención preventiva en la cárcel de Palmasola",
       "url": "https://eldeber.com.bo/pais/manuel-baptista-asume-presidencia-consejo-magistratura_1797374293",
       "published": "Tue, 15 Dec 2026 22:38:13 GMT"
@@ -64,6 +144,14 @@
       "summary": "Se tratará del primer puerto internacional de efectivo uso mixto en el país; es decir, podrá sacar carga del sector público tanto como del privado en forma abierta",
       "url": "https://eldeber.com.bo/santa-cruz/destacan-construccion-nuevo-puerto-santa-cruz_1797373645",
       "published": "Tue, 15 Dec 2026 22:27:25 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "5 datos que revela el devastador informe de Unicef sobre la violencia que sufren niños y adolescentes en América Latina",
+      "summary": "A sus 12 años, Bento soñaba con llegar a ser jugador de fútbol, pertenecer a un gran club y conocer a sus ídolos",
+      "url": "https://eldeber.com.bo/bbc/5-datos-revela-devastador-informe-unicef-violencia-sufren-ninos-adolescentes-america-latina_1797373342",
+      "published": "Tue, 15 Dec 2026 22:22:22 GMT"
     },
     {
       "category": "Mundo",
@@ -114,22 +202,6 @@
       "published": "Tue, 15 Dec 2026 21:48:20 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Rafael Paz declara por ataque armado y Fiscalía revela que su vehículo recibió 13 disparos",
-      "summary": "La fiscal departamental de Santa Cruz, Rose María Barrientos, informó que el empresario brindó datos \"precisos\" que orientarán las investigaciones",
-      "url": "https://eldeber.com.bo/santa-cruz/rafael-paz-declara-ataque-armado-fiscalia-revela-vehiculo-recibio-13-disparos_1797371171",
-      "published": "Tue, 15 Dec 2026 21:46:11 GMT"
-    },
-    {
-      "category": "Deportes",
-      "source": "EL DEBER",
-      "title": "Gabriel Villamil, sin espacio en Liga de Quito y con un futuro incierto",
-      "summary": "El mediocampista nacional perdió protagonismo durante la última temporada y figura entre los jugadores que no continuarían en el conjunto albo.",
-      "url": "https://eldeber.com.bo/deportes/gabriel-villamil-espacio-liga-quito-futuro-incierto_1797370291",
-      "published": "Tue, 15 Dec 2026 21:31:31 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "Trump acepta responder a preguntas bajo juramento en su demanda por difamación contra la BBC",
@@ -152,70 +224,6 @@
       "summary": "El secretario ejecutivo de la entidad, Nelson Villalobos, aseguró que los bancos operan en entornos de alta seguridad y que los ciberdelincuentes buscan obtener las credenciales de los clientes mediante engaños, enlaces y aplicaciones fraudulentas.",
       "url": "https://eldeber.com.bo/economia/asoban-atribuye-descuido-usuarios-vulnerabilidad-estafas-digitales_1797368842",
       "published": "Tue, 15 Dec 2026 21:07:22 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "El Consejo de la Magistratura instala Sala Plena para definir la situación de Carlos Spencer",
-      "summary": "La sesión fue convocada por el decano de la institución, Manuel Baptista, y comenzó a las 10:00 con la participación de la consejera Gabriela Araoz",
-      "url": "https://eldeber.com.bo/pais/consejo-magistratura-instala-sala-plena-definir-situacion-carlos-spencer_1797368528",
-      "published": "Tue, 15 Dec 2026 21:02:08 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Líderes cívicos coinciden que la lucha continúa por la consolidación de la autonomía departamental",
-      "summary": "En conmemoración a los 20 años de la autonomía departamental en Tarija, cívicos organizan un cabildo en el centro político de la chapaca",
-      "url": "https://eldeber.com.bo/pais/lideres-civicos-coinciden-lucha-continua-consolidacion-autonomia-departamental_1797368176",
-      "published": "Tue, 15 Dec 2026 20:56:16 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "BID aprueba crédito de $us 400 millones para proteger el consumo de gas en Bolivia",
-      "summary": "El financiamiento busca garantizar el acceso al GLP mediante un bono por familia al momento de la compra. El programa prevé beneficiar a cerca de 2,1 millones de hogares",
-      "url": "https://eldeber.com.bo/economia/bid-aprueba-credito-us-400-millones-proteger-consumo-gas-bolivia_1797368141",
-      "published": "Tue, 15 Dec 2026 20:55:41 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Oriente Petrolero tiene 24 horas para pagar a Henry Vaca y evitar una sanción deportiva",
-      "summary": "El Tribunal de Disciplina Deportiva de la FBF rechazó el incidente presentado por el club refinero, que buscaba postergar la aplicación de las medidas disciplinarias. La institución deberá cancelar USD 15.000 y Bs 210.000 en un plazo excepcional de 24 horas. Si no cumple, se expone a una prohibición de inscribir jugadores y a la quita de tres puntos.",
-      "url": "https://eldeber.com.bo/deportes/oriente-petrolero-tiene-24-horas-pagar-henry-vaca-evitar-sancion-deportiva_1797367108",
-      "published": "Tue, 15 Dec 2026 20:38:28 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Pablo Camacho, exdirigente de los industriales, asume el Ministerio de Trabajo y plantea reducir el costo de la formalidad",
-      "summary": "El nuevo ministro fue presidente de la Cámara Nacional de Industrias y director de la OFEP. Anunció una gestión orientada a digitalizar los trámites laborales, simplificar las normas y promover el empleo formal. Rodrigo Paz sostuvo que Bolivia necesita abaratar los costos para formalizar empresas y contratar trabajadores",
-      "url": "https://eldeber.com.bo/economia/pablo-camacho-exdirigente-industriales-asume-ministerio-trabajo-plantea-reducir-costo-formalidad_1797367040",
-      "published": "Tue, 15 Dec 2026 20:37:20 GMT"
-    },
-    {
-      "category": "Deportes",
-      "source": "EL DEBER",
-      "title": "Richet Gómez deja Always Ready y se suma al proyecto de Bolívar para 2027",
-      "summary": "El defensor nacional llegó a un acuerdo con la Academia paceña para reforzar su plantel de cara a la próxima temporada.",
-      "url": "https://eldeber.com.bo/deportes/richet-gomez-deja-always-ready-suma-proyecto-bolivar-2027_1797366179",
-      "published": "Tue, 15 Dec 2026 20:22:59 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Concepción: artesanos intercambian saberes para realzar el patrimonio cultural",
-      "summary": "Del encuentro participaron representantes de ocho territorios chiquitanos donde intercambiaron técnicas tradicionales y prácticas vinculadas al tallado, la cerámica y el tejido.",
-      "url": "https://eldeber.com.bo/santa-cruz/concepcion-artesanos-intercambian-saberes-realzar-patrimonio-cultural_1797365718",
-      "published": "Tue, 15 Dec 2026 20:15:18 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Gobierno despliega a militares y policías en Oruro y Santa Cruz tras dos ataques armados",
-      "summary": "El ministro Marco Antonio Oviedo anunció operativos conjuntos, controles en carreteras y movilización de fuerzas especiales en Challapata y Porongo",
-      "url": "https://eldeber.com.bo/pais/gobierno-despliega-militares-policias-oruro-santa-cruz-dos-ataques-armados_1797365609",
-      "published": "Tue, 15 Dec 2026 20:13:29 GMT"
     },
     {
       "category": "Mundo",
@@ -368,14 +376,6 @@
       "summary": "El músico y activista escocés recibió una transfusión de sangre infectada en un hospital infantil cuando tenía 7 años.",
       "url": "https://www.bbc.com/mundo/articles/cky86z246d6go?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 14 Dec 2026 18:41:28 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "El nuevo gobierno de Israel aprueba investigar posibles fallas de seguridad en el ataque de Hamás del 7 de octubre de 2023",
-      "summary": "Es la primera vez que Israel investigará los errores de las autoridades que no lograron impedir el mortal ataque liderado por Hamás.",
-      "url": "https://www.bbc.com/mundo/articles/cw5y1mednv51o?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 14 Dec 2026 18:19:26 GMT"
     },
     {
       "category": "Deportes",
