@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T18:39:46.221476+00:00",
+  "updated": "2026-12-17T19:39:03.636743+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -116,10 +116,50 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "¿Qué dice el nuevo proyecto de ley Epstein y por qué Trump intenta bloquearlo?",
+      "title": "El Congreso de EE.UU. anula el veto de Trump y deja en firme una ley para publicar más documentos sobre Epstein",
+      "summary": "El proyecto de ley se habría convertido en legislación, obligando al gobierno de Trump a divulgar más archivos relacionados con el fallecido delincuente sexual.",
+      "url": "https://www.bbc.com/mundo/articles/cmwy99n3lw49o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 17 Dec 2026 19:29:06 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "¿Qué dice la nueva ley Epstein aprobada por el Congreso de EE.UU. y por qué Trump intentó bloquearla?",
       "summary": "Los legisladores estadounidenses buscan ordenar la publicación de más archivos relacionados con Epstein, el fallecido delincuente sexual convicto.",
       "url": "https://www.bbc.com/mundo/articles/c6jd770yndrmo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 17 Dec 2026 18:13:23 GMT"
+      "published": "Thu, 17 Dec 2026 19:18:00 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Tras presentante a la Fiscalía, la jueza Carla Lorena queda aprehendida",
+      "summary": "Es investigada por presunto prevaricato. La Policía y la Fiscalía la buscaban, pero ella hizo una presentación espontánea en el Ministerio Público donde quedó formalmente aprehendida",
+      "url": "https://eldeber.com.bo/santa-cruz/presentante-fiscalia-jueza-carla-lorena-queda-aprehendida_1797534622",
+      "published": "Thu, 17 Dec 2026 19:10:22 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "La población de EE.UU. creció al ritmo más bajo registrado en su historia porque más personas se marchan del país de las que llegan",
+      "summary": "Los nuevos datos de la Oficina del Censo de Estados Unidos abarcan un período en el cual el presidente Donald Trump ejecutó una campaña contra la migración.",
+      "url": "https://www.bbc.com/mundo/articles/c31744ppr581o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 17 Dec 2026 19:06:23 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Subsecretario de EEUU celebra aprobación de la Ley de Inversiones: “Este hito atraerá inversión extranjera\"",
+      "summary": "Tras la sanción en el Senado la noche del miércoles, el funcionario del Gobierno de Donald Trump afirmó que Bolivia envía una señal clara a los mercados",
+      "url": "https://eldeber.com.bo/economia/subsecretario-eeuu-celebra-aprobacion-ley-inversiones-este-hito-atraera-inversion-extranjera_1797533016",
+      "published": "Thu, 17 Dec 2026 18:43:36 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "El Gobierno promete más policías para Santa Cruz y se pronuncia sobre la Guardia Cruceña",
+      "summary": "El vocero presidencial anunció que el 28 de diciembre habrá una nueva reunión para presentar resultados concretos sobre el refuerzo policial.",
+      "url": "https://eldeber.com.bo/santa-cruz/gobierno-promete-policias-santa-cruz-pronuncia-guardia-crucena_1797532874",
+      "published": "Thu, 17 Dec 2026 18:41:14 GMT"
     },
     {
       "category": "Bolivia",
@@ -274,14 +314,6 @@
       "published": "Thu, 17 Dec 2026 14:38:07 GMT"
     },
     {
-      "category": "Deportes",
-      "source": "EL DEBER",
-      "title": "Conmebol prepara cambios para las eliminatorias al Mundial 2030",
-      "summary": "La dirigencia sudamericana se reunirá para avanzar en el calendario y analizar la creación de una Liga de Naciones, ante la clasificación automática de Argentina, Uruguay y Paraguay.",
-      "url": "https://eldeber.com.bo/deportes/conmebol-prepara-cambios-eliminatorias-mundial-2030_1797517849",
-      "published": "Thu, 17 Dec 2026 14:30:49 GMT"
-    },
-    {
       "category": "Bolivia",
       "source": "EL DEBER",
       "title": "Alerta roja en el Chapare: advierten posibles desbordes de los ríos Ichilo y Chapare",
@@ -292,34 +324,10 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Cuatro días de música y 26 agrupaciones: los detalles de la boda que prepara un empresario minero",
-      "summary": "Como dato adicional, se estima que la asistencia podría alcanzar alrededor de 8.000 personas en la primera jornada, 4.000 en la segunda, otras 4.000 en la tercera y hasta 20.000 durante el cierre. Estas cifras corresponden a estimaciones de asistencia",
-      "url": "https://eldeber.com.bo/pais/cuatro-dias-musica-26-agrupaciones-detalles-boda-prepara-empresario-minero_1797517368",
-      "published": "Thu, 17 Dec 2026 14:23:15 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Cae en Paraguay el exsecretario de 'Bugão', un narco que se proveía droga de Bolivia y Perú para traficarla a Brasil y Europa",
-      "summary": "Los informes de las autoridades paraguayas señalan que, pese a estar detenido el capo narcotraficante 'Bugão', su estructura seguía operando debido a la lealtad de sus principales colaboradores, entre ellos Favián Vera Franco",
-      "url": "https://eldeber.com.bo/pais/cae-paraguay-exsecretario-bugao-narco-proveia-droga-bolivia-peru-traficarla-brasil-europa_1797516719",
-      "published": "Thu, 17 Dec 2026 14:11:59 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Un carril solo para micros y cuatro paradas fijas: se reorganiza el tránsito de la avenida Grigotá",
-      "summary": "La Alcaldía de Santa Cruz de la Sierra habilitó carriles exclusivos para el transporte público en ambos sentidos de la avenida Grigotá, entre el primero y segundo anillo, además de establecer cuatro paradas para el ascenso y descenso de pasajeros.",
-      "url": "https://eldeber.com.bo/santa-cruz/carril-solo-micros-cuatro-paradas-fijas-reorganiza-transito-avenida-grigota_1797515865",
-      "published": "Thu, 17 Dec 2026 13:57:45 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "\"La juez le concedió la libertad, pero no se ha efectivizado\", señala la fiscalía sobre el fallo en favor de 4 brasileños del PCC",
-      "summary": "La fiscal departamental de Santa Cruz, Rose María Barrientos, advirtió que en cualquier momento los criminales vinculados al Primer Comando Capital (PCC) recobrarán su libertad, debido a la resolución dictada por la juez Carla Lorena Áñez, sobre quien ya pesa una orden de aprehensión",
-      "url": "https://eldeber.com.bo/santa-cruz/juez-le-concedio-libertad-no-ha-efectivizado-senala-fiscalia-fallo-favor-4-brasilenos-pcc_1797515700",
-      "published": "Thu, 17 Dec 2026 13:55:00 GMT"
+      "title": "Qué es el Tercer Comando Puro, la banda \"narcopentecostal\" que usa la bandera de Israel como insignia y gana fuerza en Brasil",
+      "summary": "Hay un detalle que se repite en los decomisos de droga en Río de Janeiro en los últimos años. Entre los paquetes de cocaína y marihuana que incauta la policía, aparece una y otra vez el mismo símbolo: la estrella de David.",
+      "url": "https://eldeber.com.bo/bbc/tercer-comando-puro-banda-narcopentecostal-usa-bandera-israel-insignia-gana-fuerza-brasil_1797514389",
+      "published": "Thu, 17 Dec 2026 13:33:09 GMT"
     },
     {
       "category": "Mundo",
@@ -344,6 +352,14 @@
       "summary": "Los nombres del general Iván Rafael Hernández Dala y del coronel Alexander Enrique Granko Arteaga han aparecido en diversos informes internacionales en los últimos años.",
       "url": "https://www.bbc.com/mundo/articles/c68088demgzxo?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 17 Dec 2026 12:57:07 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Cuánto se parece la estrategia de máxima presión de Trump sobre Cuba con la que aplicó en Venezuela (y qué puede ser diferente)",
+      "summary": "Estados Unidos quiere cambiar a un gobierno de izquierda en el continente americano. Bloquea su comercio petrolero. Le plantea a su presidente que se exilie en Turquía. Y abre la posibilidad de una intervención militar.",
+      "url": "https://eldeber.com.bo/bbc/cuanto-parece-estrategia-maxima-presion-trump-cuba-aplico-venezuela-puede-ser-diferente_1797509734",
+      "published": "Thu, 17 Dec 2026 12:15:34 GMT"
     },
     {
       "category": "Mundo",
@@ -372,26 +388,10 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "Trump veta una ley que exigía divulgar más documentos sobre Epstein minutos antes de que venciera el plazo",
-      "summary": "El proyecto de ley se habría convertido en legislación, obligando al gobierno de Trump a divulgar más archivos relacionados con el fallecido delincuente sexual.",
-      "url": "https://www.bbc.com/mundo/articles/cmwy99n3lw49o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 17 Dec 2026 09:21:36 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
       "title": "Los violentos enfrentamientos que sacuden a Líbano por el intento del gobierno de desarmar a la milicia de Hezbolá",
       "summary": "En el centro del conflicto se encuentra una cuestión que ha dividido al país durante mucho tiempo: el arsenal de Hezbolá y la cuestión de quién tiene derecho a poseer armas.",
       "url": "https://www.bbc.com/mundo/articles/crq5vn5qlpjvo?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 17 Dec 2026 04:20:45 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "Acusan de homicidio a un agente de inmigración de EE.UU. por la muerte a tiros del enfermero Alex Pretti en Mineápolis",
-      "summary": "El agente de la Patrulla Fronteriza, Jesús Ochoa, enfrenta dos cargos de asesinato en segundo grado, cuyas penas máximas son de 40 años de prisión.",
-      "url": "https://www.bbc.com/mundo/articles/cv5y1nx4801lo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 17 Dec 2026 00:25:16 GMT"
     },
     {
       "category": "Mundo",
