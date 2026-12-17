@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T14:46:08.173460+00:00",
+  "updated": "2026-12-17T15:38:25.704230+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -76,14 +76,6 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "Delcy Rodríguez anuncia el indulto de más de 1.000 personas en Venezuela vinculadas al \"conflicto político de las últimas dos décadas\"",
-      "summary": "Más de 300 de los beneficiarios están en prisión, según la presidenta encargada de Venezuela, quien calificó la medida como \"el indulto más grande de la historia\" del país.",
-      "url": "https://www.bbc.com/mundo/articles/cmp3eke9ek73o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 16 Dec 2026 01:17:25 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
       "title": "El cofundador de Anthropic asegura que comenzó la \"singularidad\", la etapa en la que los seres humanos ya no pueden seguir el ritmo de la IA",
       "summary": "Los comentarios de Jack Clark fueron recibidos con escepticismo por otros expertos en inteligencia artificial.",
       "url": "https://www.bbc.com/mundo/articles/ck7v2p8d02y0o?at_medium=RSS&at_campaign=rss",
@@ -128,6 +120,30 @@
       "summary": "La política de \"máxima presión\" del gobierno de Trump sobre Cuba ha empeorado una crisis energética que ya era grave.",
       "url": "https://www.bbc.com/mundo/articles/c64gnjx5yw25o?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 15 Dec 2026 04:29:32 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Creo que la vacuna anticonceptiva me provocó 4 tumores cerebrales",
+      "summary": "Michelle es una de las cientos de mujeres que se han sumado a las acciones legales contra Pfizer, fabricante de la vacuna Depo-Provera.",
+      "url": "https://www.bbc.com/mundo/articles/cmd71qlj22z0o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 17 Dec 2026 15:33:36 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Entre leyes pendientes y críticas, la Asamblea Legislativa debate su receso de fin de año",
+      "summary": "Mientras algunos legisladores piden suspender o reducir la pausa, otros defienden el cumplimiento de la Constitución. Las críticas apuntan a la falta de sesiones y al retraso de leyes estructurales.",
+      "url": "https://eldeber.com.bo/pais/leyes-pendientes-criticas-asamblea-legislativa-plurinacional-debate-receso-fin-ano_1797520395",
+      "published": "Thu, 17 Dec 2026 15:13:15 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Entel generó Bs 1.022 millones en utilidades en 2026 y proyecta más de Bs 6.000 millones en movimiento económico",
+      "summary": "El acto contó con la presencia del presidente, Rodrigo Paz, quien sostuvo que la estatal inicia una nueva etapa de prestación de servicios desde el Estado a la población boliviana.",
+      "url": "https://eldeber.com.bo/economia/entel-genero-bs-1-022-millones-utilidades-2026-proyecta-bs-6-000-millones-movimiento-economico_1797518662",
+      "published": "Thu, 17 Dec 2026 14:44:22 GMT"
     },
     {
       "category": "Bolivia",
@@ -344,22 +360,6 @@
       "summary": "Julieta recibió un trasplante de ambos pulmones que le ha salvado la vida. Los órganos procedían de otra bebé que falleció a los tres días de nacer y que es considerada la donante más joven del mundo.",
       "url": "https://www.bbc.com/mundo/articles/cmkg5548dg5eo?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 17 Dec 2026 10:39:50 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Hay descuentos por el pago anticipado de impuestos en la capital cruceña",
-      "summary": "La Alcaldía Municipal pide aprovechar el perdonazo tributario que se extenderá hasta el 30 de diciembre",
-      "url": "https://eldeber.com.bo/santa-cruz/hay-descuentos-pago-anticipado-impuestos-capital-crucena_1797503777",
-      "published": "Thu, 17 Dec 2026 10:37:37 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "La magia de la Navidad reúne a las familias en espacios iluminados",
-      "summary": "Grandes y chicos llegan a los escenarios que tienen decoraciones propias de esta época. La plaza principal, el Altar Papal y el tradicional paseo de la CRE son algunos de los atractivos urbanos",
-      "url": "https://eldeber.com.bo/santa-cruz/magia-navidad-reune-familias-espacios-iluminados_1797503643",
-      "published": "Thu, 17 Dec 2026 10:34:22 GMT"
     },
     {
       "category": "Bolivia",
