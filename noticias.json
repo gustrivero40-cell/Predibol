@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T03:37:48.738654+00:00",
+  "updated": "2026-12-17T04:43:04.159667+00:00",
   "items": [
     {
       "category": "Bolivia",
@@ -234,6 +234,14 @@
       "published": "Tue, 15 Dec 2026 04:29:32 GMT"
     },
     {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Los violentos enfrentamientos que sacuden a Líbano por el intento del gobierno de desarmar a la milicia de Hezbolá",
+      "summary": "En el centro del conflicto se encuentra una cuestión que ha dividido al país durante mucho tiempo: el arsenal de Hezbolá y la cuestión de quién tiene derecho a poseer armas.",
+      "url": "https://www.bbc.com/mundo/articles/crq5vn5qlpjvo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 17 Dec 2026 04:20:45 GMT"
+    },
+    {
       "category": "Bolivia",
       "source": "EL DEBER",
       "title": "Jueza Carla Lorena Áñez: “No existe una orden de libertad, los brasileños siguen detenidos”",
@@ -408,14 +416,6 @@
       "summary": "El músico y activista escocés recibió una transfusión de sangre infectada en un hospital infantil cuando tenía 7 años.",
       "url": "https://www.bbc.com/mundo/articles/cky86z246d6go?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 14 Dec 2026 18:41:28 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "Los gráficos que muestran cómo el número de argentinos que viven en Brasil se duplicó durante el gobierno de Javier Milei",
-      "summary": "El deterioro del mercado laboral argentino y una mayor movilidad de personas entre los países figuran entre las causas señaladas por expertos consultados por la BBC.",
-      "url": "https://www.bbc.com/mundo/articles/c9vg2jgrj4l6o?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 14 Dec 2026 12:28:23 GMT"
     },
     {
       "category": "Mundo",
