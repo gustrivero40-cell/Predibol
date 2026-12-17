@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T22:32:55.785313+00:00",
+  "updated": "2026-12-17T23:29:49.273491+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -106,12 +106,76 @@
       "published": "Tue, 15 Dec 2026 04:29:32 GMT"
     },
     {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Este viernes, el gobierno nacional promulgará la Ley de Inversiones",
+      "summary": "La norma recibió el visto bueno de ambas Cámaras del Legislativo y quedó pendiente de promulgación por parte del Ejecutivo",
+      "url": "https://eldeber.com.bo/economia/este-viernes-gobierno-nacional-promulgara-ley-inversiones_1797549686",
+      "published": "Thu, 17 Dec 2026 23:21:26 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Zeballos y Arias se meten en las semifinales de la segunda edición del La Paz Open",
+      "summary": "Este jueves se impusieron en su partido de dobles de los cuartos de final y están cerca de acceder a su segunda final de forma consecutiva",
+      "url": "https://eldeber.com.bo/deportes/zeballos-arias-meten-semifinales-segunda-edicion-paz-open_1797548256",
+      "published": "Thu, 17 Dec 2026 22:57:36 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Fiscalía secuestra dos cajas fuertes en la casa de la jueza Áñez",
+      "summary": "La jueza Carla Lorena Áñez fue aprehendida este jueves, luego de presentarse en dependencias policiales, debido a que tenía una orden vigente emitida por una comisión de fiscales",
+      "url": "https://eldeber.com.bo/santa-cruz/fiscalia-secuestra-dos-cajas-fuertes-casa-jueza-anez_1797548188",
+      "published": "Thu, 17 Dec 2026 22:56:28 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "La Paz: reportan explosión seguida de incendio en la zona de Sopocachi",
+      "summary": "El hecho se registró cerca de la calle Guachalla esquina Sánchez Lima, la tarde de este jueves, en la ciudad de La Paz",
+      "url": "https://eldeber.com.bo/pais/paz-reportan-explosion-seguida-incendio-zona-sopocachi_1797548130",
+      "published": "Thu, 17 Dec 2026 22:55:30 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Aprueban reforma a la Ley 044: los juicios de responsabilidades tendrán doble instancia de revisión",
+      "summary": "Los senadores indicaron que la propuesta, que debe pasar a Diputados, establece procedimientos para impugnar resoluciones y sentencias",
+      "url": "https://eldeber.com.bo/pais/aprueban-reforma-ley-044-juicios-responsabilidades-tendran-doble-instancia-revision_1797547593",
+      "published": "Thu, 17 Dec 2026 22:46:33 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Ke Personajes llega a Santa Cruz para el Mega Frater de los Tremendazos",
+      "summary": "La comparsa coronadora del Carnaval Cruceño 2027 anunció una fiesta abierta al público para el jueves, 21 de enero del 2027, en Sonilum Plaza",
+      "url": "https://eldeber.com.bo/sociales/ke-personajes-llega-santa-cruz-mega-frater-tremendazos_1797546508",
+      "published": "Thu, 17 Dec 2026 22:28:28 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Autoridades de Bolivia y Chile se reúnen para fortalecer la lucha contra el crimen organizado",
+      "summary": "La visita oficial del ministro chileno y de los altos mandos policiales se desarrolla entre el 16 y el 18 de diciembre, en el marco de los esfuerzos para consolidar la cooperación bilateral frente a las organizaciones criminales",
+      "url": "https://eldeber.com.bo/pais/autoridades-bolivia-chile-reunen-fortalecer-lucha-crimen-organizado_1797546242",
+      "published": "Thu, 17 Dec 2026 22:24:02 GMT"
+    },
+    {
       "category": "Deportes",
       "source": "EL DEBER",
       "title": "Real Madrid vence al Real Ávila y avanza a octavos de final de la Copa del Rey",
       "summary": "El conjunto dirigido por José Mourinho se impuso por 3-1 con goles de Denzel Dumfries, Carlos Espí y Vinícius Júnior.",
       "url": "https://eldeber.com.bo/deportes/real-madrid-vence-real-avila-avanza-octavos-final-copa-rey_1797546093",
       "published": "Thu, 17 Dec 2026 22:21:33 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Análisis de la BBC: Trump se enfrenta de nuevo a la furia de los republicanos por los archivos del caso Epstein",
+      "summary": "Puede que Donald Trump quiera dar por terminado el asunto de los archivos Epstein, pero los archivos Epstein no han terminado con él",
+      "url": "https://eldeber.com.bo/bbc/analisis-bbc-trump-enfrenta-nuevo-furia-republicanos-archivos-caso-epstein_1797545963",
+      "published": "Thu, 17 Dec 2026 22:19:23 GMT"
     },
     {
       "category": "Bolivia",
@@ -228,42 +292,10 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Tres jueces cruceños, a los que EEUU revocó la visa, declaran ante la Fiscalía",
-      "summary": "Los tres se retiraron en libertad y continúan en funciones. En septiembre, el Consejo de la Magistratura ordenó revisar los fallos que emitieron entre 2024 y 2026.",
-      "url": "https://eldeber.com.bo/pais/tres-jueces-crucenos-eeuu-revoco-visa-declaran-fiscalia_1797536844",
-      "published": "Thu, 17 Dec 2026 19:47:24 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Toyosa y Davosan celebran la solidaridad con la entrega de un Toyota Raize 0 km",
-      "summary": "La iniciativa permitió recaudar fondos destinados a la compra de medicamentos para personas que necesitan asistencia en salud, uniendo el compromiso empresarial con la solidaridad ciudadana",
-      "url": "https://eldeber.com.bo/te-puede-interesar/toyosa-davosan-celebran-solidaridad-entrega-toyota-raize-0-km_1797536598",
-      "published": "Thu, 17 Dec 2026 19:44:00 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
       "title": "Leo Egüez fue sincero: \"Yo quería que nos toque Oriente\"",
       "summary": "El entrenador de Guabirá se mostró contento por el enfrentamiento ante el equipo refinero en la Sudamericana 2027 y anticipó dos partidos de alta intensidad, con estadios llenos en Montero y Santa Cruz.",
       "url": "https://eldeber.com.bo/deportes/leo-eguez-fue-sincero-yo-queria-nos-toque-oriente_1797536561",
       "published": "Thu, 17 Dec 2026 19:42:41 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Compras, aguinaldos y pagos por QR: ¿cómo proteger su dinero durante las fiestas?",
-      "summary": "Las fiestas de fin de año representan una oportunidad para los ciberdelincuentes. El gerente de Negocios Digitales y Marketing del Banco Ganadero, recomendó adoptar hábitos de verificación antes de confirmar cualquier operación",
-      "url": "https://eldeber.com.bo/economia/compras-aguinaldos-pagos-qr-proteger-dinero-fiestas_1797536368",
-      "published": "Thu, 17 Dec 2026 19:39:28 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Chile recupera cuatro vehículos robados que eran trasladados a Bolivia; hay dos aprehendidos",
-      "summary": "Los aprehendidos son dos jóvenes de 21 y 25 años que ahora enfrentarán el delito de receptación de vehículos en la justicia chilena.",
-      "url": "https://eldeber.com.bo/pais/chile-recupera-cuatro-vehiculos-robados-eran-trasladados-bolivia-hay-dos-aprehendidos_1797535907",
-      "published": "Thu, 17 Dec 2026 19:31:47 GMT"
     },
     {
       "category": "Mundo",
@@ -290,22 +322,6 @@
       "published": "Thu, 17 Dec 2026 19:17:20 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Tras presentarse a la Fiscalía, la jueza Carla Lorena queda aprehendida",
-      "summary": "Es investigada por presunto prevaricato. La Policía y la Fiscalía la buscaban, pero ella hizo una presentación espontánea en el Ministerio Público donde quedó formalmente aprehendida",
-      "url": "https://eldeber.com.bo/santa-cruz/presentante-fiscalia-jueza-carla-lorena-queda-aprehendida_1797534622",
-      "published": "Thu, 17 Dec 2026 19:10:22 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "La población de EE.UU. creció al ritmo más bajo registrado en su historia porque más personas se marchan del país de las que llegan",
-      "summary": "La población de Estados Unidos creció al ritmo más bajo registrado en su historia, dado que más personas se marcharon del país de las que entraron en su territorio",
-      "url": "https://eldeber.com.bo/bbc/poblacion-ee-uu-crecio-ritmo-registrado-historia-porque-personas-marchan-pais-llegan_1797534387",
-      "published": "Thu, 17 Dec 2026 19:06:27 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "Por qué la población de EE.UU. creció al ritmo más bajo registrado en la historia del país",
@@ -316,26 +332,10 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Subsecretario de EEUU celebra aprobación de la Ley de Inversiones: “Este hito atraerá inversión extranjera\"",
-      "summary": "Tras la sanción en el Senado la noche del miércoles, el funcionario del Gobierno de Donald Trump afirmó que Bolivia envía una señal clara a los mercados",
-      "url": "https://eldeber.com.bo/economia/subsecretario-eeuu-celebra-aprobacion-ley-inversiones-este-hito-atraera-inversion-extranjera_1797533016",
-      "published": "Thu, 17 Dec 2026 18:43:36 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "El Gobierno promete más policías para Santa Cruz y se pronuncia sobre la Guardia Cruceña",
-      "summary": "El vocero presidencial anunció que el 28 de diciembre habrá una nueva reunión para presentar resultados concretos sobre el refuerzo policial.",
-      "url": "https://eldeber.com.bo/santa-cruz/gobierno-promete-policias-santa-cruz-pronuncia-guardia-crucena_1797532874",
-      "published": "Thu, 17 Dec 2026 18:41:14 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "¿Qué dice el nuevo proyecto de ley Epstein y por qué Trump intenta bloquearlo?",
-      "summary": "El Congreso de Estados Unidos está en una batalla con el presidente Donald Trump por un proyecto de ley para divulgar más archivos relacionados con el fallecido delincuente sexual convicto Jeffrey Epstein",
-      "url": "https://eldeber.com.bo/bbc/dice-nuevo-proyecto-ley-epstein-trump-intenta-bloquearlo_1797531698",
-      "published": "Thu, 17 Dec 2026 18:21:38 GMT"
+      "title": "Creo que la vacuna anticonceptiva me provocó 4 tumores cerebrales",
+      "summary": "Una mujer diagnosticada con cuatro tumores cerebrales cree que estos fueron causados por una inyección anticonceptiva que se aplicó durante más de 20 años.",
+      "url": "https://eldeber.com.bo/bbc/creo-vacuna-anticonceptiva-me-provoco-4-tumores-cerebrales_1797521728",
+      "published": "Thu, 17 Dec 2026 15:35:28 GMT"
     },
     {
       "category": "Mundo",
