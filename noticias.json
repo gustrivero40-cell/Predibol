@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T11:36:38.363140+00:00",
+  "updated": "2026-12-18T12:47:03.810459+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -40,14 +40,6 @@
       "summary": "Lucas Bulamah, autor de \"Sobre el amor y su reverso: una apología de la traición\", propone otorgar un lugar destacado a la infidelidad no solo en el psicoanálisis, sino también en la construcción de nuestras relaciones.",
       "url": "https://www.bbc.com/mundo/articles/c6jd74052jkgo?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 16 Dec 2026 10:54:25 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "\"Mi mayor miedo es salir de casa y al volver no encontrar a mi familia\": Samer Alwazir González, el joven palestino-nicaragüense que busca salir de Gaza",
-      "summary": "Este joven de 29 años viajó a la Franja cinco años atrás para asistir a una boda, y desde ese momento no ha podido regresar al lugar que considera su hogar.",
-      "url": "https://www.bbc.com/mundo/articles/ck62pj0exyq1o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 16 Dec 2026 04:48:20 GMT"
     },
     {
       "category": "Mundo",
@@ -228,18 +220,74 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "Intenté reducir 10 años de mi edad biológica en 10 semanas: esto fue lo que pasó",
-      "summary": "La periodista de la BBC Chloe Hayward se sometió a diversos tratamientos y modificó su alimentación y sus hábitos durante 10 semanas para comprobar si podía reducir su edad biológica.",
-      "url": "https://www.bbc.com/mundo/articles/cm752gw3n0wno?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 14 Dec 2026 12:40:38 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
       "title": "Ohitorisama: el arte japonés de comer a solas y por qué es algo que merece la pena disfrutar",
       "summary": "En Japón, sentirse bienvenido en un restaurante cuando se acude sin compañía suele empezar en la puerta.",
       "url": "https://www.bbc.com/mundo/articles/c6z74g1850q2o?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 14 Dec 2026 10:47:59 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "\"Estaba haciendo todo como se debe\": los partidarios de Trump que piden la liberación de un inmigrante nacido en El Salvador detenido por ICE",
+      "summary": "Los republicanos de una zona rural de Arkansas que votó abrumadoramente por Donald Trump en 2024 se han sumado a los vecinos para pedir la liberación de Gerardo Hernández.",
+      "url": "https://www.bbc.com/mundo/articles/cve87rkp2yg6o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 18 Dec 2026 12:41:00 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Se instala la audiencia de acción de libertad interpuesta por la jueza aprehendida por prevaricato",
+      "summary": "Carla Lorena Áñez pasó de ser juzgadora a estar sentada en el banquillo de los acusados, luego de abrirse una investigación en su contra por presunto prevaricato, resoluciones contrarias a la ley, incumplimiento de deberes entre otros delitos, luego de emitir un fallo de libertad en favor de cuatro brasileños vinculados al PCC",
+      "url": "https://eldeber.com.bo/santa-cruz/instala-audiencia-accion-libertad-interpuesta-jueza-aprehendida-prevaricato_1797597032",
+      "published": "Fri, 18 Dec 2026 12:30:32 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "\"Más allá de la Sociedad\" en Netflix: lo que los sobrevivientes de la tragedia de los Andes le contaron a la BBC sobre las decisiones que les salvaron la vida",
+      "summary": "Los miembros de un equipo de rugby de Uruguay quedó atrapado en la cordillera de los Andes en octubre de 1972. Los sobrevivientes le contaron a la BBC cómo soportaron un frío intenso y una situación cercana a la inanición antes de emprender una travesía en busca de ayuda.",
+      "url": "https://eldeber.com.bo/bbc/alla-sociedad-netflix-sobrevivientes-tragedia-andes-le-contaron-bbc-decisiones-les-salvaron-vida_1797595204",
+      "published": "Fri, 18 Dec 2026 12:00:04 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Lo que los sobrevivientes de la tragedia de los Andes le contaron a la BBC sobre las decisiones que les salvaron la vida",
+      "summary": "Los miembros de un equipo de rugby de Uruguay quedó atrapado en la cordillera de los Andes en octubre de 1972. Los sobrevivientes le contaron a la BBC cómo soportaron un frío intenso y una situación cercana a la inanición antes de emprender una travesía en busca de ayuda.",
+      "url": "https://www.bbc.com/mundo/articles/cv8e0zz583xlo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 18 Dec 2026 11:54:24 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Jueza Áñez fue aprehendida y acusada de prevaricato por fallo a favor de cuatro brasileños vinculados al PCC",
+      "summary": "La jueza Carla Lorena Áñez fue aprehendida tras ser investigada por presuntas irregularidades en una resolución que benefició a cuatro brasileños vinculados al PCC.",
+      "url": "https://eldeber.com.bo/santa-cruz/jueza-anez-fue-aprehendida-acusada-prevaricato-fallo-favor-cuatro-brasilenos-vinculados-pcc_1797594789",
+      "published": "Fri, 18 Dec 2026 11:53:24 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Piden auditar Segip y otras tres entidades para frenar al crimen",
+      "summary": "El Gobierno promete más policías para Santa Cruz. Los avances se evaluarán el 28 de diciembre. Brasil pide evitar que las mafias tengan “el pase libre de los turistas”",
+      "url": "https://eldeber.com.bo/santa-cruz/piden-auditar-segip-otras-tres-entidades-frenar-crimen_1797594343",
+      "published": "Fri, 18 Dec 2026 11:46:16 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Concluyó el estado de excepción, pero los conflictos sociales siguen acechando al Gobierno",
+      "summary": "Bolivia cierra este viernes seis meses bajo un régimen excepcional, mientras el Gobierno apuesta por evitar nuevos conflictos durante las fiestas de fin de año. Los maestros anuncian movilizaciones en La Paz, el transporte sigue en emergencia por el DS 5716 y el Ejecutivo evaluará en enero si vuelve a aplicar la medida.",
+      "url": "https://eldeber.com.bo/pais/concluyo-estado-excepcion-conflictos-sociales-siguen-acechando-gobierno_1797593982",
+      "published": "Fri, 18 Dec 2026 11:39:42 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Bolivia llega a las fiestas  de fin de año sin bloqueos  y sin estado de excepción",
+      "summary": "La medida venció ayer, 17 de diciembre, tras 180 días de vigencia. En enero el Gobierno evaluará si pide a la Asamblea que autorice otra declaratoria, aunque el presidente Paz espera que no sea necesario. A pesar de esta restricción, hubo bloqueos en diciembre",
+      "url": "https://eldeber.com.bo/pais/bolivia-llega-fiestas-fin-ano-bloqueos-estado-excepcion_1797593502",
+      "published": "Fri, 18 Dec 2026 11:33:16 GMT"
     },
     {
       "category": "Mundo",
@@ -306,12 +354,28 @@
       "published": "Fri, 18 Dec 2026 10:38:52 GMT"
     },
     {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Trump dice que no tiene \"nada que ocultar\" después de que el Congreso anulara su veto a los documentos sobre Epstein",
+      "summary": "El presidente de Estados Unidos, Donald Trump, dijo que no tiene \"nada que ocultar\" después de que el Congreso de su país anulara el veto presidencial a un proyecto de ley que obligaba a la publicación de más archivos relacionados con el fallecido delincuente sexual Jeffrey Epstein.",
+      "url": "https://eldeber.com.bo/bbc/trump-dice-no-tiene-nada-ocultar-despues-congreso-anulara-veto-documentos-epstein_1797585911",
+      "published": "Fri, 18 Dec 2026 09:25:11 GMT"
+    },
+    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "Trump dice que no tiene \"nada que ocultar\" después de que el Congreso anulara su veto a los documentos sobre Epstein",
       "summary": "El masivo rechazo a Trump se produjo horas después de que vetara el proyecto de ley, argumentando que ponía en riesgo la privacidad de las víctimas y exponía a los funcionarios a \"ataques\" legales.",
       "url": "https://www.bbc.com/mundo/articles/ck0533rq9zdyo?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 18 Dec 2026 09:25:04 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Por qué hay empresas chinas que están pagando a jóvenes africanos para que jueguen a videojuegos",
+      "summary": "Los juegos en línea han experimentado un auge de popularidad en toda África en los últimos años, y ahora están demostrando ser una forma de ganar dinero.",
+      "url": "https://eldeber.com.bo/bbc/hay-empresas-chinas-estan-pagando-jovenes-africanos-jueguen-videojuegos_1797569815",
+      "published": "Fri, 18 Dec 2026 04:56:55 GMT"
     },
     {
       "category": "Mundo",
@@ -356,74 +420,10 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Arrestan a cerca de 50 personas en operativo en la zona del mercado Los Pozos",
-      "summary": "El secretario municipal de Seguridad Ciudadana y Abastecimiento, Paulo Viruez, informó que entre las personas arrestadas se encontraban algunas en estado de ebriedad",
-      "url": "https://eldeber.com.bo/santa-cruz/arrestan-cerca-50-personas-operativo-zona-mercado-pozos_1797559893",
-      "published": "Fri, 18 Dec 2026 02:11:41 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
       "title": "Bolivia y Chile activan una agenda policial conjunta para combatir el narcotráfico y el crimen transnacional",
       "summary": "Las autoridades señalaron que la alianza responde a los compromisos asumidos por los presidentes de ambos países, que establecieron la seguridad como una prioridad de sus relaciones bilaterales",
       "url": "https://eldeber.com.bo/pais/bolivia-chile-activan-agenda-policial-conjunta-combatir-narcotrafico-crimen-transnacional_1797559757",
       "published": "Fri, 18 Dec 2026 02:09:17 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "\"Todo uso de recurso público debe mostrar resultados positivos (y el caso radares) no ha sido el único que no ha resultado así\", advierte la contralora General interina",
-      "summary": "La autoridad explicó que así como el caso radares, hay otros que se investigan desde la institución",
-      "url": "https://eldeber.com.bo/pais/todo-uso-recurso-publico-debe-mostrar-resultados-positivos-caso-radares-no-ha-sido-unico-no-ha-resultado-asi-advierte-contralora-general-interina_1797559438",
-      "published": "Fri, 18 Dec 2026 02:03:58 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Gobierno destina Bs 17 millones al pago de indemnizaciones del Seguro Agrario Minka en la campaña 2025-2026",
-      "summary": "El programa tiene por objetivo proteger la producción agrícola frente a los efectos del cambio climático y contribuir a la continuidad productiva. El pago se entregó a más de 21.000 productores de seis departamentos",
-      "url": "https://eldeber.com.bo/economia/gobierno-destina-bs-17-millones-pago-indemnizaciones-seguro-agrario-minka-campana-2025-2026_1797558893",
-      "published": "Fri, 18 Dec 2026 01:54:53 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Ecuador aprueba aumentar las penas al crimen organizado y reducirlas a los militares",
-      "summary": "El proyecto aprobado, que busca \"combatir la impunidad\" según el oficialismo, contempla 130 artículos reformatorios, incide sobre 174 disposiciones del código penal e incluye la tipificación de nuevos delitos",
-      "url": "https://eldeber.com.bo/mundo/ecuador-aprueba-aumentar-penas-crimen-organizado-reducirlas-militares_1797557321",
-      "published": "Fri, 18 Dec 2026 01:28:43 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "China eleva a escala nacional la investigación sobre escándalo de carne de cerdos enfermos",
-      "summary": "La Oficina de Seguridad Alimentaria del Consejo de Estado (Ejecutivo chino) puso el caso bajo supervisión especial y ordenó a la provincia de Heilongjiang investigar a fondo el sacrificio y venta ilegal de estos animales, castigar a los responsables y depurar responsabilidades",
-      "url": "https://eldeber.com.bo/mundo/china-eleva-escala-nacional-investigacion-escandalo-carne-cerdos-enfermos_1797557207",
-      "published": "Fri, 18 Dec 2026 01:26:47 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Fujimori suma la segunda dimisión dentro de su gabinete en cuatro meses de mandato en Perú",
-      "summary": "La directora del programa social Juntos, Never Miranda, confirmó al Canal N la renuncia de la ministra y adujo \"motivos personales\". \"Nos ha pedido que redoblemos esfuerzos, continuemos la linea, y, si podemos mejorar, que mejoremos en función de los que más nos necesitan\", agregó",
-      "url": "https://eldeber.com.bo/mundo/fujimori-suma-segunda-dimision-dentro-gabinete-cuatro-meses-mandato-peru_1797557030",
-      "published": "Fri, 18 Dec 2026 01:23:50 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Posponen el lanzamiento del satélite europeo que busca mejorar pronósticos climáticos",
-      "summary": "El satélite debía despegar a bordo de un cohete portador Ariane desde el puerto espacial europeo en la Guyana Francesa a las 21.36 hora local (00.36 GMT), pero un minuto antes del lanzamiento el director de operaciones anunció que el despegue se cancelaba",
-      "url": "https://eldeber.com.bo/mundo/posponen-lanzamiento-satelite-europeo-busca-mejorar-pronosticos-climaticos_1797556881",
-      "published": "Fri, 18 Dec 2026 01:21:21 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Gobernadora de Tarija descarta promulgar el incremento salarial de asambleístas",
-      "summary": "El asambleísta y jefe de Bancada de Patria, Rodrigo Delgado, confirmó que el incremento salarial se aprobó por dos tercios de los asambleístas asistentes a la sesión",
-      "url": "https://eldeber.com.bo/pais/gobernadora-tarija-niega-promulgar-incremento-salarial-asambleistas_1797556708",
-      "published": "Fri, 18 Dec 2026 01:18:28 GMT"
     },
     {
       "category": "Bolivia",
