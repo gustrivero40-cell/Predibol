@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T18:42:15.395550+00:00",
+  "updated": "2026-12-18T19:41:13.127315+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -132,18 +132,42 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "John McCarthy, el científico estadounidense que hace más de 70 años acuñó el término \"inteligencia artificial\" y predijo la actual revolución de la IA",
-      "summary": "McCarthy imaginó máquinas capaces de razonar y aprender; hoy, en plena revolución de la IA, una de sus grandes preguntas sigue sin respuesta: ¿qué significa realmente ser inteligente?",
-      "url": "https://www.bbc.com/mundo/articles/cqm2dml7xv2wo?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 13 Dec 2026 18:11:56 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
       "title": "Me infectaron con VIH en el hospital cuando tenía 7 años y ahora me quedan semanas de vida",
       "summary": "El músico y activista escocés recibió una transfusión de sangre infectada en un hospital infantil cuando tenía 7 años.",
       "url": "https://www.bbc.com/mundo/articles/cky86z246d6go?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 14 Dec 2026 18:41:28 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Qué logró en su carrera la niña que se ha vuelto viral por una entrevista con la BBC en 1971 en la que cuestionaba la desigualdad femenina",
+      "summary": "Polly Weitzman apareció en un video de 1971 que hace unos días se volvió viral por las respuestas que ella y Vivienne Cole dieron sobre la igualdad de género.",
+      "url": "https://www.bbc.com/mundo/articles/cm4gng91zd5po?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 18 Dec 2026 18:51:59 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Vallegrande mira al mercado chino para exportar carne y fortalecer su producción con tecnología",
+      "summary": "El municipio busca inversiones para instalar industrias, procesar alimentos y abrir mercados para la producción de los Valles. Entre las propuestas está un frigorífico para exportar carne y busca tecnología para industrializar frutas y hortalizas.",
+      "url": "https://eldeber.com.bo/santa-cruz/vallegrande-mira-mercado-chino-exportar-carne-fortalecer-produccion-tecnologia_1797619644",
+      "published": "Fri, 18 Dec 2026 18:47:24 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Florentín rompe el silencio y rechaza la denuncia que podría dejarlo hasta tres años sin dirigir",
+      "summary": "El entrenador paraguayo se pronunció tras ser denunciado ante el Tribunal de Disciplina Deportiva de la FBF por una supuesta agresión al exjugador de Oriente Petrolero Marco Velasco. El DT negó las acusaciones y expresó su preocupación por un posible intento de apartarlo del equipo. Su continuidad en el conjunto refinero todavía no está definida.",
+      "url": "https://eldeber.com.bo/deportes/florentin-rompe-silencio-rechaza-denuncia-podria-dejarlo-tres-anos-dirigir_1797619531",
+      "published": "Fri, 18 Dec 2026 18:45:31 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Senado sanciona ley para elegir nuevo Fiscal General y abre camino a una nueva designación",
+      "summary": "La Cámara Alta aceptó las modificaciones introducidas por Diputados al proyecto de ley, que establece un plazo máximo de 90 días para desarrollar el proceso de selección.",
+      "url": "https://eldeber.com.bo/pais/senado-sanciona-ley-elegir-nuevo-fiscal-general-abre-camino-nueva-designacion_1797619391",
+      "published": "Fri, 18 Dec 2026 18:43:11 GMT"
     },
     {
       "category": "Mundo",
@@ -322,14 +346,6 @@
       "published": "Fri, 18 Dec 2026 15:20:52 GMT"
     },
     {
-      "category": "Deportes",
-      "source": "EL DEBER",
-      "title": "Copa del Rey ya tiene definida su llave de octavos de final",
-      "summary": "El sorteo determinó los ocho cruces de la siguiente instancia del torneo español, que se disputará a partido único entre el 5 y el 7 de enero. Real Madrid, Barcelona y Atlético de Madrid ya conocen a sus rivales.",
-      "url": "https://eldeber.com.bo/deportes/copa-rey-tiene-definida-llave-octavos-final_1797607214",
-      "published": "Fri, 18 Dec 2026 15:20:14 GMT"
-    },
-    {
       "category": "Bolivia",
       "source": "EL DEBER",
       "title": "YPFB Refinación anuncia importación de crudo para producir combustibles y venderlos sin subvención",
@@ -348,14 +364,6 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Justicia niega acción de libertad para la jueza Carla Lorena Áñez",
-      "summary": "Tras el fallo, el proceso seguido por presunto prevaricato, incumplimiento de deberes y otros delitos, en contra de la jueza, siguen en curso. El Ministerio Público investiga a la magistrada luego de observar una resolución de libertad para cuatro brasileños vinculados al PCC",
-      "url": "https://eldeber.com.bo/santa-cruz/justicia-niega-accion-libertad-favor-jueza-carla-lorena-anez_1797606658",
-      "published": "Fri, 18 Dec 2026 15:10:58 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
       "title": "Reino Unido: las autoridades alertan sobre un número sin precedentes de ciberataques",
       "summary": "Supermercados, ministerios, consultorios médicos: los ciberataques se multiplican en el Reino Unido, facilitados por los avances de la inteligencia artificial (IA).",
       "url": "https://eldeber.com.bo/rfi/reino-unido-autoridades-alertan-numero-precedentes-ciberataques_1797604419",
@@ -364,18 +372,10 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "La trágica muerte de una moderadora de redes sociales en España y la lucha de su familia por justicia",
+      "title": "La trágica muerte de una moderadora de redes sociales en España y la lucha de su familia para que se haga justicia",
       "summary": "La familia de Inés Mendoza afirmó que falleció a causa del trauma sufrido debido a su trabajo como moderadora.",
       "url": "https://www.bbc.com/mundo/articles/ckjwjjje796eo?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 18 Dec 2026 13:24:07 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "\"Estaba haciendo todo como se debe\": partidarios de Trump piden la liberación de un inmigrante detenido por ICE",
-      "summary": "\"Hay momentos en los que debemos dejar la política de lado y unirnos como comunidad. Y este es uno de esos momentos\". Con ese mensaje se han movilizado los republicanos de una zona rural de Arkansas para pedir la liberación de Gerardo Hernández.",
-      "url": "https://eldeber.com.bo/bbc/estaba-haciendo-todo-debe-partidarios-trump-piden-liberacion-inmigrante-nacido-salvador-detenido-ice_1797597666",
-      "published": "Fri, 18 Dec 2026 12:41:06 GMT"
     },
     {
       "category": "Mundo",
