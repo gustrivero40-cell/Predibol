@@ -1,14 +1,6 @@
 {
-  "updated": "2026-12-18T14:43:51.193443+00:00",
+  "updated": "2026-12-18T15:36:48.833553+00:00",
   "items": [
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "4 cascos azules de la ONU mueren en los Altos del Golán por disparos del ejército israelí",
-      "summary": "Los cascos azules nepalíes murieron cuando un disparo de artillería alcanzó \"involuntariamente\" una posición de la ONU en los Altos del Golán.",
-      "url": "https://www.bbc.com/mundo/articles/c67422ldpxw3o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 16 Dec 2026 23:28:39 GMT"
-    },
     {
       "category": "Mundo",
       "source": "BBC Mundo",
@@ -88,14 +80,6 @@
       "summary": "Puede que el presidente quiera dar por terminado el asunto de los archivos de Epstein, pero los archivos de Epstein no han terminado con él, escribe Anthony Zurcher de la BBC.",
       "url": "https://www.bbc.com/mundo/articles/cmq5vvyx304lo?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 17 Dec 2026 22:04:23 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "El Estado y la función pública",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/estado-funcion-publica_1797539661",
-      "published": "Thu, 17 Dec 2026 20:34:21 GMT"
     },
     {
       "category": "Mundo",
@@ -196,6 +180,86 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
+      "title": "Denuncia ante el TDD pone en riesgo la renovación de Florentín con Oriente",
+      "summary": "La continuidad del entrenador paraguayo para la temporada 2027 podría complicarse tras la denuncia presentada por el futbolista Marco Velasco ante el Tribunal de Disciplina Deportiva de la FBF.",
+      "url": "https://eldeber.com.bo/deportes/denuncia-tdd-pone-riesgo-renovacion-florentin-oriente_1797607527",
+      "published": "Fri, 18 Dec 2026 15:25:27 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Bolivia entrega a Chile 39 vehículos recuperados y acuerdan una agenda contra el crimen organizado",
+      "summary": "La devolución de los motorizados forma parte de la cooperación bilateral para combatir el robo de vehículos y otras actividades delictivas. Ambos países proyectan ampliar el trabajo conjunto en 2027.",
+      "url": "https://eldeber.com.bo/pais/bolivia-entrega-chile-39-vehiculos-recuperados-anuncia-agenda-conjunta-crimen-organizado_1797607252",
+      "published": "Fri, 18 Dec 2026 15:20:52 GMT"
+    },
+    {
+      "category": "Deportes",
+      "source": "EL DEBER",
+      "title": "Copa del Rey ya tiene definida su llave de octavos de final",
+      "summary": "El sorteo determinó los ocho cruces de la siguiente instancia del torneo español, que se disputará a partido único entre el 5 y el 7 de enero. Real Madrid, Barcelona y Atlético de Madrid ya conocen a sus rivales.",
+      "url": "https://eldeber.com.bo/deportes/copa-rey-tiene-definida-llave-octavos-final_1797607214",
+      "published": "Fri, 18 Dec 2026 15:20:14 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "YPFB Refinación anuncia importación de crudo para producir combustibles y venderlos sin subvención",
+      "summary": "La estatal busca abastecer sus refinerías con petróleo importado ante la caída de la producción nacional. El nuevo modelo contempla comercializar los derivados a precios de mercado y reducir la compra de combustibles terminados en el exterior.",
+      "url": "https://eldeber.com.bo/economia/ypfb-refinacion-anuncia-importacion-crudo-producir-combustibles-venderlos-subvencion_1797607120",
+      "published": "Fri, 18 Dec 2026 15:18:40 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Justin Timberlake revela en un documental que sufrió abusos cuando era niño",
+      "summary": "En una nueva serie de televisión titulada \"Timberlake\", el actor y estrella del pop afirma que los abusos tuvieron lugar en una guardería bautista.",
+      "url": "https://www.bbc.com/mundo/articles/cjn505rkd7gvo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 18 Dec 2026 15:11:23 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Justicia niega acción de libertad para la jueza Carla Lorena Áñez",
+      "summary": "Tras el fallo, el proceso seguido por presunto prevaricato, incumplimiento de deberes y otros delitos, en contra de la jueza, siguen en curso. El Ministerio Público investiga a la magistrada luego de observar una resolución de libertad para cuatro brasileños vinculados al PCC",
+      "url": "https://eldeber.com.bo/santa-cruz/justicia-niega-accion-libertad-favor-jueza-carla-lorena-anez_1797606658",
+      "published": "Fri, 18 Dec 2026 15:10:58 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Paz apuesta a reactivar la economía con recursos del FMI y la Ley de Inversiones",
+      "summary": "El mandatario destacó la aprobación de $us 214 millones tras la primera revisión del programa con el organismo internacional y agradeció a los legisladores por la sanción de la nueva normativa.",
+      "url": "https://eldeber.com.bo/economia/paz-apuesta-reactivar-economia-recursos-fmi-ley-inversiones_1797606029",
+      "published": "Fri, 18 Dec 2026 15:00:29 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Una abuelita postrada y otras historias de pacientes atendidos mediante Telemedicina en Santa Cruz",
+      "summary": "El servicio gratuito de la Gobernación ya alcanza un tercio de las atenciones de un hospital de tercer nivel, según 'JP' Velasco, quien compartió tres casos de pacientes que lo conmovieron.",
+      "url": "https://eldeber.com.bo/santa-cruz/abuelita-postrada-otras-historias-pacientes-atendidos-mediante-telemedicina-santa-cruz_1797605045",
+      "published": "Fri, 18 Dec 2026 14:44:05 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "\"Es la más grande vulneración a la independencia judicial\": la jueza Áñez se defiende en su audiencia",
+      "summary": "(VIDEO) Carla Lorena Áñez, hizo uso de la palabra en la audiencia de acción de libertad a la que se enfrenta en el Tribunal Tercero de Sentencia Penal, luego de interponer el recurso tras activarse una orden de aprehensión en su contra por presuntamente cometer prevaricato",
+      "url": "https://eldeber.com.bo/santa-cruz/grande-vulneracion-independencia-judicial-jueza-anez-defiende-audiencia_1797604917",
+      "published": "Fri, 18 Dec 2026 14:41:57 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Reino Unido: las autoridades alertan sobre un número sin precedentes de ciberataques",
+      "summary": "Supermercados, ministerios, consultorios médicos: los ciberataques se multiplican en el Reino Unido, facilitados por los avances de la inteligencia artificial (IA).",
+      "url": "https://eldeber.com.bo/rfi/reino-unido-autoridades-alertan-numero-precedentes-ciberataques_1797604419",
+      "published": "Fri, 18 Dec 2026 14:33:39 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
       "title": "\"Vamos a tener nuestras propias reglas\": Santa Cruz de la Sierra se acerca a tener su Carta Orgánica",
       "summary": "El Concejo Municipal de la capital cruceña prevé aprobar la próxima semana el documento que busca definir las reglas propias de la ciudad. Luego deberá pasar por el Tribunal Constitucional y un referéndum.",
       "url": "https://eldeber.com.bo/santa-cruz/vamos-tener-nuestras-propias-reglas-santa-cruz-sierra-acerca-tener-carta-organica_1797604043",
@@ -258,6 +322,14 @@
       "published": "Fri, 18 Dec 2026 12:42:41 GMT"
     },
     {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "\"Estaba haciendo todo como se debe\": partidarios de Trump piden la liberación de un inmigrante detenido por ICE",
+      "summary": "\"Hay momentos en los que debemos dejar la política de lado y unirnos como comunidad. Y este es uno de esos momentos\". Con ese mensaje se han movilizado los republicanos de una zona rural de Arkansas para pedir la liberación de Gerardo Hernández.",
+      "url": "https://eldeber.com.bo/bbc/estaba-haciendo-todo-debe-partidarios-trump-piden-liberacion-inmigrante-nacido-salvador-detenido-ice_1797597666",
+      "published": "Fri, 18 Dec 2026 12:41:06 GMT"
+    },
+    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "\"Estaba haciendo todo como se debe\": los partidarios de Trump que piden la liberación de un inmigrante nacido en El Salvador detenido por ICE",
@@ -292,34 +364,10 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Jueza Áñez fue aprehendida y acusada de prevaricato por fallo a favor de cuatro brasileños vinculados al PCC",
-      "summary": "La jueza Carla Lorena Áñez fue aprehendida tras ser investigada por presuntas irregularidades en una resolución que benefició a cuatro brasileños vinculados al PCC.",
-      "url": "https://eldeber.com.bo/santa-cruz/jueza-anez-fue-aprehendida-acusada-prevaricato-fallo-favor-cuatro-brasilenos-vinculados-pcc_1797594789",
-      "published": "Fri, 18 Dec 2026 11:53:24 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Piden auditar Segip y otras tres entidades para frenar al crimen",
-      "summary": "El Gobierno promete más policías para Santa Cruz. Los avances se evaluarán el 28 de diciembre. Brasil pide evitar que las mafias tengan “el pase libre de los turistas”",
-      "url": "https://eldeber.com.bo/santa-cruz/piden-auditar-segip-otras-tres-entidades-frenar-crimen_1797594343",
-      "published": "Fri, 18 Dec 2026 11:46:16 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
       "title": "Concluyó el estado de excepción, pero los conflictos sociales siguen acechando al Gobierno",
       "summary": "Bolivia cierra este viernes seis meses bajo un régimen excepcional, mientras el Gobierno apuesta por evitar nuevos conflictos durante las fiestas de fin de año. Los maestros anuncian movilizaciones en La Paz, el transporte sigue en emergencia por el DS 5716 y el Ejecutivo evaluará en enero si vuelve a aplicar la medida.",
       "url": "https://eldeber.com.bo/pais/concluyo-estado-excepcion-conflictos-sociales-siguen-acechando-gobierno_1797593982",
       "published": "Fri, 18 Dec 2026 11:39:42 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Bolivia llega a las fiestas  de fin de año sin bloqueos  y sin estado de excepción",
-      "summary": "La medida venció ayer, 17 de diciembre, tras 180 días de vigencia. En enero el Gobierno evaluará si pide a la Asamblea que autorice otra declaratoria, aunque el presidente Paz espera que no sea necesario. A pesar de esta restricción, hubo bloqueos en diciembre",
-      "url": "https://eldeber.com.bo/pais/bolivia-llega-fiestas-fin-ano-bloqueos-estado-excepcion_1797593502",
-      "published": "Fri, 18 Dec 2026 11:33:16 GMT"
     },
     {
       "category": "Mundo",
@@ -332,50 +380,10 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Bolivia cierra el año con superávit comercial de $us 2.300 millones",
-      "summary": "El Instituto Boliviano de Comercio Exterior (IBCE) apuntó que para superar la crisis heredada en los últimos 20 años se debe garantizar la seguridad jurídica, abrir mercados y acceder a biotecnología",
-      "url": "https://eldeber.com.bo/economia/bolivia-cierra-ano-superavit-comercial-us-2-300-millones_1797592956",
-      "published": "Fri, 18 Dec 2026 11:22:58 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Ley de Inversiones permite incentivos y garantías de largo plazo a financiadores",
-      "summary": "La norma establece beneficios tributarios y aduaneros, crea una agencia estatal para captar capitales y abre la posibilidad de contratos con estabilidad de condiciones por hasta 30 años. Su promulgación está prevista para esta tarde",
-      "url": "https://eldeber.com.bo/economia/ley-inversiones-permite-incentivos-garantias-largo-plazo-financiadores_1797592498",
-      "published": "Fri, 18 Dec 2026 11:14:58 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Productores del campo serán distinguidos hoy por EL DEBER",
-      "summary": "El trabajo de más de 70.000 trabajadores recibe el premio ‘Personaje del Año’, por garantizar la seguridad alimentaria en 2026",
-      "url": "https://eldeber.com.bo/santa-cruz/productores-campo-seran-distinguidos-hoy-deber_1797592274",
-      "published": "Fri, 18 Dec 2026 11:12:05 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Hay carriles exclusivos para los micros en la avenida Grigotá",
-      "summary": "También se habilitaron cuatro paradas para ascenso y descenso de pasajeros. Buscan reordenar el tránsito",
-      "url": "https://eldeber.com.bo/santa-cruz/hay-carriles-exclusivos-micros-avenida-grigota_1797591685",
-      "published": "Fri, 18 Dec 2026 11:01:25 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Registran 8.500 casos de chikunguña y aumentan  los sospechosos de dengue",
-      "summary": "Las autoridades advierten de un repunte en los afectados con síntomas de males transmitidos por el mosquito. Mañana se realiza una minga en el Distrito 10",
-      "url": "https://eldeber.com.bo/santa-cruz/registran-8-500-casos-chikunguna-aumentan-sospechosos-dengue_1797591540",
-      "published": "Fri, 18 Dec 2026 10:59:00 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Tres asesinatos en pocas horas: la violencia sacude a San Matías, San Ignacio y Cobija",
-      "summary": "En menos de cuatro horas se reportaron tres crímenes en municipios fronterizos con Brasil, en Santa Cruz y Pando. La Policía investiga los ataques y busca identificar a los responsables.",
-      "url": "https://eldeber.com.bo/santa-cruz/tres-asesinatos-pocas-horas-violencia-sacude-san-matias-san-ignacio-cobija_1797591060",
-      "published": "Fri, 18 Dec 2026 10:52:13 GMT"
+      "title": "Francia elimina definitivamente el \"deber conyugal\" en los matrimonios",
+      "summary": "Estableció en el Código Civil que el matrimonio no implica ninguna obligación de mantener relaciones sexuales.",
+      "url": "https://eldeber.com.bo/rfi/francia-elimina-definitivamente-deber-conyugal-matrimonios_1797591623",
+      "published": "Fri, 18 Dec 2026 11:00:23 GMT"
     },
     {
       "category": "Mundo",
@@ -424,14 +432,6 @@
       "summary": "Los legisladores estadounidenses buscan ordenar la publicación de más archivos relacionados con Epstein, el fallecido delincuente sexual convicto.",
       "url": "https://www.bbc.com/mundo/articles/c6jd770yndrmo?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 18 Dec 2026 03:02:34 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Asimetrías en precios y control sobre el 90% de la red de surtidores frenan la importación privada de diésel",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/asimetrias-precios-control-90-red-surtidores-frenan-importacion-privada-diesel_1797552350",
-      "published": "Fri, 18 Dec 2026 00:05:50 GMT"
     },
     {
       "category": "Mundo",
