@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T01:53:00.015747+00:00",
+  "updated": "2026-12-18T02:43:11.992346+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -156,58 +156,10 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "La Paz: explosión por fuga de gas deja cinco heridos en Sopocachi",
-      "summary": "El hecho se registró cerca de la calle Guachalla esquina Sánchez Lima, la tarde de este jueves, en la ciudad de La Paz",
-      "url": "https://eldeber.com.bo/pais/paz-reportan-explosion-seguida-incendio-zona-sopocachi_1797548130",
-      "published": "Thu, 17 Dec 2026 22:55:30 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Aprueban reforma a la Ley 044: los juicios de responsabilidades tendrán doble instancia de revisión",
-      "summary": "Los senadores indicaron que la propuesta, que debe pasar a Diputados, establece procedimientos para impugnar resoluciones y sentencias",
-      "url": "https://eldeber.com.bo/pais/aprueban-reforma-ley-044-juicios-responsabilidades-tendran-doble-instancia-revision_1797547593",
-      "published": "Thu, 17 Dec 2026 22:46:33 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Ke Personajes llega a Santa Cruz para el Mega Frater de los Tremendazos",
-      "summary": "La comparsa coronadora del Carnaval Cruceño 2027 anunció una fiesta abierta al público para el jueves, 21 de enero del 2027, en Sonilum Plaza",
-      "url": "https://eldeber.com.bo/sociales/ke-personajes-llega-santa-cruz-mega-frater-tremendazos_1797546508",
-      "published": "Thu, 17 Dec 2026 22:28:28 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Autoridades de Bolivia y Chile se reúnen para fortalecer la lucha contra el crimen organizado",
-      "summary": "La visita oficial del ministro chileno y de los altos mandos policiales se desarrolla entre el 16 y el 18 de diciembre, en el marco de los esfuerzos para consolidar la cooperación bilateral frente a las organizaciones criminales",
-      "url": "https://eldeber.com.bo/pais/autoridades-bolivia-chile-reunen-fortalecer-lucha-crimen-organizado_1797546242",
-      "published": "Thu, 17 Dec 2026 22:24:02 GMT"
-    },
-    {
-      "category": "Deportes",
-      "source": "EL DEBER",
-      "title": "Real Madrid vence al Real Ávila y avanza a octavos de final de la Copa del Rey",
-      "summary": "El conjunto dirigido por José Mourinho se impuso por 3-1 con goles de Denzel Dumfries, Carlos Espí y Vinícius Júnior.",
-      "url": "https://eldeber.com.bo/deportes/real-madrid-vence-real-avila-avanza-octavos-final-copa-rey_1797546093",
-      "published": "Thu, 17 Dec 2026 22:21:33 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
       "title": "Análisis de la BBC: Trump se enfrenta de nuevo a la furia de los republicanos por los archivos del caso Epstein",
       "summary": "Puede que Donald Trump quiera dar por terminado el asunto de los archivos Epstein, pero los archivos Epstein no han terminado con él",
       "url": "https://eldeber.com.bo/bbc/analisis-bbc-trump-enfrenta-nuevo-furia-republicanos-archivos-caso-epstein_1797545963",
       "published": "Thu, 17 Dec 2026 22:19:23 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Real Potosí vuelve a la Libertadores tras 14 años y una década sin competencia internacional",
-      "summary": "El cuadro potosino disputará por séptima vez la Copa Libertadores, certamen en el que no participa desde 2012. Conocé sus antecedentes internacionales y el camino que deberá recorrer en la edición 2027.",
-      "url": "https://eldeber.com.bo/deportes/real-potosi-vuelve-libertadores-14-anos-decada-competencia-internacional_1797545584",
-      "published": "Thu, 17 Dec 2026 22:13:04 GMT"
     },
     {
       "category": "Mundo",
@@ -348,6 +300,54 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
+      "title": "Toman el Colegio de Abogados para exigir que se elija una nueva directiva",
+      "summary": "",
+      "url": "https://eldeber.com.bo/santa-cruz/toman-colegio-abogados-exigir-elija-nueva-directiva_1797560723",
+      "published": "Fri, 18 Dec 2026 02:25:23 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "\"Volvemos a tener superávit comercial\", reacciona el presidente Paz",
+      "summary": "El Instituto Boliviano de Comercio Exterior (IBCE) reportó que Bolivia volverá a cerrar una gestión con superávit comercial, que supera los $us 2.300 millones, después de tres años consecutivos de déficit",
+      "url": "https://eldeber.com.bo/economia/volvemos-tener-superavit-comercial-reacciona-presidente-paz_1797560598",
+      "published": "Fri, 18 Dec 2026 02:23:18 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Arrestan a cerca de 50 personas en operativo en la zona del mercado Los Pozos",
+      "summary": "El secretario municipal de Seguridad Ciudadana y Abastecimiento, Paulo Viruez, informó que entre las personas arrestadas se encontraban algunas en estado de ebriedad",
+      "url": "https://eldeber.com.bo/santa-cruz/arrestan-cerca-50-personas-operativo-zona-mercado-pozos_1797559893",
+      "published": "Fri, 18 Dec 2026 02:11:41 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Bolivia y Chile activan una agenda policial conjunta para combatir el narcotráfico y el crimen transnacional",
+      "summary": "Las autoridades señalaron que la alianza responde a los compromisos asumidos por los presidentes de ambos países, que establecieron la seguridad como una prioridad de sus relaciones bilaterales",
+      "url": "https://eldeber.com.bo/pais/bolivia-chile-activan-agenda-policial-conjunta-combatir-narcotrafico-crimen-transnacional_1797559757",
+      "published": "Fri, 18 Dec 2026 02:09:17 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "\"Todo uso de recurso público debe mostrar resultados positivos (y el caso radares) no ha sido el único que no ha resultado así\", advierte la contralora General interina",
+      "summary": "La autoridad explicó que así como el caso radares, hay otros que se investigan desde la institución",
+      "url": "https://eldeber.com.bo/pais/todo-uso-recurso-publico-debe-mostrar-resultados-positivos-caso-radares-no-ha-sido-unico-no-ha-resultado-asi-advierte-contralora-general-interina_1797559438",
+      "published": "Fri, 18 Dec 2026 02:03:58 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Gobierno destina Bs 17 millones al pago de indemnizaciones del Seguro Agrario Minka en la campaña 2025-2026",
+      "summary": "El programa tiene por objetivo proteger la producción agrícola frente a los efectos del cambio climático y contribuir a la continuidad productiva. El pago se entregó a más de 21.000 productores de seis departamentos",
+      "url": "https://eldeber.com.bo/economia/gobierno-destina-bs-17-millones-pago-indemnizaciones-seguro-agrario-minka-campana-2025-2026_1797558893",
+      "published": "Fri, 18 Dec 2026 01:54:53 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
       "title": "Ecuador aprueba aumentar las penas al crimen organizado y reducirlas a los militares",
       "summary": "El proyecto aprobado, que busca \"combatir la impunidad\" según el oficialismo, contempla 130 artículos reformatorios, incide sobre 174 disposiciones del código penal e incluye la tipificación de nuevos delitos",
       "url": "https://eldeber.com.bo/mundo/ecuador-aprueba-aumentar-penas-crimen-organizado-reducirlas-militares_1797557321",
@@ -396,8 +396,8 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Asesinan a un ciudadano brasileño en San Matías",
-      "summary": "Se conoce, hasta el momento, que un grupo armado llegó hasta donde el extranjero estaba cenando",
+      "title": "Acribillan a un brasileño en San Matías y suman tres asesinatos en menos de una semana",
+      "summary": "El ataque armado ocurrió la noche de este jueves en el municipio fronterizo de Santa Cruz. Reportes preliminares señalan que sujetos encapuchados llegaron en un vehículo y abrieron fuego contra la víctima",
       "url": "https://eldeber.com.bo/santa-cruz/asesinan-ciudadano-brasileno-san-matias_1797554866",
       "published": "Fri, 18 Dec 2026 00:47:46 GMT"
     },
