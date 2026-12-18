@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T15:36:48.833553+00:00",
+  "updated": "2026-12-18T16:34:39.675255+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -180,6 +180,38 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
+      "title": "YPFB busca financiar con la banca privada la importación de crudo para sus refinerías",
+      "summary": "Sebastián Daroca anunció la incorporación de nuevos proveedores, alternativas logísticas y entidades financieras al modelo de abastecimiento. La estatal busca que sus refinerías compren petróleo, lo procesen y comercialicen directamente sus derivados.",
+      "url": "https://eldeber.com.bo/economia/ypfb-busca-financiar-banca-privada-importacion-crudo-refinerias_1797610464",
+      "published": "Fri, 18 Dec 2026 16:14:24 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "EEUU equipa a la Policía Militar de Bolivia con 200 sets de protección",
+      "summary": "La donación incluye cascos, protectores de pecho y piernas, además de bastones. El material será distribuido entre unidades del Ejército y la Armada.",
+      "url": "https://eldeber.com.bo/pais/eeuu-equipa-policia-militar-bolivia-200-sets-proteccion_1797610340",
+      "published": "Fri, 18 Dec 2026 16:12:20 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "El Senado sesiona y aprueba crédito del BID por $us 500 millones",
+      "summary": "El financiamiento contempla recursos de libre disponibilidad presupuestaria, orientados a atender las necesidades de liquidez y contribuir a la estabilidad económica del país en el corto plazo.",
+      "url": "https://eldeber.com.bo/pais/senado-sesiona-aprueba-credito-bid-us-500-millones_1797608745",
+      "published": "Fri, 18 Dec 2026 15:45:45 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Bolivia busca regresar al TIAR para enfrentar a las mafias y compartir información de inteligencia",
+      "summary": "Guido ‘Chelelo’ Áñez, nuevo embajador ante la OEA, prevé presentar sus cartas credenciales el 11 de enero. Pidió revisar los casos del hotel Las Américas y de Leopoldo Fernández.",
+      "url": "https://eldeber.com.bo/pais/bolivia-busca-regresar-tiar-enfrentar-mafias-compartir-informacion-inteligencia_1797608489",
+      "published": "Fri, 18 Dec 2026 15:41:29 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
       "title": "Denuncia ante el TDD pone en riesgo la renovación de Florentín con Oriente",
       "summary": "La continuidad del entrenador paraguayo para la temporada 2027 podría complicarse tras la denuncia presentada por el futbolista Marco Velasco ante el Tribunal de Disciplina Deportiva de la FBF.",
       "url": "https://eldeber.com.bo/deportes/denuncia-tdd-pone-riesgo-renovacion-florentin-oriente_1797607527",
@@ -346,28 +378,12 @@
       "published": "Fri, 18 Dec 2026 12:30:32 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "\"Más allá de la Sociedad\" en Netflix: lo que los sobrevivientes de la tragedia de los Andes le contaron a la BBC sobre las decisiones que les salvaron la vida",
-      "summary": "Los miembros de un equipo de rugby de Uruguay quedó atrapado en la cordillera de los Andes en octubre de 1972. Los sobrevivientes le contaron a la BBC cómo soportaron un frío intenso y una situación cercana a la inanición antes de emprender una travesía en busca de ayuda.",
-      "url": "https://eldeber.com.bo/bbc/alla-sociedad-netflix-sobrevivientes-tragedia-andes-le-contaron-bbc-decisiones-les-salvaron-vida_1797595204",
-      "published": "Fri, 18 Dec 2026 12:00:04 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "Lo que los sobrevivientes de la tragedia de los Andes le contaron a la BBC sobre las decisiones que les salvaron la vida",
       "summary": "Los miembros de un equipo de rugby de Uruguay quedó atrapado en la cordillera de los Andes en octubre de 1972. Los sobrevivientes le contaron a la BBC cómo soportaron un frío intenso y una situación cercana a la inanición antes de emprender una travesía en busca de ayuda.",
       "url": "https://www.bbc.com/mundo/articles/cv8e0zz583xlo?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 18 Dec 2026 11:54:24 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Concluyó el estado de excepción, pero los conflictos sociales siguen acechando al Gobierno",
-      "summary": "Bolivia cierra este viernes seis meses bajo un régimen excepcional, mientras el Gobierno apuesta por evitar nuevos conflictos durante las fiestas de fin de año. Los maestros anuncian movilizaciones en La Paz, el transporte sigue en emergencia por el DS 5716 y el Ejecutivo evaluará en enero si vuelve a aplicar la medida.",
-      "url": "https://eldeber.com.bo/pais/concluyo-estado-excepcion-conflictos-sociales-siguen-acechando-gobierno_1797593982",
-      "published": "Fri, 18 Dec 2026 11:39:42 GMT"
     },
     {
       "category": "Mundo",
@@ -381,7 +397,7 @@
       "category": "Bolivia",
       "source": "EL DEBER",
       "title": "Francia elimina definitivamente el \"deber conyugal\" en los matrimonios",
-      "summary": "Estableció en el Código Civil que el matrimonio no implica ninguna obligación de mantener relaciones sexuales.",
+      "summary": "El Código Civil establece que el matrimonio no supone una obligación de cumplir deberes de \"intimidad\" entre los cónyuges.",
       "url": "https://eldeber.com.bo/rfi/francia-elimina-definitivamente-deber-conyugal-matrimonios_1797591623",
       "published": "Fri, 18 Dec 2026 11:00:23 GMT"
     },
@@ -394,28 +410,12 @@
       "published": "Fri, 18 Dec 2026 10:38:52 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Trump dice que no tiene \"nada que ocultar\" después de que el Congreso anulara su veto a los documentos sobre Epstein",
-      "summary": "El presidente de Estados Unidos, Donald Trump, dijo que no tiene \"nada que ocultar\" después de que el Congreso de su país anulara el veto presidencial a un proyecto de ley que obligaba a la publicación de más archivos relacionados con el fallecido delincuente sexual Jeffrey Epstein.",
-      "url": "https://eldeber.com.bo/bbc/trump-dice-no-tiene-nada-ocultar-despues-congreso-anulara-veto-documentos-epstein_1797585911",
-      "published": "Fri, 18 Dec 2026 09:25:11 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "Trump dice que no tiene \"nada que ocultar\" después de que el Congreso anulara su veto a los documentos sobre Epstein",
       "summary": "El masivo rechazo a Trump se produjo horas después de que vetara el proyecto de ley, argumentando que ponía en riesgo la privacidad de las víctimas y exponía a los funcionarios a \"ataques\" legales.",
       "url": "https://www.bbc.com/mundo/articles/ck0533rq9zdyo?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 18 Dec 2026 09:25:04 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Por qué hay empresas chinas que están pagando a jóvenes africanos para que jueguen a videojuegos",
-      "summary": "Los juegos en línea han experimentado un auge de popularidad en toda África en los últimos años, y ahora están demostrando ser una forma de ganar dinero.",
-      "url": "https://eldeber.com.bo/bbc/hay-empresas-chinas-estan-pagando-jovenes-africanos-jueguen-videojuegos_1797569815",
-      "published": "Fri, 18 Dec 2026 04:56:55 GMT"
     },
     {
       "category": "Mundo",
