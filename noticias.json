@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T16:34:39.675255+00:00",
+  "updated": "2026-12-18T17:34:10.166887+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -50,14 +50,6 @@
       "published": "Tue, 15 Dec 2026 23:15:48 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Farmacorp, Amarket y Farmacias Dr. Osvaldo llevan los “Domingos de ahorro” a sus clientes junto a Yape",
-      "summary": "La campaña tiene alcance nacional y está vigente desde noviembre de 2026, promoviendo el ahorro familiar y acceso a medicamentos a través de pagos digitales",
-      "url": "https://eldeber.com.bo/te-puede-interesar/farmacorp-amarket-farmacias-dr-osvaldo-llevan-domingos-ahorro-clientes-junto-yape_1797361470",
-      "published": "Tue, 15 Dec 2026 19:04:30 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "Por qué la deuda de México alcanzó su mayor nivel en décadas y cómo se compara con otros países de América Latina",
@@ -104,14 +96,6 @@
       "summary": "Michelle es una de las cientos de mujeres que se han sumado a las acciones legales contra Pfizer, fabricante de la vacuna Depo-Provera.",
       "url": "https://www.bbc.com/mundo/articles/cmd71qlj22z0o?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 17 Dec 2026 15:33:36 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Bata inaugura su tienda número 100 en Bolivia y anuncia nuevas aperturas para 2027",
-      "summary": "Bajo el concepto “100 tiendas después, la historia continúa”, la compañía reafirma su apuesta de largo plazo por el mercado boliviano y proyecta nuevas aperturas para 2027",
-      "url": "https://eldeber.com.bo/te-puede-interesar/bata-inaugura-tienda-numero-100-bolivia-anuncia-nuevas-aperturas-2027_1797514549",
-      "published": "Thu, 17 Dec 2026 13:35:49 GMT"
     },
     {
       "category": "Mundo",
@@ -176,6 +160,62 @@
       "summary": "El músico y activista escocés recibió una transfusión de sangre infectada en un hospital infantil cuando tenía 7 años.",
       "url": "https://www.bbc.com/mundo/articles/cky86z246d6go?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 14 Dec 2026 18:41:28 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Sicilia aprueba pagar a los jóvenes US$535 al mes para evitar que emigren de la isla",
+      "summary": "Esta medida es el incentivo más reciente destinado a frenar la emigración desde una de las regiones más pobres de Italia.",
+      "url": "https://www.bbc.com/mundo/articles/cq14333kkyxyo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 18 Dec 2026 16:58:12 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "La caída en la producción de crudo deja ociosa más del 60% de la capacidad de las refinerías",
+      "summary": "Las plantas procesaron 24.067 barriles diarios entre enero y julio de 2026, frente a una capacidad de diseño conjunta de 63.750 barriles. La empresa busca compensar la menor disponibilidad de materia prima con importaciones de petróleo.",
+      "url": "https://eldeber.com.bo/economia/caida-produccion-crudo-deja-ociosa-60-capacidad-refinerias_1797612305",
+      "published": "Fri, 18 Dec 2026 16:45:05 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "La Ley de Inversiones tardaría hasta tres años en mostrar resultados concretos en Bolivia, según viceministro",
+      "summary": "El Gobierno prevé que las primeras señales de llegada de capitales se perciban en seis a ocho meses.",
+      "url": "https://eldeber.com.bo/pais/ley-inversiones-tardara-tres-anos-mostrar-resultados-concretos-bolivia_1797612192",
+      "published": "Fri, 18 Dec 2026 16:43:12 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Bolivia devuelve a Chile 40 vehículos recuperados en tres departamentos",
+      "summary": "De visita en Bolivia, el ministro chileno Martín Arrau participó en la entrega. Ambos países prevén tener listo a principios de febrero un plan contra el crimen organizado.",
+      "url": "https://eldeber.com.bo/pais/bolivia-devuelve-chile-40-vehiculos-recuperados-tres-departamentos_1797612044",
+      "published": "Fri, 18 Dec 2026 16:40:44 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "La capital cruceña alista la segunda minga contra el dengue, zika y chikungunya; será en el Distrito 10",
+      "summary": "Unos 600 funcionarios participarán en la jornada de limpieza que se realizará este sábado 19 de diciembre en el Distrito 10. Se habilitarán 35 puntos de acopio para retirar posibles criaderos de mosquitos.",
+      "url": "https://eldeber.com.bo/santa-cruz/distrito-10-capital-crucena-alista-segunda-minga-dengue-zika-chikungunya_1797612021",
+      "published": "Fri, 18 Dec 2026 16:40:21 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Capturan a 6 brasileños vinculados al rescate frustrado del líder criminal Junior de Almeida",
+      "summary": "La Policía realizó operativos en la terminal Bimodal y en la zona del Plan Tres Mil, donde cayeron los extranjeros y un boliviano, que presuntamente integraban el grupo armado que irrumpió una clínica en busca de recuperar al líder de la organización 'Amigos do Estado'",
+      "url": "https://eldeber.com.bo/santa-cruz/capturan-6-brasilenos-vinculados-rescate-frustrado-lider-criminal-junior-almeida_1797611910",
+      "published": "Fri, 18 Dec 2026 16:38:30 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Hallan Bs 50 mil, 23 celulares, 120 televisores y otros objetos prohibidos en la cárcel de Quillacollo",
+      "summary": "Una requisa sorpresa permitió encontrar una gran cantidad de objetos de valor y artículos prohibidos en poder de los internos de la cárcel de San Pablo de Quillacollo, donde permanecen detenidas 650 personas. La Policía anunció que intensificará los controles para prevenir posibles incidentes.",
+      "url": "https://eldeber.com.bo/pais/reos-hallados-bs-50-mil-23-celulares-televisores-bebidas-requisa-carcel-san-pablo-quillacollo_1797610920",
+      "published": "Fri, 18 Dec 2026 16:22:00 GMT"
     },
     {
       "category": "Bolivia",
@@ -322,36 +362,12 @@
       "published": "Fri, 18 Dec 2026 13:52:19 GMT"
     },
     {
-      "category": "Deportes",
-      "source": "EL DEBER",
-      "title": "The Strongest quiere jugar la Libertadores en Villa Ingenio",
-      "summary": "El presidente del Tigre, Daniel Terrazas, confirmó que el escenario de El Alto está inscrito ante la Conmebol y que realizarán las gestiones para recibir allí a Independiente Rivadavia, por la vuelta de la Fase 2.",
-      "url": "https://eldeber.com.bo/deportes/the-strongest-quiere-jugar-libertadores-villa-ingenio_1797600996",
-      "published": "Fri, 18 Dec 2026 13:36:36 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "La trágica muerte de una moderadora de redes sociales en España y la lucha de su familia por justicia",
       "summary": "La familia de Inés Mendoza afirmó que falleció a causa del trauma sufrido debido a su trabajo como moderadora.",
       "url": "https://www.bbc.com/mundo/articles/ckjwjjje796eo?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 18 Dec 2026 13:24:07 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "¿A cuánto está el dólar este viernes 18 de diciembre? La cotización sigue en picada",
-      "summary": "La divisa estadounidense mantiene su descenso por décima jornada consecutiva desde su último pico.",
-      "url": "https://eldeber.com.bo/economia/cuanto-esta-dolar-este-viernes-18-diciembre-cotizacion-volvio-bajar_1797598007",
-      "published": "Fri, 18 Dec 2026 12:48:17 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Alerta roja en el Chapare: 11 ríos amenazan con desbordes hasta el 22 de diciembre",
-      "summary": "El Senamhi advierte sobre crecidas repentinas en las cuencas de los ríos Ichilo y Chapare, en Cochabamba. Puerto Villarroel, Villa Tunari, Entre Ríos, Chimoré e Ivirgarzama están entre las poblaciones bajo amenaza.",
-      "url": "https://eldeber.com.bo/pais/alerta-roja-chapare-11-rios-amenazan-desbordes-22-diciembre_1797597761",
-      "published": "Fri, 18 Dec 2026 12:42:41 GMT"
     },
     {
       "category": "Bolivia",
@@ -370,28 +386,12 @@
       "published": "Fri, 18 Dec 2026 12:41:00 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Se instala la audiencia de acción de libertad interpuesta por la jueza aprehendida por prevaricato",
-      "summary": "Carla Lorena Áñez pasó de ser juzgadora a estar sentada en el banquillo de los acusados, luego de abrirse una investigación en su contra por presunto prevaricato, resoluciones contrarias a la ley, incumplimiento de deberes entre otros delitos, luego de emitir un fallo de libertad en favor de cuatro brasileños vinculados al PCC",
-      "url": "https://eldeber.com.bo/santa-cruz/instala-audiencia-accion-libertad-interpuesta-jueza-aprehendida-prevaricato_1797597032",
-      "published": "Fri, 18 Dec 2026 12:30:32 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "Lo que los sobrevivientes de la tragedia de los Andes le contaron a la BBC sobre las decisiones que les salvaron la vida",
       "summary": "Los miembros de un equipo de rugby de Uruguay quedó atrapado en la cordillera de los Andes en octubre de 1972. Los sobrevivientes le contaron a la BBC cómo soportaron un frío intenso y una situación cercana a la inanición antes de emprender una travesía en busca de ayuda.",
       "url": "https://www.bbc.com/mundo/articles/cv8e0zz583xlo?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 18 Dec 2026 11:54:24 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "Sicilia aprueba pagar a los jóvenes cientos de euros al mes para evitar que emigren de la isla",
-      "summary": "Esta medida es el incentivo más reciente destinado a frenar la emigración desde una de las regiones más pobres de Italia.",
-      "url": "https://www.bbc.com/mundo/articles/cq14333kkyxyo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 18 Dec 2026 11:26:10 GMT"
     },
     {
       "category": "Bolivia",
