@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T08:51:35.655522+00:00",
+  "updated": "2026-12-18T09:44:05.044152+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -16,14 +16,6 @@
       "summary": "Argentina entró oficialmente en recesión técnica en el segundo trimestre de 2026, según los datos oficiales divulgados este miércoles. ¿Qué está pasando con la economía del país y cuál es la perspectiva para 2027?",
       "url": "https://www.bbc.com/mundo/articles/cmy49x9py384o?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 16 Dec 2026 19:52:10 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "Por qué el gobierno de De la Espriella en Colombia corta ahora relaciones con Cuba y Nicaragua",
-      "summary": "De la Espriella adelantó que rompería relaciones con Nicaragua y Cuba, pero el momento en el que se concreta su promesa no ha pasado inadvertido en Colombia.",
-      "url": "https://www.bbc.com/mundo/articles/cm3rg50pq8pno?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 16 Dec 2026 18:38:21 GMT"
     },
     {
       "category": "Mundo",
@@ -98,60 +90,60 @@
       "published": "Tue, 15 Dec 2026 12:22:51 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "El alcalde cruceño adelanta la Navidad para los niños en los hogares de acogida",
-      "summary": "Los niños disfrutaron de un tiempo especial con regalos y shows navideños que alegraron su tarde",
-      "url": "https://eldeber.com.bo/santa-cruz/alcalde-cruceno-adelanta-navidad-ninos-hogares-acogida_1797551490",
-      "published": "Thu, 17 Dec 2026 23:51:30 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Por fiestas de fin de año: decomisan sidras y panetones no aptos para el consumo",
-      "summary": "Los vendedores comercializaban los productos pese a que fueron notificados previamente con la lista de productos autorizados",
-      "url": "https://eldeber.com.bo/santa-cruz/fiestas-fin-ano-decomisan-sidras-panetones-no-aptos-consumo_1797550127",
-      "published": "Thu, 17 Dec 2026 23:28:47 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Este viernes, el gobierno nacional promulgará la Ley de Inversiones",
-      "summary": "La norma recibió el visto bueno de ambas Cámaras del Legislativo y quedó pendiente de promulgación por parte del Ejecutivo",
-      "url": "https://eldeber.com.bo/economia/este-viernes-gobierno-nacional-promulgara-ley-inversiones_1797549686",
-      "published": "Thu, 17 Dec 2026 23:21:26 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Ley para elegir al nuevo Fiscal General: diputados observan la normativa y la retornan al Senado",
-      "summary": "Al inicio de la tarde de este jueves y con más de dos tercios de los votos, la Cámara de Diputados aprobó en su estación en grande, el proyecto de ley para el proceso de selección y designación del Fiscal General del Estado",
-      "url": "https://eldeber.com.bo/pais/ley-elegir-nuevo-fiscal-general-diputados-sancionan-normativa-observaciones-remiten-senado_1797548728",
-      "published": "Thu, 17 Dec 2026 23:05:28 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Fiscalía secuestra dos cajas fuertes en la casa de la jueza Áñez",
-      "summary": "La jueza Carla Lorena Áñez fue aprehendida este jueves, luego de presentarse en dependencias policiales, debido a que tenía una orden vigente emitida por una comisión de fiscales",
-      "url": "https://eldeber.com.bo/santa-cruz/fiscalia-secuestra-dos-cajas-fuertes-casa-jueza-anez_1797548188",
-      "published": "Thu, 17 Dec 2026 22:56:28 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Análisis de la BBC: Trump se enfrenta de nuevo a la furia de los republicanos por los archivos del caso Epstein",
-      "summary": "Puede que Donald Trump quiera dar por terminado el asunto de los archivos Epstein, pero los archivos Epstein no han terminado con él",
-      "url": "https://eldeber.com.bo/bbc/analisis-bbc-trump-enfrenta-nuevo-furia-republicanos-archivos-caso-epstein_1797545963",
-      "published": "Thu, 17 Dec 2026 22:19:23 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "Análisis de la BBC: Trump se enfrenta de nuevo a la furia de los republicanos por los archivos del caso Epstein",
       "summary": "Puede que el presidente quiera dar por terminado el asunto de los archivos de Epstein, pero los archivos de Epstein no han terminado con él, escribe Anthony Zurcher de la BBC.",
       "url": "https://www.bbc.com/mundo/articles/cmq5vvyx304lo?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 17 Dec 2026 22:04:23 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "El Estado y la función pública",
+      "summary": "",
+      "url": "https://eldeber.com.bo/opinion/estado-funcion-publica_1797539661",
+      "published": "Thu, 17 Dec 2026 20:34:21 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Cara a cara",
+      "summary": "",
+      "url": "https://eldeber.com.bo/opinion/cara-cara_1797539542",
+      "published": "Thu, 17 Dec 2026 20:32:22 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Es imprescindible cambiar de Constitución",
+      "summary": "",
+      "url": "https://eldeber.com.bo/opinion/imprescindible-cambiar-constitucion_1797538948",
+      "published": "Thu, 17 Dec 2026 20:22:28 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "The Game Awards: vitrina de la ingeniería transmedia",
+      "summary": "",
+      "url": "https://eldeber.com.bo/opinion/the-game-awards-vitrina-ingenieria-transmedia_1797538802",
+      "published": "Thu, 17 Dec 2026 20:20:02 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "El sicariato",
+      "summary": "",
+      "url": "https://eldeber.com.bo/opinion/sicariato_1797538641",
+      "published": "Thu, 17 Dec 2026 20:17:21 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Bolivia Vale",
+      "summary": "",
+      "url": "https://eldeber.com.bo/opinion/bolivia-vale_1797538265",
+      "published": "Thu, 17 Dec 2026 20:11:05 GMT"
     },
     {
       "category": "Mundo",
@@ -168,14 +160,6 @@
       "summary": "Los nuevos datos de la Oficina del Censo de Estados Unidos abarcan un período en el cual el presidente Donald Trump ejecutó una campaña contra la migración.",
       "url": "https://www.bbc.com/mundo/articles/c31744ppr581o?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 17 Dec 2026 19:06:23 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Creo que la vacuna anticonceptiva me provocó 4 tumores cerebrales",
-      "summary": "Una mujer diagnosticada con cuatro tumores cerebrales cree que estos fueron causados por una inyección anticonceptiva que se aplicó durante más de 20 años.",
-      "url": "https://eldeber.com.bo/bbc/creo-vacuna-anticonceptiva-me-provoco-4-tumores-cerebrales_1797521728",
-      "published": "Thu, 17 Dec 2026 15:35:28 GMT"
     },
     {
       "category": "Mundo",
@@ -272,6 +256,14 @@
       "summary": "En la isla indonesia de Sumba, muchos sufren abusos horribles debido a un antiguo sistema de creencias que hace que algunos sean tratados como poco más que posesiones de los ricos.",
       "url": "https://www.bbc.com/mundo/articles/cmze76j0518jo?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 14 Dec 2026 04:36:41 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Trump dice que no tiene \"nada que ocultar\" después de que el Congreso anulara su veto a los documentos sobre Epstein",
+      "summary": "El masivo rechazo a Trump se produjo horas después de que vetara el proyecto de ley, argumentando que ponía en riesgo la privacidad de las víctimas y exponía a los funcionarios a \"ataques\" legales.",
+      "url": "https://www.bbc.com/mundo/articles/ck0533rq9zdyo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 18 Dec 2026 09:25:04 GMT"
     },
     {
       "category": "Mundo",
@@ -432,6 +424,14 @@
       "summary": "Es la mejor del país en el certamen internacional que se lleva adelante en Santa Cruz y que finalizará este domingo",
       "url": "https://eldeber.com.bo/deportes/boliviana-caely-hage-ubica-segunda-sudamericano-sub-20-cuarta-ronda_1797552447",
       "published": "Fri, 18 Dec 2026 00:07:28 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Asimetrías en precios y control sobre el 90% de la red de surtidores frenan la importación privada de diésel",
+      "summary": "",
+      "url": "https://eldeber.com.bo/opinion/asimetrias-precios-control-90-red-surtidores-frenan-importacion-privada-diesel_1797552350",
+      "published": "Fri, 18 Dec 2026 00:05:50 GMT"
     },
     {
       "category": "Mundo",
