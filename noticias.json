@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T12:47:03.810459+00:00",
+  "updated": "2026-12-18T13:50:11.290469+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -56,6 +56,14 @@
       "summary": "Los comentarios de Jack Clark fueron recibidos con escepticismo por otros expertos en inteligencia artificial.",
       "url": "https://www.bbc.com/mundo/articles/ck7v2p8d02y0o?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 15 Dec 2026 23:15:48 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Farmacorp, Amarket y Farmacias Dr. Osvaldo llevan los “Domingos de ahorro” a sus clientes junto a Yape",
+      "summary": "La campaña tiene alcance nacional y está vigente desde noviembre de 2026, promoviendo el ahorro familiar y acceso a medicamentos a través de pagos digitales",
+      "url": "https://eldeber.com.bo/te-puede-interesar/farmacorp-amarket-farmacias-dr-osvaldo-llevan-domingos-ahorro-clientes-junto-yape_1797361470",
+      "published": "Tue, 15 Dec 2026 19:04:30 GMT"
     },
     {
       "category": "Mundo",
@@ -122,14 +130,6 @@
       "published": "Thu, 17 Dec 2026 20:17:21 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Bolivia Vale",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/bolivia-vale_1797538265",
-      "published": "Thu, 17 Dec 2026 20:11:05 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "El Congreso de EE.UU. anula el veto de Trump y deja en firme una ley para que se publiquen nuevos documentos sobre el caso Epstein",
@@ -152,6 +152,14 @@
       "summary": "Michelle es una de las cientos de mujeres que se han sumado a las acciones legales contra Pfizer, fabricante de la vacuna Depo-Provera.",
       "url": "https://www.bbc.com/mundo/articles/cmd71qlj22z0o?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 17 Dec 2026 15:33:36 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Bata inaugura su tienda número 100 en Bolivia y anuncia nuevas aperturas para 2027",
+      "summary": "Bajo el concepto “100 tiendas después, la historia continúa”, la compañía reafirma su apuesta de largo plazo por el mercado boliviano y proyecta nuevas aperturas para 2027",
+      "url": "https://eldeber.com.bo/te-puede-interesar/bata-inaugura-tienda-numero-100-bolivia-anuncia-nuevas-aperturas-2027_1797514549",
+      "published": "Thu, 17 Dec 2026 13:35:49 GMT"
     },
     {
       "category": "Mundo",
@@ -218,12 +226,36 @@
       "published": "Mon, 14 Dec 2026 18:41:28 GMT"
     },
     {
+      "category": "Deportes",
+      "source": "EL DEBER",
+      "title": "The Strongest quiere jugar la Libertadores en Villa Ingenio",
+      "summary": "El presidente del Tigre, Daniel Terrazas, confirmó que el escenario de El Alto está inscrito ante la Conmebol y que realizarán las gestiones para recibir allí a Independiente Rivadavia, por la vuelta de la Fase 2.",
+      "url": "https://eldeber.com.bo/deportes/the-strongest-quiere-jugar-libertadores-villa-ingenio_1797600996",
+      "published": "Fri, 18 Dec 2026 13:36:36 GMT"
+    },
+    {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "Ohitorisama: el arte japonés de comer a solas y por qué es algo que merece la pena disfrutar",
-      "summary": "En Japón, sentirse bienvenido en un restaurante cuando se acude sin compañía suele empezar en la puerta.",
-      "url": "https://www.bbc.com/mundo/articles/c6z74g1850q2o?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 14 Dec 2026 10:47:59 GMT"
+      "title": "La trágica muerte de una moderadora de redes sociales en España y la lucha de su familia por justicia",
+      "summary": "La familia de Inés Mendoza afirmó que falleció a causa del trauma sufrido debido a su trabajo como moderadora.",
+      "url": "https://www.bbc.com/mundo/articles/ckjwjjje796eo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 18 Dec 2026 13:24:07 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "¿A cuánto está el dólar este viernes 18 de diciembre? La cotización sigue en picada",
+      "summary": "La divisa estadounidense mantiene su descenso por décima jornada consecutiva desde su último pico.",
+      "url": "https://eldeber.com.bo/economia/cuanto-esta-dolar-este-viernes-18-diciembre-cotizacion-volvio-bajar_1797598007",
+      "published": "Fri, 18 Dec 2026 12:48:17 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Alerta roja en el Chapare: 11 ríos amenazan con desbordes hasta el 22 de diciembre",
+      "summary": "El Senamhi advierte sobre crecidas repentinas en las cuencas de los ríos Ichilo y Chapare, en Cochabamba. Puerto Villarroel, Villa Tunari, Entre Ríos, Chimoré e Ivirgarzama están entre las poblaciones bajo amenaza.",
+      "url": "https://eldeber.com.bo/pais/alerta-roja-chapare-11-rios-amenazan-desbordes-22-diciembre_1797597761",
+      "published": "Fri, 18 Dec 2026 12:42:41 GMT"
     },
     {
       "category": "Mundo",
@@ -392,38 +424,6 @@
       "summary": "Los legisladores estadounidenses buscan ordenar la publicación de más archivos relacionados con Epstein, el fallecido delincuente sexual convicto.",
       "url": "https://www.bbc.com/mundo/articles/c6jd770yndrmo?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 18 Dec 2026 03:02:34 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "“El agro cumplió con Bolivia”: productores recibirán el Patujú de Bronce de EL DEBER",
-      "summary": "El Grupo EL DEBER entregará este viernes el reconocimiento a los productores agropecuarios, elegidos como Personaje del Año 2026. El presidente de la CAO, Klaus Frerking, destacó que el sector mantuvo la producción pese a los bloqueos",
-      "url": "https://eldeber.com.bo/pais/agro-cumplio-bolivia-productores-recibiran-patuju-bronce-deber_1797561780",
-      "published": "Fri, 18 Dec 2026 02:43:00 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Toman el Colegio de Abogados para exigir que se elija una nueva directiva",
-      "summary": "",
-      "url": "https://eldeber.com.bo/santa-cruz/toman-colegio-abogados-exigir-elija-nueva-directiva_1797560723",
-      "published": "Fri, 18 Dec 2026 02:25:23 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "\"Volvemos a tener superávit comercial\", reacciona el presidente Paz",
-      "summary": "El Instituto Boliviano de Comercio Exterior (IBCE) reportó que Bolivia volverá a cerrar una gestión con superávit comercial, que supera los $us 2.300 millones, después de tres años consecutivos de déficit",
-      "url": "https://eldeber.com.bo/economia/volvemos-tener-superavit-comercial-reacciona-presidente-paz_1797560598",
-      "published": "Fri, 18 Dec 2026 02:23:18 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Bolivia y Chile activan una agenda policial conjunta para combatir el narcotráfico y el crimen transnacional",
-      "summary": "Las autoridades señalaron que la alianza responde a los compromisos asumidos por los presidentes de ambos países, que establecieron la seguridad como una prioridad de sus relaciones bilaterales",
-      "url": "https://eldeber.com.bo/pais/bolivia-chile-activan-agenda-policial-conjunta-combatir-narcotrafico-crimen-transnacional_1797559757",
-      "published": "Fri, 18 Dec 2026 02:09:17 GMT"
     },
     {
       "category": "Bolivia",
