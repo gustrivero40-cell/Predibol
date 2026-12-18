@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T13:50:11.290469+00:00",
+  "updated": "2026-12-18T14:43:51.193443+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -98,38 +98,6 @@
       "published": "Thu, 17 Dec 2026 20:34:21 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Cara a cara",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/cara-cara_1797539542",
-      "published": "Thu, 17 Dec 2026 20:32:22 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Es imprescindible cambiar de Constitución",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/imprescindible-cambiar-constitucion_1797538948",
-      "published": "Thu, 17 Dec 2026 20:22:28 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "The Game Awards: vitrina de la ingeniería transmedia",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/the-game-awards-vitrina-ingenieria-transmedia_1797538802",
-      "published": "Thu, 17 Dec 2026 20:20:02 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "El sicariato",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/sicariato_1797538641",
-      "published": "Thu, 17 Dec 2026 20:17:21 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "El Congreso de EE.UU. anula el veto de Trump y deja en firme una ley para que se publiquen nuevos documentos sobre el caso Epstein",
@@ -224,6 +192,38 @@
       "summary": "El músico y activista escocés recibió una transfusión de sangre infectada en un hospital infantil cuando tenía 7 años.",
       "url": "https://www.bbc.com/mundo/articles/cky86z246d6go?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 14 Dec 2026 18:41:28 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "\"Vamos a tener nuestras propias reglas\": Santa Cruz de la Sierra se acerca a tener su Carta Orgánica",
+      "summary": "El Concejo Municipal de la capital cruceña prevé aprobar la próxima semana el documento que busca definir las reglas propias de la ciudad. Luego deberá pasar por el Tribunal Constitucional y un referéndum.",
+      "url": "https://eldeber.com.bo/santa-cruz/vamos-tener-nuestras-propias-reglas-santa-cruz-sierra-acerca-tener-carta-organica_1797604043",
+      "published": "Fri, 18 Dec 2026 14:27:48 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Blooming tiene vía libre para fichar y armar su plantel para 2027",
+      "summary": "La Academia cruceña dejó atrás las inhibiciones de la FIFA tras desembolsar más de 114 mil dólares. La dirigencia trabaja en la conformación del plantel y en la búsqueda de un nuevo entrenador.",
+      "url": "https://eldeber.com.bo/deportes/blooming-tiene-via-libre-fichar-armar-plantel-2027_1797603519",
+      "published": "Fri, 18 Dec 2026 14:18:39 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Nexocorp cierra el año con una nueva sucursal integral de Farmacorp y Amarket en Ventura Mall Sur",
+      "summary": "El nuevo espacio integra salud, bienestar y conveniencia, amplía su oferta con una nueva categoría de productos para el hogar y ofrece horarios extendidos de atención: la farmacia de 07:00 a 23:00 y el supermercado las 24 horas del día",
+      "url": "https://eldeber.com.bo/te-puede-interesar/nexocorp-cierra-ano-nueva-sucursal-integral-farmacorp-amarket-ventura-mall-sur_1797602685",
+      "published": "Fri, 18 Dec 2026 14:04:45 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Denuncias vecinales terminan con cinco rocolas clausuradas en el Distrito 7",
+      "summary": "La Alcaldía intervino siete establecimientos en la avenida 16 de Julio y cerró cinco por vender bebidas alcohólicas sin autorización municipal.",
+      "url": "https://eldeber.com.bo/santa-cruz/denuncias-vecinales-terminan-cinco-rocolas-clausuradas-distrito-7_1797601854",
+      "published": "Fri, 18 Dec 2026 13:52:19 GMT"
     },
     {
       "category": "Deportes",
