@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T21:58:07.813861+00:00",
+  "updated": "2026-12-19T22:31:15.478061+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -66,12 +66,28 @@
       "published": "Thu, 17 Dec 2026 10:39:50 GMT"
     },
     {
+      "category": "Deportes",
+      "source": "EL DEBER",
+      "title": "Patricio 'Pato' Rodríguez anticipa su salida y Batallini se despide de Bolívar",
+      "summary": "La Academia paceña comienza a registrar sus primeras salidas tras perder el título de la temporada. Ambos futbolistas anunciaron su alejamiento a través de sus redes sociales.",
+      "url": "https://eldeber.com.bo/deportes/patricio-pato-rodriguez-anticipa-salida-batallini-despide-bolivar_1797719148",
+      "published": "Sat, 19 Dec 2026 22:25:48 GMT"
+    },
+    {
       "category": "Bolivia",
       "source": "EL DEBER",
       "title": "Juez dispone la libertad de Carla Lorena Añez y queda aprehendido tras audiencia",
       "summary": "Al concluir la audiencia, agentes de la Fuerza Especial de Lucha Contra el Crimen (Felcc) aprehendieron al juez Álvaro Gutiérrez",
       "url": "https://eldeber.com.bo/santa-cruz/juez-dispone-libertad-carla-lorena-anez-queda-aprehendido-audiencia_1797717334",
       "published": "Sat, 19 Dec 2026 21:55:34 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Santa Cruz: 23 ambulancias tienen su habilitación vencida y la Gobernación registra 39 denuncias",
+      "summary": "El reporte del Sedes identifica 57 ambulancias registradas en ese departamento, de las cuales 31 tienen autorización vigente. Desde la Gobernación se informó que suspendieron vehículos que no cumplían las condiciones y se cerraron clínicas que no estaban habilitadas para atender emergencias.",
+      "url": "https://eldeber.com.bo/santa-cruz/santa-cruz-23-ambulancias-tienen-habilitacion-vencida-gobernacion-registra-39-denuncias_1797716595",
+      "published": "Sat, 19 Dec 2026 21:43:15 GMT"
     },
     {
       "category": "Bolivia",
@@ -228,14 +244,6 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Brigada cruceña busca impulsar la eliminación del Impuesto a las Grandes Fortunas hasta febrero",
-      "summary": "Inicialmente la eliminación del IGF estaba contemplada como una disposición transitoria dentro del proyecto de la Ley de Inversiones, pero se retiró.",
-      "url": "https://eldeber.com.bo/pais/brigada-crucena-busca-impulsar-eliminacion-impuesto-grandes-fortunas-febrero_1797695945",
-      "published": "Sat, 19 Dec 2026 15:59:05 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
       "title": "\"A los 12 años atrapé con mis manos una boa y ahora gente de todo Puerto Rico me pide ayuda para cazar serpientes\"",
       "summary": "Gongo tiene una afición peculiar: se ha convertido, extraoficialmente, en el cazador de serpientes de Puerto Rico",
       "url": "https://eldeber.com.bo/bbc/12-anos-atrape-manos-boa-ahora-gente-todo-puerto-rico-me-pide-ayuda-cazar-serpientes_1797688920",
@@ -248,14 +256,6 @@
       "summary": "De niño solitario y apasionado por la naturaleza a fenómeno en las redes, Gongo convirtió su pasión más insólita en una misión.",
       "url": "https://www.bbc.com/mundo/articles/cr742w1zjyw8o?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 19 Dec 2026 14:01:56 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "UNIVIDA S.A. amplía su agencia Santos Dumont con ambientes renovados y atención más personalizada",
-      "summary": "La aseguradora amplió al doble la superficie de su agencia en Santa Cruz, incorporó una sala privada para la atención de siniestros y habilitó nuevos ambientes para clientes y trabajadores",
-      "url": "https://eldeber.com.bo/te-puede-interesar/univida-s-amplia-agencia-santos-dumont-ambientes-renovados-atencion-personalizada_1797688885",
-      "published": "Sat, 19 Dec 2026 14:01:25 GMT"
     },
     {
       "category": "Bolivia",
