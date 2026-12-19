@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T01:53:14.400641+00:00",
+  "updated": "2026-12-19T02:40:58.849100+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -108,10 +108,34 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
+      "title": "\"Cuando muchos pensaron que nos íbamos a detener, nosotros encontramos razones para seguir\", esta y otras 7 frases durante la entrega del Patujú de Bronce",
+      "summary": "Klaus Ferking, presidente de la CAO y en representación del sector productivo, destacó en una de las líneas de su discurso que a pesar de haber sido un año difícil, los agricultores cumplieron con el país.",
+      "url": "https://eldeber.com.bo/santa-cruz/frases-sobresalientes-entrega-patuju-bronce_1797645968",
+      "published": "Sat, 19 Dec 2026 02:06:08 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "San Ignacio: tras el asesinato de un joven, alertan sobre amenazas a estudiantes",
+      "summary": "Una denuncia de pobladores advierte sobre presuntas amenazas dirigidas a estudiantes y el posible reclutamiento de jóvenes por organizaciones criminales en San Ignacio",
+      "url": "https://eldeber.com.bo/santa-cruz/san-ignacio-asesinato-joven-alertan-amenazas-estudiantes_1797645319",
+      "published": "Sat, 19 Dec 2026 01:55:19 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
       "title": "La cirugía: el tratamiento que más reducción de peso logra en pacientes con obesidad",
       "summary": "Los pacientes que tuvieron una intervención de bypass gástrico redujeron su peso corporal en un 31%; los que se sometieron una gastrectomía en manga un 25%, y los que tomaron el medicamento tirzepatida un 15%.",
       "url": "https://eldeber.com.bo/salud-y-bienestar/cirugia-tratamiento-reduccion-peso-logra-pacientes-obesidad_1797644848",
       "published": "Sat, 19 Dec 2026 01:49:30 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Segundo desembolso del FMI por $us 211 millones llegará a Bolivia la próxima semana",
+      "summary": "El presidente del BCB manifestó que estos fondos estarán destinados al fortalecimiento de las reservas internacionales y anticipó que su ingreso permitirá incrementar los activos externos",
+      "url": "https://eldeber.com.bo/economia/segundo-desembolso-fmi-us-211-millones-llegara-bolivia-proxima-semana_1797644452",
+      "published": "Sat, 19 Dec 2026 01:40:52 GMT"
     },
     {
       "category": "Bolivia",
@@ -152,6 +176,14 @@
       "summary": "Las penas determinadas por la justicia chilena son de entre 20 y 38 años de prisión para cada uno de los condenados.",
       "url": "https://www.bbc.com/mundo/articles/cxp808y98y8vo?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 19 Dec 2026 00:46:18 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Bajo la premisa de que \"el futuro no se construye con excusas\", los productores recibieron el galardón del Personaje del Año",
+      "summary": "La ceremonia que tuvo lugar en el Hotel Novotel reunió a autoridades y representantes del sector productivo.",
+      "url": "https://eldeber.com.bo/santa-cruz/tierra-no-espera-futuro-no-construye-excusas-frases-productores-personajes-ano_1797639915",
+      "published": "Sat, 19 Dec 2026 00:25:15 GMT"
     },
     {
       "category": "Mundo",
@@ -264,38 +296,6 @@
       "summary": "Samuel Durán, abogado del ex alcalde de Santa Cruz de la Sierra, informó a EL DEBER que su defendido continuará afrontando dos procesos por separado por el mismo delito de legitimación de ganancias ilícitas",
       "url": "https://eldeber.com.bo/santa-cruz/juez-deriva-otra-autoridad-pedido-unificar-dos-procesos-fernandez_1797632268",
       "published": "Fri, 18 Dec 2026 22:17:48 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Inter se reencuentra con el triunfo ante Lecce y mete presión en la Serie A",
-      "summary": "El equipo de Cristian Chivu se impuso por 1-5 como visitante y volvió al triunfo después de dos jornadas. Ahora se prepara para enfrentar al Lazio en la Supercopa de Italia.",
-      "url": "https://eldeber.com.bo/deportes/inter-reencuentra-triunfo-lecce-mete-presion-serie_1797632125",
-      "published": "Fri, 18 Dec 2026 22:15:25 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Bayern recupera su esencia y cierra el año con una victoria ante el Werder Bremen",
-      "summary": "El equipo de Vincent Kompany se impuso por 2-0 con goles de Luis Díaz y Dayot Upamecano. Pese a las numerosas bajas, volvió al triunfo después de una racha irregular en la Bundesliga.",
-      "url": "https://eldeber.com.bo/deportes/bayern-recupera-esencia-cierra-ano-victoria-werder-bremen_1797631893",
-      "published": "Fri, 18 Dec 2026 22:11:33 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "COMUNICADOS",
-      "summary": "",
-      "url": "https://eldeber.com.bo/comunicados/comunicados_1797631365",
-      "published": "Fri, 18 Dec 2026 22:04:44 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "COMUNICADOS",
-      "summary": "",
-      "url": "https://eldeber.com.bo/comunicados/comunicados_1797631104",
-      "published": "Fri, 18 Dec 2026 21:59:28 GMT"
     },
     {
       "category": "Bolivia",
