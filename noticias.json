@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T13:37:41.362289+00:00",
+  "updated": "2026-12-19T14:29:27.057011+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -8,14 +8,6 @@
       "summary": "Argentina entró oficialmente en recesión técnica en el segundo trimestre de 2026, según los datos oficiales divulgados este miércoles. ¿Qué está pasando con la economía del país y cuál es la perspectiva para 2027?",
       "url": "https://www.bbc.com/mundo/articles/cmy49x9py384o?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 16 Dec 2026 19:52:10 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "\"Un chico de 14 años mató a mi hija en su escuela y fue absuelto. Ahora lucho por conseguir justicia\"",
-      "summary": "Aapple Wong, la madre de la adolescente asesinada, ha demandado al niño, a sus padres, a los funcionarios escolares y al gobierno malasio.",
-      "url": "https://www.bbc.com/mundo/articles/cqgm3020y14do?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 16 Dec 2026 17:32:16 GMT"
     },
     {
       "category": "Mundo",
@@ -72,6 +64,38 @@
       "summary": "Julieta recibió un trasplante de ambos pulmones que le ha salvado la vida. Los órganos procedían de otra bebé que falleció a los tres días de nacer y que es considerada la donante más joven del mundo.",
       "url": "https://www.bbc.com/mundo/articles/cmkg5548dg5eo?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 17 Dec 2026 10:39:50 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "\"A los 12 años atrapé con mis manos una boa y ahora gente de todo Puerto Rico me pide ayuda para cazar serpientes\"",
+      "summary": "De niño solitario y apasionado por la naturaleza a fenómeno en las redes, Gongo convirtió su pasión más insólita en una misión.",
+      "url": "https://www.bbc.com/mundo/articles/cr742w1zjyw8o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 19 Dec 2026 14:01:56 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Gobierno destaca la captura de 46 cabecillas del crimen organizado y respalda auditar instituciones",
+      "summary": "El vocero presidencial señaló que la captura de los principales integrantes de organizaciones criminales plantea nuevos desafíos ya que cuando pierden a sus líderes, los mandos medios y bajos pueden entrar en disputas internas e incrementar la violencia.",
+      "url": "https://eldeber.com.bo/pais/gobierno-destaca-captura-46-cabecillas-crimen-organizado-respalda-auditar-instituciones_1797688014",
+      "published": "Sat, 19 Dec 2026 13:46:54 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Blooming planifica su pretemporada y alista una renovación del plantel para 2027",
+      "summary": "La Academia cruceña busca comenzar cuanto antes su preparación para el próximo campeonato, previsto para finales de enero. Fabricio Franzhek, secretario general del club, anticipó cambios importantes en el equipo tras una temporada en la que terminó décimo y sin clasificación internacional.",
+      "url": "https://eldeber.com.bo/deportes/blooming-planifica-pretemporada-alista-renovacion-plantel-2027_1797687985",
+      "published": "Sat, 19 Dec 2026 13:46:25 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "BoomPark crece y amplía su segundo nivel: más grande, más emocionante y para toda la familia",
+      "summary": "La nueva propuesta cuenta con dos grandes áreas pensadas para todas las edades: Área Kids, para niños menores de 7 años, con juegos y actividades acordes a su edad, donde pueden explorar y disfrutar con seguridad; y un Área General para niños desde los 8 años, jóvenes y adultos que quieran saltar, jugar y compartir experiencias llenas de energía",
+      "url": "https://eldeber.com.bo/te-puede-interesar/boompark-crece-amplia-segundo-nivel-grande-emocionante-toda-familiaboompark-crece-amplia-segundo-nivel-grande-emocionante-toda-familia_1797687809",
+      "published": "Sat, 19 Dec 2026 13:44:33 GMT"
     },
     {
       "category": "Deportes",
@@ -264,30 +288,6 @@
       "summary": "Una denuncia de pobladores advierte sobre presuntas amenazas dirigidas a estudiantes y el posible reclutamiento de jóvenes por organizaciones criminales en San Ignacio",
       "url": "https://eldeber.com.bo/santa-cruz/san-ignacio-asesinato-joven-alertan-amenazas-estudiantes_1797645319",
       "published": "Sat, 19 Dec 2026 01:55:19 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "La cirugía: el tratamiento que más reducción de peso logra en pacientes con obesidad",
-      "summary": "Los pacientes que tuvieron una intervención de bypass gástrico redujeron su peso corporal en un 31%; los que se sometieron una gastrectomía en manga un 25%, y los que tomaron el medicamento tirzepatida un 15%.",
-      "url": "https://eldeber.com.bo/salud-y-bienestar/cirugia-tratamiento-reduccion-peso-logra-pacientes-obesidad_1797644848",
-      "published": "Sat, 19 Dec 2026 01:49:30 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Segundo desembolso del FMI por $us 211 millones llegará a Bolivia la próxima semana",
-      "summary": "El presidente del BCB manifestó que estos fondos estarán destinados al fortalecimiento de las reservas internacionales y anticipó que su ingreso permitirá incrementar los activos externos",
-      "url": "https://eldeber.com.bo/economia/segundo-desembolso-fmi-us-211-millones-llegara-bolivia-proxima-semana_1797644452",
-      "published": "Sat, 19 Dec 2026 01:40:52 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Hijo mayor de Maradona llega a Argentina para asistir a lectura del veredicto del juicio",
-      "summary": "Tras dos meses de deliberación, el Tribunal Oral en lo Criminal (TOC) N.º 7 de San Isidro, Buenos Aires, dará a conocer el veredicto sobre seis acusados por la muerte de Maradona.",
-      "url": "https://eldeber.com.bo/mundo/hijo-mayor-maradona-llega-argentina-asistir-lectura-veredicto-juicio_1797644111",
-      "published": "Sat, 19 Dec 2026 01:35:11 GMT"
     },
     {
       "category": "Mundo",
