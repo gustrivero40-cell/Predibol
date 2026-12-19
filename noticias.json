@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T09:35:13.406831+00:00",
+  "updated": "2026-12-19T10:29:45.307902+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -40,14 +40,6 @@
       "summary": "De él depende buena parte de la vida de Antártida: sostiene una cadena alimentaria esencial y desempeña un papel clave en el equilibrio del planeta.",
       "url": "https://www.bbc.com/mundo/articles/cmn0dg9jxk86o?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 15 Dec 2026 12:22:51 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "El Congreso de EE.UU. anula el veto de Trump y deja en firme una ley para que se publiquen nuevos documentos sobre el caso Epstein",
-      "summary": "El proyecto de ley se habría convertido en legislación, obligando al gobierno de Trump a divulgar más archivos relacionados con el fallecido delincuente sexual.",
-      "url": "https://www.bbc.com/mundo/articles/cmwy99n3lw49o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 17 Dec 2026 19:29:06 GMT"
     },
     {
       "category": "Mundo",
@@ -96,6 +88,14 @@
       "summary": "En el centro del conflicto se encuentra una cuestión que ha dividido al país durante mucho tiempo: el arsenal de Hezbolá y la cuestión de quién tiene derecho a poseer armas.",
       "url": "https://www.bbc.com/mundo/articles/crq5vn5qlpjvo?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 17 Dec 2026 04:20:45 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "\"Es casi como una obsesión\": julmust, el refresco navideño sueco que rivaliza con Coca-Cola",
+      "summary": "Solo tres personas conocen su receta secreta, pero casi toda la nación la consume. ¿Qué hace del julmust un elemento indispensable de la Navidad sueca?",
+      "url": "https://www.bbc.com/mundo/articles/c6lyw041y30zo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 19 Dec 2026 10:04:50 GMT"
     },
     {
       "category": "Mundo",
@@ -204,7 +204,7 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "Condenan a prisión a 7 bomberos y funcionarios forestales por los incendios que dejaron más de 130 muertos en Chile en 2024",
+      "title": "Sentencian a prisión a 7 bomberos y funcionarios forestales por los incendios que dejaron más de 130 muertos en Chile en 2024",
       "summary": "Las penas determinadas por la justicia chilena son de entre 20 y 38 años de prisión para cada uno de los condenados.",
       "url": "https://www.bbc.com/mundo/articles/cxp808y98y8vo?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 19 Dec 2026 00:46:18 GMT"
@@ -290,14 +290,6 @@
       "published": "Fri, 18 Dec 2026 22:52:15 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Alcaldía propone actividades gratuitas para aprovechar en familia por las fiestas de fin de año",
-      "summary": "Las actividades se concentrarán este fin de semana con proyecciones en pantalla gigante, música, danza y color.",
-      "url": "https://eldeber.com.bo/santa-cruz/alcaldia-propone-actividades-gratuitas-aprovechar-familia-fiestas-fin-ano_1797633692",
-      "published": "Fri, 18 Dec 2026 22:41:32 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "\"Un joven mimado y narcisista\": condenan a Luigi Mangione a más de 35 años de prisión por el asesinato del director de UnitedHealthcare",
@@ -328,6 +320,14 @@
       "summary": "Polly Weitzman apareció en un video de 1971 que hace unos días se volvió viral por las respuestas que ella y Vivienne Cole dieron sobre la igualdad de género.",
       "url": "https://www.bbc.com/mundo/articles/cm4gng91zd5po?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 18 Dec 2026 20:30:30 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Cara a cara",
+      "summary": "El trepidante ritmo para aprobar leyes acarrea imprecisiones que no pasan desapercibidas. En la Ley de Inversiones perdura el Impuesto a las Grandes Fortunas, algo que es catalogado como desincentivo para los entendidos",
+      "url": "https://eldeber.com.bo/opinion/cara-cara_1797624131",
+      "published": "Fri, 18 Dec 2026 20:02:11 GMT"
     },
     {
       "category": "Bolivia",
