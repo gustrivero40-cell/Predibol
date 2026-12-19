@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T12:46:24.815201+00:00",
+  "updated": "2026-12-19T13:37:41.362289+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -72,6 +72,22 @@
       "summary": "Julieta recibió un trasplante de ambos pulmones que le ha salvado la vida. Los órganos procedían de otra bebé que falleció a los tres días de nacer y que es considerada la donante más joven del mundo.",
       "url": "https://www.bbc.com/mundo/articles/cmkg5548dg5eo?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 17 Dec 2026 10:39:50 GMT"
+    },
+    {
+      "category": "Deportes",
+      "source": "EL DEBER",
+      "title": "San José de Chiquitos conquista su hexacampeonato y la 18.ª corona en el Campeonato Chiquitano de Básquet",
+      "summary": "Con esta consagración, el conjunto josesano ratifica su hegemonía regional y cierra la 39.ª edición del torneo, reafirmando su condición de referente histórico del básquet chiquitano.",
+      "url": "https://eldeber.com.bo/deportes/san-jose-chiquitos-conquista-hexacampeonato-18-corona-campeonato-chiquitano-basquet_1797687010",
+      "published": "Sat, 19 Dec 2026 13:30:10 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Brasileños del PCC liberados por una jueza “marcaban” a sus víctimas antes de eliminarlas",
+      "summary": "En sus celulares hallaron fotografías de personas marcadas como objetivos de asesinato. La fiscal que los imputó denunció amenazas de muerte. Este sábado, a las 9:00, será la audiencia cautelar de la jueza Carla Lorena Áñez, quien les dio libertad.",
+      "url": "https://eldeber.com.bo/santa-cruz/brasilenos-pcc-liberados-jueza-marcaban-victimas-antes-eliminarlas_1797685326",
+      "published": "Sat, 19 Dec 2026 13:02:06 GMT"
     },
     {
       "category": "Mundo",
@@ -274,30 +290,6 @@
       "published": "Sat, 19 Dec 2026 01:35:11 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "BCB reforzará campaña en mercados y transporte para garantizar la aceptación de billetes de la serie B",
-      "summary": "El titular del BCB exhortó a las comerciantes y gremialistas a aceptar los billetes de la serie B y confiar en su validez, ante las dudas que persisten en algunos sectores por el temor a tener dificultades para utilizarlos o cambiarlos en las entidades financieras.",
-      "url": "https://eldeber.com.bo/economia/bcb-reforzara-campana-mercados-transporte-garantizar-aceptacion-billetes-serie-b_1797642426",
-      "published": "Sat, 19 Dec 2026 01:07:06 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Condenan a prisión a 7 bomberos y funcionarios forestales por los incendios que dejaron más de 130 muertos en Chile",
-      "summary": "Un tribunal chileno condenó este viernes a siete exbomberos y funcionarios forestales a entre 20 y 38 años de prisión por provocar incendios masivos que causaron la muerte de 138 personas en febrero de 2024.",
-      "url": "https://eldeber.com.bo/bbc/condenan-prision-7-bomberos-funcionarios-forestales-incendios-dejaron-130-muertos-chile-2024_1797642192",
-      "published": "Sat, 19 Dec 2026 01:03:12 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Audiencia de jueza Áñez será este sábado y la Fiscalía pedirá su detención en Palmasola",
-      "summary": "La audiencia cautelar fue fijada para este sábado a las 09:00 en el Palacio de Justicia de Santa Cruz. La Fiscalía Anticorrupción sostiene que existen declaraciones testificales e indicios que respaldan la imputación por prevaricato e incumplimiento de deberes",
-      "url": "https://eldeber.com.bo/santa-cruz/audiencia-jueza-anez-sera-este-sabado-fiscalia-pedira-detencion-palmasola_1797641214",
-      "published": "Sat, 19 Dec 2026 00:46:54 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "Sentencian a prisión a 7 bomberos y funcionarios forestales por los incendios que dejaron más de 130 muertos en Chile en 2024",
@@ -384,6 +376,14 @@
       "summary": "En una nueva serie de televisión titulada \"Timberlake\", el actor y estrella del pop afirma que los abusos tuvieron lugar en una guardería bautista.",
       "url": "https://www.bbc.com/mundo/articles/cjn505rkd7gvo?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 18 Dec 2026 15:11:23 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Nexocorp cierra el año con una nueva sucursal integral de Farmacorp y Amarket en Ventura Mall Sur",
+      "summary": "El nuevo espacio integra salud, bienestar y conveniencia, amplía su oferta con una nueva categoría de productos para el hogar y ofrece horarios extendidos de atención: la farmacia de 07:00 a 23:00 y el supermercado las 24 horas del día",
+      "url": "https://eldeber.com.bo/te-puede-interesar/nexocorp-cierra-ano-nueva-sucursal-integral-farmacorp-amarket-ventura-mall-sur_1797602685",
+      "published": "Fri, 18 Dec 2026 14:04:45 GMT"
     },
     {
       "category": "Mundo",
