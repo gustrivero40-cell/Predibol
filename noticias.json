@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T23:53:55.110260+00:00",
+  "updated": "2026-12-20T00:46:17.573926+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -64,6 +64,22 @@
       "summary": "Julieta recibió un trasplante de ambos pulmones que le ha salvado la vida. Los órganos procedían de otra bebé que falleció a los tres días de nacer y que es considerada la donante más joven del mundo.",
       "url": "https://www.bbc.com/mundo/articles/cmkg5548dg5eo?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 17 Dec 2026 10:39:50 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "\"Un enjambre de horrores cotidianos\": esta pulsera con IA escuchó mis conversaciones privadas durante semanas",
+      "summary": "Mira a tu alrededor. ¿Alguien lleva puesto un Apple Watch? Podrían estar grabándote. Los dispositivos con inteligencia artificial que siempre están escuchando se están extendiendo, y no estamos preparados para las consecuencias.",
+      "url": "https://www.bbc.com/mundo/articles/cwg7l7k9x73mo?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 20 Dec 2026 00:42:12 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Crecida del río Mamoré pone en riesgo la carretera San Ignacio de Moxos-Puerto Varador",
+      "summary": "La ABC movilizó maquinaria pesada para contener el avance del agua y proteger la plataforma vial en el sector de Villa Isora, en Beni. Los trabajos de emergencia buscan evitar daños en la carretera y mantener la circulación.",
+      "url": "https://eldeber.com.bo/pais/crecida-rio-mamore-pone-riesgo-carretera-san-ignacio-moxos-puerto-varador_1797726022",
+      "published": "Sun, 20 Dec 2026 00:20:22 GMT"
     },
     {
       "category": "Bolivia",
@@ -266,14 +282,6 @@
       "published": "Sat, 19 Dec 2026 14:01:56 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Cómo fueron aniquilados los selk'nam de Tierra del Fuego (y la lucha de sus descendientes para que Chile reconociera que todavía existen)",
-      "summary": "Los lobos marinos nadan junto al ferri mientras cruzamos el mar hacia un paraje azotado por el viento, de arbustos en tonos verde apagado y ámbar, donde enormes lagos reflejan como espejos las nubes en la inmensidad del cielo.",
-      "url": "https://eldeber.com.bo/bbc/fueron-aniquilados-selk-nam-tierra-fuego-lucha-descendientes-chile-reconociera-todavia-existen_1797682084",
-      "published": "Sat, 19 Dec 2026 12:08:04 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "Cómo fueron aniquilados los selk'nam de Tierra del Fuego (y la lucha de sus descendientes para que Chile reconociera que todavía existen)",
@@ -432,14 +440,6 @@
       "summary": "Los legisladores estadounidenses buscan ordenar la publicación de más archivos relacionados con Epstein, el fallecido delincuente sexual convicto.",
       "url": "https://www.bbc.com/mundo/articles/c6jd770yndrmo?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 18 Dec 2026 03:02:34 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "4 consejos de expertos para protegerte del \"apocalipsis de hackeos\" impulsado por la IA",
-      "summary": "Gracias a la IA, los sistemas que han permitido que nuestro mundo funcione sin grandes sobresaltos durante décadas están empezando a resquebrajarse. Te ofrecemos 4 consejos prácticos para que estés preparado.",
-      "url": "https://www.bbc.com/mundo/articles/c6wy0lpxyl9jo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 11 Dec 2026 10:35:52 GMT"
     }
   ]
 }
