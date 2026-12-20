@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T12:49:37.704912+00:00",
+  "updated": "2026-12-20T13:50:17.208619+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -60,10 +60,50 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
+      "title": "Explosión en un restaurante del centro de Oruro deja al menos dos heridos",
+      "summary": "De forma preliminar, se conoce que el estallido ocurrió aproximadamente a las 07:45 y habría sido causado por una garrafa de gas",
+      "url": "https://eldeber.com.bo/pais/explosion-restaurante-centro-oruro-deja-menos-dos-heridos_1797773944",
+      "published": "Sun, 20 Dec 2026 13:39:04 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "River conquistó el Trofeo de Campeones con una goleada ante Belgrano",
+      "summary": "El equipo dirigido por Leonardo Ponzio sumó su tercera corona en este certamen y cerró el 2026 con dos títulos en apenas una semana.",
+      "url": "https://eldeber.com.bo/deportes/river-conquisto-trofeo-campeones-goleada-belgrano_1797772445",
+      "published": "Sun, 20 Dec 2026 13:14:05 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "ABB y Deportivo Mineros ponen punto final a la temporada 2026",
+      "summary": "El equipo paceño llega con una ventaja de tres goles tras imponerse por 4-1 en la ida. La revancha se jugará desde las 15:00 en Villa Ingenio y definirá al último integrante de la División Profesional 2027.",
+      "url": "https://eldeber.com.bo/deportes/abb-deportivo-mineros-ponen-punto-final-temporada-2026_1797771928",
+      "published": "Sun, 20 Dec 2026 13:05:28 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Monseñor Leigue espera una Navidad de esperanza \"y un nuevo año mejor que este que se nos va\"",
+      "summary": "La Iglesia celebra el cuarto domingo de Adviento y alista la celebración de Navidad en un ambiente de fe y esperanza. El arzobispo de Santa Cruz enfatizó en el sentido familiar de la festividad",
+      "url": "https://eldeber.com.bo/santa-cruz/monsenor-leigue-espera-navidad-esperanza-nuevo-ano-mejor-este-nos-va_1797771245",
+      "published": "Sun, 20 Dec 2026 12:54:05 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
       "title": "Cancillería activa gestiones ante la RAE para defender el origen boliviano de la Diablada",
       "summary": "La RAE modificó la definición de la danza y ahora la presenta como típica de Bolivia, Chile y Perú. La versión que reconocía el origen boliviano de la diablada estuvo vigente por más de 30 años.",
       "url": "https://eldeber.com.bo/cultura-y-entretenimiento/cancilleria-activa-gestiones-rae-defender-origen-boliviano-diablada_1797769944",
       "published": "Sun, 20 Dec 2026 12:32:24 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Cómo la desaparición de Agatha Christie se volvió el mayor misterio de la escritora británica",
+      "summary": "La desaparición de la novelista dominó los titulares en diciembre de 1926. El diario The Daily News publicó fotografías alteradas para mostrar cómo podría verse disfrazada.",
+      "url": "https://eldeber.com.bo/bbc/desaparicion-agatha-christie-volvio-mayor-misterio-escritora-britanica_1797768648",
+      "published": "Sun, 20 Dec 2026 12:10:48 GMT"
     },
     {
       "category": "Mundo",
@@ -258,14 +298,6 @@
       "published": "Sat, 19 Dec 2026 23:22:45 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Ximena Rincón: “¿Cuánto tiempo hemos perdido por peleas que no aportan  a nuestros países?”",
-      "summary": "En su primera visita a Santa Cruz, Rincón explicó que Bolivia y Chile aún deben definir el plan interconexión eléctrica acordado en octubre. Espera mostrar avances en abril de 2027, cuando Paz visite a Kast en Chile",
-      "url": "https://eldeber.com.bo/pais/ximena-rincon-cuanto-tiempo-hemos-perdido-peleas-no-aportan-nuestros-paises_1797721838",
-      "published": "Sat, 19 Dec 2026 23:10:38 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "Rumania acusa a Rusia de atacar tres buques de carga en aguas territoriales de ese país miembro de la OTAN",
@@ -276,42 +308,10 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "El cactus más grande de Bolivia podría estar en el Valle Central de Tarija",
-      "summary": "El primer informe de su existencia data de 2001, pero no fue hasta 2016 que fue incluido en una publicación con fotografías. Carece de descendencia hasta ahora debido a que necesita la polinización de otro espécimen y hay uno a 5 kilómetros",
-      "url": "https://eldeber.com.bo/pais/cactus-grande-bolivia-podria-estar-valle-central-tarija_1797719639",
-      "published": "Sat, 19 Dec 2026 22:33:59 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Compras de medicamentos nacionales caen al 7,9% y la industria alerta crisis en 2027",
-      "summary": "Varios medicamentos que se fabrican en el país fueron adquiridos de proveedores de India por la Central de Abastecimiento de Salud (CEASS) en 2025 y 2026. La CIFABOL advierte que esta tendencia debilita a la producción de la industria nacional",
-      "url": "https://eldeber.com.bo/economia/compras-medicamentos-nacionales-caen-7-9-industria-alerta-crisis-2027_1797718894",
-      "published": "Sat, 19 Dec 2026 22:21:34 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "La apertura de Bolivia a los mercados",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/apertura-bolivia-mercados_1797711011",
-      "published": "Sat, 19 Dec 2026 20:10:11 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Cara a cara",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/cara-cara_1797710892",
-      "published": "Sat, 19 Dec 2026 20:08:12 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "¿Quién protege a los jueces de las presiones del poder?",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/quien-protege-jueces-presiones-poder_1797710685",
-      "published": "Sat, 19 Dec 2026 20:04:45 GMT"
+      "title": "Roxana del Río: “El verdadero sentido de la Navidad es mantenernos unidos”",
+      "summary": "Roxana del Río revela cómo se viven las fiestas en su hogar, recuerda los momentos más especiales de 2026 y comparte sus deseos para el nuevo año.",
+      "url": "https://eldeber.com.bo/sociales/roxana-rio-verdadero-sentido-navidad-mantenernos-unidos_1797718346",
+      "published": "Sat, 19 Dec 2026 22:12:26 GMT"
     },
     {
       "category": "Mundo",
