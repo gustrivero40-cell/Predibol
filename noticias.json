@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T15:46:12.876679+00:00",
+  "updated": "2026-12-21T16:44:38.125334+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -16,14 +16,6 @@
       "summary": "Los comentarios de Jack Clark fueron recibidos con escepticismo por otros expertos en inteligencia artificial.",
       "url": "https://www.bbc.com/mundo/articles/ck7v2p8d02y0o?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 15 Dec 2026 23:15:48 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "Por qué el kril antártico es una de las criaturas más importantes del planeta (aunque mucha gente nunca ha oído hablar de él)",
-      "summary": "De él depende buena parte de la vida de Antártida: sostiene una cadena alimentaria esencial y desempeña un papel clave en el equilibrio del planeta.",
-      "url": "https://www.bbc.com/mundo/articles/cmn0dg9jxk86o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 15 Dec 2026 12:22:51 GMT"
     },
     {
       "category": "Mundo",
@@ -136,6 +128,62 @@
       "summary": "Las penas determinadas por la justicia chilena son de entre 20 y 38 años de prisión para cada uno de los condenados.",
       "url": "https://www.bbc.com/mundo/articles/cxp808y98y8vo?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 19 Dec 2026 00:46:18 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "\"Con mafias no podemos ser viables\": Paz respalda acciones del Ministerio Público",
+      "summary": "El presidente felicitó a José Armando Urioste por asumir la conducción del Ministerio Público y aseguró que el Ejecutivo y la Policía acompañarán las acciones contra las estructuras criminales, en medio de la polémica por la aprehensión del juez Álvaro Gutiérrez.",
+      "url": "https://eldeber.com.bo/tarija/mafias-no-podemos-ser-viables-paz-respalda-acciones-ministerio-publico_1797870627",
+      "published": "Mon, 21 Dec 2026 16:30:27 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Exconcejal aprehendido sería el jefe de las sucursales del PCC en Bolivia",
+      "summary": "El investigado fue capturado en su domicilio donde se halló municiones de muy alto calibre, según confirmó la Fiscalía. El aprehendido era concejal suplente en San Matías",
+      "url": "https://eldeber.com.bo/santa-cruz/exconcejal-aprehendido-seria-jefe-sucursales-pcc-bolivia_1797870020",
+      "published": "Mon, 21 Dec 2026 16:20:20 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Guabirá apuesta fuerte para pelear los primeros puestos en 2027",
+      "summary": "El equipo azucarero ya sumó más de diez refuerzos y apunta a ser protagonista en la próxima temporada. La dirigencia tiene como objetivo pelear por el título y avanzar lo más lejos posible en la Copa Sudamericana.",
+      "url": "https://eldeber.com.bo/deportes/guabira-apuesta-fuerte-pelear-primeros-puestos-2027_1797869902",
+      "published": "Mon, 21 Dec 2026 16:18:22 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "La carrera que libran Amazon y Walmart en EE.UU. por ser los más rápidos en enviar productos a casa",
+      "summary": "En un momento del año donde la inmediatez es requerida, dos empresas ofrecen la rápidez de envíos como uno de sus principales valores.",
+      "url": "https://www.bbc.com/mundo/articles/c3y00r85n49lo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 21 Dec 2026 16:12:56 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Esto es lo que se sabe del centro para niños con autismo que se construirá en Santa Cruz",
+      "summary": "El centro brindará atención especializada a niños con condiciones del neurodesarrollo de hasta 14 años. El gobernador 'JP' Velasco presentó el proyecto como un “regalo para Santa Cruz” y su anuncio despertó gran expectativa en la población.",
+      "url": "https://eldeber.com.bo/santa-cruz/esto-sabe-centro-ninos-autismo-construira-santa-cruz_1797869473",
+      "published": "Mon, 21 Dec 2026 16:11:13 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Sectores productivos exigen participar en la reglamentación de la Ley de Inversiones",
+      "summary": "La Cámara Nacional de Industrias (CNI) sostuvo que el decreto reglamentario debe ser preciso y no dejar espacio a susceptibilidades a los inversionistas extranjeros y nacionales",
+      "url": "https://eldeber.com.bo/economia/sectores-productivos-exigen-participar-reglamentacion-ley-inversiones_1797868291",
+      "published": "Mon, 21 Dec 2026 15:51:31 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Las empresas estatales concentran el 35,5% del gasto de la Administración Pública",
+      "summary": "El proyecto del PGE 2027 contempla Bs 90.156 millones en gastos para las empresas públicas. Aunque una parte importante de sus recursos proviene de ingresos propios, el sector arrastra deudas, pérdidas y problemas de gestión que mantienen abierto el debate sobre el costo de sostener estas compañías con recursos públicos.",
+      "url": "https://eldeber.com.bo/economia/empresas-estatales-concentran-35-5-gasto-administracion-publica_1797868081",
+      "published": "Mon, 21 Dec 2026 15:48:01 GMT"
     },
     {
       "category": "Bolivia",
@@ -292,26 +340,10 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Arbitraje 2026: falencias en la previsión",
-      "summary": "Juan Carlos Lugones, asesor de la Conmebol, hace un diagnóstico del trabajo de los jueces en el año que se va. Concluye  que la primera responsabilidad es de la Comisión de Árbitros",
-      "url": "https://eldeber.com.bo/deportes/arbitraje-2026-falencias-prevision_1797857002",
-      "published": "Mon, 21 Dec 2026 12:43:22 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Candidato a alcalde de Reyes fallece en un accidente vehicular y otras tres personas resultan heridas",
-      "summary": "La tragedia se registró la noche del domingo, a 10 minutos de la zona urbana de Reyes. El accidente dejó como saldo un fallecido y tres heridos",
-      "url": "https://eldeber.com.bo/beni/candidato-alcalde-reyes-fallece-accidente-vehicular-otras-tres-personas-resultan-heridas_1797856504",
-      "published": "Mon, 21 Dec 2026 12:35:04 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Gobierno pide al Órgano Judicial evaluar la actuación de los jueces en el caso Gutiérrez",
-      "summary": "El vocero presidencial sostuvo que los mecanismos internos de la Justicia deben determinar si los administradores judiciales actuaron correctamente. También pidió a fiscales y jueces acompañar la lucha contra las estructuras criminales.",
-      "url": "https://eldeber.com.bo/pais/gobierno-pide-organo-judicial-evaluar-actuacion-jueces-caso-gutierrez_1797856408",
-      "published": "Mon, 21 Dec 2026 12:33:28 GMT"
+      "title": "14 de las mejores imágenes de 2026",
+      "summary": "Desde el operativo para sacar a Nicolás Maduro de Venezuela por parte de tropas de EE.UU. en enero hasta la victoria demócrata en las elecciones de medio término, pasando por un Mundial de fútbol, el planeta ha estado sacudido por decenas de hechos que los fotógrafos no han parado de documentar.",
+      "url": "https://eldeber.com.bo/bbc/14-mejores-imagenes-2026_1797855821",
+      "published": "Mon, 21 Dec 2026 12:23:41 GMT"
     },
     {
       "category": "Mundo",
@@ -322,25 +354,9 @@
       "published": "Mon, 21 Dec 2026 12:23:37 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Suecia cierra su embajada en Bolivia, pero busca mantener la cooperación hasta 2027",
-      "summary": "La representación sueca funcionará desde Lima, mientras tanto, Bolivia como Suecia expresaron su voluntad de continuar proyectos ambientales, comerciales y energéticos.",
-      "url": "https://eldeber.com.bo/pais/suecia-cierra-embajada-bolivia-busca-mantener-cooperacion-2027_1797853529",
-      "published": "Mon, 21 Dec 2026 11:46:06 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "La familia que lleva usando el mismo árbol Navidad por 116 años",
-      "summary": "El Titanic todavía estaba en construcción cuando su familia lo compró en Jenners, una famosa tienda por departamento en Edimburgo, la capital escocesa.",
-      "url": "https://eldeber.com.bo/bbc/familia-lleva-usando-mismo-arbol-navidad-116-anos_1797851758",
-      "published": "Mon, 21 Dec 2026 11:15:58 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "La familia que lleva usando el mismo árbol Navidad por 116 años",
+      "title": "La familia que usa el mismo árbol Navidad desde hace 116 años",
       "summary": "Un árbol, que con pequeñas reparaciones, ha sobrevivido más de un siglo en la misma familia.",
       "url": "https://www.bbc.com/mundo/articles/ckge3ex970dpo?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 21 Dec 2026 11:15:53 GMT"
@@ -354,28 +370,12 @@
       "published": "Mon, 21 Dec 2026 10:26:30 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Por qué los influencers recomiendan viajar a Burkina Faso, uno de los países más pobres y peligrosos de África (y qué es lo que no cuentan)",
-      "summary": "En YouTube se acumulan ya horas de videos grabados en las calles de Uagadugú por Afam, Mena y otros creadores de contenido que aseguran estar gratamente sorprendidos por lo que encuentran.",
-      "url": "https://eldeber.com.bo/bbc/influencers-recomiendan-viajar-burkina-faso-uno-paises-pobres-peligrosos-africa-no-cuentan_1797828478",
-      "published": "Mon, 21 Dec 2026 04:47:58 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "Por qué los influencers recomiendan viajar a Burkina Faso, uno de los países más pobres y peligrosos de África (y qué es lo que no cuentan)",
       "summary": "A pesar de las advertencias sobre los riesgos de viajar a Burkina Faso, el país ha despertado el interés de creadores de contenido de todo el mundo.",
       "url": "https://www.bbc.com/mundo/articles/cwzr5remp11ko?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 21 Dec 2026 04:47:53 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Migración certifica frecuentes viajes al exterior de jueza Carla Lorena Áñez",
-      "summary": "A requerimiento de Fiscalía se certificó que registra viajes a Colombia, Panamá, Perú, Brasil y Argentina. Revelan que su exesposo tiene antecedentes por narcotráfico. La jueza estuvo casada con el hermano de John Wilson Díaz, preso en Paraguay vinculado al asesinato del fiscal Pecci",
-      "url": "https://eldeber.com.bo/santa-cruz/migracion-certifica-frecuentes-viajes-exterior-jueza-carla-lorena-anez_1797820809",
-      "published": "Mon, 21 Dec 2026 02:40:09 GMT"
     },
     {
       "category": "Mundo",
