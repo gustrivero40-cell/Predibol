@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T11:44:11.144179+00:00",
+  "updated": "2026-12-21T12:54:29.179288+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -28,14 +28,6 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "Por qué la población de EE.UU. creció al ritmo más bajo registrado en la historia del país",
-      "summary": "Los nuevos datos de la Oficina del Censo de Estados Unidos abarcan un período en el cual el presidente Donald Trump ejecutó una campaña contra la migración.",
-      "url": "https://www.bbc.com/mundo/articles/c31744ppr581o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 17 Dec 2026 19:06:23 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
       "title": "Qué es el Tercer Comando Puro, la banda \"narcopentecostal\" que usa la bandera de Israel como insignia y gana fuerza en Brasil",
       "summary": "Los servicios de inteligencia brasileños consideran al TCP la tercera organización criminal más poderosa del país y advierten que su influencia se ha expandido en los últimos años.",
       "url": "https://www.bbc.com/mundo/articles/crz6q220yx50o?at_medium=RSS&at_campaign=rss",
@@ -52,34 +44,10 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Autoridades vallegrandinas viajan a China para concretar acuerdos en favor del sector productivo de la región",
-      "summary": "La delegación visitó centros de producción, plantas de tratamiento frutícola y hortalizas. Se concretaron acuerdos para la importación de maquinaria.",
-      "url": "https://eldeber.com.bo/santa-cruz/autoridades-vallegrandinas-viajan-china-concretar-acuerdos-favor-sector-productivo-region_1797810907",
-      "published": "Sun, 20 Dec 2026 23:55:07 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
       "title": "La inmoralidad de la Ley 348",
       "summary": "",
       "url": "https://eldeber.com.bo/opinion/inmoralidad-ley-348_1797809434",
       "published": "Sun, 20 Dec 2026 23:30:34 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Detienen a exconcejal de San Matías por presuntos vínculos con sicariato y crimen organizado",
-      "summary": "El comandante departamental de la Policía, coronel Edson Fernández, informó que el hombre fue conducido hasta la capital cruceña por razones de seguridad a la espera de su audiencia de medidas cautelares",
-      "url": "https://eldeber.com.bo/santa-cruz/detienen-exconcejal-san-matias-presuntos-vinculos-sicariato-crimen-organizado_1797808027",
-      "published": "Sun, 20 Dec 2026 23:07:07 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Tras un año de búsqueda, apareció en Bolivia la joven argentina que era buscada por sus padres",
-      "summary": "La joven fue encontrada tras presentarse voluntariamente en una estación policial. Había anunciado que se iría a conocer el mundo. Su familia la buscaba desde Córdoba",
-      "url": "https://eldeber.com.bo/pais/ano-busqueda-aparecio-bolivia-joven-argentina-era-buscada-padres_1797806183",
-      "published": "Sun, 20 Dec 2026 22:36:23 GMT"
     },
     {
       "category": "Bolivia",
@@ -136,14 +104,6 @@
       "summary": "",
       "url": "https://eldeber.com.bo/opinion/descubrimiento-tierras-raras-minerales-criticos-tarija_1797803732",
       "published": "Sun, 20 Dec 2026 21:55:32 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Potosí:  Policía despliega operativo de control en carreteras tras robo de más de Bs 2 millones en la 'boda del año'",
-      "summary": "La víctima denunció que delincuentes violentaron su domicilio y sustrajeron el dinero cuando no se encontraba nadie en el lugar.",
-      "url": "https://eldeber.com.bo/pais/potosi-policia-activa-plan-z-robo-bs-2-millones-boda-ano_1797803203",
-      "published": "Sun, 20 Dec 2026 21:46:43 GMT"
     },
     {
       "category": "Mundo",
@@ -250,6 +210,54 @@
       "published": "Sat, 19 Dec 2026 00:46:18 GMT"
     },
     {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Arbitraje 2026 falencias en la previsión",
+      "summary": "Juan Carlos Lugones, asesor de la Conmebol, hace un diagnóstico del trabajo de los jueces en el año que se va. Concluye  que la primera responsabilidad es de la Comisión de Árbitros",
+      "url": "https://eldeber.com.bo/deportes/arbitraje-2026-falencias-prevision_1797857002",
+      "published": "Mon, 21 Dec 2026 12:43:22 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Candidato a alcalde de Reyes fallece en un accidente vehicular y otras tres personas resultan heridas",
+      "summary": "La tragedia se registró la noche del domingo, a 10 minutos de la zona urbana de Reyes. El accidente dejó como saldo un fallecido y tres heridos",
+      "url": "https://eldeber.com.bo/beni/candidato-alcalde-reyes-fallece-accidente-vehicular-otras-tres-personas-resultan-heridas_1797856504",
+      "published": "Mon, 21 Dec 2026 12:35:04 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Gobierno pide al Órgano Judicial evaluar la actuación de los jueces en el caso Gutiérrez",
+      "summary": "El vocero presidencial sostuvo que los mecanismos internos de la Justicia deben determinar si los administradores judiciales actuaron correctamente. También pidió a fiscales y jueces acompañar la lucha contra las estructuras criminales.",
+      "url": "https://eldeber.com.bo/pais/gobierno-pide-organo-judicial-evaluar-actuacion-jueces-caso-gutierrez_1797856408",
+      "published": "Mon, 21 Dec 2026 12:33:28 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "14 de las mejores imágenes de 2026",
+      "summary": "Desde Gaza hasta la Luna, este 2026 ha sido un año intenso que también nos ha dejado imagenes inovidables.",
+      "url": "https://www.bbc.com/mundo/articles/cw8dvdj3vld1o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 21 Dec 2026 12:23:37 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Suecia cierra su embajada en Bolivia, pero busca mantener la cooperación hasta 2027",
+      "summary": "La representación sueca funcionará desde Lima, mientras tanto, Bolivia como Suecia expresaron su voluntad de continuar proyectos ambientales, comerciales y energéticos.",
+      "url": "https://eldeber.com.bo/pais/suecia-cierra-embajada-bolivia-busca-mantener-cooperacion-2027_1797853529",
+      "published": "Mon, 21 Dec 2026 11:46:06 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "La familia que lleva usando el mismo árbol Navidad por 116 años",
+      "summary": "El Titanic todavía estaba en construcción cuando su familia lo compró en Jenners, una famosa tienda por departamento en Edimburgo, la capital escocesa.",
+      "url": "https://eldeber.com.bo/bbc/familia-lleva-usando-mismo-arbol-navidad-116-anos_1797851758",
+      "published": "Mon, 21 Dec 2026 11:15:58 GMT"
+    },
+    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "La familia que lleva usando el mismo árbol Navidad por 116 años",
@@ -264,6 +272,14 @@
       "summary": "El asesino George Gordon fue descubierto haciéndose pasar por un asistente social de Delia McInerney, su víctima",
       "url": "https://www.bbc.com/mundo/articles/c84gnndy6v5qo?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 21 Dec 2026 10:26:30 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Por qué los influencers recomiendan viajar a Burkina Faso, uno de los países más pobres y peligrosos de África (y qué es lo que no cuentan)",
+      "summary": "En YouTube se acumulan ya horas de videos grabados en las calles de Uagadugú por Afam, Mena y otros creadores de contenido que aseguran estar gratamente sorprendidos por lo que encuentran.",
+      "url": "https://eldeber.com.bo/bbc/influencers-recomiendan-viajar-burkina-faso-uno-paises-pobres-peligrosos-africa-no-cuentan_1797828478",
+      "published": "Mon, 21 Dec 2026 04:47:58 GMT"
     },
     {
       "category": "Mundo",
@@ -348,14 +364,6 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Paola Aguirre comparte el festejo navideño con niños de Pedro Lorenzo y Cotoca",
-      "summary": "La vicegobernadora, Paola Aguirre, promovió el festejo navideño en dos encuentros con niños tanto en Pedro Lorenzo como en la comunidad Los Tajibos (Cotoca). Las  sonrisas de los infantes y las madres de familia marcaron la jornada.",
-      "url": "https://eldeber.com.bo/santa-cruz/paola-aguirre-comparte-festejo-navideno-ninos-pedro-lorenzo-cotoca_1797813273",
-      "published": "Mon, 21 Dec 2026 00:34:33 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
       "title": "Fabiane Moreno deja Chaplin para dedicarse  a su marca personal",
       "summary": "Fabiane Moreno habla de su salida de Chaplin, los sacrificios que implicó combinar el teatro con sus estudios y su relación con Corona",
       "url": "https://eldeber.com.bo/sociales/fabiane-moreno-deja-chaplin-dedicarse-marca-personal_1797813214",
@@ -368,14 +376,6 @@
       "summary": "La iniciativa busca darle un significado especial a la corona, convirtiéndola en un símbolo de compromiso con la promoción cultural, la labor social y la preservación de las raíces cruceñas",
       "url": "https://eldeber.com.bo/sociales/solidaridad-prioridades-geronima-vaca-reina-crucenidad-2026_1797812581",
       "published": "Mon, 21 Dec 2026 00:23:01 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "El calor se vuelve protagonista en la semana de Navidad",
-      "summary": "Luis Alberto Alpire proyecta un ascenso de temperaturas hasta el 25 de diciembre y anticipa lluvias para el fin de semana",
-      "url": "https://eldeber.com.bo/santa-cruz/calor-vuelve-protagonista-semana-navidad_1797811702",
-      "published": "Mon, 21 Dec 2026 00:08:22 GMT"
     },
     {
       "category": "Mundo",
