@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T09:54:47.093299+00:00",
+  "updated": "2026-12-21T10:49:59.971891+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -40,14 +40,6 @@
       "summary": "Los servicios de inteligencia brasileños consideran al TCP la tercera organización criminal más poderosa del país y advierten que su influencia se ha expandido en los últimos años.",
       "url": "https://www.bbc.com/mundo/articles/crz6q220yx50o?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 17 Dec 2026 13:16:27 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "Cuánto se parece la estrategia de máxima presión de Trump sobre Cuba con la que aplicó en Venezuela (y qué puede ser diferente)",
-      "summary": "Washington repite ante La Habana varios pasos que dio antes de capturar al presidente venezolano Nicolás Maduro. ¿Lanzará también una operación militar en la isla?",
-      "url": "https://www.bbc.com/mundo/articles/cqdr18rvx8veo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 17 Dec 2026 12:15:28 GMT"
     },
     {
       "category": "Mundo",
@@ -96,14 +88,6 @@
       "summary": "",
       "url": "https://eldeber.com.bo/opinion/deuda-social-no-puede-esperar_1797805092",
       "published": "Sun, 20 Dec 2026 22:18:12 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Justicia dispone prisión preventiva para siete aprehendidos vinculados al rescate frustrado de Junior Trindade",
-      "summary": "El juez dispuso 180 días de detención preventiva en diversos penales del país. Se trata de seis ciudadanos brasileños y una mujer boliviana",
-      "url": "https://eldeber.com.bo/santa-cruz/justicia-dispone-prision-preventiva-siete-aprehendidos-vinculados-rescate-frustrado-junior-trindade_1797804852",
-      "published": "Sun, 20 Dec 2026 22:14:12 GMT"
     },
     {
       "category": "Bolivia",
@@ -276,6 +260,14 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
+      "title": "Cómo una funcionaria de servicios sociales consiguió revelar el asesinato de una mujer y encontrar al culpable",
+      "summary": "El asesino George Gordon fue descubierto haciéndose pasar por un asistente social de Delia McInerney, su víctima",
+      "url": "https://www.bbc.com/mundo/articles/c84gnndy6v5qo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 21 Dec 2026 10:26:30 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
       "title": "Por qué los influencers recomiendan viajar a Burkina Faso, uno de los países más pobres y peligrosos de África (y qué es lo que no cuentan)",
       "summary": "A pesar de las advertencias sobre los riesgos de viajar a Burkina Faso, el país ha despertado el interés de creadores de contenido de todo el mundo.",
       "url": "https://www.bbc.com/mundo/articles/cwzr5remp11ko?at_medium=RSS&at_campaign=rss",
@@ -288,6 +280,14 @@
       "summary": "El juez Álvaro Gutiérrez comparecerá este lunes en una audiencia de medidas cautelares mientras que su defensa califica este proceso de \"irrisorio\".",
       "url": "https://eldeber.com.bo/santa-cruz/imputan-tres-delitos-juez-libero-lorena-anez-piden-detencion-preventiva-180-dias_1797822583",
       "published": "Mon, 21 Dec 2026 03:09:43 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Migración certifica frecuentes viajes al exterior de jueza Carla Lorena Áñez",
+      "summary": "A requerimiento de Fiscalía se certificó que registra viajes a Colombia, Panamá, Perú, Brasil y Argentina. Revelan que su exesposo tiene antecedentes por narcotráfico. La jueza estuvo casada con el hermano de John Wilson Diaz, preso en Paraguay vinculado al asesinato del fiscal Pecci",
+      "url": "https://eldeber.com.bo/santa-cruz/migracion-certifica-frecuentes-viajes-exterior-jueza-carla-lorena-anez_1797820809",
+      "published": "Mon, 21 Dec 2026 02:40:09 GMT"
     },
     {
       "category": "Bolivia",
