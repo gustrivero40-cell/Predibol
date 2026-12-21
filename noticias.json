@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T20:37:52.309175+00:00",
+  "updated": "2026-12-21T21:37:44.594985+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -108,10 +108,74 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
+      "title": "Camacho afirma que el sector público pagó el aguinaldo y advierte sanciones a empresas incumplidas",
+      "summary": "El ministro de Trabajo señaló que las instituciones públicas cumplieron con el beneficio, mientras que los empleadores del sector privado que no pagaron hasta el 20 de diciembre deberán cancelar el doble. Pidió a los trabajadores afectados presentar sus denuncias.",
+      "url": "https://eldeber.com.bo/economia/camacho-afirma-sector-publico-pago-aguinaldo-advierte-sanciones-empresas-incumplidas_1797886609",
+      "published": "Mon, 21 Dec 2026 20:56:49 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "El excepcional mosaico de grandes dimensiones hallado en la escuela en la que Aristóteles enseñó a Alejandro Magno",
+      "summary": "Una excavación en el Gimnasio Real de Mieza, cerca de la localidad de Naousa, sacó a la luz un elaborado diseño en el suelo compuesto por miles de pequeñas piedras, informó el lunes el Ministerio de Cultura de Grecia.",
+      "url": "https://www.bbc.com/mundo/articles/cmrrrlg7n4x0o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 21 Dec 2026 20:43:02 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Yango conecta a las familias bolivianas en Navidad y revela cómo se mueve el país durante las fiestas",
+      "summary": "La compañía sorprendió a tres de sus conductores en Santa Cruz, La Paz y Cochabamba con Papá Noel como pasajero. La iniciativa refleja cómo los viajes conectan a miles de familias y generan oportunidades durante las fiestas",
+      "url": "https://eldeber.com.bo/te-puede-interesar/yango-conecta-familias-bolivianas-navidad-revela-mueve-pais-fiestas_1797885737",
+      "published": "Mon, 21 Dec 2026 20:42:17 GMT"
+    },
+    {
+      "category": "Deportes",
+      "source": "EL DEBER",
+      "title": "La Copa Santa Cruz está de vuelta",
+      "summary": "El torneo se volverá a disputar con equipos de la ACF. Los clubes de la División Profesional fueron invitados por la organización",
+      "url": "https://eldeber.com.bo/deportes/copa-santa-cruz-esta-vuelta_1797885641",
+      "published": "Mon, 21 Dec 2026 20:40:42 GMT"
+    },
+    {
+      "category": "Deportes",
+      "source": "EL DEBER",
+      "title": "Limberg Gutiérrez, el ‘Bomba’ que dejó su huella a puro gol",
+      "summary": "Sus remates se caracterizaban por una potencia capaz de deformar las redes. Fuera de la cancha recibió otro golpe al saber que Blooming le debía el 35% de su transferencia a Bolívar",
+      "url": "https://eldeber.com.bo/deportes/limberg-gutierrez-bomba-dejo-huella-puro-gol_1797885383",
+      "published": "Mon, 21 Dec 2026 20:37:05 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "¡Es oficial! El prediario y el bono de vacunación corren por cuenta del gobierno nacional",
+      "summary": "El Ejecutivo nacional promulgó este lunes, la Ley 1807 de Trasferencia Excepcional de Recursos a los Gobiernos Autónomos Departamentales",
+      "url": "https://eldeber.com.bo/pais/oficial-prediario-bono-vacunacion-corren-cuenta-gobierno-nacional_1797885175",
+      "published": "Mon, 21 Dec 2026 20:32:55 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "La nutrición, una pieza clave en la preparación de los futbolistas profesionales",
+      "summary": "En la búsqueda de la excelencia deportiva no se debe pasar por alto la necesidad de la alimentación equilibrada, que permite potenciar cualidades como la resistencia física",
+      "url": "https://eldeber.com.bo/deportes/nutricion-pieza-clave-preparacion-futbolistas-profesionales_1797885125",
+      "published": "Mon, 21 Dec 2026 20:32:06 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
       "title": "La FIFA sanciona por manipulación de partidos al club colombiano Boyacá Chicó",
       "summary": "La FIFA sancionó al club colombiano Boyacá Chicó con la pérdida de 24 puntos en la temporada 2027, repartidos entre los torneos Apertura y Clausura, por infringir las normas contra la manipulación de partidos, y le impuso una multa de 50.000 dólares.",
       "url": "https://eldeber.com.bo/deportes/fifa-sanciona-manipulacion-partidos-club-colombiano-boyaca-chico_1797884589",
-      "published": "Mon, 21 Dec 2026 20:23:09 GMT"
+      "published": "Mon, 21 Dec 2026 20:30:56 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Habilitan paseos gratuitos en los barquitos del parque El Arenal",
+      "summary": "La iniciativa busca que los escolares aprovechen este espacio recreativo durante sus vacaciones. Los paseos gratuitos se realizarán todos los días de 9:00 a 11:00 de la mañana.",
+      "url": "https://eldeber.com.bo/santa-cruz/habilitan-paseos-gratuitos-barquitos-parque-arenal_1797884652",
+      "published": "Mon, 21 Dec 2026 20:24:12 GMT"
     },
     {
       "category": "Bolivia",
@@ -268,14 +332,6 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Joaquín Monasterio toma las riendas de Real Tomayapo",
-      "summary": "El entrenador volverá a dirigir tras su salida de Guabirá en marzo y asumirá el desafío de llevar al equipo tarijeño a los primeros puestos. Claudio Chacior y Rodrigo Figueroa lo acompañarán en el cuerpo técnico.",
-      "url": "https://eldeber.com.bo/deportes/joaquin-monasterio-toma-riendas-real-tomayapo_1797871508",
-      "published": "Mon, 21 Dec 2026 16:45:08 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
       "title": "Paz apuesta a la presa Villa Esperanza para ampliar la producción agrícola en Tarija",
       "summary": "El presidente afirmó que el proyecto demandará una inversión de Bs 81 millones y permitirá garantizar agua para la producción y generar empleo en San Lorenzo. Comparó su impacto potencial con el de la represa San Jacinto en el Valle Central.",
       "url": "https://eldeber.com.bo/tarija/paz-apuesta-presa-villa-esperanza-ampliar-produccion-agricola-tarija_1797871446",
@@ -284,26 +340,10 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "\"Con mafias no podemos ser viables\": Paz respalda acciones del Ministerio Público",
-      "summary": "El presidente felicitó a José Armando Urioste por asumir la conducción del Ministerio Público y aseguró que el Ejecutivo y la Policía acompañarán las acciones contra las estructuras criminales, en medio de la polémica por la aprehensión del juez Álvaro Gutiérrez.",
-      "url": "https://eldeber.com.bo/tarija/mafias-no-podemos-ser-viables-paz-respalda-acciones-ministerio-publico_1797870627",
-      "published": "Mon, 21 Dec 2026 16:30:27 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Exconcejal aprehendido sería el jefe de las sucursales del PCC en Bolivia",
-      "summary": "El investigado fue capturado en su domicilio donde se halló municiones de muy alto calibre, según confirmó la Fiscalía. El aprehendido era concejal suplente en San Matías",
-      "url": "https://eldeber.com.bo/santa-cruz/exconcejal-aprehendido-seria-jefe-sucursales-pcc-bolivia_1797870020",
-      "published": "Mon, 21 Dec 2026 16:20:20 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Guabirá apuesta fuerte para pelear los primeros puestos en 2027",
-      "summary": "El equipo azucarero ya sumó más de diez refuerzos y apunta a ser protagonista en la próxima temporada. La dirigencia tiene como objetivo pelear por el título y avanzar lo más lejos posible en la Copa Sudamericana.",
-      "url": "https://eldeber.com.bo/deportes/guabira-apuesta-fuerte-pelear-primeros-puestos-2027_1797869902",
-      "published": "Mon, 21 Dec 2026 16:18:22 GMT"
+      "title": "PGE 2027: si la Asamblea no lo aprueba en 60 días, el proyecto del Gobierno se dará por aprobado",
+      "summary": "La Constitución establece que el Presupuesto General del Estado debe ser considerado por el Legislativo dentro de ese plazo. Diputados devolvió el documento a comisión y el receso parlamentario abrió una nueva interrogante: qué ocurre si el trámite no concluye antes de que venza el término constitucional",
+      "url": "https://eldeber.com.bo/economia/pge-2027-si-asamblea-no-aprueba-60-dias-proyecto-gobierno-dara-aprobado_1797870132",
+      "published": "Mon, 21 Dec 2026 16:22:12 GMT"
     },
     {
       "category": "Mundo",
@@ -314,44 +354,12 @@
       "published": "Mon, 21 Dec 2026 16:12:56 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Esto es lo que se sabe del centro para niños con autismo que se construirá en Santa Cruz",
-      "summary": "El centro brindará atención especializada a niños con condiciones del neurodesarrollo de hasta 14 años. El gobernador 'JP' Velasco presentó el proyecto como un “regalo para Santa Cruz” y su anuncio despertó gran expectativa en la población.",
-      "url": "https://eldeber.com.bo/santa-cruz/esto-sabe-centro-ninos-autismo-construira-santa-cruz_1797869473",
-      "published": "Mon, 21 Dec 2026 16:11:13 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Sectores productivos exigen participar en la reglamentación de la Ley de Inversiones",
-      "summary": "La Cámara Nacional de Industrias (CNI) sostuvo que el decreto reglamentario debe ser preciso y no dejar espacio a susceptibilidades a los inversionistas extranjeros y nacionales",
-      "url": "https://eldeber.com.bo/economia/sectores-productivos-exigen-participar-reglamentacion-ley-inversiones_1797868291",
-      "published": "Mon, 21 Dec 2026 15:51:31 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Las empresas estatales concentran el 35,5% del gasto de la Administración Pública",
-      "summary": "El proyecto del PGE 2027 contempla Bs 90.156 millones en gastos para las empresas públicas. Aunque una parte importante de sus recursos proviene de ingresos propios, el sector arrastra deudas, pérdidas y problemas de gestión que mantienen abierto el debate sobre el costo de sostener estas compañías con recursos públicos.",
-      "url": "https://eldeber.com.bo/economia/empresas-estatales-concentran-35-5-gasto-administracion-publica_1797868081",
-      "published": "Mon, 21 Dec 2026 15:48:01 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "Construyeron un imperio de fianzas para migrantes valorado en US$200 millones y ahora enfrentan graves acusaciones de abuso sexual",
       "summary": "Cinco jóvenes han denunciado haber sufrido agresiones sexuales por parte de los antiguos propietarios de una importante empresa de servicios migratorios de EE.UU.",
       "url": "https://www.bbc.com/mundo/articles/cmkgkeg37v9eo?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 21 Dec 2026 12:59:37 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "14 de las mejores imágenes de 2026",
-      "summary": "Desde el operativo para sacar a Nicolás Maduro de Venezuela por parte de tropas de EE.UU. en enero hasta la victoria demócrata en las elecciones de medio término, pasando por un Mundial de fútbol, el planeta ha estado sacudido por decenas de hechos que los fotógrafos no han parado de documentar.",
-      "url": "https://eldeber.com.bo/bbc/14-mejores-imagenes-2026_1797855821",
-      "published": "Mon, 21 Dec 2026 12:23:41 GMT"
     },
     {
       "category": "Mundo",
@@ -432,14 +440,6 @@
       "summary": "Empresas dedican amplios recursos para difundir información falsa sobre las pastillas anticonceptivas en EE.UU. y Reino Unido.",
       "url": "https://www.bbc.com/mundo/articles/cqpv9744nygdo?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 18 Dec 2026 10:38:52 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "Por qué hay empresas chinas que están pagando a jóvenes africanos para que jueguen a videojuegos",
-      "summary": "En China, los fanáticos del videojuego Delta Force pagan a jóvenes africanos para que disputen las partes aburridas del juego.",
-      "url": "https://www.bbc.com/mundo/articles/cmn0ddr3kr22o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 18 Dec 2026 04:56:48 GMT"
     }
   ]
 }
