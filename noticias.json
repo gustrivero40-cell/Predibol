@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T02:32:30.717786+00:00",
+  "updated": "2026-12-21T03:53:05.627480+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -210,14 +210,6 @@
       "published": "Sun, 20 Dec 2026 16:24:42 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Timothée Chalamet pide \"medidas de seguridad\" en la IA: \"No queremos morir todos\"",
-      "summary": "Las palabras del actor tienen lugar después de que el pasado septiembre el investigador Jacob Coxon dejara su puesto en Anthropic y acusara a esta empresa y a OpenAI  de embarcarse en una carrera hacia una IA superinteligente con capacidad incluso para acabar con la humanidad",
-      "url": "https://eldeber.com.bo/mundo/timothee-chalamet-pide-medidas-seguridad-ia-no-queremos-morir-todos_1797783771",
-      "published": "Sun, 20 Dec 2026 16:22:51 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "JP Morgan, el magnate que encerró toda una noche a los banqueros más poderosos de Nueva York para salvar a Wall Street",
@@ -328,6 +320,14 @@
       "summary": "Las penas determinadas por la justicia chilena son de entre 20 y 38 años de prisión para cada uno de los condenados.",
       "url": "https://www.bbc.com/mundo/articles/cxp808y98y8vo?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 19 Dec 2026 00:46:18 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Imputan por tres delitos a juez que liberó a Lorena Áñez y piden su detención preventiva por 180 días",
+      "summary": "El juez Álvaro Gutiérrez comparecerá este lunes en una audiencia de medidas cautelares mientras que su defensa califica este proceso de \"irrisorio\".",
+      "url": "https://eldeber.com.bo/santa-cruz/imputan-tres-delitos-juez-libero-lorena-anez-piden-detencion-preventiva-180-dias_1797822583",
+      "published": "Mon, 21 Dec 2026 03:09:43 GMT"
     },
     {
       "category": "Bolivia",
