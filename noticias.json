@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T01:17:55.323863+00:00",
+  "updated": "2026-12-21T02:32:30.717786+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -218,22 +218,6 @@
       "published": "Sun, 20 Dec 2026 16:22:51 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Caso asalto a Clínica: inicia la audiencia cautelar contra 8 detenidos",
-      "summary": "Seis ciudadanos brasileños y dos bolivianos definirán su situación jurídica en la audiencia cautelar. Fueron aprehendidos en un operativo del viernes. Están acusados de organización criminal, tráfico de armas y atentado",
-      "url": "https://eldeber.com.bo/santa-cruz/caso-asalto-clinica-esta-tarde-sera-audiencia-cautelar-8-detenidos_1797776132",
-      "published": "Sun, 20 Dec 2026 14:15:32 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "JP Morgan, el magnate que encerró toda una noche a los banqueros más poderosos de Nueva York para salvar a Wall Street",
-      "summary": "Morgan los hizo entrar a todos en su biblioteca y les dijo que encontraran una solución, mientras él se retiraba a su despacho privado",
-      "url": "https://eldeber.com.bo/bbc/jp-morgan-magnate-encerro-toda-noche-banqueros-poderosos-nueva-york-salvar-wall-street_1797775454",
-      "published": "Sun, 20 Dec 2026 14:04:14 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "JP Morgan, el magnate que encerró toda una noche a los banqueros más poderosos de Nueva York para salvar a Wall Street",
@@ -344,6 +328,22 @@
       "summary": "Las penas determinadas por la justicia chilena son de entre 20 y 38 años de prisión para cada uno de los condenados.",
       "url": "https://www.bbc.com/mundo/articles/cxp808y98y8vo?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 19 Dec 2026 00:46:18 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Fiscal General afirma que la independencia judicial no debe proteger “al juez corrupto”",
+      "summary": "El mensaje del Ministerio Público que dirige José Armando Urioste se da ante la ola de críticas hacia las actuaciones por las recientes aprehensiones de jueces en Santa Cruz",
+      "url": "https://eldeber.com.bo/santa-cruz/fiscal-general-afirma-independencia-judicial-no-debe-proteger-juez-corrupto_1797818475",
+      "published": "Mon, 21 Dec 2026 02:01:15 GMT"
+    },
+    {
+      "category": "Deportes",
+      "source": "EL DEBER",
+      "title": "Carlos Tevez se despide del fútbol en una noche colmada de estrellas",
+      "summary": "Carlos Tevez oficializó este domingo su despedida del fútbol en un colmado de figuras internacionales encabezadas por Lionel Messi, el exportero italiano Gianluigi Buffon y el exinternacional Sergio 'Kun' Agüero ante una multitud que colmo las gradas del estadio 'La Bombonera' de Buenos Aires.",
+      "url": "https://eldeber.com.bo/deportes/carlos-tevez-despide-futbol-noche-colmada-estrellas_1797818471",
+      "published": "Mon, 21 Dec 2026 02:01:11 GMT"
     },
     {
       "category": "Bolivia",
