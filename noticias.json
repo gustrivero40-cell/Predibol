@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T12:54:29.179288+00:00",
+  "updated": "2026-12-21T13:57:59.591117+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -74,38 +74,6 @@
       "published": "Sun, 20 Dec 2026 22:08:58 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Bolivia, las cifras que desnudan la crisis",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/bolivia-cifras-desnudan-crisis_1797804401",
-      "published": "Sun, 20 Dec 2026 22:06:41 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "La Constitución económica (1)",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/constitucion-economica-1_1797804182",
-      "published": "Sun, 20 Dec 2026 22:03:02 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "¿Del discurso federalista al centralismo vía reforma constitucional?",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/discurso-federalista-centralismo-via-reforma-constitucional_1797804014",
-      "published": "Sun, 20 Dec 2026 22:00:14 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Descubrimiento de tierras raras y minerales críticos en Tarija",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/descubrimiento-tierras-raras-minerales-criticos-tarija_1797803732",
-      "published": "Sun, 20 Dec 2026 21:55:32 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "JP Morgan, el magnate que encerró toda una noche a los banqueros más poderosos de Nueva York para salvar a Wall Street",
@@ -164,14 +132,6 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "Rumania acusa a Rusia de atacar tres buques de carga en aguas territoriales de ese país miembro de la OTAN",
-      "summary": "En Europa ha crecido la preocupación por las medidas rusas contra los países que apoyan a Ucrania.",
-      "url": "https://www.bbc.com/mundo/articles/c6pw4wezp1zjo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 19 Dec 2026 22:57:37 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
       "title": "\"A los 12 años atrapé con mis manos una boa y ahora gente de todo Puerto Rico me pide ayuda para cazar serpientes\"",
       "summary": "De niño solitario y apasionado por la naturaleza a fenómeno en las redes, Gongo convirtió su pasión más insólita en una misión.",
       "url": "https://www.bbc.com/mundo/articles/cr742w1zjyw8o?at_medium=RSS&at_campaign=rss",
@@ -212,7 +172,79 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Arbitraje 2026 falencias en la previsión",
+      "title": "Árbitros bajo presión: agresiones y reclamos que marcaron el cierre de 2026",
+      "summary": "Los jueces de los partidos suelen llevarse golpes y agresiones porque se les atribuye parte de la responsabilidad del fracaso de los equipos de fútbol en los finales de temporada",
+      "url": "https://eldeber.com.bo/deportes/arbitros-presion-agresiones-reclamos-marcaron-cierre-2026_1797860963",
+      "published": "Mon, 21 Dec 2026 13:49:36 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Santa Cruz soportará hasta 41°C de sensación térmica; las lluvias llegarán el fin de semana",
+      "summary": "El pronóstico del clima advierte sobre temperaturas elevadas hasta el viernes 25 y un cambio de vientos hacia el sur durante el sábado. La Chiquitania será la zona donde se sentirá más el calor.",
+      "url": "https://eldeber.com.bo/santa-cruz/santa-cruz-soportara-41-c-sensacion-termica-lluvias-llegaran-fin-semana_1797860916",
+      "published": "Mon, 21 Dec 2026 13:48:36 GMT"
+    },
+    {
+      "category": "Deportes",
+      "source": "EL DEBER",
+      "title": "Blooming conquista la Liga Nacional Sub-15 y ratifica su poderío en inferiores",
+      "summary": "La academia cruceña se impuso por 1-0 a Always Ready en la final disputada en Sucre. Carlos Andrés Ulloa anotó el tanto decisivo para darle al equipo celeste el título de la primera edición del torneo nacional de la categoría, organizado por la FBF.",
+      "url": "https://eldeber.com.bo/deportes/blooming-conquista-liga-nacional-sub-15-ratifica-poderio-inferiores_1797858104",
+      "published": "Mon, 21 Dec 2026 13:01:44 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Gastón Silva, el refuerzo mundialista de Guabirá que despierta expectativa entre sus hinchas",
+      "summary": "El zaguero uruguayo, que disputó el Mundial de Rusia 2018 y viene de jugar en Progreso, se sumará al equipo azucarero para la temporada 2027. Su llegada generó numerosas reacciones en redes sociales.",
+      "url": "https://eldeber.com.bo/deportes/gaston-silva-refuerzo-mundialista-guabira-despierta-expectativa-hinchas_1797858058",
+      "published": "Mon, 21 Dec 2026 13:00:58 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Cámaras ocultas captan a los ladrones en la casa de los novios de la \"boda del año\" en Potosí",
+      "summary": "La pareja de recién casados denunció el robo de más de 2 millones de bolivianos. Según la denuncia, el hecho se produjo cuando los novios celebraban su boda",
+      "url": "https://eldeber.com.bo/potosi/camaras-ocultas-captan-ladrones-casa-novios-boda-ano-potosi_1797857986",
+      "published": "Mon, 21 Dec 2026 12:59:46 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Construyeron un imperio de fianzas para migrantes valorado en US$200 millones y ahora enfrentan graves acusaciones de abuso sexual",
+      "summary": "Cinco jóvenes han denunciado haber sufrido agresiones sexuales por parte de los antiguos propietarios de una importante empresa de servicios migratorios de EE.UU.",
+      "url": "https://www.bbc.com/mundo/articles/cmkgkeg37v9eo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 21 Dec 2026 12:59:37 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Florentín estuvo en carpeta de Blooming, aunque sus exigencias complicaron todo",
+      "summary": "Un sector de la dirigencia celeste veía con buenos ojos la posibilidad de contratar al entrenador paraguayo, que viene de dirigir a Oriente Petrolero. Sin embargo, sus pretensiones económicas y las condiciones planteadas para firmar habrían complicado las negociaciones.",
+      "url": "https://eldeber.com.bo/deportes/florentin-estuvo-carpeta-blooming-aunque-exigencias-complicaron-todo_1797857951",
+      "published": "Mon, 21 Dec 2026 12:59:11 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Con Díaz en la delantera, Blooming espera definir a su nuevo DT este lunes",
+      "summary": "El entrenador argentino Cristian Díaz es el principal candidato para asumir las riendas del primer plantel celeste. Las negociaciones están avanzadas y la dirigencia espera cerrar los últimos detalles para oficializar su contratación durante esta jornada.",
+      "url": "https://eldeber.com.bo/deportes/diaz-delantera-blooming-espera-definir-nuevo-dt-este-lunes_1797857610",
+      "published": "Mon, 21 Dec 2026 12:53:30 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Detectan un sublinaje de Covid-19 en dos departamentos de Bolivia: ¿qué se sabe?",
+      "summary": "El Ministerio de Salud confirmó un caso en Santa Cruz y otro en Chuquisaca. El sublinaje desciende de Ómicron y, según la OMS, representa un riesgo adicional bajo para la salud pública.",
+      "url": "https://eldeber.com.bo/pais/detectan-sublinaje-covid-19-dos-departamentos-bolivia-sabe_1797857373",
+      "published": "Mon, 21 Dec 2026 12:49:33 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Arbitraje 2026: falencias en la previsión",
       "summary": "Juan Carlos Lugones, asesor de la Conmebol, hace un diagnóstico del trabajo de los jueces en el año que se va. Concluye  que la primera responsabilidad es de la Comisión de Árbitros",
       "url": "https://eldeber.com.bo/deportes/arbitraje-2026-falencias-prevision_1797857002",
       "published": "Mon, 21 Dec 2026 12:43:22 GMT"
@@ -292,34 +324,10 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Imputan por tres delitos a juez que liberó a Lorena Áñez y piden su detención preventiva por 180 días",
-      "summary": "El juez Álvaro Gutiérrez comparecerá este lunes en una audiencia de medidas cautelares mientras que su defensa califica este proceso de \"irrisorio\".",
-      "url": "https://eldeber.com.bo/santa-cruz/imputan-tres-delitos-juez-libero-lorena-anez-piden-detencion-preventiva-180-dias_1797822583",
-      "published": "Mon, 21 Dec 2026 03:09:43 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
       "title": "Migración certifica frecuentes viajes al exterior de jueza Carla Lorena Áñez",
-      "summary": "A requerimiento de Fiscalía se certificó que registra viajes a Colombia, Panamá, Perú, Brasil y Argentina. Revelan que su exesposo tiene antecedentes por narcotráfico. La jueza estuvo casada con el hermano de John Wilson Diaz, preso en Paraguay vinculado al asesinato del fiscal Pecci",
+      "summary": "A requerimiento de Fiscalía se certificó que registra viajes a Colombia, Panamá, Perú, Brasil y Argentina. Revelan que su exesposo tiene antecedentes por narcotráfico. La jueza estuvo casada con el hermano de John Wilson Díaz, preso en Paraguay vinculado al asesinato del fiscal Pecci",
       "url": "https://eldeber.com.bo/santa-cruz/migracion-certifica-frecuentes-viajes-exterior-jueza-carla-lorena-anez_1797820809",
       "published": "Mon, 21 Dec 2026 02:40:09 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Fiscal General afirma que la independencia judicial no debe proteger “al juez corrupto”",
-      "summary": "El mensaje del Ministerio Público que dirige José Armando Urioste se da ante la ola de críticas hacia las actuaciones por las recientes aprehensiones de jueces en Santa Cruz",
-      "url": "https://eldeber.com.bo/santa-cruz/fiscal-general-afirma-independencia-judicial-no-debe-proteger-juez-corrupto_1797818475",
-      "published": "Mon, 21 Dec 2026 02:01:15 GMT"
-    },
-    {
-      "category": "Deportes",
-      "source": "EL DEBER",
-      "title": "Carlos Tevez se despide del fútbol en una noche colmada de estrellas",
-      "summary": "Carlos Tevez oficializó este domingo su despedida del fútbol en un colmado de figuras internacionales encabezadas por Lionel Messi, el exportero italiano Gianluigi Buffon y el exinternacional Sergio 'Kun' Agüero ante una multitud que colmo las gradas del estadio 'La Bombonera' de Buenos Aires.",
-      "url": "https://eldeber.com.bo/deportes/carlos-tevez-despide-futbol-noche-colmada-estrellas_1797818471",
-      "published": "Mon, 21 Dec 2026 02:01:11 GMT"
     },
     {
       "category": "Bolivia",
@@ -344,14 +352,6 @@
       "summary": "El incremento de instalaciones fotovoltaicas en hogares responde a la búsqueda de ahorro frente a la incertidumbre energética. Instaladoras reportan un aumento de proyectos y alistan inversiones en parques solares privados",
       "url": "https://eldeber.com.bo/economia/crece-demanda-paneles-solares-reducen-95-costo-electrico_1797815477",
       "published": "Mon, 21 Dec 2026 01:11:17 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Amplían la Inspección Técnica Vehicular en el país hasta febrero de 2027",
-      "summary": "Esta jornada se observó varias filas de motorizados donde conductores aguardaban su turno para realizar dicho trámite",
-      "url": "https://eldeber.com.bo/pais/amplian-inspeccion-tecnica-vehicular-pais-febrero-2027_1797814371",
-      "published": "Mon, 21 Dec 2026 00:52:51 GMT"
     },
     {
       "category": "Bolivia",
