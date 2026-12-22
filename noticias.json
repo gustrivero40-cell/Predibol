@@ -1,6 +1,86 @@
 {
-  "updated": "2026-12-22T21:32:57.526747+00:00",
+  "updated": "2026-12-22T22:37:29.712218+00:00",
   "items": [
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Bolivia, el país que menos dinero recibió en premios de la Conmebol en 2026",
+      "summary": "El fútbol boliviano percibió $us 12.430.000 y quedó en el último lugar de la distribución de premios, encabezada por Brasil y Argentina, según los datos publicados por la Conmebol.",
+      "url": "https://eldeber.com.bo/deportes/bolivia-pais-menos-dinero-recibio-premios-conmebol-2026_1797978208",
+      "published": "Tue, 22 Dec 2026 22:23:28 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Magistratura inicia fiscalización a juzgados de Santa Cruz tras procesos contra Áñez y Gutiérrez",
+      "summary": "La fiscalización del Consejo de la Magistratura a juzgados de Santa Cruz se da en medio de las investigaciones que involucran a las autoridades jurisdiccionales como Carla Lorena Áñez y Franz Álvaro Gutiérrez",
+      "url": "https://eldeber.com.bo/santa-cruz/magistratura-inicia-fiscalizacion-juzgados-santa-cruz-procesos-anez-gutierrez_1797978014",
+      "published": "Tue, 22 Dec 2026 22:20:14 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Avasallamientos: diputados hallan viviendas destruidas y plantaciones ilegales de coca en Yapacaní",
+      "summary": "Según las denuncias, grupos de avasalladores pretenden despojar de sus tierras a familias dedicadas a la producción agrícola legal de limón, plátano y papaya",
+      "url": "https://eldeber.com.bo/santa-cruz/avasallamientos-diputados-hallan-viviendas-destruidas-plantaciones-ilegales-coca-yapacani_1797977024",
+      "published": "Tue, 22 Dec 2026 22:03:44 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Declaran ilegal la excusa del juez Cabrera en el caso de Álvaro Gutiérrez",
+      "summary": "La audiencia cautelar se realizará este miércoles a las 9:00. La defensa retiró dos acciones de libertad y la Fiscalía pide 180 días de detención preventiva en Palmasola.",
+      "url": "https://eldeber.com.bo/santa-cruz/declaran-ilegal-excusa-juez-cabrera-caso-alvaro-gutierrez_1797976922",
+      "published": "Tue, 22 Dec 2026 22:02:02 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Vinícius: “Me duele, pero no van a conseguir hundirme. Voy a seguir jugando y bailando”",
+      "summary": "El delantero brasileño recordó los episodios de racismo que sufrió, repasó su trayectoria en el Real Madrid y aseguró que seguirá disfrutando del fútbol pese a los insultos y las críticas.",
+      "url": "https://eldeber.com.bo/deportes/vinicius-me-duele-no-van-conseguir-hundirme-voy-seguir-jugando-bailando_1797976334",
+      "published": "Tue, 22 Dec 2026 21:52:14 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "‘Jacú’ con una sola u, el error en el registro de la palabra 'de habla camba' en el diccionario de la RAE",
+      "summary": "De acuerdo a los expertos en el tema, la modificación de esta palabra en el impreso del diccionario tomará 10 años; mientras que en lo digital, dos años aproximadamente.",
+      "url": "https://eldeber.com.bo/santa-cruz/jacu-sola-error-registro-palabra-habla-camba-diccionario-rae_1797976152",
+      "published": "Tue, 22 Dec 2026 21:49:12 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Riadas en La Paz: confirman seis fallecidos y gobierno activa operativo aéreo",
+      "summary": "El primer reporte oficial da cuenta de más de 450 familias damnificadas, seis personas fallecidas y 35 personas atrapadas en una mina, cuya salida quedó bloqueada por el agua y los escombros",
+      "url": "https://eldeber.com.bo/pais/riadas-paz-confirman-seis-fallecidos-gobierno-activa-operativo-aereo_1797976002",
+      "published": "Tue, 22 Dec 2026 21:46:42 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "La justicia falla a favor de San José y ordena restablecer en Bs 70 el pasaje interprovincial",
+      "summary": "El conflicto por el incremento unilateral del pasaje de Bs 70 a Bs 90 escaló en pocas semanas desde el anuncio sindical y la suspensión de salidas en la Terminal Diego de Mendoza hasta la intervención municipal y el pulso legal",
+      "url": "https://eldeber.com.bo/santa-cruz/justicia-falla-favor-san-jose-ordena-restablecer-bs-70-pasaje-interprovincial_1797975435",
+      "published": "Tue, 22 Dec 2026 21:37:15 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Al menos 48 muertos por dos deslizamientos de tierra en menos de una semana tras fuertes lluvias en Perú",
+      "summary": "Al menos 23 personas murieron y decenas resultaron heridas después de que un deslizamiento de tierra sepultara varios vehículos en una carretera de la región montañosa de los Andes peruanos la noche de este lunes, según informó un funcionario del gobierno",
+      "url": "https://eldeber.com.bo/bbc/menos-48-muertos-dos-deslizamientos-tierra-menos-semana-fuertes-lluvias-peru_1797974994",
+      "published": "Tue, 22 Dec 2026 21:29:54 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Al menos 48 muertos por dos deslizamientos de tierra en menos de una semana tras fuertes lluvias en Perú",
+      "summary": "Solo hubo cinco días de diferencia entre los dos desplazamientos y el país se encuentra en estado de emergencia.",
+      "url": "https://www.bbc.com/mundo/articles/c9e88vzlk72go?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 22 Dec 2026 21:29:49 GMT"
+    },
     {
       "category": "Bolivia",
       "source": "EL DEBER",
@@ -76,74 +156,10 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Burger King abre en Ventura Sur su restaurante número 20 en Bolivia",
-      "summary": "\"El nuevo restaurante genera 20 empleos directos, abrió con la presentación de Jota Narbaja y 200 Whopper de regalo. Burger King cierra un exitoso 2026 en el que también llegó a Sucre y renovó Burger King Ballivián, en Cochabamba",
-      "url": "https://eldeber.com.bo/te-puede-interesar/burger-king-abre-ventura-sur-restaurante-numero-20-bolivia_1797966697",
-      "published": "Tue, 22 Dec 2026 19:15:14 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "La Paz: riada en Sorata deja dos fallecidos y 36 mineros atrapados",
-      "summary": "Autoridades de Sorata piden ayuda a las autoridades para que dispongan de un helicóptero y de maquinaria para llegar a las zonas afectadas y socorrer a los damnificados",
-      "url": "https://eldeber.com.bo/pais/riada-sorata-deja-dos-fallecidos-36-mineros-atrapados_1797966518",
-      "published": "Tue, 22 Dec 2026 19:08:38 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Paniagua rompe con el Wydad y Oriente puede ser una posibilidad",
-      "summary": "La prioridad es seguir en el exterior después del Sudamericano Sub-20, pero en caso de que no salga nada la posibilidad de llegar al club refinero está abierta, pues el futbolista es hincha del club.",
-      "url": "https://eldeber.com.bo/futbol/paniagua-rompe-wydad-oriente-puede-ser-posibilidad_1797965920",
-      "published": "Tue, 22 Dec 2026 18:58:40 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
       "title": "Revisarán las excusas de los jueces que se apartaron del caso Gutiérrez",
       "summary": "El Consejo de la Magistratura advirtió que una excusa declarada ilegal puede derivar en sanción. También informó que la jueza Carla Lorena Áñez lleva cuatro días sin acudir a su despacho",
       "url": "https://eldeber.com.bo/pais/revisaran-excusas-jueces-apartaron-caso-gutierrez_1797964956",
       "published": "Tue, 22 Dec 2026 18:42:36 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Huanca propone unir el Atlántico y el Pacífico por la Amazonía y anuncia recursos para carretera en Pando",
-      "summary": "El canciller planteó adelantar a enero de 2027 el encuentro empresarial entre Bolivia y Perú para impulsar la industrialización de la castaña y convocó a trabajar con Brasil en la conexión vial entre ambos océanos.",
-      "url": "https://eldeber.com.bo/pando/huanca-propone-unir-atlantico-pacifico-amazonia-anuncia-recursos-carretera-pando_1797964871",
-      "published": "Tue, 22 Dec 2026 18:41:11 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Perú ve el paso fronterizo Extrema-San Lorenzo como el inicio de una nueva etapa de integración con Bolivia",
-      "summary": "El canciller planteó profundizar la cooperación en otros pasos fronterizos, como Desaguadero y Colpa-Tacna, y destacó que ese módulo permitirá ampliar las oportunidades comerciales. También recordó que su país facilitó el tránsito de cisternas de combustible hacia territorio boliviano durante la crisis de abastecimiento.",
-      "url": "https://eldeber.com.bo/pais/peru-ve-paso-fronterizo-extrema-san-lorenzo-inicio-nueva-etapa-integracion-bolivia_1797963381",
-      "published": "Tue, 22 Dec 2026 18:16:21 GMT"
-    },
-    {
-      "category": "Deportes",
-      "source": "EL DEBER",
-      "title": "El tenis cruceño reconoció a sus figuras más destacadas de la temporada 2026",
-      "summary": "Un total de 36 deportistas fueron distinguidos por sus actuaciones a nivel departamental, nacional e internacional. La ceremonia se realizó el lunes en el Club de Tenis Santa Cruz, en un acto organizado por la Asociación Departamental de Tenis, con el respaldo de la Federación Boliviana de Tenis.",
-      "url": "https://eldeber.com.bo/deportes/tenis-cruceno-reconocio-figuras-destacadas-temporada-2026_1797963363",
-      "published": "Tue, 22 Dec 2026 18:16:04 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Mapiri y Tipuani bajo emergencia por inundaciones: hay 450 familias afectadas y comunidades aisladas",
-      "summary": "La Paz está en emergencia. En Tipuani se reportan 450 familias damnificadas y cuatro comunidades aisladas. En Mapiri, varias familias fueron evacuadas tras el desborde del río Merke.",
-      "url": "https://eldeber.com.bo/la-paz/mapiri-tipuani-emergencia-inundaciones-hay-450-familias-afectadas-comunidades-aisladas_1797961396",
-      "published": "Tue, 22 Dec 2026 17:43:16 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "La jueza Carla Lorena Áñez lleva cuatro días sin asistir a su despacho; se desconoce su paradero",
-      "summary": "Las autoridades del TSJ, el Consejo de la Magistratura y el Ministerio Público anunciaron acciones conjuntas frente a las investigaciones contra Carla Lorena Áñez y Álvaro Gutiérrez.",
-      "url": "https://eldeber.com.bo/santa-cruz/jueza-carla-lorena-anez-lleva-cuatro-dias-asistir-despacho-desconoce-paradero_1797960104",
-      "published": "Tue, 22 Dec 2026 17:21:44 GMT"
     },
     {
       "category": "Bolivia",
@@ -160,14 +176,6 @@
       "summary": "De los 20 yacimientos que explota en todo el mundo, en los que trabajan unas 35.500 personas, nueve están ubicados en América Latina.",
       "url": "https://www.bbc.com/mundo/articles/cm7556r1p36qo?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 22 Dec 2026 17:17:00 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Rector de la Uagrm pide al Gobierno elevar al 10% la coparticipación tributaria para las universidades",
-      "summary": "Vargas aseguró que no existe algún país en el mundo que no salga del subdesarrollo si no se invierte en educación y en el capital humano, para proyectar a la sociedad hacia un futuro mejor.",
-      "url": "https://eldeber.com.bo/santa-cruz/rector-uagrm-pide-gobierno-elevar-10-coparticipacion-tributaria-universidades_1797959055",
-      "published": "Tue, 22 Dec 2026 17:04:15 GMT"
     },
     {
       "category": "Bolivia",
@@ -328,14 +336,6 @@
       "summary": "Un periodista argentino pasó diez años investigando la caída del avión que transportaba al Chapecoense y las circunstancias que hicieron posible que seis personas sobrevivieran.",
       "url": "https://www.bbc.com/mundo/articles/crlyej0v1w8lo?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 20 Dec 2026 09:57:03 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "Violencia y decenas de heridos en protestas contra el nuevo gobierno en Israel convocadas por Netanyahu",
-      "summary": "Las protestas han sido lideradas por el ex primer ministro Benjamin Netanyahu, quien pide el fin de la actual coalición.",
-      "url": "https://www.bbc.com/mundo/articles/ck1ll542jv61o?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 20 Dec 2026 09:51:40 GMT"
     },
     {
       "category": "Mundo",
