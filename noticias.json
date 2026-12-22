@@ -1,13 +1,45 @@
 {
-  "updated": "2026-12-22T14:47:11.598501+00:00",
+  "updated": "2026-12-22T15:44:45.407282+00:00",
   "items": [
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "Llegué a tener tanto dolor por mi endometriosis que pedí la eutanasia en Colombia",
-      "summary": "Durante 20 años, los médicos acusaron a la colombiana Melisa Gaona de exagerar o fingir su dolor.",
-      "url": "https://www.bbc.com/mundo/articles/cr1ewj62n0eeo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 16 Dec 2026 12:22:28 GMT"
+      "title": "Una invasión estadounidense de Cuba sería una \"invitación al desastre\", le dice a la BBC uno de los senadores demócratas más destacados",
+      "summary": "El próximo presidente de una poderosa comisión del Senado de EE.UU. advirtió que cualquier intento del presidente Donald Trump de emprender una acción militar en Cuba podría derivar en una ocupación prolongada.",
+      "url": "https://www.bbc.com/mundo/articles/c6e99jx7ynv1o?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 22 Dec 2026 15:34:55 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Bolivia y Perú inauguran paso fronterizo Extrema-San Lorenzo para impulsar el comercio",
+      "summary": "La nueva infraestructura, ubicada en Pando, facilitará el tránsito de personas y mercancías entre ambos países y abrirá una conexión comercial con la región peruana de Madre de Dios.",
+      "url": "https://eldeber.com.bo/pando/bolivia-peru-inauguran-paso-fronterizo-extrema-san-lorenzo-impulsar-comercio_1797952385",
+      "published": "Tue, 22 Dec 2026 15:13:05 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Bolivia crecerá apenas 0,2% en 2026, la proyección más baja de América Latina",
+      "summary": "Cepal prevé que el PIB boliviano apenas aumentará un 0,6% en 2027, frente al 2,4% que crecería América Latina y el Caribe. El economista Fernando Romero advierte que el país continuará entre los de peor desempeño regional",
+      "url": "https://eldeber.com.bo/economia/bolivia-crecera-apenas-0-2-2026-proyeccion-baja-america-latina_1797951945",
+      "published": "Tue, 22 Dec 2026 15:05:45 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Lo que los panaderos extranjeros aprendieron del pan en México, el país del maíz",
+      "summary": "En el país del maíz, el pan es cosa seria: es un ritual colectivo y un símbolo nacional. Tres panaderos extranjeros lo aprendieron, uno de ellos por las malas. Hablamos con ellos, mientras masaban sus recetas navideñas.",
+      "url": "https://www.bbc.com/mundo/articles/cmdx1xv8v7dyo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 22 Dec 2026 15:01:59 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "¿Qué se encontró en la requisa sorpresa en Palmasola?",
+      "summary": "Van a implementar la digitalización de los registros, lo que permitirá conocer la frecuencia con la que las personas acuden al establecimiento carcelario y así llevar un seguimiento de las visitas.",
+      "url": "https://eldeber.com.bo/santa-cruz/encontro-requisa-sorpresa-palmasola_1797951082",
+      "published": "Tue, 22 Dec 2026 14:51:22 GMT"
     },
     {
       "category": "Mundo",
@@ -16,6 +48,30 @@
       "summary": "Otros cuatro hombres también fueron condenados por abusar sexualmente y violar a Young bajo sumisión química.",
       "url": "https://www.bbc.com/mundo/articles/c6rrrlvvjwr8o?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 22 Dec 2026 14:43:06 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Rocha, el ex embajador en Bolivia que espió para Cuba, acepta perder la ciudadanía de EEUU",
+      "summary": "El exdiplomático, condenado a 15 años de prisión, sostiene ahora que empezó a trabajar para La Habana en 1979 tras ser contactado en Chile. En 2002, Evo Morales lo llamó su “mejor jefe de campaña”.",
+      "url": "https://eldeber.com.bo/pais/rocha-exbembajador-bolivia-espio-cuba-acepta-perder-ciudadania-eeuu_1797949797",
+      "published": "Tue, 22 Dec 2026 14:29:57 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "“Hacer el trabajo de una autoridad no es un logro, es una obligación”: JP Velasco evalúa su gestión",
+      "summary": "El gobernador cruceño destacó la reducción del déficit fiscal, más de 200 pozos de agua y 180 kilómetros de carreteras asegurados. Además, anuncia que la salud será la prioridad del próximo año.",
+      "url": "https://eldeber.com.bo/santa-cruz/hacer-trabajo-autoridad-no-logro-obligacion-jp-velasco-evalua-gestion_1797949750",
+      "published": "Tue, 22 Dec 2026 14:29:10 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Ley de Inversiones: empresas deberán generar empleo formal para acceder a incentivos fiscales",
+      "summary": "La norma contempla beneficios como créditos tributarios al IUE, depreciación acelerada y facilidades para importar maquinaria. El acceso estará condicionado al cumplimiento de compromisos de inversión, generación de empleo y transferencia tecnológica.",
+      "url": "https://eldeber.com.bo/economia/ley-inversiones-empresas-deberan-generar-empleo-formal-acceder-incentivos-fiscales_1797949707",
+      "published": "Tue, 22 Dec 2026 14:28:27 GMT"
     },
     {
       "category": "Bolivia",
@@ -170,60 +226,12 @@
       "published": "Tue, 22 Dec 2026 11:57:12 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "YPFB Refinación cambia su modelo de negocio y pasa  del combustible al crudo",
-      "summary": "Brasil, Argentina y Colombia ofrecen experiencias de participación privada en la cadena de hidrocarburos. La sostenibilidad dependerá del acceso al crédito",
-      "url": "https://eldeber.com.bo/dinero/ypfb-refinacion-cambia-modelo-negocio-pasa-combustible-crudo_1797940061",
-      "published": "Tue, 22 Dec 2026 11:47:41 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "La polémica en la prestigiosa Universidad de Stanford por el alumno acusado de violación al que se le permitió regresar al campus",
       "summary": "Un alumno acusado de violar a una compañera en 2022 y que debe enfrentarse a un juicio por un delito grave de violación ha podido regresar al campus este semestre.",
       "url": "https://www.bbc.com/mundo/articles/c6lyyl574845o?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 22 Dec 2026 11:44:45 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Gobierno promulga tres leyes de créditos por $us 845 millones para Bolivia",
-      "summary": "Los recursos provienen de la CAF, el Banco Mundial y el BID. Dos operaciones están destinadas al financiamiento de políticas de sostenibilidad fiscal y crecimiento económico, mientras que la tercera financiará obras complementarias en la carretera Santa Bárbara-Caranavi.",
-      "url": "https://eldeber.com.bo/la-paz/gobierno-promulga-tres-leyes-creditos-us-845-millones-bolivia_1797939840",
-      "published": "Tue, 22 Dec 2026 11:44:00 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "La tangara inti es una nueva especie de ave que esperó 20 años para ser reconocida",
-      "summary": "La tangara anida en Bolivia y emigra hacia Perú en busca de alimento.  Su extraño movimiento migratorio explica por qué pasó desapercibida durante tanto tiempo para los ornitólogos. Ahora su hábitat se encuentra amenazado por la minería ilegal",
-      "url": "https://eldeber.com.bo/pais/tangara-inti-nueva-especie-ave-espero-20-anos-ser-reconocida_1797938266",
-      "published": "Tue, 22 Dec 2026 11:18:29 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Exconcejal de San Matías es acusado de ser jefe mafioso",
-      "summary": "Juanito Vargas Pesoa debe responder por tráfico de drogas y la tenencia de municiones de grueso calibre",
-      "url": "https://eldeber.com.bo/santa-cruz/exconcejal-san-matias-acusado-ser-jefe-mafioso_1797937999",
-      "published": "Tue, 22 Dec 2026 11:14:21 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Paz respalda al fiscal y magistrados advierten sobre presión a la justicia",
-      "summary": "La detención de Carla Áñez y Álvaro Gutiérrez provocó varios pronunciamientos. El Gobierno niega injerencia y defiende las investigaciones por presuntos delitos vinculados con decisiones judiciales",
-      "url": "https://eldeber.com.bo/pais/paz-respalda-fiscal-magistrados-advierten-presion-justicia_1797937337",
-      "published": "Tue, 22 Dec 2026 11:02:17 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "La Asamblea cierra el año con una sola ley estructural y apunta a reformar la CPE",
-      "summary": "Todas las bancadas coinciden en que su prioridad es la reforma a la Constitución, pero en un primer intento para declarar la prioridad de este cambio, no lograron ponerse de acuerdo. Se busca un cambio estructural del modelo económico",
-      "url": "https://eldeber.com.bo/pais/asamblea-cierra-ano-sola-ley-estructural-apunta-reformar-cpe_1797937073",
-      "published": "Tue, 22 Dec 2026 10:57:53 GMT"
     },
     {
       "category": "Bolivia",
@@ -320,14 +328,6 @@
       "summary": "Unos 60 soldados ucranianos han sido víctimas de esta táctica y varias de las sospechosas eran menores de edad, según la policía.",
       "url": "https://www.bbc.com/mundo/articles/crjwjjzg9479o?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 20 Dec 2026 04:54:48 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "\"Un enjambre de horrores cotidianos\": esta pulsera con IA escuchó mis conversaciones privadas durante semanas",
-      "summary": "Mira a tu alrededor. ¿Alguien lleva puesto un Apple Watch? Podrían estar grabándote. Los dispositivos con inteligencia artificial que siempre están escuchando se están extendiendo, y no estamos preparados para las consecuencias.",
-      "url": "https://www.bbc.com/mundo/articles/cwg7l7k9x73mo?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 20 Dec 2026 00:42:12 GMT"
     },
     {
       "category": "Mundo",
