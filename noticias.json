@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-22T16:46:06.999000+00:00",
+  "updated": "2026-12-22T17:41:18.001496+00:00",
   "items": [
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Anglo American: qué hace y dónde opera en América Latina la minera que contaminó el principal río de Santiago de Chile",
+      "summary": "De los 20 yacimientos que explota en todo el mundo, en los que trabajan unas 35.500 personas, nueve están ubicados en América Latina.",
+      "url": "https://www.bbc.com/mundo/articles/cm7556r1p36qo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 22 Dec 2026 17:17:00 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Robaron un vehículo para luego vaciar un cajero automático: la vagoneta fue hallada abandonada en la Villa",
+      "summary": "El vehículo fue abandonado en la zona de la Villa Primero de Mayo, donde los vecinos vieron el momento cuando los antisociales dejaron la movilidad y huyeron en otro. La Policía busca a los sujetos que robaron no solo dinero, sino también la movilidad",
+      "url": "https://eldeber.com.bo/santa-cruz/robaron-vehiculo-luego-vaciar-cajero-automatico-vagoneta-fue-hallada-abandonada-villa_1797958277",
+      "published": "Tue, 22 Dec 2026 16:51:17 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Denuncian que el sistema de sorteos judiciales habría sido manipulado para beneficiar a ciertos jueces",
+      "summary": "Una abogada habría tenido acceso al sistema informático y lo habría paralizado para favorecer a determinados administradores de justicia, según denunció la magistrada titular del Tribunal Supremo de Justicia de Bolivia.",
+      "url": "https://eldeber.com.bo/santa-cruz/denuncian-sistema-sorteos-judiciales-habria-sido-manipulado-beneficiar-ciertos-jueces_1797957505",
+      "published": "Tue, 22 Dec 2026 16:38:25 GMT"
+    },
     {
       "category": "Bolivia",
       "source": "EL DEBER",
@@ -8,6 +32,14 @@
       "summary": "La dirigencia celeste comenzó a trabajar en el armado del plantel para 2027 y tiene al mediocampista argentino entre sus prioridades. Fabricio Franzhek, secretario general del club, confirmó a DIEZ que existe interés en contar con sus servicios, aunque reconoció que sus pretensiones económicas son elevadas.",
       "url": "https://eldeber.com.bo/deportes/blooming-reconoce-interes-patricio-rodriguez_1797957063",
       "published": "Tue, 22 Dec 2026 16:31:03 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Bolivia apunta a conectar Perú y Brasil a través de un nuevo corredor comercial",
+      "summary": "El Ministro de la Presidencia afirmó que la carretera Extrema-Cobija ya cuenta con financiamiento y que permitirá vincular los mercados de Pando y Beni con Brasil y los puertos peruanos.",
+      "url": "https://eldeber.com.bo/pando/bolivia-apunta-conectar-peru-brasil-traves-nuevo-corredor-comercial_1797957049",
+      "published": "Tue, 22 Dec 2026 16:30:49 GMT"
     },
     {
       "category": "Bolivia",
@@ -44,7 +76,7 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "Mapocho verde: una empresa británica contamina con manganeso el principal río de Santiago y genera una crisis ambiental (y política) en Chile",
+      "title": "Mapocho verde: la grave crisis ambiental y política en Chile por el derrame de metales tóxicos en el principal río de Santiago",
       "summary": "Altas concentraciones de sustancias tóxicas de una mina fueron vertidas al cauce del principal río de Santiago y sus alrededores. La zona está bajo alerta sanitaria y emergencia agrícola.",
       "url": "https://www.bbc.com/mundo/articles/cm0ll8lgpnjpo?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 22 Dec 2026 15:55:09 GMT"
@@ -77,7 +109,7 @@
       "category": "Bolivia",
       "source": "EL DEBER",
       "title": "La Paz rompió un récord de calor de 15 años y en las redes ya es ‘La Paj’",
-      "summary": "Los 28,4 °C del 22 de noviembre superaron en siete grados el promedio de las máximas del mes en el centro paceño. El pasado fin de semana el termómetro volvió a subir hasta los 27,2 °C.",
+      "summary": "Los 28,4 °C del 22 de diciembre superaron en siete grados el promedio de las máximas del mes en el centro paceño. El pasado fin de semana el termómetro volvió a subir hasta los 27,2 °C.",
       "url": "https://eldeber.com.bo/la-paz/paz-rompio-record-calor-15-anos-redes-paj_1797953717",
       "published": "Tue, 22 Dec 2026 15:35:17 GMT"
     },
@@ -92,7 +124,7 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "Una invasión estadounidense de Cuba sería una \"invitación al desastre\", le dice a la BBC uno de los senadores demócratas más destacados",
+      "title": "Una invasión estadounidense de Cuba sería una \"invitación al desastre\", le dice a la BBC un destacado senador demócrata",
       "summary": "El próximo presidente de una poderosa comisión del Senado de EE.UU. advirtió que cualquier intento del presidente Donald Trump de emprender una acción militar en Cuba podría derivar en una ocupación prolongada.",
       "url": "https://www.bbc.com/mundo/articles/c6e99jx7ynv1o?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 22 Dec 2026 15:34:55 GMT"
@@ -218,30 +250,6 @@
       "published": "Tue, 22 Dec 2026 13:33:30 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "San Juan FC concreta a dos nuevos refuerzos",
-      "summary": "El equipo que logró el ascenso comienza a reforzarse con miras a su estreno en la máxima categoría del fútbol boliviano, incorporando experiencia y juventud a su plantel.",
-      "url": "https://eldeber.com.bo/deportes/san-juan-fc-concreta-dos-nuevos-refuerzos_1797945684",
-      "published": "Tue, 22 Dec 2026 13:24:01 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Los despidos legales en Bolivia no son un mito",
-      "summary": "Un abogado y docente de Derecho Laboral, un expediente de cerca de 400 fojas y dos pronunciamientos de la justicia constitucional. Un caso reciente de Gumucio Litigation Corporate pone en perspectiva uno de los mayores temores del empresariado boliviano",
-      "url": "https://eldeber.com.bo/te-puede-interesar/despidos-legales-bolivia-no-mito_1797945440",
-      "published": "Tue, 22 Dec 2026 13:17:20 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Delincuentes violentan un cajero automático y roban el dinero mientras eran grabados a ocultas por vecinos",
-      "summary": "(VIDEO) El hecho se registró en un cajero ubicado entre tercer y cuarto anillo de la avenida Santos Dumont, al Sur de la capital cruceña. Al menos dos delincuentes cometieron el robo",
-      "url": "https://eldeber.com.bo/santa-cruz/delincuentes-violentan-cajero-automatico-roban-dinero-mientras-eran-grabados-ocultas-vecinos_1797945078",
-      "published": "Tue, 22 Dec 2026 13:11:18 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "Escándalo de Nvidia: el Congreso de EE.UU. aprueba restricciones a la exportación de chips de IA y China amenaza con represalias",
@@ -260,7 +268,7 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "Cómo es la Navidad en Japón, donde la Nochebuena se parece a San Valentín",
+      "title": "Cómo es la Navidad en Japón, donde la Nochebuena se parece a San Valentín y se come pollo frito",
       "summary": "En Japón solo alrededor del 1% de la población es cristiana y, aunque se pueden ver arbolitos iluminados rodeados de regalos con envoltorios rojos y verdes, las tradiciones navideñas en este país son muy distintas.",
       "url": "https://www.bbc.com/mundo/articles/cqy4j2zpmzxyo?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 22 Dec 2026 10:40:39 GMT"
@@ -360,14 +368,6 @@
       "summary": "Una excavación en el Gimnasio Real de Mieza, cerca de la localidad de Naousa, sacó a la luz un elaborado diseño en el suelo compuesto por miles de pequeñas piedras, informó el lunes el Ministerio de Cultura de Grecia.",
       "url": "https://www.bbc.com/mundo/articles/cmrrrlg7n4x0o?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 21 Dec 2026 20:43:02 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "Por qué la Argentina de Milei cayó en recesión en medio de una economía \"a dos velocidades\"",
-      "summary": "La economía argentina atraviesa una nueva contracción, mientras sectores como la minería, la energía y la agroindustria registran crecimiento, y otros, como la industria, el comercio y la construcción, enfrentan dificultades.",
-      "url": "https://www.bbc.com/mundo/watch/cwz007v3zej8o?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 21 Dec 2026 18:50:09 GMT"
     },
     {
       "category": "Mundo",
