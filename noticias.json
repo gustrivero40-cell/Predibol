@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T10:19:51.811746+00:00",
+  "updated": "2026-12-22T11:14:34.896191+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -8,6 +8,70 @@
       "summary": "Durante 20 años, los médicos acusaron a la colombiana Melisa Gaona de exagerar o fingir su dolor.",
       "url": "https://www.bbc.com/mundo/articles/cr1ewj62n0eeo?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 16 Dec 2026 12:22:28 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Paz respalda al fiscal y magistrados advierten sobre presión a la justicia",
+      "summary": "La detención de Carla Áñez y Álvaro Gutiérrez provocó varios pronunciamientos. El Gobierno niega injerencia y defiende las investigaciones por presuntos delitos vinculados con decisiones judiciales",
+      "url": "https://eldeber.com.bo/pais/paz-respalda-fiscal-magistrados-advierten-presion-justicia_1797937337",
+      "published": "Tue, 22 Dec 2026 11:02:17 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "La Asamblea cierra el año con una sola ley estructural y apunta a reformar la CPE",
+      "summary": "Todas las bancadas coinciden en que su prioridad es la reforma a la Constitución, pero en un primer intento para declarar la prioridad de este cambio, no lograron ponerse de acuerdo. Se busca un cambio estructural del modelo económico",
+      "url": "https://eldeber.com.bo/pais/asamblea-cierra-ano-sola-ley-estructural-apunta-reformar-cpe_1797937073",
+      "published": "Tue, 22 Dec 2026 10:57:53 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Emapa concreta el cierre de 17 tiendas y alista un nuevo modelo comercial para 2027",
+      "summary": "Luego de que se identificó alquileres elevados, sucursales que no generaban ingresos y presuntas irregularidades en el manejo de las cajas, entre otros. La estatal ahora proyecta abrir sucursales en zonas de mayor movimiento económico.",
+      "url": "https://eldeber.com.bo/economia/emapa-concreta-cierre-17-tiendas-alista-nuevo-modelo-comercial-2027_1797936635",
+      "published": "Tue, 22 Dec 2026 10:50:35 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Crece el pedido de sectores para trabajar en la normativa de la Ley de Inversiones",
+      "summary": "Desde la Cámara Nacional de Industrias (CNI) y la Cámara Agropecuaria del Oriente (CAO) ven necesario participar en la reglamentación ya que los inversionistas buscan seguridad jurídica y mecanismos de arbitraje internacional",
+      "url": "https://eldeber.com.bo/economia/crece-pedido-sectores-trabajar-normativa-ley-inversiones_1797936387",
+      "published": "Tue, 22 Dec 2026 10:46:34 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Santa Cruz tendrá un centro para niños con autismo",
+      "summary": "El proyecto es impulsado por el gobernador ‘JP’ Velasco. La obra estará lista antes de finalizar 2027",
+      "url": "https://eldeber.com.bo/santa-cruz/santa-cruz-tendra-centro-ninos-autismo_1797936042",
+      "published": "Tue, 22 Dec 2026 10:40:42 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Cómo es la Navidad en Japón, donde la Nochebuena se parece a San Valentín",
+      "summary": "En Japón solo alrededor del 1% de la población es cristiana y, aunque se pueden ver arbolitos iluminados rodeados de regalos con envoltorios rojos y verdes, las tradiciones navideñas en este país son muy distintas.",
+      "url": "https://www.bbc.com/mundo/articles/cqy4j2zpmzxyo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 22 Dec 2026 10:40:39 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Dolor intenso de garganta y cansancio, los dos síntomas de la nueva variante del covid",
+      "summary": "El Sedes registró 32 nuevos casos de la enfermedad en el departamento cruceño. El Ministerio de Salud confirmó que el sublinaje PJ.2.1 ya circula en el país. Recomiendan reforzar las medidas de prevención por las fiestas de fin de año",
+      "url": "https://eldeber.com.bo/santa-cruz/dolor-intenso-garganta-cansancio-dos-sintomas-nueva-variante-covid_1797935821",
+      "published": "Tue, 22 Dec 2026 10:37:45 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Descontrol se apodera de zonas aledañas a ferias y mercados de la ciudad",
+      "summary": "El abuso de los ambulantes llega a copar calles y avenidas, como ocurre en la zona de la Feria Barrio Lindo, donde han cortado una de las vías de la av. Cumavi. Vecinos y conductores sufren por las trancaderas y se quejan por el escaso control",
+      "url": "https://eldeber.com.bo/santa-cruz/descontrol-apodera-zonas-aledanas-ferias-mercados-ciudad_1797935418",
+      "published": "Tue, 22 Dec 2026 10:30:18 GMT"
     },
     {
       "category": "Mundo",
@@ -164,14 +228,6 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "\"A los 12 años atrapé con mis manos una boa y ahora gente de todo Puerto Rico me pide ayuda para cazar serpientes\"",
-      "summary": "De niño solitario y apasionado por la naturaleza a fenómeno en las redes, Gongo convirtió su pasión más insólita en una misión.",
-      "url": "https://www.bbc.com/mundo/articles/cr742w1zjyw8o?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 19 Dec 2026 14:01:56 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
       "title": "Una \"Cenicienta de la vida real\": la chica pobre de Gales que se convirtió en una princesa nórdica",
       "summary": "En Suecia, la recuerdan con cariño como la abuela de la nación. En su tierra natal, pocos han oído hablar de ella. ¿Cómo pasó de ser vivir en la pobreza a un palacio real?",
       "url": "https://www.bbc.com/mundo/articles/c6wy9053g2wyo?at_medium=RSS&at_campaign=rss",
@@ -196,66 +252,10 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Fiscalía imputa a ex concejal de San Matías señalado como \"jefe de las sucursales del PCC en Bolivia\"",
-      "summary": "La fiscal Rosemary Barrientos afirmó que el exconcejal dirigía réplicas del PCC en provincias fronterizas y que existen indicios que lo vinculan con los recientes asesinatos registrados en la frontera con Brasil",
-      "url": "https://eldeber.com.bo/santa-cruz/fiscalia-imputa-exconcejal-san-matias-senalado-jefe-sucursales-pcc_1797897138",
-      "published": "Mon, 21 Dec 2026 23:52:18 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Alistan el Altar Papal para una noche navideña en familia",
-      "summary": "La celebración organizada por la Alcaldía hizo extensiva la invitación a todas las familias cruceñas",
-      "url": "https://eldeber.com.bo/santa-cruz/alistan-altar-papal-noche-navidena-familia_1797896650",
-      "published": "Mon, 21 Dec 2026 23:44:10 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Potosí: cuatro buzos de la Armada se suman al operativo para encontrar a Elías",
-      "summary": "A 20 días de lo ocurrido, las tareas se reforzaron con la incorporación de cuatro efectivos especializados en buceo de la Armada Boliviana",
-      "url": "https://eldeber.com.bo/pais/potosi-cuatro-buzos-armada-suman-operativo-encontrar-elias_1797894948",
-      "published": "Mon, 21 Dec 2026 23:15:48 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "“Hay mineros con más de $us 100 millones”: exdirigente de la COB pide elevar aportes del sector hasta el 40%",
-      "summary": "Jaime Solares afirmó que algunos cooperativistas mineros acumulan patrimonios superiores a los $us 100 millones y cuestionó que su contribución al Estado ronde el 10%",
-      "url": "https://eldeber.com.bo/pais/hay-mineros-us-100-millones-exdirigente-cob-pide-elevar-aportes-sector-40_1797894257",
-      "published": "Mon, 21 Dec 2026 23:04:17 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
       "title": "Investigación sobre hallazgo arqueológico continúa su curso pese a demanda penal",
       "summary": "La investigación en su primera etapa busca determinar con certeza la data de la antigüedad de este hallazgo.",
       "url": "https://eldeber.com.bo/santa-cruz/investigacion-hallazgo-arqueologico-continua-curso-pese-demanda-penal-investigadores_1797893218",
       "published": "Mon, 21 Dec 2026 22:46:58 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Empresarios privados elegirán a sus representantes ante la Agencia Boliviana de Inversiones",
-      "summary": "La Confederación de Empresarios Privados de Bolivia (CEPB) fue incorporado en esta nueva instancia que estará conformada por siete directores: cinco designados por el Órgano Ejecutivo y dos representantes del sector privado",
-      "url": "https://eldeber.com.bo/economia/empresarios-privados-elegiran-representantes-agencia-boliviana-inversiones_1797892884",
-      "published": "Mon, 21 Dec 2026 22:41:24 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Rodrigo Banegas habla de Guabirá, el desafío ante Oriente y su sueño pendiente con la Verde",
-      "summary": "En entrevista con Última Jugada de DIEZ, el arquero repasó su etapa en The Strongest, explicó los motivos de su llegada al conjunto azucarero y manifestó su sueño de ser titular en la selección boliviana.",
-      "url": "https://eldeber.com.bo/deportes/rodrigo-banegas-habla-guabira-desafio-oriente-sueno-pendiente-verde_1797892818",
-      "published": "Mon, 21 Dec 2026 22:40:22 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Aprehenden a una mujer acusada de matar a su concubino durante una discusión",
-      "summary": "La Policía investiga el caso como homicidio y señaló que sería el tercer hecho de similares características registrado en el último mes en la ciudad de Cochabamba",
-      "url": "https://eldeber.com.bo/cochabamba/aprehenden-mujer-acusada-matar-concubino-discusion_1797892297",
-      "published": "Mon, 21 Dec 2026 22:31:37 GMT"
     },
     {
       "category": "Mundo",
