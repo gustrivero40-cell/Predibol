@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T23:32:40.234775+00:00",
+  "updated": "2026-12-22T00:54:43.755689+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -8,6 +8,30 @@
       "summary": "Durante 20 años, los médicos acusaron a la colombiana Melisa Gaona de exagerar o fingir su dolor.",
       "url": "https://www.bbc.com/mundo/articles/cr1ewj62n0eeo?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 16 Dec 2026 12:22:28 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Aplazan por tercera vez el lanzamiento de un satélite europeo meteorológico",
+      "summary": "El satélite debía despegar este martes desde el puerto espacial europeo en la Guayana Francesa a bordo del Ariane 6 a las 21.36 hora local",
+      "url": "https://eldeber.com.bo/mundo/aplazan-tercera-vez-lanzamiento-satelite-europeo-meteorologico_1797900183",
+      "published": "Tue, 22 Dec 2026 00:43:03 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Congreso de EEUU aprueba nuevos controles a la exportación de chips tras el caso Nvidia",
+      "summary": "El caso que ha salpicado a la tecnológica californiana y a su consejero delegado, Jensen Huang, ha motivado que la legislación se haya abordado con especial urgencia por las preocupaciones que el escándalo ha generado para la seguridad nacional en plena carrera por el dominio de la inteligencia artificial (IA)",
+      "url": "https://eldeber.com.bo/mundo/congreso-eeuu-aprueba-nuevos-controles-exportacion-chips-caso-nvidia_1797899711",
+      "published": "Tue, 22 Dec 2026 00:35:35 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Guabirá confirma la salida de diez jugadores",
+      "summary": "El conjunto azucarero anunció a través de sus redes sociales la despedida de diez futbolistas que no continuarán en el plantel. La institución ya sumó 11 incorporaciones en el mercado de pases y avanza con la renovación de su equipo para afrontar la próxima temporada",
+      "url": "https://eldeber.com.bo/deportes/guabira-confirma-salida-diez-jugadores_1797898037",
+      "published": "Tue, 22 Dec 2026 00:07:18 GMT"
     },
     {
       "category": "Mundo",
@@ -104,6 +128,22 @@
       "summary": "Las penas determinadas por la justicia chilena son de entre 20 y 38 años de prisión para cada uno de los condenados.",
       "url": "https://www.bbc.com/mundo/articles/cxp808y98y8vo?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 19 Dec 2026 00:46:18 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Fiscalía imputa a ex concejal de San Matías señalado como \"jefe de las sucursales del PCC en Bolivia\"",
+      "summary": "La fiscal Rosemary Barrientos afirmó que el exconcejal dirigía réplicas del PCC en provincias fronterizas y que existen indicios que lo vinculan con los recientes asesinatos registrados en la frontera con Brasil",
+      "url": "https://eldeber.com.bo/santa-cruz/fiscalia-imputa-exconcejal-san-matias-senalado-jefe-sucursales-pcc_1797897138",
+      "published": "Mon, 21 Dec 2026 23:52:18 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Alistan el Altar Papal para una noche navideña en familia",
+      "summary": "La celebración organizada por la Alcaldía hizo extensiva la invitación a todas las familias cruceñas",
+      "url": "https://eldeber.com.bo/santa-cruz/alistan-altar-papal-noche-navidena-familia_1797896650",
+      "published": "Mon, 21 Dec 2026 23:44:10 GMT"
     },
     {
       "category": "Bolivia",
@@ -260,50 +300,10 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "La nutrición, una pieza clave en la preparación de los futbolistas profesionales",
-      "summary": "En la búsqueda de la excelencia deportiva no se debe pasar por alto la necesidad de la alimentación equilibrada, que permite potenciar cualidades como la resistencia física",
-      "url": "https://eldeber.com.bo/deportes/nutricion-pieza-clave-preparacion-futbolistas-profesionales_1797885125",
-      "published": "Mon, 21 Dec 2026 20:32:06 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "La FIFA sanciona por manipulación de partidos al club colombiano Boyacá Chicó",
-      "summary": "La FIFA sancionó al club colombiano Boyacá Chicó con la pérdida de 24 puntos en la temporada 2027, repartidos entre los torneos Apertura y Clausura, por infringir las normas contra la manipulación de partidos, y le impuso una multa de 50.000 dólares.",
-      "url": "https://eldeber.com.bo/deportes/fifa-sanciona-manipulacion-partidos-club-colombiano-boyaca-chico_1797884589",
-      "published": "Mon, 21 Dec 2026 20:30:56 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
       "title": "Habilitan paseos gratuitos en los barquitos del parque El Arenal",
       "summary": "La iniciativa busca que los escolares aprovechen este espacio recreativo durante sus vacaciones. Los paseos gratuitos se realizarán todos los días de 9:00 a 11:00 de la mañana.",
       "url": "https://eldeber.com.bo/santa-cruz/habilitan-paseos-gratuitos-barquitos-parque-arenal_1797884652",
       "published": "Mon, 21 Dec 2026 20:24:12 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Gutiérrez sigue sin juez ni fecha para su audiencia cautelar tras tres excusas",
-      "summary": "La Fiscalía imputó al juez por presunto tráfico de influencias, consorcio y prevaricato; y solicitó 180 días de detención preventiva en Palmasola. Su defensa advirtió que, si no se define su situación jurídica dentro de las 72 horas de su aprehensión, corresponde que recupere su libertad",
-      "url": "https://eldeber.com.bo/santa-cruz/gutierrez-sigue-juez-fecha-audiencia-cautelar-tres-excusas_1797884447",
-      "published": "Mon, 21 Dec 2026 20:20:47 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "La Paz: controlan incendio en almacén de reciclaje en Alto Següencoma",
-      "summary": "El incendio, de magnitud, se registró pasado el mediodía y movilizó a equipos de emergencia integrados por efectivos policiales, bomberos, voluntarios y vecinos, quienes coadyuvaron en las labores para sofocar el fuego",
-      "url": "https://eldeber.com.bo/pais/paz-controlan-incendio-almacen-reciclaje-alto-seguencoma_1797884440",
-      "published": "Mon, 21 Dec 2026 20:20:40 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "El presidente Paz defiende expulsiones de narcotraficantes para que Bolivia \"sea viable\"",
-      "summary": "El mandatario aseguró que su Gobierno trabaja con la Policía para que las organizaciones criminales se vayan del país porque \"persiguen y meten miedo a la sociedad\".",
-      "url": "https://eldeber.com.bo/pais/presiente-paz-defiende-expulsiones-narcotraficantes-bolivia-sea-viable_1797884110",
-      "published": "Mon, 21 Dec 2026 20:15:10 GMT"
     },
     {
       "category": "Mundo",
@@ -372,7 +372,7 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "La familia que usa el mismo árbol Navidad desde hace 116 años",
+      "title": "La familia que usa el mismo árbol de Navidad desde hace 116 años",
       "summary": "Un árbol, que con pequeñas reparaciones, ha sobrevivido más de un siglo en la misma familia.",
       "url": "https://www.bbc.com/mundo/articles/ckge3ex970dpo?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 21 Dec 2026 11:15:53 GMT"
