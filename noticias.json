@@ -1,6 +1,86 @@
 {
-  "updated": "2026-12-23T15:45:25.742385+00:00",
+  "updated": "2026-12-23T16:45:27.848819+00:00",
   "items": [
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "COMUNICADO",
+      "summary": "",
+      "url": "https://eldeber.com.bo/comunicados/comunicado_1798043244",
+      "published": "Wed, 23 Dec 2026 16:40:52 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "¿Llega o no? Blooming aclara la situación de Patricio Rodríguez",
+      "summary": "La dirigencia celeste confirmó a DIEZ que no existe ningún acuerdo con el futbolista argentino para la temporada 2027. Aunque reconoció que es un jugador del agrado del club, su elevado costo económico dificulta las negociaciones.",
+      "url": "https://eldeber.com.bo/deportes/llega-no-blooming-aclara-situacion-patricio-rodriguez_1798043366",
+      "published": "Wed, 23 Dec 2026 16:29:26 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "¿Picana, churrasco o lechón?: los sabores que marcan la Navidad en las mesas bolivianas",
+      "summary": "Las costumbres cambian de una región a otra, pero la comida sigue siendo protagonista de Nochebuena. La gastronomía navideña combina recetas heredadas con nuevos sabores que llegan a las mesas familiares.",
+      "url": "https://eldeber.com.bo/pais/picana-churrasco-lechon-sabores-marcan-navidad-mesas-bolivianas_1798043013",
+      "published": "Wed, 23 Dec 2026 16:23:33 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "En Argentina secuestran casi media toneladas de droga en una avioneta proveniente de Bolivia",
+      "summary": "La avioneta proveniente de Bolivia fue interceptada en la localidad de Piquillín, en Córdoba. Cinco personas fueron detenidas",
+      "url": "https://eldeber.com.bo/pais/argentina-secuestran-casi-media-toneladas-droga-avioneta-proveniente-bolivia_1798042412",
+      "published": "Wed, 23 Dec 2026 16:13:32 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Paz plantea identificar y reconvertir obras públicas que califica como “elefantes azules”",
+      "summary": "El Gobierno anunció en julio un inventario nacional de infraestructuras sin uso. Una investigación reciente identificó 25 proyectos abandonados o con funcionamiento irregular en cinco departamentos, con inversiones cercanas a 3.000 millones de bolivianos.",
+      "url": "https://eldeber.com.bo/pais/paz-plantea-identificar-reconvertir-obras-publicas-califica-elefantes-azules_1798042139",
+      "published": "Wed, 23 Dec 2026 16:08:59 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "La nueva represa para salvar el Canal de Panamá que desplazará a cientos de familias",
+      "summary": "Las sequías amenazan las operaciones del Canal de Panamá, clave para el comercio mundial. Un megaproyecto busca solucionar el problema, pero podría cambiar para siempre la vida de miles de personas que ya enfrentan dificultades económicas.",
+      "url": "https://www.bbc.com/mundo/watch/crd66qd5xp35o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 23 Dec 2026 16:00:43 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "La Policía colecta datos del vehículo utilizado en secuestro de una mujer en Montero",
+      "summary": "El supuesto secuestro se registró la noche del martes, en la localidad de Guabirá, municipio de Montero. Cuatro sujetos armados y encapuchados fueron captados por cámaras cometiendo el hecho",
+      "url": "https://eldeber.com.bo/santa-cruz/policia-colecta-datos-vehiculo-secuestraron-mujer-montero-continua-busqueda-victima_1798040872",
+      "published": "Wed, 23 Dec 2026 15:47:52 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Blanco asegura que el proyecto de Ley de Hidrocarburos está listo para su envío a la Asamblea",
+      "summary": "Desde YPFB señalaron que, con una nueva Ley de Hidrocarburos, como condición para atraer inversiones, la estatal concentrará sus esfuerzos en la exploración para recuperar las reservas de gas natural",
+      "url": "https://eldeber.com.bo/economia/blanco-asegura-proyecto-ley-hidrocarburos-esta-listo-envio-asamblea_1798040356",
+      "published": "Wed, 23 Dec 2026 15:39:16 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Frenan la salida de un brasileño de Palmasola tras descubrir que usaba dos identidades",
+      "summary": "El extranjero tenía un mandamiento de libertad y estaba a punto de abandonar el penal. El gobernador del recinto confirmó que será entregado a la Felcc para esclarecer el caso.",
+      "url": "https://eldeber.com.bo/pais/frenan-salida-brasileno-palmasola-descubrir-usaba-dos-identidades_1798040228",
+      "published": "Wed, 23 Dec 2026 15:37:08 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Tras meses de paralización, inauguran pavimento en un barrio de San José de Chiquitos",
+      "summary": "La obra comprende más de 200 metros lineales en Villa 13 de Mayo y requirió una inversión adicional de Bs 130.000 para su conclusión.",
+      "url": "https://eldeber.com.bo/santa-cruz/meses-paralizacion-inauguran-pavimento-barrio-san-jose-chiquitos_1798040002",
+      "published": "Wed, 23 Dec 2026 15:33:22 GMT"
+    },
     {
       "category": "Bolivia",
       "source": "EL DEBER",
@@ -32,6 +112,14 @@
       "summary": "Solo hubo cinco días de diferencia entre los dos desplazamientos y el país se encuentra en estado de emergencia.",
       "url": "https://www.bbc.com/mundo/articles/c9e88vzlk72go?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 23 Dec 2026 15:08:05 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Argentina prohibe juguetes chinos por riesgos para la salud infantil",
+      "summary": "Las pruebas detectaron concentraciones de ftalatos superiores al doble del límite permitido. Estas sustancias, utilizadas para dar flexibilidad a los plásticos, están restringidas por el Ministerio de Salud debido a los posibles riesgos para la salud infantil.",
+      "url": "https://eldeber.com.bo/rfi/argentina-prohibe-juguetes-chinos-riesgos-salud-infantil_1798037924",
+      "published": "Wed, 23 Dec 2026 14:58:44 GMT"
     },
     {
       "category": "Bolivia",
@@ -132,66 +220,10 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "El Bolivia Open tendrá dos torneos Challenger 75 en Santa Cruz durante 2027",
-      "summary": "Santa Cruz de la Sierra volverá a recibir dos torneos Challenger del circuito profesional de tenis. Las competencias se disputarán en abril y octubre, ambas con categoría 75 y en las instalaciones del Club de Tenis Santa Cruz. Las fechas ya fueron confirmadas en el calendario de la ATP.",
-      "url": "https://eldeber.com.bo/deportes/bolivia-open-tendra-dos-torneos-challenger-75-santa-cruz-2027_1798032233",
-      "published": "Wed, 23 Dec 2026 13:23:53 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Blooming comenzó a reforzarse: Diego Hoyos es el primero en llegar",
-      "summary": "El volante de 34 años, que viene de jugar en Nacional Potosí, selló su vínculo con la academia cruceña en las últimas horas. Aunque todavía falta el anuncio oficial del club, se convirtió en la primera incorporación celeste para la próxima temporada.",
-      "url": "https://eldeber.com.bo/deportes/blooming-comenzo-reforzarse-diego-hoyos-primero-llegar_1798031235",
-      "published": "Wed, 23 Dec 2026 13:07:17 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
       "title": "A horas de Navidad, la feria Barrio Lindo se vuelve intransitable para compradores y vehículos",
       "summary": "Las aglomeraciones, la falta de espacio para comerciantes y compradores y el congestionamiento vehicular complican las compras navideñas en la feria y sus alrededores.",
       "url": "https://eldeber.com.bo/santa-cruz/horas-navidad-feria-barrio-lindo-vuelve-intransitable-compradores-vehiculos_1798030680",
       "published": "Wed, 23 Dec 2026 12:58:00 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Helicóptero inicia tareas de rescate de mineros atrapados en Sorata",
-      "summary": "El ministro de Defensa se trasladó hasta la zona para coordinar las operaciones y ratificó que los accesos terrestres están interrumpidos por la caída de puentes y derrumbes. Los trabajadores llevan más de 35 horas atrapados, según un representante de Ferreco.",
-      "url": "https://eldeber.com.bo/pais/helicoptero-inicia-tareas-rescate-mineros-atrapados-sorata_1798030354",
-      "published": "Wed, 23 Dec 2026 12:52:34 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "La Mancomunidad del Pantanal lleva a la Asamblea Legislativa el plan para potenciar la provincia Germán Busch",
-      "summary": "",
-      "url": "https://eldeber.com.bo/santa-cruz/mancomunidad-pantanal-lleva-asamblea-legislativa-plan-potenciar-provincia-german-busch_1798030297",
-      "published": "Wed, 23 Dec 2026 12:51:42 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Oriente, entre deudas y renovaciones: los jugadores esperan un acuerdo",
-      "summary": "La dirigencia encabezada por Ronald Raldes todavía no brinda certezas sobre el futuro del plantel refinero. Los futbolistas que tienen predisposición para continuar esperan cobrar al menos un salario antes de las fiestas de fin de año y acordar un plan de pagos por los cuatro meses adeudados.",
-      "url": "https://eldeber.com.bo/deportes/oriente-deudas-renovaciones-jugadores-esperan-acuerdo_1798030148",
-      "published": "Wed, 23 Dec 2026 12:49:08 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Blooming despidió a Paulucci y se prepara para anunciar a su nuevo DT",
-      "summary": "La academia cruceña anunció la desvinculación del entrenador argentino, que tuvo un paso para el olvido por el club. Ahora, Cristian Díaz tiene el camino allanado para asumir la dirección técnica.",
-      "url": "https://eldeber.com.bo/deportes/blooming-despidio-paulucci-prepara-anunciar-nuevo-dt_1798029962",
-      "published": "Wed, 23 Dec 2026 12:46:02 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "León XIV celebra su segunda Navidad como pontífice dos meses después de su operación",
-      "summary": "El papa participó este miércoles en la última audiencia general antes de Navidad, celebrada en el aula Pablo VI del Vaticano, donde reflexionó sobre el significado de esta festividad y la cercanía de Dios.",
-      "url": "https://eldeber.com.bo/mundo/leon-xiv-celebra-segunda-navidad-pontifice-dos-meses-despues-operacion_1798029321",
-      "published": "Wed, 23 Dec 2026 12:36:26 GMT"
     },
     {
       "category": "Mundo",
@@ -200,22 +232,6 @@
       "summary": "Altas concentraciones de sustancias tóxicas de una mina fueron vertidas al cauce del principal río de Santiago y sus alrededores. La zona está bajo alerta sanitaria y emergencia agrícola.",
       "url": "https://www.bbc.com/mundo/articles/c6lyyvjey57wo?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 23 Dec 2026 12:07:31 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Riadas: Gobierno reporta siete fallecidos y más de 30 desaparecidos en el norte de La Paz",
-      "summary": "El Gobierno activó un Centro de Operaciones de Emergencia Nacional (COEN) y movilizó a más de 180 efectivos para atender la emergencia. En Sorata, los equipos de rescate lograron establecer comunicación con los mineros atrapados en una mina.",
-      "url": "https://eldeber.com.bo/pais/riadas-gobierno-reporta-siete-fallecidos-30-desaparecidos-norte-paz_1798027492",
-      "published": "Wed, 23 Dec 2026 12:04:52 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Una Navidad sin apetito: cómo las inyecciones para adelgazar están cambiando los banquetes de las fiestas",
-      "summary": "Según una encuesta de YouGov para The Food Foundation, el 4% de los adultos de Reino Unido consume actualmente medicamentos para adelgazar (unos 2,2 millones).",
-      "url": "https://eldeber.com.bo/bbc/navidad-apetito-inyecciones-adelgazar-estan-cambiando-banquetes-fiestas_1798026406",
-      "published": "Wed, 23 Dec 2026 11:46:46 GMT"
     },
     {
       "category": "Mundo",
@@ -232,14 +248,6 @@
       "summary": "Desde diminutas partículas hasta antiguos naufragios, este año nos ha brindado numerosos descubrimientos que celebrar.",
       "url": "https://www.bbc.com/mundo/articles/cm5yy3564j40o?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 23 Dec 2026 10:47:16 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Rusia deja a miles de ucranianos en refugios, sin luz ni calefacción, a horas de la tregua navideña",
-      "summary": "En Kyiv, varios edificios residenciales e infraestructuras energéticas resultaron alcanzados durante la noche, tras una serie de explosiones. Un apagón afectó a toda la ciudad y dejó a la capital sin agua, electricidad ni calefacción",
-      "url": "https://eldeber.com.bo/rfi/rusia-deja-miles-ucranianos-refugios-luz-calefaccion-horas-tregua-navidena_1798022007",
-      "published": "Wed, 23 Dec 2026 10:33:27 GMT"
     },
     {
       "category": "Mundo",
@@ -328,14 +336,6 @@
       "summary": "Un alumno acusado de violar a una compañera en 2022 y que debe enfrentarse a un juicio por un delito grave de violación ha podido regresar al campus este semestre.",
       "url": "https://www.bbc.com/mundo/articles/c6lyyl574845o?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 22 Dec 2026 11:44:45 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "Cómo es la Navidad en Japón, donde la Nochebuena se parece a San Valentín y se come pollo frito",
-      "summary": "En Japón solo alrededor del 1% de la población es cristiana y, aunque se pueden ver arbolitos iluminados rodeados de regalos con envoltorios rojos y verdes, las tradiciones navideñas en este país son muy distintas.",
-      "url": "https://www.bbc.com/mundo/articles/cqy4j2zpmzxyo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 22 Dec 2026 10:40:39 GMT"
     },
     {
       "category": "Mundo",
