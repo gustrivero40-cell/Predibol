@@ -1,6 +1,62 @@
 {
-  "updated": "2026-12-23T12:12:39.351833+00:00",
+  "updated": "2026-12-23T13:35:02.811569+00:00",
   "items": [
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "El Bolivia Open tendrá dos torneos Challenger 75 en Santa Cruz durante 2027",
+      "summary": "Santa Cruz de la Sierra volverá a recibir dos torneos Challenger del circuito profesional de tenis. Las competencias se disputarán en abril y octubre, ambas con categoría 75 y en las instalaciones del Club de Tenis Santa Cruz. Las fechas ya fueron confirmadas en el calendario de la ATP.",
+      "url": "https://eldeber.com.bo/deportes/bolivia-open-tendra-dos-torneos-challenger-75-santa-cruz-2027_1798032233",
+      "published": "Wed, 23 Dec 2026 13:23:53 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Blooming comenzó a reforzarse: Diego Hoyos es el primero en llegar",
+      "summary": "El volante de 34 años, que viene de jugar en Nacional Potosí, selló su vínculo con la academia cruceña en las últimas horas. Aunque todavía falta el anuncio oficial del club, se convirtió en la primera incorporación celeste para la próxima temporada.",
+      "url": "https://eldeber.com.bo/deportes/blooming-comenzo-reforzarse-diego-hoyos-primero-llegar_1798031235",
+      "published": "Wed, 23 Dec 2026 13:07:17 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Helicóptero inicia tareas de rescate de mineros atrapados en Sorata",
+      "summary": "El ministro de Defensa se trasladó hasta la zona para coordinar las operaciones y ratificó que los accesos terrestres están interrumpidos por la caída de puentes y derrumbes. Los trabajadores llevan más de 35 horas atrapados, según un representante de Ferreco.",
+      "url": "https://eldeber.com.bo/pais/helicoptero-inicia-tareas-rescate-mineros-atrapados-sorata_1798030354",
+      "published": "Wed, 23 Dec 2026 12:52:34 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "La Mancomunidad del Pantanal lleva a la Asamblea Legislativa el plan para potenciar la provincia Germán Busch",
+      "summary": "",
+      "url": "https://eldeber.com.bo/santa-cruz/mancomunidad-pantanal-lleva-asamblea-legislativa-plan-potenciar-provincia-german-busch_1798030297",
+      "published": "Wed, 23 Dec 2026 12:51:42 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Oriente, entre deudas y renovaciones: los jugadores esperan un acuerdo",
+      "summary": "La dirigencia encabezada por Ronald Raldes todavía no brinda certezas sobre el futuro del plantel refinero. Los futbolistas que tienen predisposición para continuar esperan cobrar al menos un salario antes de las fiestas de fin de año y acordar un plan de pagos por los cuatro meses adeudados.",
+      "url": "https://eldeber.com.bo/deportes/oriente-deudas-renovaciones-jugadores-esperan-acuerdo_1798030148",
+      "published": "Wed, 23 Dec 2026 12:49:08 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Blooming despidió a Paulucci y se prepara para anunciar a su nuevo DT",
+      "summary": "La academia cruceña anunció la desvinculación del entrenador argentino, que tuvo un paso para el olvido por el club. Ahora, Cristian Díaz tiene el camino allanado para asumir la dirección técnica.",
+      "url": "https://eldeber.com.bo/deportes/blooming-despidio-paulucci-prepara-anunciar-nuevo-dt_1798029962",
+      "published": "Wed, 23 Dec 2026 12:46:02 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "León XIV celebra su segunda Navidad como pontífice dos meses después de su operación",
+      "summary": "El papa participó este miércoles en la última audiencia general antes de Navidad, celebrada en el aula Pablo VI del Vaticano, donde reflexionó sobre el significado de esta festividad y la cercanía de Dios.",
+      "url": "https://eldeber.com.bo/mundo/leon-xiv-celebra-segunda-navidad-pontifice-dos-meses-despues-operacion_1798029321",
+      "published": "Wed, 23 Dec 2026 12:36:26 GMT"
+    },
     {
       "category": "Mundo",
       "source": "BBC Mundo",
@@ -12,10 +68,26 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
+      "title": "Riadas: Gobierno reporta siete fallecidos y más de 30 desaparecidos en el norte de La Paz",
+      "summary": "El Gobierno activó un Centro de Operaciones de Emergencia Nacional (COEN) y movilizó a más de 180 efectivos para atender la emergencia. En Sorata, los equipos de rescate lograron establecer comunicación con los mineros atrapados en una mina.",
+      "url": "https://eldeber.com.bo/pais/riadas-gobierno-reporta-siete-fallecidos-30-desaparecidos-norte-paz_1798027492",
+      "published": "Wed, 23 Dec 2026 12:04:52 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
       "title": "El dólar se aleja de los Bs 12: ¿a cuánto se cotiza este 23 de diciembre?",
       "summary": "La cotización flexible continúa descendiendo. Sin embargo, en el mercado informal mantiene un valor superior.",
       "url": "https://eldeber.com.bo/economia/dolar-aleja-bs-12-cuanto-cotiza-este-23-diciembre_1798026785",
       "published": "Wed, 23 Dec 2026 11:53:05 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Una Navidad sin apetito: cómo las inyecciones para adelgazar están cambiando los banquetes de las fiestas",
+      "summary": "Según una encuesta de YouGov para The Food Foundation, el 4% de los adultos de Reino Unido consume actualmente medicamentos para adelgazar (unos 2,2 millones).",
+      "url": "https://eldeber.com.bo/bbc/navidad-apetito-inyecciones-adelgazar-estan-cambiando-banquetes-fiestas_1798026406",
+      "published": "Wed, 23 Dec 2026 11:46:46 GMT"
     },
     {
       "category": "Mundo",
@@ -76,6 +148,14 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
+      "title": "Rusia deja a miles de ucranianos en refugios, sin luz ni calefacción, a horas de la tregua navideña",
+      "summary": "En Kyiv, varios edificios residenciales e infraestructuras energéticas resultaron alcanzados durante la noche, tras una serie de explosiones. Un apagón afectó a toda la ciudad y dejó a la capital sin agua, electricidad ni calefacción",
+      "url": "https://eldeber.com.bo/rfi/rusia-deja-miles-ucranianos-refugios-luz-calefaccion-horas-tregua-navidena_1798022007",
+      "published": "Wed, 23 Dec 2026 10:33:27 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
       "title": "Cansados del caos, vecinos exigen despejar la avenida Cumavi",
       "summary": "Reclaman por el escaso control que hay en el lugar. Residentes y conductores padecen por el cierre de vías y embotellamientos que se extienden hasta la tarde",
       "url": "https://eldeber.com.bo/santa-cruz/cansados-caos-vecinos-exigen-despejar-avenida-cumavi_1798021542",
@@ -104,62 +184,6 @@
       "summary": "A través de fotografías, te ofrecemos un recorrido por las películas más emblemáticas del fallecido actor y por una vida que lo llevó de Hollywood a la Casa Blanca.",
       "url": "https://www.bbc.com/mundo/articles/ckyvvylyzn4lo?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 23 Dec 2026 09:21:51 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Sorata: confirman que se ha identificado a 33 mineros atrapados con vida",
-      "summary": "Se prevé que este miércoles, temprano inicie el operativo con helicóptero, se llevará personal médico, bombas de agua y todo lo necesario para sacar con vida a los mineros atrapados",
-      "url": "https://eldeber.com.bo/pais/sorata-confirman-ha-identificado-33-mineros-atrapados-vida_1797994642",
-      "published": "Wed, 23 Dec 2026 02:57:22 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Reportan el secuestro de una mujer en la zona norte de Santa Cruz",
-      "summary": "El Comando Departamental de la Policía de Santa Cruz activó el Plan Z y envió la fotografía de la víctima a todas las trancas de Santa Cruz",
-      "url": "https://eldeber.com.bo/santa-cruz/reportan-secuestro-mujer-zona-norte-santa-cruz_1797993750",
-      "published": "Wed, 23 Dec 2026 02:42:30 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "El Niño podría intensificarse hasta 2027 y elevar el riesgo de inundaciones en Bolivia, advierte meteoróloga",
-      "summary": "Cristina Chirino explicó en el programa Otra Noche de EL DEBER que el fenómeno puede alterar las temperaturas y las precipitaciones según la región. La saturación de los suelos durante la época de lluvias aumenta el riesgo de crecidas de ríos y emergencias",
-      "url": "https://eldeber.com.bo/pais/nino-podria-intensificarse-2027-elevar-riesgo-inundaciones-bolivia-advierte-meteorologa_1797993076",
-      "published": "Wed, 23 Dec 2026 02:31:16 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Amplían de 10 a 15 los cupos para el pase directo de bachilleres destacados a la Uagrm",
-      "summary": "El beneficio alcanza a los mejores estudiantes de colegios fiscales, privados y de convenio. Asimismo, cada establecimiento deberá presentar la lista de los 15 mejores bachilleres en los periodos establecidos",
-      "url": "https://eldeber.com.bo/santa-cruz/amplian-10-15-cupos-pase-directo-bachilleres-destacados-uagrm_1797992998",
-      "published": "Wed, 23 Dec 2026 02:29:58 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Muere Clint Eastwood, leyenda del cine, a los 96 años",
-      "summary": "El actor ha muerto a los 96 años en su casa de California, informó este martes una portavoz de la familia al diario The New York Times",
-      "url": "https://eldeber.com.bo/mundo/muere-clint-eastwood-leyenda-cine-96-anos_1797991701",
-      "published": "Wed, 23 Dec 2026 02:08:21 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Cinco heridos tras descarrilar parcialmente un tren de pasajeros en Tokio",
-      "summary": "El descarrilamiento tuvo lugar en torno a las 08:40 hora local (23:40 GMT del martes) en la línea Oshiage de la compañía de transportes Keisei Electric Railway, entre las estaciones de Oshiage y Keisei Hikifune, detalló la empresa en su página web",
-      "url": "https://eldeber.com.bo/mundo/cinco-heridos-descarrilar-parcialmente-tren-pasajeros-tokio_1797991540",
-      "published": "Wed, 23 Dec 2026 02:05:40 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Dos grandes aludes en los Andes peruanos en menos de una semana dejan cerca de 50 muertos",
-      "summary": "El primer huaico, término en quechua con el que se le conoce en Perú a estos deslizamientos de tierra, lodo y rocas, sucedió el pasado miércoles en la céntrica región andina de Huancavelica, con un saldo de 25 muertos; mientras que en la noche de este lunes sucedió el segundo en la sureña región de Puno, fronteriza con Bolivia, y hasta el momento causó 23 fallecidos",
-      "url": "https://eldeber.com.bo/mundo/dos-grandes-aludes-andes-peruanos-menos-semana-dejan-cerca-50-muertos_1797991375",
-      "published": "Wed, 23 Dec 2026 02:02:55 GMT"
     },
     {
       "category": "Bolivia",
@@ -218,36 +242,12 @@
       "published": "Tue, 22 Dec 2026 23:55:13 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "La familia: el lugar al que siempre podemos volver",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/familia-lugar-siempre-podemos-volver_1797983501",
-      "published": "Tue, 22 Dec 2026 23:51:41 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "4 claves para entender la creciente tensión entre EE.UU. y Cuba en el marco de los ejercicios militares de Washington cerca de la isla",
-      "summary": "El presidente Donald Trump ha planteado repetidamente la posibilidad de una acción militar para derrocar al gobierno comunista de Cuba, un país que su administración describe como una amenaza para la seguridad nacional de Estados Unidos",
-      "url": "https://eldeber.com.bo/bbc/4-claves-entender-creciente-tension-ee-uu-cuba-marco-ejercicios-militares-washington-cerca-isla_1797983374",
-      "published": "Tue, 22 Dec 2026 23:49:34 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "4 claves para entender la creciente tensión entre EE.UU. y Cuba mientras Washington realiza ejercicios militares cerca de la isla",
       "summary": "Las reiteradas amenazas de Trump hacia el gobierno de Díaz-Canel en la isla vuelven a captar la atención mundial. ¿Cómo se explica la escalada de tensión entre los países vecinos?",
       "url": "https://www.bbc.com/mundo/articles/cm0llw9yl1zyo?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 22 Dec 2026 23:49:28 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Guardabosques de la Constitución",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/guardabosques-constitucion_1797983195",
-      "published": "Tue, 22 Dec 2026 23:46:35 GMT"
     },
     {
       "category": "Mundo",
