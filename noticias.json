@@ -1,6 +1,70 @@
 {
-  "updated": "2026-12-23T01:57:53.339628+00:00",
+  "updated": "2026-12-23T02:50:07.118319+00:00",
   "items": [
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "El Niño podría intensificarse hasta 2027 y elevar el riesgo de inundaciones en Bolivia, advierte meteoróloga",
+      "summary": "Cristina Chirino explicó en el programa Otra Noche de EL DEBER que el fenómeno puede alterar las temperaturas y las precipitaciones según la región. La saturación de los suelos durante la época de lluvias aumenta el riesgo de crecidas de ríos y emergencias",
+      "url": "https://eldeber.com.bo/pais/nino-podria-intensificarse-2027-elevar-riesgo-inundaciones-bolivia-advierte-meteorologa_1797993076",
+      "published": "Wed, 23 Dec 2026 02:31:16 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Amplían de 10 a 15 los cupos para el pase directo de bachilleres destacados a la Uagrm",
+      "summary": "El beneficio alcanza a los mejores estudiantes de colegios fiscales, privados y de convenio. Asimismo, cada establecimiento deberá presentar la lista de los 15 mejores bachilleres en los periodos establecidos",
+      "url": "https://eldeber.com.bo/santa-cruz/amplian-10-15-cupos-pase-directo-bachilleres-destacados-uagrm_1797992998",
+      "published": "Wed, 23 Dec 2026 02:29:58 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Muere Clint Eastwood, leyenda del cine, a los 96 años",
+      "summary": "El actor ha muerto a los 96 años en su casa de California, informó este martes una portavoz de la familia al diario The New York Times",
+      "url": "https://eldeber.com.bo/mundo/muere-clint-eastwood-leyenda-cine-96-anos_1797991701",
+      "published": "Wed, 23 Dec 2026 02:08:21 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Cinco heridos tras descarrilar parcialmente un tren de pasajeros en Tokio",
+      "summary": "El descarrilamiento tuvo lugar en torno a las 08:40 hora local (23:40 GMT del martes) en la línea Oshiage de la compañía de transportes Keisei Electric Railway, entre las estaciones de Oshiage y Keisei Hikifune, detalló la empresa en su página web",
+      "url": "https://eldeber.com.bo/mundo/cinco-heridos-descarrilar-parcialmente-tren-pasajeros-tokio_1797991540",
+      "published": "Wed, 23 Dec 2026 02:05:40 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Dos grandes aludes en los Andes peruanos en menos de una semana dejan cerca de 50 muertos",
+      "summary": "El primer huaico, término en quechua con el que se le conoce en Perú a estos deslizamientos de tierra, lodo y rocas, sucedió el pasado miércoles en la céntrica región andina de Huancavelica, con un saldo de 25 muertos; mientras que en la noche de este lunes sucedió el segundo en la sureña región de Puno, fronteriza con Bolivia, y hasta el momento causó 23 fallecidos",
+      "url": "https://eldeber.com.bo/mundo/dos-grandes-aludes-andes-peruanos-menos-semana-dejan-cerca-50-muertos_1797991375",
+      "published": "Wed, 23 Dec 2026 02:02:55 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "“Caiga quien caiga”, advierte el ministro Blanco, sobre la investigación de la gasolina desestabilizada",
+      "summary": "La posición fue planteada por la autoridad de Estado durante su discurso en el acto por los 90 años de fundación de Yacimientos Petrolíferos Fiscales Bolivianos (YPFB), desarrollado en Santa Cruz de la Sierra",
+      "url": "https://eldeber.com.bo/pais/caiga-quien-caiga-advierte-ministro-blanco-investigacion-gasolina-desestabilizada_1797990864",
+      "published": "Wed, 23 Dec 2026 01:54:24 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Muere a los 96 años el icónico actor y director Clint Eastwood, legendario \"hombre duro\" de Hollywood",
+      "summary": "La trayectoria de Eastwood abarcó siete décadas, desde su primer papel acreditado en 1955 hasta su labor como director e intérprete en películas realizadas ya pasados ​​los 90 años.",
+      "url": "https://www.bbc.com/mundo/articles/cmvggd29wee7o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 23 Dec 2026 01:51:56 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Celebración navideña: con fe y música, familias compartieron un tiempo de espiritualidad en el Altar Papal",
+      "summary": "El alcalde cruceño, Manuel Saavedra, participó del encuentro. Envió un mensaje a las familias que se dieron cita en el lugar y los asistentes disfrutaron de un concierto navideño a cargo de la Orquesta Sinfónica Juvenil y el coro infantil.",
+      "url": "https://eldeber.com.bo/santa-cruz/celebracion-navidena-fe-musica-familias-compartieron-tiempo-espiritualidad-altar-papal_1797990404",
+      "published": "Wed, 23 Dec 2026 01:46:44 GMT"
+    },
     {
       "category": "Bolivia",
       "source": "EL DEBER",
@@ -82,12 +146,12 @@
       "published": "Wed, 23 Dec 2026 00:00:05 GMT"
     },
     {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "Llegué a tener tanto dolor por mi endometriosis que pedí la eutanasia en Colombia",
-      "summary": "Durante 20 años, los médicos acusaron a la colombiana Melisa Gaona de exagerar o fingir su dolor.",
-      "url": "https://www.bbc.com/mundo/articles/cr1ewj62n0eeo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 16 Dec 2026 12:22:28 GMT"
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "4 claves para entender la creciente tensión entre EE.UU. y Cuba en el marco de los ejercicios militares de Washington cerca de la isla",
+      "summary": "El presidente Donald Trump ha planteado repetidamente la posibilidad de una acción militar para derrocar al gobierno comunista de Cuba, un país que su administración describe como una amenaza para la seguridad nacional de Estados Unidos",
+      "url": "https://eldeber.com.bo/bbc/4-claves-entender-creciente-tension-ee-uu-cuba-marco-ejercicios-militares-washington-cerca-isla_1797983374",
+      "published": "Tue, 22 Dec 2026 23:49:34 GMT"
     },
     {
       "category": "Mundo",
@@ -148,62 +212,6 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Magistratura inicia fiscalización a juzgados de Santa Cruz tras procesos contra Áñez y Gutiérrez",
-      "summary": "La fiscalización del Consejo de la Magistratura a juzgados de Santa Cruz se da en medio de las investigaciones que involucran a las autoridades jurisdiccionales como Carla Lorena Áñez y Franz Álvaro Gutiérrez",
-      "url": "https://eldeber.com.bo/santa-cruz/magistratura-inicia-fiscalizacion-juzgados-santa-cruz-procesos-anez-gutierrez_1797978014",
-      "published": "Tue, 22 Dec 2026 22:20:14 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Avasallamientos: diputados hallan viviendas destruidas y plantaciones ilegales de coca en Yapacaní",
-      "summary": "Según las denuncias, grupos de avasalladores pretenden despojar de sus tierras a familias dedicadas a la producción agrícola legal de limón, plátano y papaya",
-      "url": "https://eldeber.com.bo/santa-cruz/avasallamientos-diputados-hallan-viviendas-destruidas-plantaciones-ilegales-coca-yapacani_1797977024",
-      "published": "Tue, 22 Dec 2026 22:03:44 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Declaran ilegal la excusa del juez Cabrera en el caso de Álvaro Gutiérrez",
-      "summary": "La audiencia cautelar se realizará este miércoles a las 9:00. La defensa retiró dos acciones de libertad y la Fiscalía pide 180 días de detención preventiva en Palmasola.",
-      "url": "https://eldeber.com.bo/santa-cruz/declaran-ilegal-excusa-juez-cabrera-caso-alvaro-gutierrez_1797976922",
-      "published": "Tue, 22 Dec 2026 22:02:02 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Vinícius: “Me duele, pero no van a conseguir hundirme. Voy a seguir jugando y bailando”",
-      "summary": "El delantero brasileño recordó los episodios de racismo que sufrió, repasó su trayectoria en el Real Madrid y aseguró que seguirá disfrutando del fútbol pese a los insultos y las críticas.",
-      "url": "https://eldeber.com.bo/deportes/vinicius-me-duele-no-van-conseguir-hundirme-voy-seguir-jugando-bailando_1797976334",
-      "published": "Tue, 22 Dec 2026 21:52:14 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "‘Jacú’ con una sola u, el error en el registro de la palabra 'de habla camba' en el diccionario de la RAE",
-      "summary": "De acuerdo a los expertos en el tema, la modificación de esta palabra en el impreso del diccionario tomará 10 años; mientras que en lo digital, dos años aproximadamente.",
-      "url": "https://eldeber.com.bo/santa-cruz/jacu-sola-error-registro-palabra-habla-camba-diccionario-rae_1797976152",
-      "published": "Tue, 22 Dec 2026 21:49:12 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Riadas en La Paz: confirman seis fallecidos y gobierno activa operativo aéreo",
-      "summary": "El primer reporte oficial da cuenta de más de 450 familias damnificadas, seis personas fallecidas y 35 personas atrapadas en una mina, cuya salida quedó bloqueada por el agua y los escombros",
-      "url": "https://eldeber.com.bo/pais/riadas-paz-confirman-seis-fallecidos-gobierno-activa-operativo-aereo_1797976002",
-      "published": "Tue, 22 Dec 2026 21:46:42 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "La justicia falla a favor de San José y ordena restablecer en Bs 70 el pasaje interprovincial",
-      "summary": "El conflicto por el incremento unilateral del pasaje de Bs 70 a Bs 90 escaló en pocas semanas desde el anuncio sindical y la suspensión de salidas en la Terminal Diego de Mendoza hasta la intervención municipal y el pulso legal",
-      "url": "https://eldeber.com.bo/santa-cruz/justicia-falla-favor-san-jose-ordena-restablecer-bs-70-pasaje-interprovincial_1797975435",
-      "published": "Tue, 22 Dec 2026 21:37:15 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
       "title": "Al menos 48 muertos por dos deslizamientos de tierra en menos de una semana tras fuertes lluvias en Perú",
       "summary": "Al menos 23 personas murieron y decenas resultaron heridas después de que un deslizamiento de tierra sepultara varios vehículos en una carretera de la región montañosa de los Andes peruanos la noche de este lunes, según informó un funcionario del gobierno",
       "url": "https://eldeber.com.bo/bbc/menos-48-muertos-dos-deslizamientos-tierra-menos-semana-fuertes-lluvias-peru_1797974994",
@@ -216,14 +224,6 @@
       "summary": "Solo hubo cinco días de diferencia entre los dos desplazamientos y el país se encuentra en estado de emergencia.",
       "url": "https://www.bbc.com/mundo/articles/c9e88vzlk72go?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 22 Dec 2026 21:29:49 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Se inicia el plan de pavimentación en San José de Chiquitos",
-      "summary": "El proyecto, que fue adjudicado a la empresa Codas y Asociados, cuenta con un plazo de ejecución de 120 días calendario a partir de la firma, aunque los cortes iniciales ya comenzaron en el entorno de la Escuela de Música (Orquesta Municipal) y el Centro San Francisco de Asís",
-      "url": "https://eldeber.com.bo/santa-cruz/inicia-plan-pavimentacion-san-jose-chiquitos_1797974887",
-      "published": "Tue, 22 Dec 2026 21:28:07 GMT"
     },
     {
       "category": "Mundo",
