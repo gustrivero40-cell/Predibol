@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T11:19:30.794051+00:00",
+  "updated": "2026-12-24T12:12:35.501650+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -218,6 +218,22 @@
       "published": "Tue, 22 Dec 2026 00:00:00 GMT"
     },
     {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Nueve clubes ratificaron a sus técnicos para la campaña 2027",
+      "summary": "Entre los que siguen está Leonardo Égüez en Guabirá; Blooming cambió y eligió a Cristian Díaz. Oriente todavía no definió si el paraguayo Gustavo Florentín seguirá o se marchará",
+      "url": "https://eldeber.com.bo/deportes/nueve-clubes-ratificaron-tecnicos-campana-2027_1798111840",
+      "published": "Thu, 24 Dec 2026 11:30:40 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Paz promulga la ley para elegir al Fiscal General y activa plazo de 90 días",
+      "summary": "La norma establece una evaluación sobre 200 puntos, impugnaciones y una elección por dos tercios en la Asamblea Legislativa. Urioste seguirá como fiscal general interino y podrá postularse al cargo titular.",
+      "url": "https://eldeber.com.bo/pais/paz-promulga-ley-elegir-fiscal-general-activa-plazo-90-dias_1798111452",
+      "published": "Thu, 24 Dec 2026 11:24:12 GMT"
+    },
+    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "Francisco de Asís, el santo que quiso recrear la primera Navidad y terminó inventando el pesebre",
@@ -256,6 +272,14 @@
       "summary": "Muchos ajustaron su presupuesto para vivir la tradición de servirse un menú especial. El chancho al horno sigue siendo el plato estrella, pero hay quien optan por el pollo, que es más económico",
       "url": "https://eldeber.com.bo/santa-cruz/familias-reunen-compartir-cena-nochebuena-austera_1798107825",
       "published": "Thu, 24 Dec 2026 10:23:45 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Los consejos de expertos para mantenerte en forma en las fiestas (incluso si cortas la dieta y el ejercicio)",
+      "summary": "Experta explica que el tipo de alimentos que consumimos en esta época —a menudo ricos tanto en grasas como en carbohidratos—, suele implicar una ingesta insuficiente de fibra, lo que puede derivar en estreñimiento y una sensación de pesadez o falta de energía.",
+      "url": "https://eldeber.com.bo/bbc/consejos-expertos-mantenerte-forma-fiestas-incluso-si-cortas-dieta-ejercicio_1798107313",
+      "published": "Thu, 24 Dec 2026 10:15:13 GMT"
     },
     {
       "category": "Bolivia",
@@ -356,34 +380,10 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "La temporada 2027 comenzará con el torneo de grupos y dará dos premios a la Libertadores",
-      "summary": "",
-      "url": "https://eldeber.com.bo/futbol/temporada-2027-comenzara-torneo-grupos-dara-dos-premios-libertadores_1798076913",
-      "published": "Thu, 24 Dec 2026 01:48:33 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
       "title": "Quién es Catherine Pollard, nombrada líder interina de la ONU ante el insólito bloqueo para elegir el cargo al que aspira América Latina",
       "summary": "El nombramiento de la guyanesa Catherine Pollard como líder interina de Naciones Unidas tiene ribetes históricos, pero por motivos distintos a los que esperaba América Latina.",
       "url": "https://eldeber.com.bo/bbc/quien-catherine-pollard-nombrada-lider-interina-onu-insolito-bloqueo-elegir-cargo-aspira-america-latina_1798074808",
       "published": "Thu, 24 Dec 2026 01:13:28 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "EEUU promueve las deportaciones con una canción del grupo mexicano Los Tucanes de Tijuana",
-      "summary": "El video, publicado en las redes sociales del ICE, muestra extractos de un videoclip del grupo mexicano, imágenes de migrantes en vuelos de deportación y un texto que dice '3.000 dólares + vuelo gratis' con el dibujo de un sombrero y los colores de la bandera de México, verde, blanco y rojo",
-      "url": "https://eldeber.com.bo/mundo/eeuu-promueve-deportaciones-cancion-grupo-mexicano-tucanes-tijuana_1798074341",
-      "published": "Thu, 24 Dec 2026 01:05:41 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "La Gobernación cambia su imagen institucional y se denomina “Gobierno de Santa Cruz”",
-      "summary": "El nuevo logotipo incorpora el escudo cruceño y adopta la denominación de “Gobierno de Santa Cruz”",
-      "url": "https://eldeber.com.bo/santa-cruz/gobernacion-cambia-imagen-institucional-denomina-gobierno-santa-cruz_1798074300",
-      "published": "Thu, 24 Dec 2026 01:05:00 GMT"
     },
     {
       "category": "Mundo",
