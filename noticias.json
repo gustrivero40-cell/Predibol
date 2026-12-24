@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T01:57:50.174930+00:00",
+  "updated": "2026-12-24T02:51:24.588171+00:00",
   "items": [
     {
       "category": "Bolivia",
@@ -68,22 +68,6 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "COMUNICADOS",
-      "summary": "",
-      "url": "https://eldeber.com.bo/comunicados/comunicado_1798066982",
-      "published": "Wed, 23 Dec 2026 23:03:04 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Sorata: ministro confirma que hay 27 mineros con vida, el operativo de rescate continúa",
-      "summary": "Según indicaron la mina tiene 60 metros de profundidad, lo que complica el trabajo de los buzos. Afirman que las bombas de agua siguen trabajando y de a poco, desciende el nivel",
-      "url": "https://eldeber.com.bo/pais/sorata-ministro-confirma-hay-27-mineros-vida-operativo-rescate-continua_1798066871",
-      "published": "Wed, 23 Dec 2026 23:01:11 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
       "title": "La estrecha relación que Clint Eastwood mantuvo a través del cine con México y España",
       "summary": "Clint Eastwood tuvo una trayectoria de siete décadas en la industria cinematográfica que casi no tiene paralelo",
       "url": "https://eldeber.com.bo/bbc/estrecha-relacion-clint-eastwood-mantuvo-traves-cine-mexico-espana_1798066762",
@@ -96,38 +80,6 @@
       "summary": "El aclamado actor y director, quien murió a los 96 años, tuvo una estrecha relación con España y México, países a los que debe parte de su éxito.",
       "url": "https://www.bbc.com/mundo/articles/ck055g3rr6edo?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 23 Dec 2026 22:59:15 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Manuel Rocha, exembajador de EEUU en Bolivia, acepta que le retiren la ciudadanía estadounidense",
-      "summary": "Si bien Rocha aceptó perder la ciudadanía estadounidense, en Colombia se conoció que mantiene una cédula expedida en 1972",
-      "url": "https://eldeber.com.bo/mundo/manuel-rocha-exembajador-eeuu-bolivia-acepta-le-retiren-ciudadania-estadounidense_1798066210",
-      "published": "Wed, 23 Dec 2026 22:50:10 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Invitan a descubrir Santa Cruz en familia durante el feriado largo",
-      "summary": "Son cinco propuestas en cinco regiones del departamento, en la que los visitantes podrán conocer las costumbres, la gastronomía, las tradiciones y la historia de cada pueblo",
-      "url": "https://eldeber.com.bo/santa-cruz/invitan-descubrir-santa-cruz-familia-feriado-largo_1798065948",
-      "published": "Wed, 23 Dec 2026 22:45:48 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Paraguay declara la catástrofe climática por los efectos de El Niño",
-      "summary": "En una conferencia de prensa, Alliana, acompañado por integrantes de su gabinete, jefes militares y otros funcionarios, indicó que la medida, adoptada mediante un decreto, permite \"emplear a las Fuerzas Armadas con todos sus medios\" para colaborar con las evacuaciones, los recates y la asistencia en los refugios",
-      "url": "https://eldeber.com.bo/mundo/paraguay-declara-catastrofe-climatica-efectos-nino_1798065698",
-      "published": "Wed, 23 Dec 2026 22:41:38 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Cristiano Ronaldo conquista la Supercopa de Arabia y queda a ocho goles de los 1.000",
-      "summary": "El portugués marcó de penal en la victoria de Al Nassr por 3-1 ante Al Ahli y alcanzó los 992 tantos en su carrera profesional.",
-      "url": "https://eldeber.com.bo/deportes/cristiano-ronaldo-conquista-supercopa-arabia-queda-ocho-goles-1-000_1798065111",
-      "published": "Wed, 23 Dec 2026 22:31:51 GMT"
     },
     {
       "category": "Mundo",
@@ -288,6 +240,54 @@
       "summary": "Es posible que el vapeo haya superado en popularidad al tabaquismo, pero como solo se ha utilizado ampliamente en los últimos 10 a 15 años, las investigaciones aún se están poniendo al día.",
       "url": "https://www.bbc.com/mundo/resources/idt-b3e3a5d1-2aaf-407b-b460-e2619dcdc2f6?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 22 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Riadas en La Paz dejan nueve fallecidos tras confirmarse la muerte de un minero en Sorata",
+      "summary": "La cifra de víctimas fatales sube a nueve tras el deceso de un trabajador atrapado en una mina inundada. La Policía había confirmado ocho cuerpos recuperados del río durante la tarde",
+      "url": "https://eldeber.com.bo/la-paz/riadas-paz-dejan-nueve-fallecidos-confirmarse-muerte-minero-sorata_1798080263",
+      "published": "Thu, 24 Dec 2026 02:44:23 GMT"
+    },
+    {
+      "category": "Deportes",
+      "source": "EL DEBER",
+      "title": "Todos contra todos: La FBF propone partido en campo neutral en caso de empate en el primer lugar",
+      "summary": "Para la definición por el título quedaría sin efecto los criterios de desempate. Sí regirán en caso de igualdad en la primera casilla entre tres equipos y en las otras posiciones. Se mantiene en primer lugar los partidos ganados.",
+      "url": "https://eldeber.com.bo/futbol/todos-todos-fbf-propone-partido-campo-neutral-caso-empate-primer-lugar_1798079664",
+      "published": "Thu, 24 Dec 2026 02:34:24 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Justicia falla en favor de Diego Justiniano y ordena a tres medios rectificar sus publicaciones en 48 horas",
+      "summary": "La decisión fue adoptada por unanimidad por los dos vocales, quienes argumentaron que ANF, Brújula y Correo del Sur no realizaron el debido contraste de la información publicada, sino que construyeron una narrativa que vulneró la presunción de inocencia del propietario de Exomad",
+      "url": "https://eldeber.com.bo/pais/justicia-falla-favor-diego-justiniano-ordena-tres-medios-rectificar-publicaciones-48-horas_1798078713",
+      "published": "Thu, 24 Dec 2026 02:18:33 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "\"Rómer Saucedo no se dedicó a lo que es la labor judicial\", dijo la magistrada del TSJ, Mirian Rossel",
+      "summary": "La actual situación de la justicia en el país, la magistrada la atribuye a la falta de gestión durante el periodo que Saucedo estuvo como titular",
+      "url": "https://eldeber.com.bo/pais/romer-saucedo-no-dedico-labor-judicial-dijo-magistrada-tsj-mirian-rossel_1798078398",
+      "published": "Thu, 24 Dec 2026 02:13:18 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "La temporada 2027 comenzará con el torneo de grupos y dará dos premios a la Libertadores",
+      "summary": "",
+      "url": "https://eldeber.com.bo/futbol/temporada-2027-comenzara-torneo-grupos-dara-dos-premios-libertadores_1798076913",
+      "published": "Thu, 24 Dec 2026 01:48:33 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "¿Cuál es la proyección de Cainco para el 2027?",
+      "summary": "El titular de Cainco reveló que  la estimación que tiene el centro económico es que vamos a estar alrededor de un 3% todavía de déficit fiscal, de decrecimiento del PIB",
+      "url": "https://eldeber.com.bo/economia/cual-proyeccion-cainco-2027_1798076536",
+      "published": "Thu, 24 Dec 2026 01:42:16 GMT"
     },
     {
       "category": "Bolivia",
