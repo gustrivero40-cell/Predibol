@@ -1,14 +1,6 @@
 {
-  "updated": "2026-12-24T09:19:30.340549+00:00",
+  "updated": "2026-12-24T10:19:06.512900+00:00",
   "items": [
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "La estrecha relación que Clint Eastwood mantuvo a través del cine con México y España",
-      "summary": "Clint Eastwood tuvo una trayectoria de siete décadas en la industria cinematográfica que casi no tiene paralelo",
-      "url": "https://eldeber.com.bo/bbc/estrecha-relacion-clint-eastwood-mantuvo-traves-cine-mexico-espana_1798066762",
-      "published": "Wed, 23 Dec 2026 22:59:22 GMT"
-    },
     {
       "category": "Mundo",
       "source": "BBC Mundo",
@@ -148,14 +140,6 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "Muere a los 96 años el icónico actor y director Clint Eastwood, legendario \"hombre duro\" de Hollywood",
-      "summary": "La trayectoria de Eastwood abarcó siete décadas, desde su primer papel acreditado en 1955 hasta su labor como director e intérprete en películas realizadas ya pasados ​​los 90 años.",
-      "url": "https://www.bbc.com/mundo/articles/cmvggd29wee7o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 23 Dec 2026 01:51:56 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
       "title": "4 claves para entender la creciente tensión entre EE.UU. y Cuba mientras Washington realiza ejercicios militares cerca de la isla",
       "summary": "Las reiteradas amenazas de Trump hacia el gobierno de Díaz-Canel en la isla vuelven a captar la atención mundial. ¿Cómo se explica la escalada de tensión entre los países vecinos?",
       "url": "https://www.bbc.com/mundo/articles/cm0llw9yl1zyo?at_medium=RSS&at_campaign=rss",
@@ -204,14 +188,6 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "Condenan a cadena perpetua al hombre que drogó a su esposa para que él y otros hombres abusaran sexualmente de ella en Reino Unido",
-      "summary": "Otros cuatro hombres también fueron condenados por abusar sexualmente y violar a Young bajo sumisión química.",
-      "url": "https://www.bbc.com/mundo/articles/c6rrrlvvjwr8o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 22 Dec 2026 14:43:06 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
       "title": "Escándalo de Nvidia: el Congreso de EE.UU. aprueba restricciones a la exportación de chips de IA y China amenaza con represalias",
       "summary": "El Ministerio de Comercio chino acusó a EE.UU. de utilizar la seguridad nacional como excusa para reprimir el desarrollo tecnológico de China.",
       "url": "https://www.bbc.com/mundo/articles/cjn55zxkegr9o?at_medium=RSS&at_campaign=rss",
@@ -240,6 +216,30 @@
       "summary": "Es posible que el vapeo haya superado en popularidad al tabaquismo, pero como solo se ha utilizado ampliamente en los últimos 10 a 15 años, las investigaciones aún se están poniendo al día.",
       "url": "https://www.bbc.com/mundo/resources/idt-b3e3a5d1-2aaf-407b-b460-e2619dcdc2f6?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 22 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "El precio del litro de diésel baja a Bs 17,18 en el país",
+      "summary": "El precio está vigente desde las 00.00 de este jueves, 24 de diciembre, en todas las \"estaciones de servicio y puestos de venta de combustibles líquidos\", de acuerdo con un comunicado de la ANH",
+      "url": "https://eldeber.com.bo/economia/precio-litro-diesel-baja-bs-17-18-pais_1798106971",
+      "published": "Thu, 24 Dec 2026 10:09:36 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Los consejos de expertos para mantenerte en forma en las fiestas (incluso si cortas la dieta y el ejercicio)",
+      "summary": "El azúcar y las grasas toman el protagonismo, mientras que la fibra queda relegada a un segundo plano: dietistas y entrenadores personales explican qué suponen para nuestro organismo estas semanas de excesos.",
+      "url": "https://www.bbc.com/mundo/articles/cmx22x17z2g4o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 24 Dec 2026 09:59:46 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Escucha BBC Mundo | La familia que invitó a un extraño a su casa para Navidad y lo acogió por 45 años",
+      "summary": "¿Te imaginas invitar a un desconocido a pasar la Navidad en tu casa y que nunca más se vaya? Eso le pasó a una joven pareja británica. No te pierdas el primer episodio de nuestro video podcast Escucha BBC Mundo.",
+      "url": "https://www.bbc.com/mundo/watch/cwzdd1dzdlzjo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 24 Dec 2026 09:13:33 GMT"
     },
     {
       "category": "Mundo",
@@ -285,7 +285,7 @@
       "category": "Bolivia",
       "source": "EL DEBER",
       "title": "Justicia falla en favor de Diego Justiniano y ordena a tres medios rectificar sus publicaciones en 48 horas",
-      "summary": "La decisión fue adoptada por unanimidad por los dos vocales, quienes argumentaron que ANF, Brújula y Correo del Sur no realizaron el debido contraste de la información publicada, sino que construyeron una narrativa que vulneró la presunción de inocencia del propietario de Exomad",
+      "summary": "La decisión fue adoptada por unanimidad por los dos vocales, quienes argumentaron que ANF, Brújula y Correo del Sur no realizaron el debido contraste de la información publicada, sino que construyeron una narrativa que vulneró la presunción de inocencia del accionante",
       "url": "https://eldeber.com.bo/pais/justicia-falla-favor-diego-justiniano-ordena-tres-medios-rectificar-publicaciones-48-horas_1798078713",
       "published": "Thu, 24 Dec 2026 02:18:33 GMT"
     },
