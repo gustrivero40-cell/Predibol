@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T03:48:19.829845+00:00",
+  "updated": "2026-12-24T04:50:54.746257+00:00",
   "items": [
     {
       "category": "Bolivia",
@@ -242,6 +242,14 @@
       "published": "Tue, 22 Dec 2026 00:00:00 GMT"
     },
     {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Qué es la Cámara de los Lores y por qué el gobierno de Reino Unido quiere abolirla tras casi 7 siglos de historia",
+      "summary": "Sobrevivió a una revolución y vio salir a sus aristócratas hereditarios. Ahora, la pregunta de quién debe hacer las leyes en una democracia la pone otra vez contra las cuerdas",
+      "url": "https://www.bbc.com/mundo/articles/cm4ggd4wll0go?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 24 Dec 2026 04:43:24 GMT"
+    },
+    {
       "category": "Bolivia",
       "source": "EL DEBER",
       "title": "Riadas en La Paz dejan nueve fallecidos tras confirmarse la muerte de un minero en Sorata",
@@ -400,14 +408,6 @@
       "summary": "Julieta recibió un trasplante de ambos pulmones que le ha salvado la vida. Los órganos procedían de otra bebé que falleció a los tres días de nacer y que es considerada la donante más joven del mundo.",
       "url": "https://www.bbc.com/mundo/articles/cmkg5548dg5eo?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 17 Dec 2026 10:39:50 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "JP Morgan, el magnate que encerró toda una noche a los banqueros más poderosos de Nueva York para salvar a Wall Street",
-      "summary": "La crisis financiera de 1907, principal antecedente de lo que ocurriría luego en 1929, cambió para siempre el mundo de las finanzas de EE.UU.",
-      "url": "https://www.bbc.com/mundo/articles/c99d475nmvko?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 20 Dec 2026 14:04:08 GMT"
     },
     {
       "category": "Mundo",
