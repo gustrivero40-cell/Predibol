@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T10:19:06.512900+00:00",
+  "updated": "2026-12-24T11:19:30.794051+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -106,6 +106,14 @@
       "published": "Wed, 23 Dec 2026 14:05:24 GMT"
     },
     {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Mapocho verde: cuáles son los posibles efectos para la salud de los metales tóxicos vertidos en el principal río de Santiago de Chile",
+      "summary": "Una de las mayores crisis ambientales de las últimas décadas en Santiago de Chile está derivando en una emergencia agrícola y sanitaria",
+      "url": "https://eldeber.com.bo/bbc/mapocho-verde-cuales-posibles-efectos-salud-metales-toxicos-vertidos-principal-rio-santiago-chile_1798030248",
+      "published": "Wed, 23 Dec 2026 12:50:48 GMT"
+    },
+    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "Mapocho verde: cuáles son los posibles efectos para la salud de los metales tóxicos vertidos en el principal río de Santiago de Chile",
@@ -164,14 +172,6 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "Mapocho verde: la grave crisis ambiental y política en Chile por el derrame de metales tóxicos en el principal río de Santiago",
-      "summary": "Altas concentraciones de sustancias tóxicas de una mina fueron vertidas al cauce del principal río de Santiago y sus alrededores. La zona está bajo alerta sanitaria y emergencia agrícola.",
-      "url": "https://www.bbc.com/mundo/articles/cm0ll8lgpnjpo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 22 Dec 2026 15:55:09 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
       "title": "Una invasión estadounidense de Cuba sería una \"invitación al desastre\", le dice a la BBC un destacado senador demócrata",
       "summary": "El próximo presidente de una poderosa comisión del Senado de EE.UU. advirtió que cualquier intento del presidente Donald Trump de emprender una acción militar en Cuba podría derivar en una ocupación prolongada.",
       "url": "https://www.bbc.com/mundo/articles/c6e99jx7ynv1o?at_medium=RSS&at_campaign=rss",
@@ -218,6 +218,46 @@
       "published": "Tue, 22 Dec 2026 00:00:00 GMT"
     },
     {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Francisco de Asís, el santo que quiso recrear la primera Navidad y terminó inventando el pesebre",
+      "summary": "Según los expertos, la intención del santo no era crear un adorno, sino celebrar la misa de Nochebuena de una forma distinta.",
+      "url": "https://www.bbc.com/mundo/articles/crgqq2d7k7edo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 24 Dec 2026 11:08:33 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Sorata: logran retirar el cuerpo del minero que perdió la vida en San Lorenzo",
+      "summary": "El operativo de rescate de los 27 mineros atrapados en la mina San Lorenzo de Luriacani, en el municipio de Sorata, departamento de La Paz, concluyó con 26 trabajadores rescatados con vida y la confirmación de un fallecido",
+      "url": "https://eldeber.com.bo/pais/sorata-logran-retirar-cuerpo-minero-perdio-vida-san-lorenzo_1798109093",
+      "published": "Thu, 24 Dec 2026 10:44:53 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Ocho claves para cambiar las reglas del negocio del gas y petróleo en Bolivia",
+      "summary": "El proyecto que el Gobierno enviará al Legislativo deberá abordar el régimen fiscal, la exploración, los contratos petroleros, la participación privada y la protección ambiental. La caída del gas a 2,3 TCF presiona por una reforma a corto plazo",
+      "url": "https://eldeber.com.bo/economia/ocho-claves-cambiar-reglas-negocio-gas-petroleo-bolivia_1798108436",
+      "published": "Thu, 24 Dec 2026 10:33:56 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Más de 200  adolescentes  y niños se alistan para celebrar la Navidad en hogares",
+      "summary": "Los cuatro centros de la Comunidad Salesiana del Proyecto Don Bosco preparan una celebración para esta noche marcada por la fe, la alegría y la solidaridad",
+      "url": "https://eldeber.com.bo/santa-cruz-edicion-impresa/200-adolescentes-ninos-alistan-celebrar-navidad-hogares_1798108197",
+      "published": "Thu, 24 Dec 2026 10:29:57 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Familias se reúnen para compartir una cena de Nochebuena más austera",
+      "summary": "Muchos ajustaron su presupuesto para vivir la tradición de servirse un menú especial. El chancho al horno sigue siendo el plato estrella, pero hay quien optan por el pollo, que es más económico",
+      "url": "https://eldeber.com.bo/santa-cruz/familias-reunen-compartir-cena-nochebuena-austera_1798107825",
+      "published": "Thu, 24 Dec 2026 10:23:45 GMT"
+    },
+    {
       "category": "Bolivia",
       "source": "EL DEBER",
       "title": "El precio del litro de diésel baja a Bs 17,18 en el país",
@@ -242,12 +282,28 @@
       "published": "Thu, 24 Dec 2026 09:13:33 GMT"
     },
     {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "La primera renovación en 600 años de la Gruta de la Natividad, el lugar donde se cree que nació Jesús",
+      "summary": "Debajo de la espléndida basílica del siglo VI de la Iglesia de la Natividad en Belén se encuentra la cueva rocosa, pequeña y más antigua donde se cree que comenzó la historia de la Navidad hace dos milenios",
+      "url": "https://eldeber.com.bo/bbc/primera-renovacion-600-anos-gruta-natividad-lugar-donde-cree-nacio-jesus_1798101219",
+      "published": "Thu, 24 Dec 2026 08:33:39 GMT"
+    },
+    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "La primera renovación en 600 años de la Gruta de la Natividad, el lugar donde se cree que nació Jesús",
       "summary": "Se prevé que las obras de restauración en uno de los lugares más sagrados del cristianismo finalicen a mediados de 2027.",
       "url": "https://www.bbc.com/mundo/articles/cj2006kgvg1qo?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 24 Dec 2026 08:33:33 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Qué es la Cámara de los Lores y por qué el gobierno de Reino Unido quiere abolirla tras casi 7 siglos de historia",
+      "summary": "\"Reino Unido no puede ser un Estado-museo donde la pompa y la ceremonia importen más que la confianza en la política\", declaró el primer ministro Andy Burnham hace unos días para defender un plan que causó un gran revuelo",
+      "url": "https://eldeber.com.bo/bbc/camara-lores-gobierno-reino-unido-quiere-abolirla-casi-7-siglos-historia_1798087409",
+      "published": "Thu, 24 Dec 2026 04:43:29 GMT"
     },
     {
       "category": "Mundo",
@@ -308,6 +364,14 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
+      "title": "Quién es Catherine Pollard, nombrada líder interina de la ONU ante el insólito bloqueo para elegir el cargo al que aspira América Latina",
+      "summary": "El nombramiento de la guyanesa Catherine Pollard como líder interina de Naciones Unidas tiene ribetes históricos, pero por motivos distintos a los que esperaba América Latina.",
+      "url": "https://eldeber.com.bo/bbc/quien-catherine-pollard-nombrada-lider-interina-onu-insolito-bloqueo-elegir-cargo-aspira-america-latina_1798074808",
+      "published": "Thu, 24 Dec 2026 01:13:28 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
       "title": "EEUU promueve las deportaciones con una canción del grupo mexicano Los Tucanes de Tijuana",
       "summary": "El video, publicado en las redes sociales del ICE, muestra extractos de un videoclip del grupo mexicano, imágenes de migrantes en vuelos de deportación y un texto que dice '3.000 dólares + vuelo gratis' con el dibujo de un sombrero y los colores de la bandera de México, verde, blanco y rojo",
       "url": "https://eldeber.com.bo/mundo/eeuu-promueve-deportaciones-cancion-grupo-mexicano-tucanes-tijuana_1798074341",
@@ -322,14 +386,6 @@
       "published": "Thu, 24 Dec 2026 01:05:00 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Un buque hospital de EE.UU. partirá a misión humanitaria en cinco países latinoamericanos",
-      "summary": "El despliegue, denominado 'Promesa Continua 2027', se desarrollará en el área de operaciones del Comando Sur de Estados Unidos (Southcom) y constituye la decimoséptima misión de este tipo en la región desde 2007 y la novena a bordo del USNS Comfort, según informó ese organismo militar",
-      "url": "https://eldeber.com.bo/mundo/buque-hospital-ee-uu-partira-mision-humanitaria-cinco-paises-latinoamericanos_1798074142",
-      "published": "Thu, 24 Dec 2026 01:02:22 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "Quién es Catherine Pollard, nombrada líder interina de la ONU ante el insólito bloqueo para elegir el cargo al que aspira América Latina",
@@ -338,68 +394,12 @@
       "published": "Thu, 24 Dec 2026 01:01:49 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Lima registra récords de temperaturas máximas en diciembre por efecto de El Niño",
-      "summary": "Entre los datos que resaltó el Senamhi, figura el del viernes 18 de diciembre, cuando la estación Campo de Marte, en el distrito de Jesús María, registró 32,6 grados célsius, y el sábado 19, la estación A. Von Humboldt, en el distrito de La Molina, alcanzó 34,8 °C, superando las marcas de 1982 y 1997, respectivamente",
-      "url": "https://eldeber.com.bo/mundo/lima-registra-records-temperaturas-maximas-diciembre-efecto-nino_1798073992",
-      "published": "Thu, 24 Dec 2026 00:59:52 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Los casos de dengue en Ecuador en 2026 suben a 56.629 y las muertes a 63",
-      "summary": "Los casos ya superan el total con el que el país andino cerró 2025, cuando se notificaron 37.840, aunque el dato aún es menor a los 61.810 del 2024, la cifra más alta de los últimos diez años, según la cartera de Estado",
-      "url": "https://eldeber.com.bo/mundo/casos-dengue-ecuador-2026-suben-56-629-muertes-63_1798073838",
-      "published": "Thu, 24 Dec 2026 00:57:18 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Rescate en Sorata termina con 26 mineros a salvo y un trabajador fallecido",
-      "summary": "El presidente Rodrigo Paz confirmó la muerte de uno de los 27 mineros que quedaron atrapados en la mina San Lorenzo de Luriacani, en el municipio paceño de Sorata",
-      "url": "https://eldeber.com.bo/pais/rescate-sorata-termina-26-mineros-salvo-trabajador-fallecido_1798073327",
-      "published": "Thu, 24 Dec 2026 00:48:47 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Jueza Áñez se abstiene a declarar y pasará la noche en celdas de la Felcc",
-      "summary": "Áñez fue conducida a instalaciones de la Felcc, donde pasará la noche a la espera de ser puesta ante un juez cautelar en las próximas horas",
-      "url": "https://eldeber.com.bo/santa-cruz/jueza-anez-abstiene-declarar-pasara-noche-celdas-felcc_1798072104",
-      "published": "Thu, 24 Dec 2026 00:28:24 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "\"Es una catástrofe ambiental sin precedentes en Chile\": la dimensión de la crisis por el vertido de metales en el río Mapocho",
-      "summary": "Durante décadas, Santiago de Chile le dio la espalda al río Mapocho, aunque le debía -para empezar- su existencia",
-      "url": "https://eldeber.com.bo/bbc/catastrofe-ambiental-precedentes-chile-dimension-crisis-vertido-metales-rio-mapocho_1798071710",
-      "published": "Thu, 24 Dec 2026 00:21:50 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "\"Es una catástrofe ambiental sin precedentes en Chile\": la dimensión de la crisis por el vertido de metales en el río Mapocho",
       "summary": "Para Eduardo Leiva, profesor de la Pontificia Universidad Católica de Chile, la restauración ecológica en el cauce del río puede tardar años",
       "url": "https://www.bbc.com/mundo/articles/c65yy5nexkxpo?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 24 Dec 2026 00:21:41 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Reparan pavimento en el 6to y 7mo anillo del Cambódromo, piden precaución a los conductores",
-      "summary": "Este trabajo permitirá reemplazar las losas deterioradas que ocasionaban inconvenientes a los conductores que circulaban por el lugar.",
-      "url": "https://eldeber.com.bo/santa-cruz/reparan-pavimento-6to-7mo-anillo-cambodromo-piden-precaucion-conductores_1798071275",
-      "published": "Thu, 24 Dec 2026 00:14:35 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "“Gracias al Señor por darme la vida todavía”, dice el primer minero rescatado en Sorata",
-      "summary": "“Espero que no se preocupen mis familiares, mis hijos. Me voy a recuperar muy pronto. Gracias a todos”, expresó Paulino Machicado Rodríguez ante los medios de comunicación",
-      "url": "https://eldeber.com.bo/pais/gracias-senor-darme-vida-todavia-dice-primer-minero-rescatado-sorata_1798071058",
-      "published": "Thu, 24 Dec 2026 00:10:58 GMT"
     },
     {
       "category": "Mundo",
