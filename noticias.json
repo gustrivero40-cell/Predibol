@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T21:33:49.744990+00:00",
+  "updated": "2026-12-24T22:41:06.636774+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -68,14 +68,6 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "Las imágenes de la extraordinaria vida de Clint Eastwood dentro y fuera de la pantalla",
-      "summary": "A través de fotografías, te ofrecemos un recorrido por las películas más emblemáticas del fallecido actor y por una vida que lo llevó de Hollywood a la Casa Blanca.",
-      "url": "https://www.bbc.com/mundo/articles/ckyvvylyzn4lo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 23 Dec 2026 09:21:51 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
       "title": "4 claves para entender la creciente tensión entre EE.UU. y Cuba mientras Washington realiza ejercicios militares cerca de la isla",
       "summary": "Las reiteradas amenazas de Trump hacia el gobierno de Díaz-Canel en la isla vuelven a captar la atención mundial. ¿Cómo se explica la escalada de tensión entre los países vecinos?",
       "url": "https://www.bbc.com/mundo/articles/cm0llw9yl1zyo?at_medium=RSS&at_campaign=rss",
@@ -88,14 +80,6 @@
       "summary": "De los 20 yacimientos que explota en todo el mundo, en los que trabajan unas 35.500 personas, nueve están ubicados en América Latina.",
       "url": "https://www.bbc.com/mundo/articles/cm7556r1p36qo?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 22 Dec 2026 17:17:00 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "Condenan a hasta 10 años de prisión a 6 miembros del equipo médico de Maradona por la muerte del astro argentino",
-      "summary": "El excapitán de la selección argentina falleció a causa de un infarto y un edema pulmonar mientras se recuperaba de una intervención quirúrgica para extraerle un coágulo sanguíneo del cerebro.",
-      "url": "https://www.bbc.com/mundo/articles/cwzdd10431qdo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 22 Dec 2026 16:01:01 GMT"
     },
     {
       "category": "Mundo",
@@ -138,6 +122,78 @@
       "published": "Tue, 22 Dec 2026 04:50:36 GMT"
     },
     {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "En gráficos: cómo vapear afecta tu corazón, tus pulmones y tu cerebro",
+      "summary": "Es posible que el vapeo haya superado en popularidad al tabaquismo, pero como solo se ha utilizado ampliamente en los últimos 10 a 15 años, las investigaciones aún se están poniendo al día.",
+      "url": "https://www.bbc.com/mundo/resources/idt-b3e3a5d1-2aaf-407b-b460-e2619dcdc2f6?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 22 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "La televisión estatal china retira 'Dune' de su parrilla en plena polémica por 'Dune 3'",
+      "summary": "El cambio se produce después de que numerosas salas de cine del país cancelaran el pasado fin de semana los pases anticipados de 'Dune: Parte tres' y de que la cuenta oficial de la película en la red social Weibo anunciara la suspensión del estreno de presentación en Pekín y de los actos promocionales con su director, el canadiense Denis Villeneuve.",
+      "url": "https://eldeber.com.bo/cultura-y-entretenimiento/television-estatal-china-retira-dune-parrilla-plena-polemica-dune-3_1798151127",
+      "published": "Thu, 24 Dec 2026 22:25:32 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Para Dwayne Johnson fue \"muy divertido\" conectar con su lado femenino en 'Jumanji'",
+      "summary": "Johnson interpreta a varios personajes en esta entrega: su personaje en las anteriores películas, que es un avatar del videojuego de Jumanji llamado Dr. Smolder Bravestone; a Spencer, un joven que juega al videojuego y quien suele adquirir su avatar, y a su madre, Janice.",
+      "url": "https://eldeber.com.bo/cultura-y-entretenimiento/dwayne-johnson-fue-divertido-conectar-lado-femenino-jumanji_1798150771",
+      "published": "Thu, 24 Dec 2026 22:19:40 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "La NASA comparte una exclusiva imagen del cúmulo estelar \"Árbol de Navidad\" en vísperas de las fiestas",
+      "summary": "Esta formación cósmica está compuesta de gas y polvo interestelar en la región NGC 2264, también conocida como el Cúmulo Estelar del Árbol de Navidad, en la constelación de Monoceros o El Unicornio, que forma parte de la galaxia Vía Láctea.",
+      "url": "https://eldeber.com.bo/bbc/nasa-comparte-exclusiva-imagen-cumulo-estelar-arbol-navidad-visperas-fiestas_1798150486",
+      "published": "Thu, 24 Dec 2026 22:14:46 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Julio César Baldivieso dirigirá a Real Oruro: estos son sus refuerzos para 2027",
+      "summary": "El Rojo Carmesí confirmó diez incorporaciones, nueve renovaciones y mantiene negociaciones avanzadas con otros siete futbolistas. Conocé cómo se está conformando el plantel orureño.",
+      "url": "https://eldeber.com.bo/deportes/julio-cesar-baldivieso-dirigira-real-oruro-estos-refuerzos-2027_1798148814",
+      "published": "Thu, 24 Dec 2026 21:46:54 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Jueza Áñez va a Palmasola por 30 días por presunto consorcio judicial",
+      "summary": "El juez Helver Cabrera dispuso la detención preventiva de Carla Lorena Áñez, aunque la Fiscalía había solicitado 180 días. La jueza es investigada por presuntos acuerdos con Álvaro Gutiérrez para favorecer resoluciones judiciales",
+      "url": "https://eldeber.com.bo/santa-cruz/jueza-anez-va-palmasola-30-dias-presunto-consorcio-judicial_1798148238",
+      "published": "Thu, 24 Dec 2026 21:37:18 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "La NASA comparte una exclusiva imagen del cúmulo estelar \"Árbol de Navidad\" en vísperas de las fiestas",
+      "summary": "El Observatorio Chandra detectó las estrellas, que parecían adornos centelleantes de colores, brillando a través de una nube de gas y polvo.",
+      "url": "https://www.bbc.com/mundo/articles/cm9337e67dy1o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 24 Dec 2026 21:30:13 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Conoce las opciones para disfrutar este feriado de Navidad",
+      "summary": "Las propuestas van desde actividades al aire libre, hasta eventos culturales y recreativos. Algunas tienen acceso gratuito y otras un precio módico por persona.",
+      "url": "https://eldeber.com.bo/santa-cruz/conoce-opciones-disfrutar-este-feriado-navidad_1798147628",
+      "published": "Thu, 24 Dec 2026 21:27:08 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "\"Quiero desearles la mayor de las esperanzas y una Bolivia que esté unida\": el mensaje navideño de Rodrigo Paz",
+      "summary": "El presidente de Bolivia habló del dolor por las pérdidas humanas en La Paz, pero también destacó la fe y el trabajo conjunto que permitió salvar 26 vidas.",
+      "url": "https://eldeber.com.bo/pais/quiero-desearles-mayor-esperanzas-bolivia-este-unida-mensaje-navideno-rodrigo-paz_1798147548",
+      "published": "Thu, 24 Dec 2026 21:25:48 GMT"
+    },
+    {
       "category": "Bolivia",
       "source": "EL DEBER",
       "title": "El papa León celebra la misa de Nochebuena: ¿cómo verlo desde Bolivia?",
@@ -168,6 +224,14 @@
       "summary": "Las puntas de ballet clásico (símbolo característico de la gira) de Rosalía, quien ya donó en años anteriores objetos a esta subasta benéfica que recauda fondos para repartir juguetes entre niños vulnerables, están firmadas y dedicadas por la artista con un \"con amor\", según explicó la organización.",
       "url": "https://eldeber.com.bo/sociales/rosalia-dona-zapatillas-ballet-gira-lux-subasta-benefica-navidena_1798145618",
       "published": "Thu, 24 Dec 2026 20:53:44 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Villa Montes registró 44°C en Nochebuena y se ubicó entre las ciudades más calientes del mundo",
+      "summary": "Este jueves, el municipio tarijeño, de la región del Chaco, alcanzó la cuarta temperatura máxima más alta del registro internacional, con 44°C. La sensación térmica de este jueves fue superior a 47 °C. Santa Cruz no se queda atrás, San José de Chiquitos y San Matías también figuran entre los lugares con mayor temperatura promedio.",
+      "url": "https://eldeber.com.bo/pais/villa-montes-registro-44-c-nochebuena-ubico-ciudades-calientes-mundo_1798144686",
+      "published": "Thu, 24 Dec 2026 20:38:06 GMT"
     },
     {
       "category": "Bolivia",
@@ -220,7 +284,7 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "¿Vas a usar pirotecnia en Navidad? Bomberos alertan sobre los riesgos de la pirotecnia",
+      "title": "¿Vas a usar pirotecnia en Navidad? Bomberos alertan sobre los riesgos de su manejo",
       "summary": "Bomberos emitieron recomendaciones para el uso responsable de pirotecnia durante las fiestas de fin de año y remarcaron que estos artefactos no solo ponen en riesgo a los niños, sino que también afectan a los animales por los fuertes estruendos.",
       "url": "https://eldeber.com.bo/santa-cruz/vas-usar-pirotecnia-navidad-bomberos-alertan-riesgos-pirotecnia_1798140705",
       "published": "Thu, 24 Dec 2026 19:31:45 GMT"
@@ -244,26 +308,10 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Se instala la audiencia cautelar de la jueza Áñez y la Fiscalía pide 180 días de detención preventiva",
-      "summary": "Carla Lorena Áñez comparece ante el juez sexto de Instrucción Penal, Helver Cabrera, por presuntos delitos de consorcio judicial y tráfico de influencias. La audiencia se desarrolla en el Palacio de Justicia, con restricciones a la cobertura de los medios",
-      "url": "https://eldeber.com.bo/santa-cruz/instala-audiencia-cautelar-jueza-anez-fiscalia-pide-180-dias-detencion-preventiva_1798137490",
-      "published": "Thu, 24 Dec 2026 18:38:10 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
       "title": "Permisos de viaje para menores: estos son los horarios de atención en Navidad y Año Nuevo",
       "summary": "En Santa Cruz de la Sierra, Personal de la Defensoría atenderá con este servicio en su oficina central ubicada en la zona del Zoológico y los dos puntos instalados al interior de la terminal Bimodal.",
       "url": "https://eldeber.com.bo/santa-cruz/habilitan-atencion-20-00-extender-permisos-viaje-feriados-fin-ano_1798137214",
       "published": "Thu, 24 Dec 2026 18:33:34 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Río de Janeiro 'arde' en plena Navidad con ola de calor cinco grados más alta de lo normal",
-      "summary": "Más de 106 millones de brasileños permanecen bajo alerta roja por temperaturas extremas que podrían superar los 40 °C hasta fin de año. En Río de Janeiro, el calor ya comienza a saturar los servicios de salud y obligó a habilitar espacios públicos para refrescarse.",
-      "url": "https://eldeber.com.bo/mundo/rio-janeiro-arde-plena-navidad-ola-calor-cinco-grados-alta-normal_1798136041",
-      "published": "Thu, 24 Dec 2026 18:15:03 GMT"
     },
     {
       "category": "Bolivia",
@@ -284,50 +332,10 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Tras el rescate de 26 mineros, 9 comunidades de Sorata piden reconstruir puentes y caminos",
-      "summary": "La emergencia por las riadas en el norte de La Paz no termina con el rescate de los 26 mineros que permanecieron atrapados en una mina de Sorata, ahora, nueve comunidades esperan una respuesta para recuperar los puentes, caminos y viviendas afectados por las inundaciones, además de recibir asistencia para las familias damnificadas.",
-      "url": "https://eldeber.com.bo/pais/rescate-26-mineros-9-comunidades-sorata-piden-reconstruir-puentes-caminos_1798133928",
-      "published": "Thu, 24 Dec 2026 17:38:48 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Ruta a los Valles: refuerzan los trabajos en el tramo Bermejo - La Angostura",
-      "summary": "Para asegurar la transitabilidad, desde la ABC, desplegaron una motoniveladora y personal operativo especializado",
-      "url": "https://eldeber.com.bo/santa-cruz/ruta-valles-refuerzan-trabajos-tramo-bermejo-angostura_1798131406",
-      "published": "Thu, 24 Dec 2026 16:56:46 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Audiencia de la juez Áñez se desarrollará con restricción a los medios y 'silencio' de su abogado",
-      "summary": "La jueza comparecerá por segunda vez ante los tribunales en calidad de denunciada. Su captura se dio al existir un mandamiento de aprehensión, cuando se presentó a declara a la Fiscalía",
-      "url": "https://eldeber.com.bo/santa-cruz/audiencia-juez-anez-desarrollara-restriccion-medios-silencio-abogado_1798131238",
-      "published": "Thu, 24 Dec 2026 16:53:58 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Henry Vaca vuelve a la carga y exige que se ejecute el fallo contra Oriente Petrolero",
-      "summary": "El futbolista presentó un nuevo memorial ante el Tribunal de Disciplina Deportiva de la FBF, en el que acusa al organismo de beneficiar al club refinero. Oriente debe pagar USD 15.000 y Bs 210.000 por una deuda pendiente, pero hasta ahora no cumplió con la resolución.",
-      "url": "https://eldeber.com.bo/deportes/henry-vaca-vuelve-carga-exige-ejecute-fallo-oriente-petrolero_1798130612",
-      "published": "Thu, 24 Dec 2026 16:43:32 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
       "title": "Garantizan la atención de servicios municipales en las fiestas de fin de año",
       "summary": "Desde la Alcaldía detallaron que el sistema municipal de salud, la flota de ambulancias, las cuadrillas de emergencia y el recojo de residuos sólidos mantendrán toda su capacidad operativa",
       "url": "https://eldeber.com.bo/santa-cruz/garantizan-atencion-servicios-municipales-fiestas-fin-ano_1798130214",
       "published": "Thu, 24 Dec 2026 16:36:54 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Por recarga en el juzgado, suspenden y reprograman la audiencia de Spencer",
-      "summary": "El abogado y su defendido se encontraban esperando en sala de audiencias virtuales, pero el juez argumentó que tenía que llevar más causas durante la jornada, por lo que suspendió y reprogramó la misma para el 29 de diciembre del presente año",
-      "url": "https://eldeber.com.bo/santa-cruz/recarga-juzgado-suspenden-reprograman-audiencia-spencer_1798129908",
-      "published": "Thu, 24 Dec 2026 16:31:48 GMT"
     },
     {
       "category": "Bolivia",
@@ -344,14 +352,6 @@
       "summary": "Los dos primeros capítulos de la nueva versión de la saga se estrenarán el día de Navidad.",
       "url": "https://www.bbc.com/mundo/articles/c615ejvw1x05o?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 24 Dec 2026 15:43:56 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "\"Quizá celebremos que estamos vivos\": la Navidad en La Guaira, la zona devastada por dos terremotos en Venezuela",
-      "summary": "Mientras los mercados navideños iluminan las ciudades europeas y las familias latinoamericanas ultiman los preparativos para la cena de Nochebuena, en La Guaira, en el norte de Venezuela, la Navidad llega este año marcada por el duelo.",
-      "url": "https://eldeber.com.bo/bbc/quiza-celebremos-estamos-vivos-navidad-guaira-zona-devastada-dos-terremotos-venezuela_1798118335",
-      "published": "Thu, 24 Dec 2026 13:18:55 GMT"
     },
     {
       "category": "Mundo",
