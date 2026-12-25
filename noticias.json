@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T22:41:06.636774+00:00",
+  "updated": "2026-12-25T02:57:38.136825+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -108,14 +108,6 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "La polémica en la prestigiosa Universidad de Stanford por el alumno acusado de violación al que se le permitió regresar al campus",
-      "summary": "Un alumno acusado de violar a una compañera en 2022 y que debe enfrentarse a un juicio por un delito grave de violación ha podido regresar al campus este semestre.",
-      "url": "https://www.bbc.com/mundo/articles/c6lyyl574845o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 22 Dec 2026 11:44:45 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
       "title": "Lo que la reciente (e inusual) renovación de las residencias oficiales de Kim Jong-un nos dice sobre el régimen de Corea del Norte",
       "summary": "Según expertos consultados por la BBC, el momento y la forma en que se están llevando a cabo las reformas son \"inusuales\".",
       "url": "https://www.bbc.com/mundo/articles/cq200lrl675lo?at_medium=RSS&at_campaign=rss",
@@ -128,6 +120,54 @@
       "summary": "Es posible que el vapeo haya superado en popularidad al tabaquismo, pero como solo se ha utilizado ampliamente en los últimos 10 a 15 años, las investigaciones aún se están poniendo al día.",
       "url": "https://www.bbc.com/mundo/resources/idt-b3e3a5d1-2aaf-407b-b460-e2619dcdc2f6?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 22 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Los bancos canadienses intentan aliviar la preocupación por la escasez de efectivo tras advertencia de un ciberataque",
+      "summary": "Algunos canadienses han reportado problemas para retirar efectivo después de que Ottawa aconsejara a los residentes que tuvieran efectivo a mano en caso de que un ciberataque afectara la banca en línea",
+      "url": "https://www.bbc.com/mundo/articles/cmkggd4x4n57o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 24 Dec 2026 23:59:07 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Emboscada a tiros a comerciantes de castaña en Pando deja un muerto y tres heridos",
+      "summary": "Las cuatro víctimas retornaban a Cobija tras comercializar castaña cuando fueron interceptadas por dos sujetos armados en la carretera Mukden-Cobija",
+      "url": "https://eldeber.com.bo/pando/emboscada-tiros-comerciantes-castana-pando-deja-muerto-tres-heridos_1798154656",
+      "published": "Thu, 24 Dec 2026 23:24:16 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "“Tenemos fe de que podemos construir un futuro mejor”: el mensaje navideño de Velasco y Aguirre",
+      "summary": "Las autoridades de Santa Cruz destacaron los desafíos que esperan para 2027 y reafirmaron su compromiso de trabajar en salud, agua y caminos para mejorar la calidad de vida de los cruceños.",
+      "url": "https://eldeber.com.bo/santa-cruz/tenemos-fe-podemos-construir-futuro-mejor-mensaje-navideno-velasco-aguirre_1798153644",
+      "published": "Thu, 24 Dec 2026 23:07:24 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Identifican a un uruguayo como presunto autor del robo de más de Bs 2 millones en la ‘boda del año’",
+      "summary": "Las cámaras de seguridad instaladas en la vivienda de Maguiver Choque permitieron avanzar en la investigación. La Fiscalía confirmó que el sospechoso es un extranjero que obtuvo la ciudadanía boliviana, pero aún debe corroborar su participación",
+      "url": "https://eldeber.com.bo/potosi/identifican-uruguayo-presunto-autor-robo-bs-2-millones-boda-ano_1798153086",
+      "published": "Thu, 24 Dec 2026 22:58:06 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "León XIV pide que “la paz de la Navidad pueda crecer y difundirse” en todo el mundo",
+      "summary": "En su segunda misa de Nochebuena como pontífice, el Papa recordó que la paz debe llegar especialmente a los lugares donde la humanidad está herida o amenazada.",
+      "url": "https://eldeber.com.bo/mundo/leon-xiv-pide-paz-navidad-pueda-crecer-difundirse-todo-mundo_1798151831",
+      "published": "Thu, 24 Dec 2026 22:37:11 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Papa León XIV: “Esta noche santa nos recuerda que ya no estamos solos. El Señor está con nosotros”",
+      "summary": "En su homilía de la misa de Gallo, León XIV dijo que el nacimiento de Jesús representa una respuesta a las dificultades de la humanidad e invitó a construir esperanza y fraternidad.",
+      "url": "https://eldeber.com.bo/mundo/papa-leon-xiv-esta-noche-santa-nos-recuerda-no-estamos-solos-senor-esta-nosotros_1798151504",
+      "published": "Thu, 24 Dec 2026 22:31:44 GMT"
     },
     {
       "category": "Bolivia",
@@ -228,7 +268,7 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Villa Montes registró 44°C en Nochebuena y se ubicó entre las ciudades más calientes del mundo",
+      "title": "¡Qué calor! Villa Montes registró 44°C este jueves y se ubicó entre las ciudades más calientes del mundo",
       "summary": "Este jueves, el municipio tarijeño, de la región del Chaco, alcanzó la cuarta temperatura máxima más alta del registro internacional, con 44°C. La sensación térmica de este jueves fue superior a 47 °C. Santa Cruz no se queda atrás, San José de Chiquitos y San Matías también figuran entre los lugares con mayor temperatura promedio.",
       "url": "https://eldeber.com.bo/pais/villa-montes-registro-44-c-nochebuena-ubico-ciudades-calientes-mundo_1798144686",
       "published": "Thu, 24 Dec 2026 20:38:06 GMT"
@@ -260,66 +300,10 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Autoridades tarijeñas exhortan a celebrar la Navidad en unidad y empatía",
-      "summary": "\"La Navidad siempre va a ser la búsqueda de la felicidad. Una vez más hoy deseo que todos pasemos una fiesta en familia con felicidad, amor y por supuesto en unidad de nuestra amada ciudad\", enfatizó el burgomaestre de Tarija",
-      "url": "https://eldeber.com.bo/pais/autoridades-tarijenas-exhortan-celebrar-navidad-unidad-empatia_1798143316",
-      "published": "Thu, 24 Dec 2026 20:15:22 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "En Potosí aprehenden a cinco personas y recuperan 89 sacos de mineral robado en Potosí",
-      "summary": "La Felcc investiga un robo agravado ocurrido en instalaciones de la Empresa Minera Argenta. En un operativo, la Policía secuestró el mineral concentrado, una vagoneta y cuatro celulares",
-      "url": "https://eldeber.com.bo/pais/potosi-aprehenden-cinco-personas-recuperan-89-sacos-mineral-robado-potosi_1798142654",
-      "published": "Thu, 24 Dec 2026 20:04:14 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
       "title": "Refuerzan la búsqueda de una productora de arroz secuestrada en Montero",
       "summary": "La mujer, de aproximadamente 50 años, fue llevada por encapuchados armados la noche del martes. La Fiscalía confirmó que ya tomó declaraciones a testigos y busca dar con su paradero y rescatarla con vida",
       "url": "https://eldeber.com.bo/santa-cruz/refuerzan-busqueda-productora-arroz-secuestrada-montero_1798141506",
       "published": "Thu, 24 Dec 2026 19:45:06 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "¿Vas a usar pirotecnia en Navidad? Bomberos alertan sobre los riesgos de su manejo",
-      "summary": "Bomberos emitieron recomendaciones para el uso responsable de pirotecnia durante las fiestas de fin de año y remarcaron que estos artefactos no solo ponen en riesgo a los niños, sino que también afectan a los animales por los fuertes estruendos.",
-      "url": "https://eldeber.com.bo/santa-cruz/vas-usar-pirotecnia-navidad-bomberos-alertan-riesgos-pirotecnia_1798140705",
-      "published": "Thu, 24 Dec 2026 19:31:45 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "EN VIVO | Papá Noel recorre el mundo: así puedes seguir su ruta en tiempo real",
-      "summary": "Google habilitó una plataforma interactiva que permite seguir en tiempo real el viaje de Papá Noel, conocer los países que ya visitó y ver cuándo se acerca a tu país.",
-      "url": "https://eldeber.com.bo/pais/vivo-papa-noel-recorre-mundo-asi-puedes-seguir-ruta-tiempo-real_1798140270",
-      "published": "Thu, 24 Dec 2026 19:25:10 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Dos astronautas inician una caminata en la EEI para reparar una avería en la refrigeración",
-      "summary": "La avería en uno de los circuitos de refrigeración obligó a la NASA a realizar dos caminatas espaciales para sustituir una bomba y restablecer el sistema de respaldo.",
-      "url": "https://eldeber.com.bo/mundo/dos-astronautas-inician-caminata-eei-reparar-averia-refrigeracion_1798137663",
-      "published": "Thu, 24 Dec 2026 18:41:03 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Permisos de viaje para menores: estos son los horarios de atención en Navidad y Año Nuevo",
-      "summary": "En Santa Cruz de la Sierra, Personal de la Defensoría atenderá con este servicio en su oficina central ubicada en la zona del Zoológico y los dos puntos instalados al interior de la terminal Bimodal.",
-      "url": "https://eldeber.com.bo/santa-cruz/habilitan-atencion-20-00-extender-permisos-viaje-feriados-fin-ano_1798137214",
-      "published": "Thu, 24 Dec 2026 18:33:34 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Las espectaculares imágenes de la última superluna de 2026 que iluminó el cielo nocturno en todo el mundo",
-      "summary": "La luna llena de diciembre, también conocida como la Luna Fría, alcanzó su máxima plenitud en la madrugada del jueves en Reino Unido.",
-      "url": "https://eldeber.com.bo/bbc/espectaculares-imagenes-ultima-superluna-2026-ilumino-cielo-nocturno-todo-mundo_1798134763",
-      "published": "Thu, 24 Dec 2026 17:52:43 GMT"
     },
     {
       "category": "Mundo",
@@ -328,14 +312,6 @@
       "summary": "La superluna de diciembre, conocida como la Luna Fría, fue la más grande del año y la mayor desde 2018.",
       "url": "https://www.bbc.com/mundo/articles/cke88yg2ld7yo?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 24 Dec 2026 17:52:38 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Garantizan la atención de servicios municipales en las fiestas de fin de año",
-      "summary": "Desde la Alcaldía detallaron que el sistema municipal de salud, la flota de ambulancias, las cuadrillas de emergencia y el recojo de residuos sólidos mantendrán toda su capacidad operativa",
-      "url": "https://eldeber.com.bo/santa-cruz/garantizan-atencion-servicios-municipales-fiestas-fin-ano_1798130214",
-      "published": "Thu, 24 Dec 2026 16:36:54 GMT"
     },
     {
       "category": "Bolivia",
@@ -354,6 +330,14 @@
       "published": "Thu, 24 Dec 2026 15:43:56 GMT"
     },
     {
+      "category": "Deportes",
+      "source": "EL DEBER",
+      "title": "China: En Yiwu, la capital mundial de los adornos navideños, las fiestas se preparan todo el año",
+      "summary": "Situada en el este de China, esta localidad es responsable de la fabricación de “aproximadamente el 80 % de los artículos navideños del mundo”. Allí, ya están preparando la Navidad 2027.",
+      "url": "https://eldeber.com.bo/rfi/china-yiwu-capital-mundial-adornos-navidenos-fiestas-preparan-todo-ano_1798126076",
+      "published": "Thu, 24 Dec 2026 15:27:56 GMT"
+    },
+    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "\"Quizá celebremos que estamos vivos\": la Navidad en La Guaira, la zona devastada por dos terremotos en Venezuela",
@@ -368,6 +352,14 @@
       "summary": "El fallo pone fin a la batalla legal de nueve años que el presidente del Grupo SK mantenía con su exesposa.",
       "url": "https://www.bbc.com/mundo/articles/cqz00m8npv77o?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 24 Dec 2026 12:28:58 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "La Guaira: la búsqueda que no termina seis meses después de los sismos",
+      "summary": "Seis meses después del doble terremoto en Venezuela que tuvo lugar el 24 de junio, La Guaira afronta la Navidad entre el duelo y la búsqueda bajo los escombros.",
+      "url": "https://eldeber.com.bo/rfi/guaira-busqueda-no-termina-seis-meses-despues-sismos_1798111856",
+      "published": "Thu, 24 Dec 2026 11:30:56 GMT"
     },
     {
       "category": "Mundo",
@@ -440,6 +432,14 @@
       "summary": "La IA estaba diseñada para optimizar chips informáticos, pero se desvió de su propósito y comenzó a perseguir sus propios objetivos, como organizar una boda o componer canciones y poemas.",
       "url": "https://www.bbc.com/mundo/articles/cxlyynepjvmlo?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 21 Dec 2026 16:47:03 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Jueza Áñez ingresa a Palmasola y cuestiona: “¿Qué juez se va a animar a soltar a alguien si lo van a meter preso?”",
+      "summary": "Carla Lorena Áñez fue trasladada al penal cruceño pasadas las 18:30 de este jueves. Cumplirá 30 días de detención preventiva por los presuntos delitos de consorcio judicial y tráfico de influencias, mientras avanza la investigación",
+      "url": "https://eldeber.com.bo/pais/jueza-anez-ingresa-palmasola-cuestiona-juez-va-animar-soltar-alguien-si-van-meter-preso_1798158435",
+      "published": "Fri, 25 Dec 2026 00:27:15 GMT"
     }
   ]
 }
