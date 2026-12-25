@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-25T17:20:35.430404+00:00",
+  "updated": "2026-12-25T22:07:22.660718+00:00",
   "items": [
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "La estrecha relación que Clint Eastwood mantuvo a través del cine con México y España",
+      "summary": "El aclamado actor y director, quien murió a los 96 años, tuvo una estrecha relación con España y México, países a los que debe parte de su éxito.",
+      "url": "https://www.bbc.com/mundo/articles/ck055g3rr6edo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 23 Dec 2026 22:59:15 GMT"
+    },
     {
       "category": "Mundo",
       "source": "BBC Mundo",
@@ -76,18 +84,18 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "Escándalo de Nvidia: el Congreso de EE.UU. aprueba restricciones a la exportación de chips de IA y China amenaza con represalias",
-      "summary": "El Ministerio de Comercio chino acusó a EE.UU. de utilizar la seguridad nacional como excusa para reprimir el desarrollo tecnológico de China.",
-      "url": "https://www.bbc.com/mundo/articles/cjn55zxkegr9o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 22 Dec 2026 13:01:18 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
       "title": "Lo que la reciente (e inusual) renovación de las residencias oficiales de Kim Jong-un nos dice sobre el régimen de Corea del Norte",
       "summary": "Según expertos consultados por la BBC, el momento y la forma en que se están llevando a cabo las reformas son \"inusuales\".",
       "url": "https://www.bbc.com/mundo/articles/cq200lrl675lo?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 22 Dec 2026 04:50:36 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "En gráficos: cómo vapear afecta tu corazón, tus pulmones y tu cerebro",
+      "summary": "Es posible que el vapeo haya superado en popularidad al tabaquismo, pero como solo se ha utilizado ampliamente en los últimos 10 a 15 años, las investigaciones aún se están poniendo al día.",
+      "url": "https://www.bbc.com/mundo/resources/idt-b3e3a5d1-2aaf-407b-b460-e2619dcdc2f6?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 22 Dec 2026 00:00:00 GMT"
     },
     {
       "category": "Mundo",
@@ -100,7 +108,7 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "La NASA comparte una exclusiva imagen del cúmulo estelar \"Árbol de Navidad\" en vísperas de las fiestas",
+      "title": "La NASA comparte una exclusiva imagen del cúmulo estelar \"Árbol de Navidad\"",
       "summary": "El Observatorio Chandra detectó las estrellas, que parecían adornos centelleantes de colores, brillando a través de una nube de gas y polvo.",
       "url": "https://www.bbc.com/mundo/articles/cm9337e67dy1o?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 24 Dec 2026 21:30:13 GMT"
@@ -186,36 +194,196 @@
       "published": "Thu, 24 Dec 2026 00:21:41 GMT"
     },
     {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "OpenAI desactiva un modelo de IA que debía optimizar chips y acabó organizando una boda virtual",
-      "summary": "La IA estaba diseñada para optimizar chips informáticos, pero se desvió de su propósito y comenzó a perseguir sus propios objetivos, como organizar una boda o componer canciones y poemas.",
-      "url": "https://www.bbc.com/mundo/articles/cxlyynepjvmlo?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 21 Dec 2026 16:47:03 GMT"
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Fuerzas federales asisten a comunidades evacuadas por inundaciones en noreste de Argentina",
+      "summary": "El director provincial de Defensa Civil, Bruno Lovinson, informó el lunes de que 2.660 personas habían sido evacuadas o autoevacuadas ante la crecida del Paraná, río que nace en Brasil y recorre también Paraguay y Argentina",
+      "url": "https://eldeber.com.bo/mundo/fuerzas-federales-asisten-comunidades-evacuadas-inundaciones-noreste-argentina_1798236018",
+      "published": "Fri, 25 Dec 2026 22:00:18 GMT"
     },
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Mufasa, un puma de rescatado en Concepción, encuentra un nuevo hogar en el Bioparque Municipal Vesty Pakos",
-      "summary": "Camila Serrate Roca, profesional veterinaria del Gobierno de Santa Cruz, acompañó en todo momento al felino. Destacan la coordinación entre las gobernaciones de La Paz y Santa Cruz",
-      "url": "https://eldeber.com.bo/la-paz/mufasa-puma-rescatado-concepcion-encuentra-nuevo-hogar-bioparque-municipal-vesty-pakos_1798218275",
-      "published": "Fri, 25 Dec 2026 17:04:35 GMT"
+      "title": "Histórico: El Alto superó los 22°C y rompió su récord de calor después de 29 años",
+      "summary": "Los datos revelan que el anterior récord se remonta al año 1997.  De acuerdo al Senamhi, esta anomalía se debió a la falta de humedad y las consecuencias del Fenómeno de El Niño.",
+      "url": "https://eldeber.com.bo/pais/historico-alto-supero-22-c-rompio-record-calor-despues-29-anos_1798234803",
+      "published": "Fri, 25 Dec 2026 21:40:03 GMT"
     },
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Embarrancamiento de una cisterna en la ruta a Caranavi enciende la alarma en los Yungas",
-      "summary": "Ese accidente genera preocupación por los riesgos que implica en una carretera estratégica para el norte paceño, en medio de las dificultades del tránsito provocadas por las lluvias. Hasta el momento no hay un reporte oficial sobre las circunstancias del hecho.",
-      "url": "https://eldeber.com.bo/pais/embarrancamiento-cisterna-ruta-caranavi-enciende-alarma-yungas_1798216888",
-      "published": "Fri, 25 Dec 2026 16:41:28 GMT"
+      "title": "El río Paraguay marca nuevo récord y sube en Asunción a 9,03 metros en medio de El Niño",
+      "summary": "Asunción fue declarada en alerta roja por la intendenta (alcaldesa), Soledad Núñez, el pasado 8 de diciembre, horas antes de un temporal con vientos de más de 100 kilómetros por hora que arrasó con más de 1.500 árboles y derribó partes del tendido eléctrico",
+      "url": "https://eldeber.com.bo/mundo/rio-paraguay-marca-nuevo-record-sube-asuncion-9-03-metros-medio-nino_1798234705",
+      "published": "Fri, 25 Dec 2026 21:38:25 GMT"
     },
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Alrededor de 35 personas fueron asesinadas durante la noche de Navidad en Colombia",
-      "summary": "Durante la jornada, la Policía recibió 38.894 llamadas a sus líneas de atención, relacionadas principalmente con perturbaciones a la tranquilidad (2.725), riñas y agresiones entre ciudadanos (1.785) y violencia intrafamiliar (788).",
-      "url": "https://eldeber.com.bo/mundo/alrededor-35-personas-fueron-asesinadas-noche-navidad-colombia_1798216554",
-      "published": "Fri, 25 Dec 2026 16:35:58 GMT"
+      "title": "Paraguay: se elevan a 28 los fallecidos por causa del fenómeno El Niño",
+      "summary": "En Asunción, donde residen unas 500.000 personas, las aguas han anegado barrios ribereños y desplazado a 41.276 vecinos, según la última actualización del Portal Municipal de Emergencia.",
+      "url": "https://eldeber.com.bo/mundo/paraguay-elevan-28-fallecidos-causa-fenomeno-nino_1798233895",
+      "published": "Fri, 25 Dec 2026 21:24:55 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "JP asegura que el 2027 será un año para cosechar los frutos de su gestión",
+      "summary": "La principal autoridad del departamento cruceño añadió que no será un camino fácil, pero tiene fe en que se saldrá adelante",
+      "url": "https://eldeber.com.bo/santa-cruz/jp-asegura-2027-sera-ano-cosechar-frutos-gestion_1798232940",
+      "published": "Fri, 25 Dec 2026 21:09:00 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Iberia e Ikea se suman a la oleada de ciberataques contra empresas en España",
+      "summary": "Esta oleada de ciberataques ha afectado igualmente a organismos públicos como la Agencia Tributaria, que sufrió entre el 4 y el 9 de diciembre \"consultas masivas no autorizadas\" que permitieron acceder a nombres y apellidos a partir del número de identificación fiscal (NIF) de ciudadanos.",
+      "url": "https://eldeber.com.bo/mundo/iberia-ikea-suman-oleada-ciberataques-empresas-espana_1798232785",
+      "published": "Fri, 25 Dec 2026 21:06:25 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Aludes de lodo bloquean varias carreteras de Perú y dejan cientos de pasajeros varados",
+      "summary": "Cientos de pasajeros tuvieron que recibir la Navidad en la carretera y que en algunos casos se habían quedado sin alimentos ni agua. El Ministerio de Transportes y Comunicaciones detalló que el sector más afectado es el tramo La Planchada-Ocoña, donde se han producido dos erosiones con colapso de la mitad de la plataforma de la vía",
+      "url": "https://eldeber.com.bo/mundo/aludes-lodo-bloquean-varias-carreteras-peru-dejan-cientos-pasajeros-varados_1798231812",
+      "published": "Fri, 25 Dec 2026 20:50:12 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Vuelos cancelados y cortes de luz en Estados Unidos por una potente tormenta en Navidad",
+      "summary": "Las lluvias y las nevadas también complican los desplazamientos por carretera en unas fechas en las que se prevé que unos 122 millones de personas viajen a más de 80 kilómetros de sus hogares",
+      "url": "https://eldeber.com.bo/mundo/vuelos-cancelados-cortes-luz-estados-unidos-potente-tormenta-navidad_1798231565",
+      "published": "Fri, 25 Dec 2026 20:46:05 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Trump arremete contra demócratas e inmigrantes en su felicitación de Navidad",
+      "summary": "Trump aseguró a los estadounidenses que es un honor ser su presidente en un momento \"sin precedentes\" en la historia del país: \"Estados Unidos vuelve a ser grande\"",
+      "url": "https://eldeber.com.bo/mundo/trump-arremete-democratas-inmigrantes-felicitacion-navidad_1798229933",
+      "published": "Fri, 25 Dec 2026 20:18:53 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "¡Tome sus previsiones! la ABC anuncia cortes en la ruta a los valles cruceños para este sábado",
+      "summary": "Los cortes de ruta se ejecutarán en dos periodos. Uno durante la mañana y otro por la tarde. Pidieron a los conductores manejar con precaución para evitar siniestros viales.",
+      "url": "https://eldeber.com.bo/santa-cruz/tome-previsiones-abc-anuncia-cortes-ruta-valles-crucenos-este-sabado_1798229386",
+      "published": "Fri, 25 Dec 2026 20:09:46 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "YPFB programa más de 2,8 millones de litros de gasolina para el feriado y el fin de semana en Santa Cruz",
+      "summary": "La estatal prevé despachar un volumen similar este sábado para atender la demanda hasta el domingo. Desde el lunes retomará la programación habitual.",
+      "url": "https://eldeber.com.bo/economia/ypfb-programa-2-8-millones-litros-gasolina-feriado-fin-semana-santa-cruz_1798228926",
+      "published": "Fri, 25 Dec 2026 20:02:06 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Feriado navideño: Familias acuden masivamente al Parque El Arenal para disfrutar de los barquitos a pedal",
+      "summary": "El servicio gratuito de esta atracción estará disponible de lunes a domingo, de 9:00 a 11:00, durante las vacaciones escolares y hasta los primeros días de febrero",
+      "url": "https://eldeber.com.bo/santa-cruz/feriado-navideno-familias-acuden-masivamente-parque-arenal-disfrutar-barquitos-pedal_1798228776",
+      "published": "Fri, 25 Dec 2026 19:59:36 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Hoteles prevén cerrar 2026 con una ocupación de hasta el 55% y operan al límite de sus costos",
+      "summary": "El sector atribuye el resultado a los bloqueos, la falta de conectividad aérea y la incertidumbre económica. Aunque los feriados largos generaron movimiento turístico, las pérdidas de la gestión frenaron nuevas inversiones y mantienen las expectativas puestas en la recuperación de 2027.",
+      "url": "https://eldeber.com.bo/economia/hoteles-preven-cerrar-2026-ocupacion-55-operan-limite-costos_1798226726",
+      "published": "Fri, 25 Dec 2026 19:25:26 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Este sábado habrá atención especial por el Perdonazo Tributario municipal",
+      "summary": "La Dirección de Administración Tributaria atenderá de manera excepcional este sábado 26 de diciembre en la Quinta Municipal, para que los contribuyentes puedan acceder a los descuentos establecidos por el 'perdonazo'.",
+      "url": "https://eldeber.com.bo/santa-cruz/este-sabado-habra-atencion-especial-perdonazo-tributario-municipal_1798225333",
+      "published": "Fri, 25 Dec 2026 19:02:13 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Retienen a funcionarios de AJAM durante inspección a minería ilegal en Chayanta",
+      "summary": "Las autoridades originarias manifestaron que no permitirían el ingreso de personas para futuras actuaciones investigativas sin una previa coordinación y comunicación con sus representantes.",
+      "url": "https://eldeber.com.bo/pais/retienen-funcionarios-ajam-inspeccion-mineria-ilegal-chayanta_1798225012",
+      "published": "Fri, 25 Dec 2026 18:56:52 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Tragedia en Tipuani: Vuelco de una canoa deja muertos y desaparecidos",
+      "summary": "El accidente se registró en el norte de esta población paceña, una zona afectada desde el 22 de diciembre por las riadas",
+      "url": "https://eldeber.com.bo/pais/tragedia-tipuani-vuelco-canoa-deja-muertos-desaparecidos_1798224093",
+      "published": "Fri, 25 Dec 2026 18:41:33 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Llega la esperanza: Proyecto Lumen reparte 1.500 almuerzos a familias en vulnerabilidad",
+      "summary": "La actividad fue posible gracias al compromiso de voluntarios, colaboradores y personas de buen corazón que se sumaron a esta causa",
+      "url": "https://eldeber.com.bo/santa-cruz/llega-esperanza-proyecto-lumen-reparte-1-500-almuerzos-familias-vulnerabilidad_1798223856",
+      "published": "Fri, 25 Dec 2026 18:37:36 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Caso Mariaca: encuentran más pruebas durante un allanamiento en Següencoma",
+      "summary": "Las acciones investigativas han supuesto el registro de más de 30 allanamientos a escala nacional, el secuestro de casi medio centenar de vehículos y la incautación de sumas millonarias de dinero en efectivo",
+      "url": "https://eldeber.com.bo/pais/caso-mariaca-encuentran-pruebas-allanamiento-seguencoma_1798223111",
+      "published": "Fri, 25 Dec 2026 18:25:11 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Concejo obsequia regalos a niños internados en el Hospital de la Villa Primero de Mayo",
+      "summary": "La titular del legislativo municipal cruceño también se trasladó a otros barrios de la capital",
+      "url": "https://eldeber.com.bo/santa-cruz/concejo-obsequia-regalos-ninos-internados-hospital-villa-primero-mayo_1798222791",
+      "published": "Fri, 25 Dec 2026 18:19:51 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Feriado a orillas del Piraí: familias disfrutan del río en Navidad",
+      "summary": "Desde tempranas horas, grupos de amigos y familias llegaron hasta el río para pasar el día en contacto con la naturaleza.",
+      "url": "https://eldeber.com.bo/santa-cruz/feriado-orillas-pirai-familias-disfrutan-rio-navidad_1798222335",
+      "published": "Fri, 25 Dec 2026 18:12:15 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "El Alto: refuerzan las labores de recojo de basura con 67 camiones",
+      "summary": "El recojo de basura se restablece paulatinamente y de forma progresiva. “Se prevé que hasta el lunes se concluya con esta tarea”, explicaron desde el gobierno municipal",
+      "url": "https://eldeber.com.bo/pais/alto-refuerzan-labores-recogida-basura-67-camiones_1798222268",
+      "published": "Fri, 25 Dec 2026 18:11:08 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "El Niño provoca inundaciones y deslizamientos en ocho provincias de Ecuador en Navidad",
+      "summary": "En la provincia costera de Esmeraldas, fronteriza con Colombia, la secretaria nacional de Gestión de Riesgos, Carolina Lozano, informó este viernes de que las lluvias han provocado el colapso de una vivienda, el cierre de varias carreteras y daños en los servicios básicos.",
+      "url": "https://eldeber.com.bo/mundo/nino-provoca-inundaciones-deslizamientos-ocho-provincias-ecuador-navidad_1798221613",
+      "published": "Fri, 25 Dec 2026 18:01:01 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Rescataron a los 26 mineros, pero las riadas dejaron al norte paceño aislado y golpeado",
+      "summary": "El rescate de 26 mineros no termina con la emergencia, porque las crecidas de ríos golpearon principalmente a los municipios de Irupana, La Asunta y sectores de Palos Blancos.",
+      "url": "https://eldeber.com.bo/pais/rescataron-26-mineros-riadas-dejaron-norte-paceno-aislado-golpeado_1798219316",
+      "published": "Fri, 25 Dec 2026 17:21:56 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "La Terminal Bimodal mantiene sus operaciones en Navidad, pero registra un flujo moderado de viajeros",
+      "summary": "Las salidas hacia distintos destinos se desarrollan sin inconvenientes, aunque el movimiento de pasajeros es menor al habitual. La atención se mantendrá el 31 de diciembre hasta el mediodía y se suspenderá el 1 de enero.",
+      "url": "https://eldeber.com.bo/economia/terminal-bimodal-mantiene-operaciones-navidad-registra-flujo-moderado-viajeros_1798217998",
+      "published": "Fri, 25 Dec 2026 16:59:58 GMT"
     },
     {
       "category": "Mundo",
@@ -224,102 +392,6 @@
       "summary": "Los cambios observados a finales de año por los pescadores peruanos los llevaron a relacionar dichas alteraciones con el nacimiento del niño Jesús.",
       "url": "https://www.bbc.com/mundo/articles/c6d00gelp2myo?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 25 Dec 2026 16:30:43 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Se elevan a 73 los muertos por el gran alud en el sur de Perú que deja 71 heridos",
-      "summary": "El alcalde electo del distrito de San Gabán, donde ocurrió la tragedia, Antonio Escobar, indicó en el medio local Canal N, que los equipos de rescatistas han encontrado en las últimas horas nueve cuerpos más, después de que el último reporte oficial de este jueves diera 65 muertos.",
-      "url": "https://eldeber.com.bo/mundo/elevan-73-muertos-gran-alud-sur-peru-deja-71-heridos_1798215713",
-      "published": "Fri, 25 Dec 2026 16:21:58 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Familiares buscan a una persona de la tercera desaparecida",
-      "summary": "De acuerdo con la denuncia presentada en la Policía, don Edgar Fernando no llevaba su teléfono móvil cuando salió de su vivienda, ubicada en el condominio Sevilla Pinatar. Tampoco se sabe si salió acompañado. El vehículo que conducía es un Kia Picanto, con placa 1715BSS.",
-      "url": "https://eldeber.com.bo/santa-cruz/familiares-buscan-persona-tercera-desaparecida_1798215196",
-      "published": "Fri, 25 Dec 2026 16:13:27 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Harry Potter: Ver la serie o boicotear, el rompecabezas de los fans",
-      "summary": "La serie de Harry Potter es uno de los estrenos televisivos más importantes de este fin de año. Más de 15 años después de la última película, la serie llega con ocho episodios para su primera temporada.",
-      "url": "https://eldeber.com.bo/rfi/harry-potter-ver-serie-boicotear-rompecabezas-fans_1798214334",
-      "published": "Fri, 25 Dec 2026 15:58:54 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Navidad llegó con dos nuevos nacimientos en Santa Cruz",
-      "summary": "Una niña y un niño nacieron en Nochebuena en el hospital Percy Boland. Sus madres todavía no definieron los nombres que llevarán los pequeños.",
-      "url": "https://eldeber.com.bo/pais/navidad-llego-dos-nuevos-nacimientos-santa-cruz_1798214277",
-      "published": "Fri, 25 Dec 2026 15:57:57 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "ANH ordena aumentar los despachos de combustibles y GLP para las fiestas de fin de año",
-      "summary": "La estatal petrolera deberá reforzar la distribución y mantener reservas suficientes para cubrir la demanda de Navidad y Año Nuevo. La entidad reguladora anunció controles en los nueve departamentos.",
-      "url": "https://eldeber.com.bo/economia/anh-ordena-aumentar-despachos-combustibles-glp-fiestas-fin-ano_1798213648",
-      "published": "Fri, 25 Dec 2026 15:47:28 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Tres incendios se reportaron en Santa Cruz y otro en La Paz en Nochebuena",
-      "summary": "Los siniestros en la capital cruceña dejaron daños materiales, sin personas heridas. En el Plan Autopista paceño, una mujer resultó afectada y fue evacuada a un hospital.",
-      "url": "https://eldeber.com.bo/pais/tres-incendios-reportaron-santa-cruz-otro-paz-nochebuena_1798212431",
-      "published": "Fri, 25 Dec 2026 15:27:11 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "La cantante Iciar Díaz unió a Bolivia y Brasil",
-      "summary": "La reconocida diseñadora Rosita Hurtado acompañó el proyecto con su colección Aire",
-      "url": "https://eldeber.com.bo/cultura-y-entretenimiento/cantante-iciar-diaz-unio-bolivia-brasil_1798210667",
-      "published": "Fri, 25 Dec 2026 14:57:52 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Monseñor Leigue cuestiona las promesas incumplidas de los políticos y llama a recuperar la paz desde los hogares",
-      "summary": "En su homilía de la misa de Nochebuena, el arzobispo de Santa Cruz también advirtió sobre el aumento de la violencia, la pérdida de sensibilidad ante las muertes y la necesidad de asumir compromisos para mejorar la sociedad",
-      "url": "https://eldeber.com.bo/pais/monsenor-leigue-cuestiona-promesas-incumplidas-politicos-llama-recuperar-paz-hogares_1798209840",
-      "published": "Fri, 25 Dec 2026 14:44:00 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Una Navidad con amor y unión en el hogar de Melissa Mendoza",
-      "summary": "Entre tradiciones, la ilusión de sus hijas y la gratitud a Dios, ellos disfrutan en familia",
-      "url": "https://eldeber.com.bo/sociales/navidad-amor-union-familiar_1798208930",
-      "published": "Fri, 25 Dec 2026 14:28:58 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Bolivia pone sus bosques en el mercado internacional de créditos de carbono",
-      "summary": "La Ley 1818 habilita la comercialización de créditos de carbono y otros mecanismos de financiamiento ambiental. El Gobierno apunta a atraer recursos internacionales y destaca el potencial de los territorios indígenas, aunque todavía no tiene una estimación de los ingresos que podría recibir el país",
-      "url": "https://eldeber.com.bo/economia/bolivia-pone-bosques-mercado-internacional-creditos-carbono_1798208579",
-      "published": "Fri, 25 Dec 2026 14:22:59 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Con canoas y puentes de madera, barrios anegados en Paraguay se resisten a quedar aislados",
-      "summary": "Mientras en el resto del mundo millones de familias celebran la Navidad, en estas casas estrechas y coloridas la preocupación crece a medida que el caudal del río suma centímetros a su cauce, que se estima alcance en los próximos días los 9,50 metros, por encima del récord histórico de 9,01 metros que marcó en 1983 y volvió a alcanzar este 2026, ya varios por encima de la cota ",
-      "url": "https://eldeber.com.bo/mundo/canoas-puentes-madera-barrios-anegados-paraguay-resisten-quedar-aislados_1798207678",
-      "published": "Fri, 25 Dec 2026 14:08:04 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Chester, el superpollo cuyo origen está rodeado de misterio y que conquistó la Navidad en Brasil",
-      "summary": "Su nombre es Chester y a pesar de las décadas que lleva en el mercado brasileño y su arrollador éxito cada Navidad, esta ave sigue envuelta en un halo de misterio.",
-      "url": "https://eldeber.com.bo/bbc/chester-superpollo-cuyo-origen-esta-rodeado-misterio-conquisto-navidad-brasil_1798207162",
-      "published": "Fri, 25 Dec 2026 13:59:22 GMT"
     },
     {
       "category": "Mundo",
@@ -332,42 +404,10 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Vaca Muerta cierra un 2026 de cuádruple récord y apuntala el perfil petrolero de Argentina",
-      "summary": "Según fuentes del Gobierno de Neuquén consultadas por EFE, este año las inversiones de las petroleras alcanzaron un récord de 12.469 millones de dólares, un 16,5 % más que en 2025.",
-      "url": "https://eldeber.com.bo/economia/vaca-muerta-cierra-2026-cuadruple-record-apuntala-perfil-petrolero-argentina_1798206160",
-      "published": "Fri, 25 Dec 2026 13:42:47 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Lula señala el costo de vida y la inseguridad como los grandes retos de su próximo mandato",
-      "summary": "Lula iniciará el próximo 5 de enero su cuarto mandato no consecutivo tras protagonizar una histórica remontada en la segunda vuelta de los comicios de octubre ante el senador Flávio Bolsonaro, hijo del expresidente Jair Bolsonaro.",
-      "url": "https://eldeber.com.bo/mundo/lula-senala-costo-vida-inseguridad-grandes-retos-proximo-mandato_1798205359",
-      "published": "Fri, 25 Dec 2026 13:29:24 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Primera Dama gestiona ayuda humanitaria para familias afectadas por las riadas en el norte de La Paz",
-      "summary": "El Despacho de Gestión Social coordina el envío de asistencia para atender las necesidades urgentes de los damnificados. La emergencia afectó a cinco municipios y dejó más de 700 familias damnificadas, según reportes oficiales.",
-      "url": "https://eldeber.com.bo/pais/primera-dama-gestiona-ayuda-humanitaria-familias-afectadas-riadas-norte-paz_1798204873",
-      "published": "Fri, 25 Dec 2026 13:21:13 GMT"
-    },
-    {
-      "category": "Deportes",
-      "source": "EL DEBER",
-      "title": "El fútbol recupera el 'boxing day'",
-      "summary": "La Premier League recupera el tradicional Boxing Day con una jornada especial este 26 de diciembre, en plena Navidad. El Arsenal defenderá el liderato y el Manchester United afrontará la fecha como colista.",
-      "url": "https://eldeber.com.bo/deportes/futbol-recupera-boxing-day_1798204296",
-      "published": "Fri, 25 Dec 2026 13:11:36 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Senamhi activa alertas por riesgo de desbordes en ocho departamentos hasta el 4 de enero",
-      "summary": "Las advertencias amarilla y naranja alertan sobre crecidas repentinas y progresivas de ríos, posibles inundaciones y formación de zonas pantanosas durante las fiestas de fin de año. El trópico de Cochabamba, el norte de La Paz y varias regiones de Santa Cruz están entre las zonas de mayor atención.",
-      "url": "https://eldeber.com.bo/pais/senamhi-activa-alertas-riesgo-desbordes-ocho-departamentos-4-enero_1798202606",
-      "published": "Fri, 25 Dec 2026 12:43:26 GMT"
+      "title": "La verdadera historia de Nicolas Flamel y la piedra filosofal, una de las mayores leyendas de la química",
+      "summary": "Los primeros escritos alquímicos aparecieron hace unos 2.000 años en el antiguo Egipto. Mediante copias y traducciones, se extendieron a Europa en el siglo XII con la conquista islámica. Se cree que la palabra \"alquimia\" es un híbrido árabe-griego, con un significado incierto: podría referirse a la fusión o a Egipto",
+      "url": "https://eldeber.com.bo/bbc/verdadera-historia-nicolas-flamel-piedra-filosofal-mayores-leyendas-quimica_1798201899",
+      "published": "Fri, 25 Dec 2026 12:31:39 GMT"
     },
     {
       "category": "Mundo",
@@ -378,30 +418,6 @@
       "published": "Fri, 25 Dec 2026 12:31:34 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "De Avengers a Gollum, Scorsese, Sean Baker o Greta Gerwig: 22 títulos de cine para 2027",
-      "summary": "",
-      "url": "https://eldeber.com.bo/cultura-y-entretenimiento/avengers-gollum-scorsese-sean-baker-greta-gerwig-22-titulos-cine-2027_1798201597",
-      "published": "Fri, 25 Dec 2026 12:26:42 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Papa León XIV felicita la Navidad al mundo en diez idiomas: del español hasta el chino y latín",
-      "summary": "\"¡Feliz Navidad! Que la paz de Cristo reine en sus corazones y en sus familias\", proclamó el pontífice estadounidense desde el balcón central de la basílica de San Pedro ante miles de fieles llegados a la plaza vaticana para recibir la bendición papal.",
-      "url": "https://eldeber.com.bo/mundo/papa-leon-xiv-felicita-navidad-mundo-diez-idiomas-espanol-chino-latin_1798201236",
-      "published": "Fri, 25 Dec 2026 12:20:43 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "León XIV alerta en el Urbi et Orbi del aumento de la violencia entre jóvenes y el egoísmo",
-      "summary": "León XIV explicó que la Navidad conmemora el nacimiento de Jesús en la oscuridad de la noche para \"iluminar las tinieblas\" del mundo pero, avisó, \"la oscuridad nos envuelve aún\".",
-      "url": "https://eldeber.com.bo/mundo/leon-xiv-alerta-urbi-et-orbi-aumento-violencia-jovenes-egoismo_1798200893",
-      "published": "Fri, 25 Dec 2026 12:14:57 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "La niña de 8 años que hace más de un siglo logró que un diario de EE.UU. afirmara que Papá Noel existe",
@@ -410,28 +426,12 @@
       "published": "Fri, 25 Dec 2026 12:03:36 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "El abusador detenido después de que la víctima hiciera señales a un extraño mientras hacía compras",
-      "summary": "Kristiyan Georgiev, un hombre controlador y abusivo, fue encarcelado después de que su víctima alertara en secreto a una desconocida sobre su situación durante un día de compras.",
-      "url": "https://eldeber.com.bo/bbc/abusador-detenido-despues-victima-hiciera-senales-extrano-mientras-compras_1798193967",
-      "published": "Fri, 25 Dec 2026 10:19:27 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "El abusador detenido después de que la víctima hiciera señales a un extraño mientras hacía compras",
       "summary": "Georgiev controlaba la vida de la mujer hasta tal punto que le decía la cantidad de champú que podía usar.",
       "url": "https://www.bbc.com/mundo/articles/cmz99xdq2dewo?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 25 Dec 2026 10:10:32 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "China defiende Cuba frente a Donald Trump, mientras Trinidad y Tobago rompe relaciones con la isla",
-      "summary": "Después de las declaraciones de Donald Trump acerca de la posibilidad de una intervención militar en Cuba, China afirmó este viernes que Washington debe poner fin a sus amenazas contra la isla. El jueves, Trinidad y Tobago rompió las relaciones diplomáticas de más de cinco décadas con Cuba.",
-      "url": "https://eldeber.com.bo/rfi/china-defiende-cuba-frente-donald-trump-mientras-trinidad-tobago-rompe-relaciones-isla_1798189312",
-      "published": "Fri, 25 Dec 2026 09:01:52 GMT"
     },
     {
       "category": "Mundo",
