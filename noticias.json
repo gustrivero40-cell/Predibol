@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T22:07:22.660718+00:00",
+  "updated": "2026-12-26T02:34:08.186443+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -68,22 +68,6 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "Anglo American: dónde opera en América Latina la minera que contaminó el principal río de Santiago de Chile y cuál es su historial de accidentes",
-      "summary": "De los 20 yacimientos que explota en todo el mundo, en los que trabajan unas 35.500 personas, nueve están ubicados en América Latina.",
-      "url": "https://www.bbc.com/mundo/articles/cm7556r1p36qo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 22 Dec 2026 17:17:00 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "Una invasión estadounidense de Cuba sería una \"invitación al desastre\", le dice a la BBC un destacado senador demócrata",
-      "summary": "El próximo presidente de una poderosa comisión del Senado de EE.UU. advirtió que cualquier intento del presidente Donald Trump de emprender una acción militar en Cuba podría derivar en una ocupación prolongada.",
-      "url": "https://www.bbc.com/mundo/articles/c6e99jx7ynv1o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 22 Dec 2026 15:34:55 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
       "title": "Lo que la reciente (e inusual) renovación de las residencias oficiales de Kim Jong-un nos dice sobre el régimen de Corea del Norte",
       "summary": "Según expertos consultados por la BBC, el momento y la forma en que se están llevando a cabo las reformas son \"inusuales\".",
       "url": "https://www.bbc.com/mundo/articles/cq200lrl675lo?at_medium=RSS&at_campaign=rss",
@@ -112,14 +96,6 @@
       "summary": "El Observatorio Chandra detectó las estrellas, que parecían adornos centelleantes de colores, brillando a través de una nube de gas y polvo.",
       "url": "https://www.bbc.com/mundo/articles/cm9337e67dy1o?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 24 Dec 2026 21:30:13 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "Las espectaculares imágenes de la última superluna de 2026 que iluminó el cielo nocturno en todo el mundo",
-      "summary": "La superluna de diciembre, conocida como la Luna Fría, fue la más grande del año y la mayor desde 2018.",
-      "url": "https://www.bbc.com/mundo/articles/cke88yg2ld7yo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 24 Dec 2026 17:52:38 GMT"
     },
     {
       "category": "Mundo",
@@ -194,12 +170,116 @@
       "published": "Thu, 24 Dec 2026 00:21:41 GMT"
     },
     {
+      "category": "Deportes",
+      "source": "BBC Mundo",
+      "title": "China advierte de un caos económico mundial por la ley estadounidense sobre chips",
+      "summary": "Trump ha reconocido que la legislación \"probablemente provocaría una guerra comercial a gran escala, y algo peor\".",
+      "url": "https://www.bbc.com/mundo/articles/cqd00edzlkgdo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 26 Dec 2026 02:22:33 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Incendio en un inmueble de la calle Ayacucho preocupa a vecinos del centro de la ciudad",
+      "summary": "Las llamas consumen la segunda planta de un edificio a escasas cuadras de la plaza 24 de Septiembre. Vecinos alerta por el riesgo de que el fuego se expanda a otras viviendas",
+      "url": "https://eldeber.com.bo/santa-cruz/incendio-inmueble-calle-ayacucho-preocupa-vecinos-centro-ciudad_1798249178",
+      "published": "Sat, 26 Dec 2026 02:15:07 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Brasil envía una misión humanitaria a Paraguay por las inundaciones",
+      "summary": "En Paraguay, las muertes provocadas por el fenómeno de El Niño ya superan las 25. Asunción es una de las zonas más afectadas, con casi 12.000 familias damnificadas y evacuadas de sus hogares",
+      "url": "https://eldeber.com.bo/mundo/brasil-envia-mision-humanitaria-paraguay-inundaciones_1798245437",
+      "published": "Sat, 26 Dec 2026 00:37:51 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Grupo de 15 personas asalta puesto fronterizo de Perú con Brasil y roba armas policiales",
+      "summary": "Los sujetos huyeron de la zona en una embarcación fluvial y lograron hacerse con armamento policial, cuya cantidad exacta está siendo investigada",
+      "url": "https://eldeber.com.bo/mundo/grupo-15-personas-asalta-puesto-fronterizo-peru-brasil-roba-armas-policiales_1798245229",
+      "published": "Sat, 26 Dec 2026 00:33:49 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Encuentran avioneta boliviana con droga en Argentina e involucran a ex deportista olímpico",
+      "summary": "Dos pilotos bolivianos estaban a cargo de la aeronave que transportaba 480 kilos de droga. Un total de siete personas fueron detenidas en el operativo.",
+      "url": "https://eldeber.com.bo/mundo/encuentran-avioneta-boliviana-droga-argentina-involucran-ex-deportista-olimpico_1798244431",
+      "published": "Sat, 26 Dec 2026 00:20:31 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Navidad en Palmasola: monseñor René Leigue llegó con un mensaje de esperanza",
+      "summary": "La celebración de este 25 de diciembre expresa la misión de una Iglesia que busca hacerse cercana a las realidades humanas, especialmente allí donde las personas necesitan acompañamiento, consuelo y esperanza",
+      "url": "https://eldeber.com.bo/santa-cruz/navidad-palmasola-monsenor-rene-leigue-llego-mensaje-esperanza_1798243312",
+      "published": "Sat, 26 Dec 2026 00:01:52 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Cómo el Imperio romano logró convertir una fiesta pagana en la Navidad",
+      "summary": "Cada 25 de diciembre, millones de personas en todo el mundo celebran el nacimiento de Jesús, pero esta fecha ya tenía un significado religioso en la antigua Roma.",
+      "url": "https://www.bbc.com/mundo/watch/cm1dd3evvpx4o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 26 Dec 2026 00:01:10 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "FFAA recuperan el cuerpo de un trabajador tras el vuelco de una barcaza en Tipuani",
+      "summary": "De acuerdo al informe, el personal militar realizó las labores de recuperación y entregó el cuerpo a las autoridades competentes quienes determinaron como causa de muerte ahogamiento por sumersión",
+      "url": "https://eldeber.com.bo/pais/ffaa-recuperan-cuerpo-trabajador-vuelco-barcaza-tipuani_1798242924",
+      "published": "Fri, 25 Dec 2026 23:55:24 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Feriado de Navidad: Cientos de personas abarrotan el Zoológico Municipal cruceño",
+      "summary": "Familias cruceñas y visitantes de otros departamentos aprovecharon la jornada festiva para compartir un paseo y observar a los animales. Las largas filas marcaron la jornada y varias personas esperaron más de una hora para ingresar",
+      "url": "https://eldeber.com.bo/santa-cruz/feriado-navidad-cientos-personas-abarrotan-zoologico-municipal-cruceno_1798242090",
+      "published": "Fri, 25 Dec 2026 23:41:30 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Una Navidad diferente: Pacientes del centro de hemodiálisis celebraron conectados a una máquina",
+      "summary": "Para los pacientes con enfermedad renal, su condición no ha sido una limitante para compartir un momento como familia y agradecer por la vida.",
+      "url": "https://eldeber.com.bo/santa-cruz/navidad-diferente-pacientes-centro-hemodialisis-celebraron-conectados-maquina_1798239806",
+      "published": "Fri, 25 Dec 2026 23:03:26 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "La historia sobre un acto de bondad que se hizo viral la Navidad pasada (y cómo siguieron sus vidas)",
+      "summary": "Cuando Ronnie Lockwood llamó a la puerta de Rob y Dianne Parsons el 23 de diciembre de 1975, la joven pareja acogió bajo su protección a Ronnie, que era autista y no tenía hogar",
+      "url": "https://eldeber.com.bo/bbc/historia-acto-bondad-hizo-viral-navidad-pasada-siguieron-vidas_1798237710",
+      "published": "Fri, 25 Dec 2026 22:28:30 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "La historia sobre un acto de bondad que se hizo viral la Navidad pasada (y cómo siguieron sus vidas)",
+      "summary": "Rob y Dianne Parsons invitaron a un hombre a su casa y vivió con ellos durante 45 años.",
+      "url": "https://www.bbc.com/mundo/articles/cmy99qd3jznxo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 25 Dec 2026 22:28:14 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Navidad: Dos accidentes de tránsito registrados el día de hoy afectan la circulación vehicular en la carretera en vías paceñas y benianas",
+      "summary": "Las autoridades policiales recomendaron a los conductores circular con precaución. Un camión cisterna terminó cayendo a las aguas del río Cajones. Según la información preliminar, el vehículo se encontraba vacío al momento del accidente",
+      "url": "https://eldeber.com.bo/pais/navidad-dos-accidentes-transito-registrados-dia-hoy-afectan-circulacion-vehicular-carretera-vias-pacenas-benianas_1798236113",
+      "published": "Fri, 25 Dec 2026 22:01:53 GMT"
+    },
+    {
       "category": "Bolivia",
       "source": "EL DEBER",
       "title": "Fuerzas federales asisten a comunidades evacuadas por inundaciones en noreste de Argentina",
       "summary": "El director provincial de Defensa Civil, Bruno Lovinson, informó el lunes de que 2.660 personas habían sido evacuadas o autoevacuadas ante la crecida del Paraná, río que nace en Brasil y recorre también Paraguay y Argentina",
       "url": "https://eldeber.com.bo/mundo/fuerzas-federales-asisten-comunidades-evacuadas-inundaciones-noreste-argentina_1798236018",
-      "published": "Fri, 25 Dec 2026 22:00:18 GMT"
+      "published": "Fri, 25 Dec 2026 22:00:46 GMT"
     },
     {
       "category": "Bolivia",
@@ -314,78 +394,6 @@
       "published": "Fri, 25 Dec 2026 18:56:52 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Tragedia en Tipuani: Vuelco de una canoa deja muertos y desaparecidos",
-      "summary": "El accidente se registró en el norte de esta población paceña, una zona afectada desde el 22 de diciembre por las riadas",
-      "url": "https://eldeber.com.bo/pais/tragedia-tipuani-vuelco-canoa-deja-muertos-desaparecidos_1798224093",
-      "published": "Fri, 25 Dec 2026 18:41:33 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Llega la esperanza: Proyecto Lumen reparte 1.500 almuerzos a familias en vulnerabilidad",
-      "summary": "La actividad fue posible gracias al compromiso de voluntarios, colaboradores y personas de buen corazón que se sumaron a esta causa",
-      "url": "https://eldeber.com.bo/santa-cruz/llega-esperanza-proyecto-lumen-reparte-1-500-almuerzos-familias-vulnerabilidad_1798223856",
-      "published": "Fri, 25 Dec 2026 18:37:36 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Caso Mariaca: encuentran más pruebas durante un allanamiento en Següencoma",
-      "summary": "Las acciones investigativas han supuesto el registro de más de 30 allanamientos a escala nacional, el secuestro de casi medio centenar de vehículos y la incautación de sumas millonarias de dinero en efectivo",
-      "url": "https://eldeber.com.bo/pais/caso-mariaca-encuentran-pruebas-allanamiento-seguencoma_1798223111",
-      "published": "Fri, 25 Dec 2026 18:25:11 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Concejo obsequia regalos a niños internados en el Hospital de la Villa Primero de Mayo",
-      "summary": "La titular del legislativo municipal cruceño también se trasladó a otros barrios de la capital",
-      "url": "https://eldeber.com.bo/santa-cruz/concejo-obsequia-regalos-ninos-internados-hospital-villa-primero-mayo_1798222791",
-      "published": "Fri, 25 Dec 2026 18:19:51 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Feriado a orillas del Piraí: familias disfrutan del río en Navidad",
-      "summary": "Desde tempranas horas, grupos de amigos y familias llegaron hasta el río para pasar el día en contacto con la naturaleza.",
-      "url": "https://eldeber.com.bo/santa-cruz/feriado-orillas-pirai-familias-disfrutan-rio-navidad_1798222335",
-      "published": "Fri, 25 Dec 2026 18:12:15 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "El Alto: refuerzan las labores de recojo de basura con 67 camiones",
-      "summary": "El recojo de basura se restablece paulatinamente y de forma progresiva. “Se prevé que hasta el lunes se concluya con esta tarea”, explicaron desde el gobierno municipal",
-      "url": "https://eldeber.com.bo/pais/alto-refuerzan-labores-recogida-basura-67-camiones_1798222268",
-      "published": "Fri, 25 Dec 2026 18:11:08 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "El Niño provoca inundaciones y deslizamientos en ocho provincias de Ecuador en Navidad",
-      "summary": "En la provincia costera de Esmeraldas, fronteriza con Colombia, la secretaria nacional de Gestión de Riesgos, Carolina Lozano, informó este viernes de que las lluvias han provocado el colapso de una vivienda, el cierre de varias carreteras y daños en los servicios básicos.",
-      "url": "https://eldeber.com.bo/mundo/nino-provoca-inundaciones-deslizamientos-ocho-provincias-ecuador-navidad_1798221613",
-      "published": "Fri, 25 Dec 2026 18:01:01 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Rescataron a los 26 mineros, pero las riadas dejaron al norte paceño aislado y golpeado",
-      "summary": "El rescate de 26 mineros no termina con la emergencia, porque las crecidas de ríos golpearon principalmente a los municipios de Irupana, La Asunta y sectores de Palos Blancos.",
-      "url": "https://eldeber.com.bo/pais/rescataron-26-mineros-riadas-dejaron-norte-paceno-aislado-golpeado_1798219316",
-      "published": "Fri, 25 Dec 2026 17:21:56 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "La Terminal Bimodal mantiene sus operaciones en Navidad, pero registra un flujo moderado de viajeros",
-      "summary": "Las salidas hacia distintos destinos se desarrollan sin inconvenientes, aunque el movimiento de pasajeros es menor al habitual. La atención se mantendrá el 31 de diciembre hasta el mediodía y se suspenderá el 1 de enero.",
-      "url": "https://eldeber.com.bo/economia/terminal-bimodal-mantiene-operaciones-navidad-registra-flujo-moderado-viajeros_1798217998",
-      "published": "Fri, 25 Dec 2026 16:59:58 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "Por qué el fenómeno de El Niño se llama así (incluso en inglés) y cuál es su vínculo con la Navidad",
@@ -400,14 +408,6 @@
       "summary": "Una empresa quiso competir con el pavo en Navidad y terminó creando un ave muy particular, rodeada de secretos que lleva décadas dando de qué hablar.",
       "url": "https://www.bbc.com/mundo/articles/cqlymprzz1e9o?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 25 Dec 2026 13:59:15 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "La verdadera historia de Nicolas Flamel y la piedra filosofal, una de las mayores leyendas de la química",
-      "summary": "Los primeros escritos alquímicos aparecieron hace unos 2.000 años en el antiguo Egipto. Mediante copias y traducciones, se extendieron a Europa en el siglo XII con la conquista islámica. Se cree que la palabra \"alquimia\" es un híbrido árabe-griego, con un significado incierto: podría referirse a la fusión o a Egipto",
-      "url": "https://eldeber.com.bo/bbc/verdadera-historia-nicolas-flamel-piedra-filosofal-mayores-leyendas-quimica_1798201899",
-      "published": "Fri, 25 Dec 2026 12:31:39 GMT"
     },
     {
       "category": "Mundo",
