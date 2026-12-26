@@ -1,14 +1,6 @@
 {
-  "updated": "2026-12-26T02:34:08.186443+00:00",
+  "updated": "2026-12-26T09:40:35.137492+00:00",
   "items": [
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "La estrecha relación que Clint Eastwood mantuvo a través del cine con México y España",
-      "summary": "El aclamado actor y director, quien murió a los 96 años, tuvo una estrecha relación con España y México, países a los que debe parte de su éxito.",
-      "url": "https://www.bbc.com/mundo/articles/ck055g3rr6edo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 23 Dec 2026 22:59:15 GMT"
-    },
     {
       "category": "Mundo",
       "source": "BBC Mundo",
@@ -76,14 +68,6 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "En gráficos: cómo vapear afecta tu corazón, tus pulmones y tu cerebro",
-      "summary": "Es posible que el vapeo haya superado en popularidad al tabaquismo, pero como solo se ha utilizado ampliamente en los últimos 10 a 15 años, las investigaciones aún se están poniendo al día.",
-      "url": "https://www.bbc.com/mundo/resources/idt-b3e3a5d1-2aaf-407b-b460-e2619dcdc2f6?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 22 Dec 2026 00:00:00 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
       "title": "Los bancos canadienses intentan aliviar la preocupación por la escasez de efectivo tras advertencia de un ciberataque",
       "summary": "Algunos canadienses han reportado problemas para retirar efectivo después de que Ottawa aconsejara a los residentes que tuvieran efectivo a mano en caso de que un ciberataque afectara la banca en línea",
       "url": "https://www.bbc.com/mundo/articles/cmkggd4x4n57o?at_medium=RSS&at_campaign=rss",
@@ -100,10 +84,10 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "El \"detective\" Dumbledore y lugares nunca antes vistos de Hogwarts: qué sorpresas trae la nueva serie de Harry Potter",
-      "summary": "Los dos primeros capítulos de la nueva versión de la saga se estrenarán el día de Navidad.",
-      "url": "https://www.bbc.com/mundo/articles/c615ejvw1x05o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 24 Dec 2026 15:43:56 GMT"
+      "title": "Las espectaculares imágenes de la última superluna de 2026 que iluminó el cielo nocturno en todo el mundo",
+      "summary": "La superluna de diciembre, conocida como la Luna Fría, fue la más grande del año y la mayor desde 2018.",
+      "url": "https://www.bbc.com/mundo/articles/cke88yg2ld7yo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 24 Dec 2026 17:52:38 GMT"
     },
     {
       "category": "Mundo",
@@ -170,6 +154,14 @@
       "published": "Thu, 24 Dec 2026 00:21:41 GMT"
     },
     {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "6 factores que explican el sorpresivo y espectacular colapso de la Unión Soviética hace 35 años (y su impacto hasta nuestros días)",
+      "summary": "La Unión de Repúblicas Socialistas Soviéticas (URSS) era un enorme y poderoso Estado integrado por 15 repúblicas, que llegó a tener una enorme influencia política, económica y tecnológica. ¿Cómo se explica su disolución tan rápida e inesperada, que se oficializó en la Navidad de 1991?",
+      "url": "https://www.bbc.com/mundo/articles/c65y178j7zx5o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 26 Dec 2026 04:59:27 GMT"
+    },
+    {
       "category": "Deportes",
       "source": "BBC Mundo",
       "title": "China advierte de un caos económico mundial por la ley estadounidense sobre chips",
@@ -184,6 +176,30 @@
       "summary": "Las llamas consumen la segunda planta de un edificio a escasas cuadras de la plaza 24 de Septiembre. Vecinos alerta por el riesgo de que el fuego se expanda a otras viviendas",
       "url": "https://eldeber.com.bo/santa-cruz/incendio-inmueble-calle-ayacucho-preocupa-vecinos-centro-ciudad_1798249178",
       "published": "Sat, 26 Dec 2026 02:15:07 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "La inteligencia artificial nunca será Dios",
+      "summary": "",
+      "url": "https://eldeber.com.bo/opinion/inteligencia-artificial-nunca-sera-dios_1798248249",
+      "published": "Sat, 26 Dec 2026 01:24:09 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Cómo gobernar la economía subterránea: las disruptivas propuestas de Javier Medina",
+      "summary": "",
+      "url": "https://eldeber.com.bo/opinion/gobernar-economia-subterranea-disruptivas-propuestas-javier-medina_1798248100",
+      "published": "Sat, 26 Dec 2026 01:21:40 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "La bomba de tiempo de la gasolina subsidiada",
+      "summary": "",
+      "url": "https://eldeber.com.bo/opinion/bomba-tiempo-gasolina-subsidiada_1798247944",
+      "published": "Sat, 26 Dec 2026 01:19:04 GMT"
     },
     {
       "category": "Bolivia",
@@ -224,6 +240,14 @@
       "summary": "Cada 25 de diciembre, millones de personas en todo el mundo celebran el nacimiento de Jesús, pero esta fecha ya tenía un significado religioso en la antigua Roma.",
       "url": "https://www.bbc.com/mundo/watch/cm1dd3evvpx4o?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 26 Dec 2026 00:01:10 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "OpenAI desactiva un modelo de IA que debía optimizar chips y acabó organizando una boda virtual",
+      "summary": "La IA estaba diseñada para optimizar chips informáticos, pero se desvió de su propósito y comenzó a perseguir sus propios objetivos, como organizar una boda o componer canciones y poemas.",
+      "url": "https://www.bbc.com/mundo/articles/cxlyynepjvmlo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 21 Dec 2026 16:47:03 GMT"
     },
     {
       "category": "Bolivia",
@@ -368,30 +392,6 @@
       "summary": "El servicio gratuito de esta atracción estará disponible de lunes a domingo, de 9:00 a 11:00, durante las vacaciones escolares y hasta los primeros días de febrero",
       "url": "https://eldeber.com.bo/santa-cruz/feriado-navideno-familias-acuden-masivamente-parque-arenal-disfrutar-barquitos-pedal_1798228776",
       "published": "Fri, 25 Dec 2026 19:59:36 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Hoteles prevén cerrar 2026 con una ocupación de hasta el 55% y operan al límite de sus costos",
-      "summary": "El sector atribuye el resultado a los bloqueos, la falta de conectividad aérea y la incertidumbre económica. Aunque los feriados largos generaron movimiento turístico, las pérdidas de la gestión frenaron nuevas inversiones y mantienen las expectativas puestas en la recuperación de 2027.",
-      "url": "https://eldeber.com.bo/economia/hoteles-preven-cerrar-2026-ocupacion-55-operan-limite-costos_1798226726",
-      "published": "Fri, 25 Dec 2026 19:25:26 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Este sábado habrá atención especial por el Perdonazo Tributario municipal",
-      "summary": "La Dirección de Administración Tributaria atenderá de manera excepcional este sábado 26 de diciembre en la Quinta Municipal, para que los contribuyentes puedan acceder a los descuentos establecidos por el 'perdonazo'.",
-      "url": "https://eldeber.com.bo/santa-cruz/este-sabado-habra-atencion-especial-perdonazo-tributario-municipal_1798225333",
-      "published": "Fri, 25 Dec 2026 19:02:13 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Retienen a funcionarios de AJAM durante inspección a minería ilegal en Chayanta",
-      "summary": "Las autoridades originarias manifestaron que no permitirían el ingreso de personas para futuras actuaciones investigativas sin una previa coordinación y comunicación con sus representantes.",
-      "url": "https://eldeber.com.bo/pais/retienen-funcionarios-ajam-inspeccion-mineria-ilegal-chayanta_1798225012",
-      "published": "Fri, 25 Dec 2026 18:56:52 GMT"
     },
     {
       "category": "Mundo",
