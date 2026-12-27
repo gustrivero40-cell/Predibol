@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T05:28:42.710973+00:00",
+  "updated": "2026-12-27T12:00:26.274425+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -60,14 +60,6 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "Las espectaculares imágenes de la última superluna de 2026 que iluminó el cielo nocturno en todo el mundo",
-      "summary": "La superluna de diciembre, conocida como la Luna Fría, fue la más grande del año y la mayor desde 2018.",
-      "url": "https://www.bbc.com/mundo/articles/cke88yg2ld7yo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 24 Dec 2026 17:52:38 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
       "title": "El \"divorcio del siglo\" en Corea del Sur llega a su fin tras la confirmación judicial de un acuerdo de US$700 millones",
       "summary": "El fallo pone fin a la batalla legal de nueve años que el presidente del Grupo SK mantenía con su exesposa.",
       "url": "https://www.bbc.com/mundo/articles/cqz00m8npv77o?at_medium=RSS&at_campaign=rss",
@@ -106,12 +98,60 @@
       "published": "Thu, 24 Dec 2026 00:21:41 GMT"
     },
     {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "La curiosa prisión en Alemania sin rejas ni muros donde una familia convive con jóvenes delincuentes",
+      "summary": "Parece una escena doméstica corriente, salvo por un detalle: los hombres son jóvenes delincuentes que cumplen condenas de prisión y la casa forma parte de una cárcel de régimen abierto situada a las afueras de Stuttgart, en Alemania.",
+      "url": "https://eldeber.com.bo/bbc/curiosa-prision-alemania-rejas-muros-donde-familia-convive-jovenes-delincuentes_1798368479",
+      "published": "Sun, 27 Dec 2026 10:47:59 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "La curiosa prisión en Alemania sin rejas ni muros donde una familia convive con jóvenes delincuentes",
+      "summary": "Un proyecto familiar que apuesta por dar una segunda oportunidad y creer en el prójimo. Pero que también tiene sus desafíos.",
+      "url": "https://www.bbc.com/mundo/articles/crlyy30n5zyvo?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 27 Dec 2026 10:47:53 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Un buque de guerra de EE.UU. es visto frente a las costas de Cuba en medio de tensiones con el gobierno de la isla",
+      "summary": "El USS Hershel \"Woody\" Williams llevaba en su cubierta cuatro helicópteros de la unidad que participó en la captura de Nicolás Maduro en Venezuela hace casi un año.",
+      "url": "https://www.bbc.com/mundo/articles/cke88e7l3572o?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 27 Dec 2026 09:21:42 GMT"
+    },
+    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "Por qué las superpotencias del mundo son más frágiles de lo que parecen",
       "summary": "¿Podría un cambio repentino producirse más rápidamente de lo que nadie piensa?, pregunta el editor de asuntos internacionales de la BBC.",
       "url": "https://www.bbc.com/mundo/articles/cw1llnn0jyqzo?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 27 Dec 2026 05:02:38 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "La Paz se declara en estado de desastre; hay 9 muertos  y un niño está desaparecido",
+      "summary": "El fenónemo del Súper Niño golpea fuerte al norte de La Paz donde se reportan nueve decesos, más de 2.000 familias que perdieron sus casas, sembradíos y ganado. El presidente Rodrigo Paz sigue de cerca la situación de emergencia",
+      "url": "https://eldeber.com.bo/pais/paz-declara-estado-desastre-hay-9-muertos-nino-esta-desaparecido_1798342062",
+      "published": "Sun, 27 Dec 2026 03:27:42 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "La lluvia llegó al Chaco tras 13 muertes en  la ola de calor",
+      "summary": "El Sedes reportó ayer ocho decesos en Bermejo y cinco en Villa Montes, donde el termómetro marcó 44 °C en Nochebuena. El temporal frenó el cruce en chalanas a Argentina. En Calderas, los regantes rezarán hoy para que llueva.",
+      "url": "https://eldeber.com.bo/pais/lluvia-llego-chaco-13-muertes-ola-calor_1798341571",
+      "published": "Sun, 27 Dec 2026 03:19:31 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Fuego destruye una vivienda y piden precauciones en festejos",
+      "summary": "Un vecino sufrió una intoxicación por humo y los rescatistas. Hubo tres incendios en Nochebuena que pueden estar vinculados a las malas conexiones eléctricas. Bomberos piden evitar fuegos artificiales",
+      "url": "https://eldeber.com.bo/santa-cruz/fuego-destruye-vivienda-piden-precauciones-festejos_1798340698",
+      "published": "Sun, 27 Dec 2026 03:04:58 GMT"
     },
     {
       "category": "Bolivia",
@@ -180,42 +220,34 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "El norte de La Paz bajo el agua y Tarija golpeada por el calor: ¿qué dijo Rodrigo Paz al respecto?",
-      "summary": "Mientras en el sur del país 13 personas fallecieron en medio de las temperaturas extremas, en el norte de La Paz las lluvias y riadas dejaron familias damnificadas y comunidades inundadas. El presidente Rodrigo Paz se pronunció sobre ambas situaciones.",
-      "url": "https://eldeber.com.bo/pais/norte-paz-agua-tarija-golpeada-calor-dijo-rodrigo-paz-respecto_1798325857",
-      "published": "Sat, 26 Dec 2026 22:57:37 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "Un buque de guerra de EE.UU. es visto frente a las costas de Cuba en medio de tensiones con el gobierno de la isla",
-      "summary": "El USS Hershel \"Woody\" Williams llevaba en su cubierta cuatro helicópteros de la unidad que participó en la captura de Nicolás Maduro en Venezuela hace casi un año.",
-      "url": "https://www.bbc.com/mundo/articles/cke88e7l3572o?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 26 Dec 2026 22:44:01 GMT"
+      "title": "Nueve menores entre los 140 decesos de mineros",
+      "summary": "Las leyes prohíben el trabajo de menores en las minas. Adolescentes “heredan” el lugar de sus padres fallecidos",
+      "url": "https://eldeber.com.bo/pais/nueve-menores-140-decesos-mineros_1798326228",
+      "published": "Sat, 26 Dec 2026 23:03:48 GMT"
     },
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "El temporal avanza hacia Santa Cruz: Camiri registra lluvias y Bermejo suspende el paso fronterizo",
-      "summary": "La crecida del río Bermejo interrumpió el transporte por chalanas hacia Argentina. El Senamhi mantiene alertas por lluvias, tormentas eléctricas y posibles desbordes en varias regiones del país.",
-      "url": "https://eldeber.com.bo/pais/temporal-avanza-santa-cruz-camiri-registra-lluvias-bermejo-suspende-paso-fronterizo_1798324798",
-      "published": "Sat, 26 Dec 2026 22:39:58 GMT"
+      "title": "Bonanza minera en Potosí contrasta con falta de agua y escaso pago de tributos",
+      "summary": "Por cada $us 1.000 recaudados en impuestos mineros en Potosí, las cooperativas aportan 33 centavos de dólar. El auge se atribuye al incremento de los precios internacionales. Mientras tanto, en la capital de la Villa Imperial escasea el agua",
+      "url": "https://eldeber.com.bo/pais/bonanza-minera-potosi-contrasta-falta-agua-escaso-pago-tributos_1798325852",
+      "published": "Sat, 26 Dec 2026 22:57:32 GMT"
     },
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "El City sobrevive al error de Donnarumma y conquista Newcastle",
-      "summary": "El Manchester City venció 1-2 al Newcastle en St. James' Park gracias a un gol decisivo de Jeremy Doku, reaccionó al error de Donnarumma y sumó tres puntos clave para mantenerse en la pelea por el liderato de la Premier League.",
-      "url": "https://eldeber.com.bo/deportes/city-sobrevive-error-donnarumma-conquista-newcastle_1798324155",
-      "published": "Sat, 26 Dec 2026 22:29:15 GMT"
+      "title": "Solo un 3,2% de pequeñas empresas logra vender más y acceder a créditos",
+      "summary": "Mantener una empresa formal implica asumir costos laborales, tributarios y administrativos que no todos los negocios pueden sostener. Un estudio de Fundación Milenio identifica las barreras que frenan el crecimiento",
+      "url": "https://eldeber.com.bo/economia/solo-3-2-pequenas-empresas-logra-vender-acceder-creditos_1798324754",
+      "published": "Sat, 26 Dec 2026 22:39:14 GMT"
     },
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "La lluvia llegó a Villa Montes y dio un respiro a la población que soportó más de  44 °C",
-      "summary": "La población chaqueña soportó una semana de temperaturas extremas y sensaciones térmicas superiores a los 47 °C. Las precipitaciones comenzaron este sábado, después de fuertes vientos.",
-      "url": "https://eldeber.com.bo/pais/lluvia-llego-villa-montes-dio-respiro-poblacion-soporto-44-c_1798323981",
-      "published": "Sat, 26 Dec 2026 22:26:21 GMT"
+      "title": "Telemedicina atendió a 350 pacientes y reorganizan el sistema de referencia",
+      "summary": "La Gobernación implementó el servicio como parte de una estrategia de reorganización del sistema sanitario, que también contempla la creación de un Centro Departamental de Inteligencia Sanitaria. Buscan acabar con las filas",
+      "url": "https://eldeber.com.bo/santa-cruz/telemedicina-atendio-350-pacientes-reorganizan-sistema-referencia_1798323772",
+      "published": "Sat, 26 Dec 2026 22:22:52 GMT"
     },
     {
       "category": "Bolivia",
@@ -228,90 +260,58 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "El Liverpool se estrella en Hull y deja escapar dos puntos en el Boxing Day",
-      "summary": "El Liverpool dejó escapar dos puntos ante el Hull (1-1) pese al recital de Rio Ngumoha y al gol de Alexis Mac Allister. John Egan castigó un desajuste defensivo de los ‘reds’, que desperdiciaron numerosas ocasiones y se alejaron de su objetivo de presionar al Arsenal.",
-      "url": "https://eldeber.com.bo/deportes/liverpool-estrella-hull-deja-escapar-dos-puntos-boxing-day_1798321715",
-      "published": "Sat, 26 Dec 2026 21:48:40 GMT"
+      "title": "¿Somos un santuario de grupos criminales?",
+      "summary": "",
+      "url": "https://eldeber.com.bo/opinion/somos-santuario-grupos-criminales_1798323368",
+      "published": "Sat, 26 Dec 2026 22:16:08 GMT"
     },
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "ANH activa controles en el país y YPFB promete gasolina para el feriado largo",
-      "summary": "La estatal programó más de 2,8 millones de litros de gasolina para Santa Cruz durante la jornada de Navidad y un volumen similar para el sábado. El ente regulador reforzó la fiscalización en los nueve departamentos para evitar interrupciones y especulación.",
-      "url": "https://eldeber.com.bo/economia/anh-activa-controles-pais-ypfb-promete-gasolina-feriado-largo_1798321314",
-      "published": "Sat, 26 Dec 2026 21:41:54 GMT"
+      "title": "2027: el año de la definición política",
+      "summary": "",
+      "url": "https://eldeber.com.bo/opinion/2027-ano-definicion-politica_1798323283",
+      "published": "Sat, 26 Dec 2026 22:14:43 GMT"
     },
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Se prevé lluvias y tormentas eléctricas en Tarija, Santa Cruz y Chuquisaca tras días de intenso calor",
-      "summary": "Este sábado se espera la llegada de lluvias y tormentas eléctricas en Tarija y Santa Cruz, departamentos que soportaron jornadas de intenso calor, especialmente en el Chaco tarijeño. Chuquisaca también está bajo alerta meteorológica.",
-      "url": "https://eldeber.com.bo/pais/preve-lluvias-tormentas-electricas-tarija-santa-cruz-chuquisaca-dias-intenso-calor_1798321061",
-      "published": "Sat, 26 Dec 2026 21:37:41 GMT"
+      "title": "Después de la excepción, la decepción",
+      "summary": "",
+      "url": "https://eldeber.com.bo/opinion/despues-excepcion-decepcion_1798323124",
+      "published": "Sat, 26 Dec 2026 22:12:04 GMT"
     },
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "La Paz se declara en estado de desastre: hay casi 2.000 familias afectadas por las lluvias e inundaciones",
-      "summary": "La medida fue anunciada por el gobernador Luis Revilla este sábado, tras confirmarse nueve fallecidos y cerca de 2.000 familias damnificadas. Siete municipios enfrentan las consecuencias de las intensas precipitaciones y los desbordes de ríos.",
-      "url": "https://eldeber.com.bo/pais/paz-declara-estado-desastre-hay-casi-2-000-familias-afectadas-lluvias-inundaciones_1798320344",
-      "published": "Sat, 26 Dec 2026 21:25:44 GMT"
+      "title": "Sueños soviéticos",
+      "summary": "",
+      "url": "https://eldeber.com.bo/opinion/suenos-sovieticos_1798322271",
+      "published": "Sat, 26 Dec 2026 21:57:51 GMT"
     },
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Preparar la mesa de Año Nuevo cuesta más: estos son los alimentos que subieron",
-      "summary": "Los cortes de cerdo y res están entre los productos que más presionan el presupuesto familiar. El arroz y el aceite mantienen mayor estabilidad en los registros mayoristas.",
-      "url": "https://eldeber.com.bo/economia/preparar-mesa-ano-nuevo-cuesta-estos-alimentos-subieron_1798319321",
-      "published": "Sat, 26 Dec 2026 21:08:41 GMT"
+      "title": "La carrera hacia la singularidad",
+      "summary": "",
+      "url": "https://eldeber.com.bo/opinion/carrera-singularidad_1798322109",
+      "published": "Sat, 26 Dec 2026 21:55:09 GMT"
     },
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Díaz-Canel asegura que no habrá \"rendición, ni sorpresas\" en Cuba tras amenazas de EE.UU.",
-      "summary": "\"Estamos sumamente conscientes de los retos que estamos enfrentando y del peligro latente de agresión al país, para lo cual nos hemos venido preparando porque aquí no va a haber rendición ni sorpresas\", aseguró el mandatario durante una sesión parlamentaria en el municipio Santa Clara, en la provincia central de Villa Clara (este de Cuba), según reseñó el diario oficialista Gra",
-      "url": "https://eldeber.com.bo/mundo/diaz-canel-asegura-no-habra-rendicion-sorpresas-cuba-amenazas-ee-uu_1798318647",
-      "published": "Sat, 26 Dec 2026 20:57:31 GMT"
+      "title": "Cara a Cara",
+      "summary": "",
+      "url": "https://eldeber.com.bo/opinion/cara-cara_1798321357",
+      "published": "Sat, 26 Dec 2026 21:42:37 GMT"
     },
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Un payasito cruceño regaló casi 2.000 juguetes a niños en Potosí por Navidad",
-      "summary": "\"Un cruceño siempre puede llevar la alegría a otra ciudad\", expresó el payasito Escobita al compartir su experiencia navideña en Villazón, Potosí. El circo, de origen cruceño, pasó las fiestas en otro departamento, donde ofreció funciones gratuitas y entregó juguetes para los niños.",
-      "url": "https://eldeber.com.bo/pais/payasito-cruceno-regalo-casi-2-000-juguetes-ninos-potosi-navidad_1798318295",
-      "published": "Sat, 26 Dec 2026 20:51:35 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "EE.UU. asegura que el Gobierno cubano \"se tambalea\" y está \"más aislado que nunca\"",
-      "summary": "Las especulaciones sobre una posible intervención militar han aumentado en las últimas semanas, en un contexto de creciente presión de Washington sobre La Habana y después de que Trump afirmara que su Gobierno decidirá en las próximas semanas si es necesario recurrir a la fuerza militar contra la isla.",
-      "url": "https://eldeber.com.bo/mundo/ee-uu-asegura-gobierno-cubano-tambalea-esta-aislado-nunca_1798317870",
-      "published": "Sat, 26 Dec 2026 20:44:34 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Trump convoca al Escudo de las Américas a una reunión; Paz analiza su asistencia",
-      "summary": "Al menos cuatro presidentes del bloque regional declinaron la invitación del presidente de Estados Unidos porque deben atender las situaciones de emergencia climática que deja el Súper Niño. Enviarán a sus representantes.",
-      "url": "https://eldeber.com.bo/pais/trump-convoca-escudo-americas-reunion-paz-analiza-asistencia_1798315094",
-      "published": "Sat, 26 Dec 2026 19:58:14 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Un hombre mata a puñaladas a su esposa y tres de sus hijos en Florida (EE.UU.)",
-      "summary": "El sospechoso y otros dos menores que sobrevivieron al ataque fueron hospitalizados con heridas graves, en un suceso que las autoridades investigan como un caso de \"violencia doméstica\".",
-      "url": "https://eldeber.com.bo/mundo/hombre-mata-punaladas-esposa-tres-hijos-florida-ee-uu_1798315015",
-      "published": "Sat, 26 Dec 2026 19:56:59 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "¿Sabes reconocer un golpe de calor?: Recomendaciones para enfrentar las altas temperaturas",
-      "summary": "Desde el occidente hasta el oriente y el sur del país, el calor no da tregua. Conoce qué medidas tomar para evitar la deshidratación y proteger especialmente a niños, adultos mayores y mascotas.",
-      "url": "https://eldeber.com.bo/pais/sabes-reconocer-golpe-calor-recomendaciones-enfrentar-altas-temperaturas_1798314475",
-      "published": "Sat, 26 Dec 2026 19:47:55 GMT"
+      "title": "Una tregua con la naturaleza",
+      "summary": "",
+      "url": "https://eldeber.com.bo/opinion/tregua-naturaleza_1798319813",
+      "published": "Sat, 26 Dec 2026 21:16:53 GMT"
     },
     {
       "category": "Bolivia",
