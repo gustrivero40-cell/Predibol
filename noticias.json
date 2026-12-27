@@ -1,14 +1,6 @@
 {
-  "updated": "2026-12-26T23:56:19.072064+00:00",
+  "updated": "2026-12-27T05:28:42.710973+00:00",
   "items": [
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "Cerca de 60 muertos en Perú por dos deslizamientos de tierra en 5 días tras fuertes lluvias vinculadas con El Niño",
-      "summary": "Solo hubo cinco días de diferencia entre los dos desplazamientos y el país se encuentra en estado de emergencia.",
-      "url": "https://www.bbc.com/mundo/articles/c9e88vzlk72go?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 23 Dec 2026 15:08:05 GMT"
-    },
     {
       "category": "Mundo",
       "source": "BBC Mundo",
@@ -16,14 +8,6 @@
       "summary": "Los reportes sobre una posible operación militar de EE.UU. en Cuba se suceden en las últimas semanas. Es un escenario para el que los cubanos llevan mentalizándose por generaciones.",
       "url": "https://www.bbc.com/mundo/articles/c6n449nkvln7o?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 23 Dec 2026 14:05:24 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "Mapocho verde: cuáles son los posibles efectos para la salud de los metales tóxicos vertidos en el principal río de Santiago de Chile",
-      "summary": "Altas concentraciones de sustancias tóxicas de una mina fueron vertidas al cauce del principal río de Santiago y sus alrededores. La zona está bajo alerta sanitaria y emergencia agrícola.",
-      "url": "https://www.bbc.com/mundo/articles/c6lyyvjey57wo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 23 Dec 2026 12:07:31 GMT"
     },
     {
       "category": "Mundo",
@@ -52,6 +36,14 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
+      "title": "En gráficos: cómo vapear afecta tu corazón, tus pulmones y tu cerebro",
+      "summary": "Es posible que el vapeo haya superado en popularidad al tabaquismo, pero como solo se ha utilizado ampliamente en los últimos 10 a 15 años, las investigaciones aún se están poniendo al día.",
+      "url": "https://www.bbc.com/mundo/resources/idt-b3e3a5d1-2aaf-407b-b460-e2619dcdc2f6?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 22 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
       "title": "Los bancos canadienses intentan aliviar la preocupación por la escasez de efectivo tras advertencia de un ciberataque",
       "summary": "Algunos canadienses han reportado problemas para retirar efectivo después de que Ottawa aconsejara a los residentes que tuvieran efectivo a mano en caso de que un ciberataque afectara la banca en línea",
       "url": "https://www.bbc.com/mundo/articles/cmkggd4x4n57o?at_medium=RSS&at_campaign=rss",
@@ -72,14 +64,6 @@
       "summary": "La superluna de diciembre, conocida como la Luna Fría, fue la más grande del año y la mayor desde 2018.",
       "url": "https://www.bbc.com/mundo/articles/cke88yg2ld7yo?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 24 Dec 2026 17:52:38 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "\"Quizá celebremos que estamos vivos\": la Navidad en La Guaira, la zona devastada por dos terremotos en Venezuela",
-      "summary": "BBC Mundo visita La Guaira seis meses después de los devastadores terremotos que dejaron miles de muertos. En algunas zonas, todavía se recuperan cuerpos de los escombros.",
-      "url": "https://www.bbc.com/mundo/articles/cqp833lknnkmo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 24 Dec 2026 13:06:52 GMT"
     },
     {
       "category": "Mundo",
@@ -122,6 +106,70 @@
       "published": "Thu, 24 Dec 2026 00:21:41 GMT"
     },
     {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Por qué las superpotencias del mundo son más frágiles de lo que parecen",
+      "summary": "¿Podría un cambio repentino producirse más rápidamente de lo que nadie piensa?, pregunta el editor de asuntos internacionales de la BBC.",
+      "url": "https://www.bbc.com/mundo/articles/cw1llnn0jyqzo?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 27 Dec 2026 05:02:38 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "La Paz encara la recuperación de municipios golpeados por lluvias, inundaciones y riadas",
+      "summary": "Las inundaciones dejaron nueve fallecidos y cerca de 2.000 familias damnificadas. La Gobernación despliega maquinaria, distribuye alimentos y materiales, mientras se trabaja para recuperar los caminos.",
+      "url": "https://eldeber.com.bo/pais/paz-encara-recuperacion-siete-municipios-golpeados-lluvias-inundaciones-riadas_1798339722",
+      "published": "Sun, 27 Dec 2026 02:49:00 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Capturan a un hombre que fingió ser un cliente para robar joyas en un negocio de Santa Cruz",
+      "summary": "El sujeto se hizo pasar por un cliente interesado en comprar poleras para distraer a la trabajadora y llevarse varias joyas. Tras ser capturado, fue trasladado a dependencias policiales.",
+      "url": "https://eldeber.com.bo/santa-cruz/capturan-hombre-fingio-ser-cliente-robar-joyas-negocio-santa-cruz_1798336578",
+      "published": "Sun, 27 Dec 2026 01:58:18 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "La NASA hará este domingo la segunda caminata espacial para reparar una avería en la EEI",
+      "summary": "Los astronautas deberán retomar las labores de reparación del sistema de refrigeración de la Estación Espacial Internacional, luego de enfrentar un obstáculo con un dispositivo de alineación durante la primera caminata.",
+      "url": "https://eldeber.com.bo/mundo/nasa-hara-este-domingo-segunda-caminata-espacial-reparar-averia-eei_1798333975",
+      "published": "Sun, 27 Dec 2026 01:13:20 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Bolivia expresa su solidaridad con Paraguay ante la emergencia por inundaciones históricas",
+      "summary": "El Gobierno expresó su pesar por las pérdidas humanas y los daños ocasionados por las lluvias. La emergencia deja más de 45.000 familias afectadas en territorio paraguayo.",
+      "url": "https://eldeber.com.bo/pais/bolivia-expresa-solidaridad-paraguay-emergencia-inundaciones-historicas_1798333418",
+      "published": "Sun, 27 Dec 2026 01:04:41 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Viajar por Bolivia en el feriado: estas son las rutas que requieren mayor precaución",
+      "summary": "La ABC reporta que la red vial está habilitada en los nueve departamentos, pero advierte sobre sectores con riesgo de derrumbes, trabajos de estabilización y restricciones por obras. Las lluvias elevan la vigilancia en las carreteras.",
+      "url": "https://eldeber.com.bo/pais/viajar-bolivia-feriado-estas-rutas-requieren-mayor-precaucion_1798331669",
+      "published": "Sun, 27 Dec 2026 00:34:29 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Millones de estadounidenses enfrentarán el paso de otra tormenta invernal",
+      "summary": "La costa este de Estados Unidos se prepara para otro temporal que podría provocar inundaciones, nevadas y nuevas interrupciones en los vuelos, mientras las autoridades piden extremar precauciones.",
+      "url": "https://eldeber.com.bo/mundo/millones-estadounidenses-enfrentaran-paso-otra-tormenta-invernal_1798330115",
+      "published": "Sun, 27 Dec 2026 00:09:21 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Cuba rechaza ser una \"amenaza\" y advierte pretexto para \"posible agresión militar\" de EEUU",
+      "summary": "La advertencia surge después de que Donald Trump señalara que su Gobierno evaluará si recurre a la fuerza militar contra Cuba. La Habana denuncia una creciente política de hostilidad.",
+      "url": "https://eldeber.com.bo/mundo/cuba-rechaza-ser-amenaza-advierte-pretexto-posible-agresion-militar-eeuu_1798329828",
+      "published": "Sun, 27 Dec 2026 00:03:48 GMT"
+    },
+    {
       "category": "Bolivia",
       "source": "EL DEBER",
       "title": "Un accidente de tránsito en La Asunta deja un fallecido y varios heridos",
@@ -140,7 +188,7 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "Un buque de guerra de EE.UU. es visto frente a las costas de Cuba en medio de tensiones con el gobierno comunista de la isla",
+      "title": "Un buque de guerra de EE.UU. es visto frente a las costas de Cuba en medio de tensiones con el gobierno de la isla",
       "summary": "El USS Hershel \"Woody\" Williams llevaba en su cubierta cuatro helicópteros de la unidad que participó en la captura de Nicolás Maduro en Venezuela hace casi un año.",
       "url": "https://www.bbc.com/mundo/articles/cke88e7l3572o?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 26 Dec 2026 22:44:01 GMT"
@@ -260,14 +308,6 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Detienen en Río a un vendedor que cobró 14.000 dólares a un turista por una bolsa de maní",
-      "summary": "La policía informó que el operativo busca frenar la modalidad delictiva conocida en Brasil como el \"golpe de la maquininha\", en la que los delincuentes manipulan una terminal de pago electrónico para cobrar sumas mucho mayores a las acordadas, especialmente a turistas.",
-      "url": "https://eldeber.com.bo/mundo/detienen-rio-vendedor-cobro-14-000-dolares-turista-bolsa-mani_1798314566",
-      "published": "Sat, 26 Dec 2026 19:49:34 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
       "title": "¿Sabes reconocer un golpe de calor?: Recomendaciones para enfrentar las altas temperaturas",
       "summary": "Desde el occidente hasta el oriente y el sur del país, el calor no da tregua. Conoce qué medidas tomar para evitar la deshidratación y proteger especialmente a niños, adultos mayores y mascotas.",
       "url": "https://eldeber.com.bo/pais/sabes-reconocer-golpe-calor-recomendaciones-enfrentar-altas-temperaturas_1798314475",
@@ -276,26 +316,10 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "México, el país más letal para la prensa en 2026 con 1 de cada 4 asesinatos en el mundo",
-      "summary": "En su balance anual de 2026, RSF documentó 35 periodistas asesinados a nivel global, nueve de ellos en México (26 %), el país con más casos, seguido por Palestina, con cuatro (11 %).",
-      "url": "https://eldeber.com.bo/mundo/mexico-pais-letal-prensa-2026-1-cada-4-asesinatos-mundo_1798313768",
-      "published": "Sat, 26 Dec 2026 19:36:29 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "EE.UU. modifica las rutas de llegada de vuelos a Miami por \"operaciones especiales\"",
-      "summary": "La medida está vigente desde las 21:00 horas del viernes (02:00 GMT del sábado) hasta las 21:00 del sábado (02:00 GMT del domingo), hora local de Miami, y afecta a cinco aeródromos de la zona, entre ellos el Aeropuerto Internacional de Miami.",
-      "url": "https://eldeber.com.bo/mundo/ee-uu-modifica-rutas-llegada-vuelos-miami-operaciones-especiales_1798313060",
-      "published": "Sat, 26 Dec 2026 19:24:23 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Umopar destruye nueve fábricas móviles de droga en el Chapare",
-      "summary": "Tras el operativo, procedieron a la destrucción e incineración de las fábricas, además de las sustancias químicas y sólidas halladas en el lugar",
-      "url": "https://eldeber.com.bo/cochabamba/umopar-destruye-nueve-fabricas-moviles-droga-chapare_1798310955",
-      "published": "Sat, 26 Dec 2026 18:49:15 GMT"
+      "title": "\"¡Qué bello es vivir!\": por qué esta clásica película navideña estuvo en la mira del FBI",
+      "summary": "La cinta del cineasta Frank Capra cuenta la historia de George Bailey, interpretado por James Stewart, un hombre que, debido a una serie de circunstancias, se ve obligado a renunciar a su sueño de recorrer el mundo para hacerse cargo de la caja de ahorros fundada por su padre.",
+      "url": "https://eldeber.com.bo/bbc/bello-vivir-esta-clasica-pelicula-navidena-estuvo-mira-fbi_1798310519",
+      "published": "Sat, 26 Dec 2026 18:41:59 GMT"
     },
     {
       "category": "Mundo",
@@ -304,38 +328,6 @@
       "summary": "Lo que hoy es un clásico navideño tuvo una recepción decepcionante en la taquilla y hasta estuvo en la mira de las autoridades por su supuesto mensaje \"antiamericano\" y \"comunista\".",
       "url": "https://www.bbc.com/mundo/articles/cqy0e6z64ln6o?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 26 Dec 2026 18:41:51 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Bomberos rescatan a un perezoso que apareció en el patio de una vivienda en Santa Cruz",
-      "summary": "Efectivos de la Dirección Departamental de Bomberos rescataron a un perezoso que apareció en el patio de una vivienda particular",
-      "url": "https://eldeber.com.bo/santa-cruz/bomberos-rescatan-perezoso-aparecio-patio-vivienda-santa-cruz_1798309490",
-      "published": "Sat, 26 Dec 2026 18:24:50 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "“No podemos acostumbrarnos a la violencia”, asambleísta pide patrullajes preventivos en San Ignacio",
-      "summary": "La legisladora señaló que la inseguridad es una preocupación de las autoridades y de los habitantes de San Ignacio, una población que históricamente se ha caracterizado por ser tranquila, trabajadora y hospitalaria",
-      "url": "https://eldeber.com.bo/santa-cruz/no-podemos-acostumbrarnos-violencia-asambleista-pide-patrullajes-preventivos-san-ignacio_1798308676",
-      "published": "Sat, 26 Dec 2026 18:11:16 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Navidad: 18 bebés nacieron en cinco ciudades de Bolivia",
-      "summary": "Los nacimientos se registraron en hospitales de La Paz, Santa Cruz, Cochabamba, Trinidad y Oruro entre Nochebuena y Navidad. La mayoría de los recién nacidos se encuentra estable junto a sus madres",
-      "url": "https://eldeber.com.bo/pais/18-bebes-nacen-cinco-ciudades-bolivia-navidad_1798306843",
-      "published": "Sat, 26 Dec 2026 17:40:48 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "La rareza evolutiva del hoacín, el \"pájaro apestoso\" amazónico que come como una vaca",
-      "summary": "Nace con garras en las alas, trepa a los árboles, nada antes de poder volar y es la única entre las aves que existen hoy que digiere su alimento mediante un proceso de fermentación similar al de las vacas.",
-      "url": "https://eldeber.com.bo/bbc/rareza-evolutiva-hoacin-pajaro-apestoso-amazonico-come-vaca_1798304517",
-      "published": "Sat, 26 Dec 2026 17:01:57 GMT"
     },
     {
       "category": "Mundo",
@@ -408,6 +400,14 @@
       "summary": "Los cambios observados a finales de año por los pescadores peruanos los llevaron a relacionar dichas alteraciones con el nacimiento del niño Jesús.",
       "url": "https://www.bbc.com/mundo/articles/c6d00gelp2myo?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 25 Dec 2026 16:30:43 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Chester, el superpollo cuyo origen está rodeado de misterio y que conquistó la Navidad en Brasil",
+      "summary": "Una empresa quiso competir con el pavo en Navidad y terminó creando un ave muy particular, rodeada de secretos que lleva décadas dando de qué hablar.",
+      "url": "https://www.bbc.com/mundo/articles/cqlymprzz1e9o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 25 Dec 2026 13:59:15 GMT"
     },
     {
       "category": "Mundo",
