@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-27T12:00:26.274425+00:00",
+  "updated": "2026-12-27T17:59:26.708383+00:00",
   "items": [
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "La nueva represa para salvar el Canal de Panamá que desplazará a cientos de familias",
+      "summary": "Las sequías amenazan las operaciones del Canal de Panamá, clave para el comercio mundial. Un megaproyecto busca solucionar el problema, pero podría cambiar para siempre la vida de miles de personas que ya enfrentan dificultades económicas.",
+      "url": "https://www.bbc.com/mundo/watch/crd66qd5xp35o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 23 Dec 2026 16:00:43 GMT"
+    },
     {
       "category": "Mundo",
       "source": "BBC Mundo",
@@ -8,14 +16,6 @@
       "summary": "Los reportes sobre una posible operación militar de EE.UU. en Cuba se suceden en las últimas semanas. Es un escenario para el que los cubanos llevan mentalizándose por generaciones.",
       "url": "https://www.bbc.com/mundo/articles/c6n449nkvln7o?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 23 Dec 2026 14:05:24 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "Una Navidad sin apetito: cómo las inyecciones para adelgazar están cambiando los banquetes de las fiestas",
-      "summary": "Sin antojos de comida, muchas de las personas que toman medicamentos para bajar de peso dicen que centran su atención en la familia, pero otras admiten que una Navidad sin excesos puede resultar extraña.",
-      "url": "https://www.bbc.com/mundo/articles/cw3dd9ggemrzo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 23 Dec 2026 11:30:18 GMT"
     },
     {
       "category": "Mundo",
@@ -36,14 +36,6 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "En gráficos: cómo vapear afecta tu corazón, tus pulmones y tu cerebro",
-      "summary": "Es posible que el vapeo haya superado en popularidad al tabaquismo, pero como solo se ha utilizado ampliamente en los últimos 10 a 15 años, las investigaciones aún se están poniendo al día.",
-      "url": "https://www.bbc.com/mundo/resources/idt-b3e3a5d1-2aaf-407b-b460-e2619dcdc2f6?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 22 Dec 2026 00:00:00 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
       "title": "Los bancos canadienses intentan aliviar la preocupación por la escasez de efectivo tras advertencia de un ciberataque",
       "summary": "Algunos canadienses han reportado problemas para retirar efectivo después de que Ottawa aconsejara a los residentes que tuvieran efectivo a mano en caso de que un ciberataque afectara la banca en línea",
       "url": "https://www.bbc.com/mundo/articles/cmkggd4x4n57o?at_medium=RSS&at_campaign=rss",
@@ -60,26 +52,18 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
+      "title": "\"Quizá celebremos que estamos vivos\": la Navidad en La Guaira, la zona devastada por dos terremotos en Venezuela",
+      "summary": "BBC Mundo visita La Guaira seis meses después de los devastadores terremotos que dejaron miles de muertos. En algunas zonas, todavía se recuperan cuerpos de los escombros.",
+      "url": "https://www.bbc.com/mundo/articles/cqp833lknnkmo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 24 Dec 2026 13:06:52 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
       "title": "El \"divorcio del siglo\" en Corea del Sur llega a su fin tras la confirmación judicial de un acuerdo de US$700 millones",
       "summary": "El fallo pone fin a la batalla legal de nueve años que el presidente del Grupo SK mantenía con su exesposa.",
       "url": "https://www.bbc.com/mundo/articles/cqz00m8npv77o?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 24 Dec 2026 12:28:58 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "Francisco de Asís, el santo que quiso recrear la primera Navidad y terminó inventando el pesebre",
-      "summary": "Según los expertos, la intención del santo no era crear un adorno, sino celebrar la misa de Nochebuena de una forma distinta.",
-      "url": "https://www.bbc.com/mundo/articles/crgqq2d7k7edo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 24 Dec 2026 11:08:33 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "Los consejos de expertos para mantenerte en forma en las fiestas (incluso si cortas la dieta y el ejercicio)",
-      "summary": "El azúcar y las grasas toman el protagonismo, mientras que la fibra queda relegada a un segundo plano: dietistas y entrenadores personales explican qué suponen para nuestro organismo estas semanas de excesos.",
-      "url": "https://www.bbc.com/mundo/articles/cmx22x17z2g4o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 24 Dec 2026 09:59:46 GMT"
     },
     {
       "category": "Mundo",
@@ -98,12 +82,220 @@
       "published": "Thu, 24 Dec 2026 00:21:41 GMT"
     },
     {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "\"Desaté una oleada de furia en internet por el simple hecho de admitir que disfruto aplaudiendo cuando aterriza el avión\"",
+      "summary": "¿Por qué unos pocos segundos de aplausos cuando aterriza un avión pueden provocar reacciones sorprendentemente fuertes? ¿Qué dicen los psicólogos?",
+      "url": "https://www.bbc.com/mundo/articles/cw8dv1yqq029o?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 27 Dec 2026 17:17:13 GMT"
+    },
+    {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "La curiosa prisión en Alemania sin rejas ni muros donde una familia convive con jóvenes delincuentes",
-      "summary": "Parece una escena doméstica corriente, salvo por un detalle: los hombres son jóvenes delincuentes que cumplen condenas de prisión y la casa forma parte de una cárcel de régimen abierto situada a las afueras de Stuttgart, en Alemania.",
-      "url": "https://eldeber.com.bo/bbc/curiosa-prision-alemania-rejas-muros-donde-familia-convive-jovenes-delincuentes_1798368479",
-      "published": "Sun, 27 Dec 2026 10:47:59 GMT"
+      "title": "Comarapa alista declaratoria de emergencia tras el desborde de tres ríos y daños en cultivos y caminos",
+      "summary": "El alcalde Ernesto Guzmán informó que la crecida afectó cultivos de frutilla, papa y hortalizas. El municipio evalúa los daños y coordina acciones ante las pérdidas de las familias productoras",
+      "url": "https://eldeber.com.bo/santa-cruz/comarapa-alista-declaratoria-emergencia-desborde-tres-rios-danos-cultivos-caminos_1798389808",
+      "published": "Sun, 27 Dec 2026 16:43:28 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Un regreso soñado: Joao Pedro marca tres goles y devuelve al Chelsea a la pelea europea",
+      "summary": "El delantero brasileño regresó a la titularidad después de casi tres meses de ausencia y respondió con un triplete en la goleada 3-0 del Chelsea sobre el Coventry. Sin embargo, encendió las alarmas al retirarse con molestias físicas. El equipo de Xabi Alonso volvió al triunfo y quedó a dos puntos de la zona europea.",
+      "url": "https://eldeber.com.bo/deportes/regreso-sonado-joao-pedro-marca-tres-goles-devuelve-chelsea-pelea-europea_1798389405",
+      "published": "Sun, 27 Dec 2026 16:36:45 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Poblaciones de Larecaja están aisladas por deslizamientos y mazamorras",
+      "summary": "La Gobernación de La Paz declaró “estado de desastre” por la magnitud de las afectaciones provocadas por el fenómeno del Súper Niño que golpea a tres provincias del norte de La Paz",
+      "url": "https://eldeber.com.bo/pais/poblaciones-larecaja-estan-aisladas-deslizamientos-mazamorras_1798386978",
+      "published": "Sun, 27 Dec 2026 15:56:18 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Israel mata al jefe militar de Hezbolá en un ataque aéreo cerca de Beirut",
+      "summary": "Desde que iniciaron los ataques al Líbano por parte de Israel han muerto más de 4.000 personas entre civiles y militantes del grupo radical islamista.",
+      "url": "https://www.bbc.com/mundo/articles/ck2003991qd9o?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 27 Dec 2026 15:54:58 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Impacto de aves obliga a BoA a suspender y ajustar sus vuelos",
+      "summary": "El vuelo OB600 cubría la ruta Cochabamba-La Paz. La aerolínea informó que no hubo pasajeros ni tripulantes afectados y que la aeronave será sometida a inspecciones técnicas",
+      "url": "https://eldeber.com.bo/la-paz/impacto-aves-obliga-boa-suspender-ajustar-vuelos_1798386820",
+      "published": "Sun, 27 Dec 2026 15:53:40 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Paraguay refuerza diques de vertedero para evitar contaminación de río crecido por El Niño",
+      "summary": "Los trabajos se centraban en elevar el muro que protege la laguna de lixiviados, un líquido oscuro y de olor fuerte que resulta de la basura en descomposición, y que podría provocar contaminar el río si llegara a filtrarse.",
+      "url": "https://eldeber.com.bo/mundo/paraguay-refuerza-diques-vertedero-evitar-contaminacion-rio-crecido-nino_1798386656",
+      "published": "Sun, 27 Dec 2026 15:51:01 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Searpi reporta rebalses de ríos en Comarapa y Los Negros y mantiene alerta por crecidas en Yapacaní y Camiri",
+      "summary": "Comarapa, Camiri y municipios de la provincia Ichilo registraron lluvias intensas. El director de Searpi advierte que las precipitaciones continuarán y pide mantener precauciones",
+      "url": "https://eldeber.com.bo/santa-cruz/searpi-reporta-rebalses-rios-comarapa-negros-mantiene-alerta-crecidas-yapacani-camiri_1798385156",
+      "published": "Sun, 27 Dec 2026 15:25:56 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Fuerte riada devasta Río Grande y arrasa con viviendas y cultivos",
+      "summary": "Los pobladores reportan que muchas familias se quedaron solo con la ropa que llevan puesta. Hay miedo y desesperación",
+      "url": "https://eldeber.com.bo/pais/fuerte-riada-devasta-rio-grande-arrasa-viviendas-cultivos_1798384540",
+      "published": "Sun, 27 Dec 2026 15:15:40 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "¿Puede Trump ordenar un ataque a Cuba sin autorización del Congreso?",
+      "summary": "El Artículo 1 de la Constitución estadounidense establece que solo el Congreso tiene la facultad de declarar la guerra a otro país, pero el Artículo 2 dota al presidente de amplias atribuciones militares y de política exterior como comandante en jefe de las Fuerzas Armadas.",
+      "url": "https://eldeber.com.bo/mundo/puede-trump-ordenar-ataque-cuba-autorizacion-congreso_1798384422",
+      "published": "Sun, 27 Dec 2026 15:13:47 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Por caída de mazamorra, la ABC cierra la circulación vehicular en la doble vía El Sillar",
+      "summary": "La Administradora Boliviana de Carreteras (ABC) informó que el evento provocó el corte de la circulación vehicular en este tramo, mientras se moviliza maquinaria pesada para realizar los trabajos de limpieza y despejar la plataforma.",
+      "url": "https://eldeber.com.bo/pais/caida-mazamorra-abc-cierra-circulacion-vehicular-doble-via-sillar_1798383895",
+      "published": "Sun, 27 Dec 2026 15:05:10 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Monseñor Gualberti llama al Estado a priorizar a la familia con políticas de educación, salud, trabajo y vivienda",
+      "summary": "El arzobispo emérito de Santa Cruz, monseñor Sergio Gualberti, advirtió que, “si la familia está en peligro, también peligra la sociedad” y recordó que las autoridades tienen la responsabilidad de garantizar condiciones dignas para los hogares.",
+      "url": "https://eldeber.com.bo/santa-cruz/monsenor-gualberti-llama-estado-priorizar-familia-politicas-educacion-salud-trabajo-vivienda_1798382200",
+      "published": "Sun, 27 Dec 2026 14:36:52 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Crecida del río en Comarapa inunda viviendas, cultivos y una unidad educativa",
+      "summary": "Las intensas lluvias provocaron el desborde del río y el ingreso de agua y lodo a sectores urbanos y agrícolas",
+      "url": "https://eldeber.com.bo/santa-cruz/crecida-rio-comarapa-inunda-viviendas-cultivos-unidad-educativa_1798381991",
+      "published": "Sun, 27 Dec 2026 14:33:11 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Ola de calor asociada a El Niño deja 13 muertos en dos regiones en Bolivia mientras que en La Paz las lluvias causan la muerte de 9 personas",
+      "summary": "El presidente de Bolivia, Rodrigo Paz, les expresó sus condolencias a los familiares de las personas que fallecieron \"en medio de las temperaturas extremas asociadas al Super Niño\".",
+      "url": "https://eldeber.com.bo/bbc/ola-calor-asociada-nino-deja-13-muertos-dos-regiones-bolivia-mientras-paz-lluvias-causan-muerte-9-personas_1798380756",
+      "published": "Sun, 27 Dec 2026 14:12:36 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Ola de calor asociada al Niño deja 13 muertos en dos regiones en Bolivia mientras que en La Paz las lluvias causan la muerte de 9 personas",
+      "summary": "Varios países sudamericanos están sufriendo las consecuencias mortales de fenómenos meteorológicos vinculados a El Niño, entre ellos Bolivia.",
+      "url": "https://www.bbc.com/mundo/articles/cq3dd58lex2go?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 27 Dec 2026 14:12:31 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Los 34 videojuegos que marcarán 2027: vuelven God of War, Final Fantasy y Kingdom Hearts",
+      "summary": "En el primer trimestre llegarán 'Stranger than Heaven' (15 de enero), 'Persona 4 R (Persona 4 Revival)' (18 de febrero), 'Eternal Anima' (4 de marzo), 'Kirby and the World Beyond' (4 de marzo) o 'Clutch' (8 de marzo).",
+      "url": "https://eldeber.com.bo/cultura-y-entretenimiento/34-videojuegos-marcaran-2027-vuelven-god-of-war-final-fantasy-kingdom-hearts_1798380406",
+      "published": "Sun, 27 Dec 2026 14:07:33 GMT"
+    },
+    {
+      "category": "Deportes",
+      "source": "EL DEBER",
+      "title": "El fútbol sudamericano elige a su mejor entrenador de 2026: cuatro candidatos sobresalen",
+      "summary": "Arruabarrena, Scaloni, Abel Ferreira y Joaquín Papa encabezan las preferencias en la encuesta ‘América le Responde a El País’ para elegir al mejor entrenador del continente en 2026. El ganador se conocerá el próximo 31 de diciembre.",
+      "url": "https://eldeber.com.bo/deportes/futbol-sudamericano-elige-mejor-entrenador-2026-cuatro-candidatos-sobresalen_1798379738",
+      "published": "Sun, 27 Dec 2026 13:55:48 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Bolivia tendrá 11 feriados en 2027: seis permitirán fines de semana largos",
+      "summary": "Año Nuevo, Carnaval, Viernes Santo y el Día de la Independencia serán algunas de las fechas que permitirán organizar descansos extendidos",
+      "url": "https://eldeber.com.bo/pais/bolivia-tendra-11-feriados-2027-seis-permitiran-fines-semana-largos_1798379619",
+      "published": "Sun, 27 Dec 2026 13:53:39 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Con Miguelito como figura, Cotoca vivió una fiesta solidaria",
+      "summary": "El futbolista del Santos de Brasil y de la selección boliviana fue la principal atracción del encuentro solidario ‘Un gol por una sonrisa’, que reunió a varias figuras del fútbol nacional y permitió recolectar juguetes para niños.",
+      "url": "https://eldeber.com.bo/deportes/miguelito-figura-cotoca-vivio-fiesta-solidaria_1798378428",
+      "published": "Sun, 27 Dec 2026 13:33:48 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Nacional Potosí apuesta por la continuidad de seis jugadores",
+      "summary": "El conjunto de la Villa Imperial continúa definiendo su plantel para la próxima temporada. Mirko Tomianovic, Kevin Bailaba, Elder Arauz, José Orellana, Luis Pavia y Óscar Baldomar llegaron a un acuerdo para continuar en el club.",
+      "url": "https://eldeber.com.bo/deportes/nacional-potosi-apuesta-continuidad-seis-jugadores_1798378246",
+      "published": "Sun, 27 Dec 2026 13:30:46 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "La escalada del crimen organizado amenaza a la fuerza pública y a la sociedad en Bolivia",
+      "summary": "Tres recientes asesinatos por encargo ocurridos en un solo día en zonas fronterizas con Brasil han encendido otra vez la alarma de la inseguridad debido a la ausencia de la fuerza pública y a la violencia con la que se cometieron estos crímenes.",
+      "url": "https://eldeber.com.bo/pais/escalada-crimen-organizado-amenaza-fuerza-publica-sociedad-bolivia_1798377998",
+      "published": "Sun, 27 Dec 2026 13:26:38 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "\"Mi padre me robó mi buen nombre y me dejó sólo la fama vacía de ser su hijo\": la verdadera historia de Christopher Robin, el niño que inspiró los libros de Winnie the Pooh",
+      "summary": "El novelista y dramaturgo británico A.A. Milne no tendría que haberse preocupado: el primer libro de la saga se publicó hace 100 años e introdujo un elenco de personajes modelados en el hijo del autor y los peluches con los que jugaba: el amoroso oso fanático de la miel Winnie the Pooh, el nervioso Piglet, el hiperactivo Tigger y el pesimista Ígor, entre otros.",
+      "url": "https://eldeber.com.bo/bbc/padre-me-robo-buen-nombre-me-dejo-solo-fama-vacia-ser-hijo-verdadera-historia-christopher-robin-nino-inspiro-libros-winnie-the-pooh_1798376494",
+      "published": "Sun, 27 Dec 2026 13:01:34 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "\"Mi padre me robó mi buen nombre y me dejó sólo la fama vacía de ser su hijo\": la verdadera historia de Christopher Robin, el niño que inspiró los libros de Winnie the Pooh",
+      "summary": "El primer libro de Winnie the Pooh de A.A. Milne se publicó hace un siglo y, desde entonces, generaciones de niños lo aman. Pero su inspiración, el propio hijo del autor, le dijo a la BBC que \"huía cuando la gente abordaba el tema\".",
+      "url": "https://www.bbc.com/mundo/articles/cm4gn21kpyd9o?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 27 Dec 2026 13:01:29 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Estados Unidos afirma que el Gobierno cubano “se tambalea” y que pierde apoyo internacional",
+      "summary": "Trump evalúa si recurre a la fuerza contra la isla. En Nochebuena, pasajeros de un crucero filmaron un buque de guerra de EEUU a 12 kilómetros de la costa cubana",
+      "url": "https://eldeber.com.bo/pais/estados-unidos-afirma-gobierno-cubano-tambalea-pierde-apoyo-internacional_1798376026",
+      "published": "Sun, 27 Dec 2026 12:53:46 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "El Niño deja más de 300 muertos en Sudamérica tras aludes y crecidas",
+      "summary": "Los deslizamientos en Perú y Ecuador elevaron el saldo fatal al cierre de diciembre. Paraguay declaró catástrofe climática por 120 días, mientras miles de familias en la región enfrentan inundaciones, daños viales y pérdidas aún sin cifra consolidada",
+      "url": "https://eldeber.com.bo/pais/nino-deja-300-muertos-sudamerica-aludes-crecidas_1798374980",
+      "published": "Sun, 27 Dec 2026 12:36:20 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "El Niño provoca decenas de muertos en Latinoamérica en medio de las festividades de fin de año",
+      "summary": "",
+      "url": "https://eldeber.com.bo/rfi/nino-provoca-decenas-muertos-latinoamerica-medio-festividades-fin-ano_1798372391",
+      "published": "Sun, 27 Dec 2026 11:53:11 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "El ejército estadounidense envía a Florida aviones cisterna en plena tensión con Cuba",
+      "summary": "Los movimientos aéreos estadounidenses se producen en medio de crecientes especulaciones sobre una posible operación estadounidense en la isla, que lleva décadas sometida a un embargo y se enfrenta a una grave crisis económica y energética.",
+      "url": "https://eldeber.com.bo/rfi/ejercito-estadounidense-envia-florida-aviones-cisterna-plena-tension-cuba_1798368813",
+      "published": "Sun, 27 Dec 2026 10:53:33 GMT"
     },
     {
       "category": "Mundo",
@@ -130,198 +322,6 @@
       "published": "Sun, 27 Dec 2026 05:02:38 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "La Paz se declara en estado de desastre; hay 9 muertos  y un niño está desaparecido",
-      "summary": "El fenónemo del Súper Niño golpea fuerte al norte de La Paz donde se reportan nueve decesos, más de 2.000 familias que perdieron sus casas, sembradíos y ganado. El presidente Rodrigo Paz sigue de cerca la situación de emergencia",
-      "url": "https://eldeber.com.bo/pais/paz-declara-estado-desastre-hay-9-muertos-nino-esta-desaparecido_1798342062",
-      "published": "Sun, 27 Dec 2026 03:27:42 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "La lluvia llegó al Chaco tras 13 muertes en  la ola de calor",
-      "summary": "El Sedes reportó ayer ocho decesos en Bermejo y cinco en Villa Montes, donde el termómetro marcó 44 °C en Nochebuena. El temporal frenó el cruce en chalanas a Argentina. En Calderas, los regantes rezarán hoy para que llueva.",
-      "url": "https://eldeber.com.bo/pais/lluvia-llego-chaco-13-muertes-ola-calor_1798341571",
-      "published": "Sun, 27 Dec 2026 03:19:31 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Fuego destruye una vivienda y piden precauciones en festejos",
-      "summary": "Un vecino sufrió una intoxicación por humo y los rescatistas. Hubo tres incendios en Nochebuena que pueden estar vinculados a las malas conexiones eléctricas. Bomberos piden evitar fuegos artificiales",
-      "url": "https://eldeber.com.bo/santa-cruz/fuego-destruye-vivienda-piden-precauciones-festejos_1798340698",
-      "published": "Sun, 27 Dec 2026 03:04:58 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "La Paz encara la recuperación de municipios golpeados por lluvias, inundaciones y riadas",
-      "summary": "Las inundaciones dejaron nueve fallecidos y cerca de 2.000 familias damnificadas. La Gobernación despliega maquinaria, distribuye alimentos y materiales, mientras se trabaja para recuperar los caminos.",
-      "url": "https://eldeber.com.bo/pais/paz-encara-recuperacion-siete-municipios-golpeados-lluvias-inundaciones-riadas_1798339722",
-      "published": "Sun, 27 Dec 2026 02:49:00 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Capturan a un hombre que fingió ser un cliente para robar joyas en un negocio de Santa Cruz",
-      "summary": "El sujeto se hizo pasar por un cliente interesado en comprar poleras para distraer a la trabajadora y llevarse varias joyas. Tras ser capturado, fue trasladado a dependencias policiales.",
-      "url": "https://eldeber.com.bo/santa-cruz/capturan-hombre-fingio-ser-cliente-robar-joyas-negocio-santa-cruz_1798336578",
-      "published": "Sun, 27 Dec 2026 01:58:18 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "La NASA hará este domingo la segunda caminata espacial para reparar una avería en la EEI",
-      "summary": "Los astronautas deberán retomar las labores de reparación del sistema de refrigeración de la Estación Espacial Internacional, luego de enfrentar un obstáculo con un dispositivo de alineación durante la primera caminata.",
-      "url": "https://eldeber.com.bo/mundo/nasa-hara-este-domingo-segunda-caminata-espacial-reparar-averia-eei_1798333975",
-      "published": "Sun, 27 Dec 2026 01:13:20 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Bolivia expresa su solidaridad con Paraguay ante la emergencia por inundaciones históricas",
-      "summary": "El Gobierno expresó su pesar por las pérdidas humanas y los daños ocasionados por las lluvias. La emergencia deja más de 45.000 familias afectadas en territorio paraguayo.",
-      "url": "https://eldeber.com.bo/pais/bolivia-expresa-solidaridad-paraguay-emergencia-inundaciones-historicas_1798333418",
-      "published": "Sun, 27 Dec 2026 01:04:41 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Viajar por Bolivia en el feriado: estas son las rutas que requieren mayor precaución",
-      "summary": "La ABC reporta que la red vial está habilitada en los nueve departamentos, pero advierte sobre sectores con riesgo de derrumbes, trabajos de estabilización y restricciones por obras. Las lluvias elevan la vigilancia en las carreteras.",
-      "url": "https://eldeber.com.bo/pais/viajar-bolivia-feriado-estas-rutas-requieren-mayor-precaucion_1798331669",
-      "published": "Sun, 27 Dec 2026 00:34:29 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Millones de estadounidenses enfrentarán el paso de otra tormenta invernal",
-      "summary": "La costa este de Estados Unidos se prepara para otro temporal que podría provocar inundaciones, nevadas y nuevas interrupciones en los vuelos, mientras las autoridades piden extremar precauciones.",
-      "url": "https://eldeber.com.bo/mundo/millones-estadounidenses-enfrentaran-paso-otra-tormenta-invernal_1798330115",
-      "published": "Sun, 27 Dec 2026 00:09:21 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Cuba rechaza ser una \"amenaza\" y advierte pretexto para \"posible agresión militar\" de EEUU",
-      "summary": "La advertencia surge después de que Donald Trump señalara que su Gobierno evaluará si recurre a la fuerza militar contra Cuba. La Habana denuncia una creciente política de hostilidad.",
-      "url": "https://eldeber.com.bo/mundo/cuba-rechaza-ser-amenaza-advierte-pretexto-posible-agresion-militar-eeuu_1798329828",
-      "published": "Sun, 27 Dec 2026 00:03:48 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Un accidente de tránsito en La Asunta deja un fallecido y varios heridos",
-      "summary": "El hecho ocurrió en el sector de Villa Esperanza, en La Asunta. Testigos solicitaron el envío de más ambulancias para auxiliar a las personas afectadas.",
-      "url": "https://eldeber.com.bo/pais/fallecido-varios-heridos-deja-accidente-transito-asunta_1798328656",
-      "published": "Sat, 26 Dec 2026 23:45:51 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Nueve menores entre los 140 decesos de mineros",
-      "summary": "Las leyes prohíben el trabajo de menores en las minas. Adolescentes “heredan” el lugar de sus padres fallecidos",
-      "url": "https://eldeber.com.bo/pais/nueve-menores-140-decesos-mineros_1798326228",
-      "published": "Sat, 26 Dec 2026 23:03:48 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Bonanza minera en Potosí contrasta con falta de agua y escaso pago de tributos",
-      "summary": "Por cada $us 1.000 recaudados en impuestos mineros en Potosí, las cooperativas aportan 33 centavos de dólar. El auge se atribuye al incremento de los precios internacionales. Mientras tanto, en la capital de la Villa Imperial escasea el agua",
-      "url": "https://eldeber.com.bo/pais/bonanza-minera-potosi-contrasta-falta-agua-escaso-pago-tributos_1798325852",
-      "published": "Sat, 26 Dec 2026 22:57:32 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Solo un 3,2% de pequeñas empresas logra vender más y acceder a créditos",
-      "summary": "Mantener una empresa formal implica asumir costos laborales, tributarios y administrativos que no todos los negocios pueden sostener. Un estudio de Fundación Milenio identifica las barreras que frenan el crecimiento",
-      "url": "https://eldeber.com.bo/economia/solo-3-2-pequenas-empresas-logra-vender-acceder-creditos_1798324754",
-      "published": "Sat, 26 Dec 2026 22:39:14 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Telemedicina atendió a 350 pacientes y reorganizan el sistema de referencia",
-      "summary": "La Gobernación implementó el servicio como parte de una estrategia de reorganización del sistema sanitario, que también contempla la creación de un Centro Departamental de Inteligencia Sanitaria. Buscan acabar con las filas",
-      "url": "https://eldeber.com.bo/santa-cruz/telemedicina-atendio-350-pacientes-reorganizan-sistema-referencia_1798323772",
-      "published": "Sat, 26 Dec 2026 22:22:52 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Un buque de guerra de EE.UU. es visto frente a las costas de Cuba en medio de tensiones y mensajes de Trump sobre el gobierno comunista de la isla",
-      "summary": "Imágenes de video del barco USS Hershel \"Woody\" Williams fueron registradas el jueves por pasajeros de un crucero a 12 kilómetros de Playa Covarrubias, a unas 10 horas en auto de la capital cubana.",
-      "url": "https://eldeber.com.bo/bbc/buque-guerra-ee-uu-visto-frente-costas-cuba-medio-tensiones-mensajes-trump-gobierno-comunista-isla_1798323483",
-      "published": "Sat, 26 Dec 2026 22:18:03 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "¿Somos un santuario de grupos criminales?",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/somos-santuario-grupos-criminales_1798323368",
-      "published": "Sat, 26 Dec 2026 22:16:08 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "2027: el año de la definición política",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/2027-ano-definicion-politica_1798323283",
-      "published": "Sat, 26 Dec 2026 22:14:43 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Después de la excepción, la decepción",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/despues-excepcion-decepcion_1798323124",
-      "published": "Sat, 26 Dec 2026 22:12:04 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Sueños soviéticos",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/suenos-sovieticos_1798322271",
-      "published": "Sat, 26 Dec 2026 21:57:51 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "La carrera hacia la singularidad",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/carrera-singularidad_1798322109",
-      "published": "Sat, 26 Dec 2026 21:55:09 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Cara a Cara",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/cara-cara_1798321357",
-      "published": "Sat, 26 Dec 2026 21:42:37 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Una tregua con la naturaleza",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/tregua-naturaleza_1798319813",
-      "published": "Sat, 26 Dec 2026 21:16:53 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "\"¡Qué bello es vivir!\": por qué esta clásica película navideña estuvo en la mira del FBI",
-      "summary": "La cinta del cineasta Frank Capra cuenta la historia de George Bailey, interpretado por James Stewart, un hombre que, debido a una serie de circunstancias, se ve obligado a renunciar a su sueño de recorrer el mundo para hacerse cargo de la caja de ahorros fundada por su padre.",
-      "url": "https://eldeber.com.bo/bbc/bello-vivir-esta-clasica-pelicula-navidena-estuvo-mira-fbi_1798310519",
-      "published": "Sat, 26 Dec 2026 18:41:59 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "\"¡Qué bello es vivir!\": por qué esta clásica película navideña estuvo en la mira del FBI",
@@ -330,12 +330,28 @@
       "published": "Sat, 26 Dec 2026 18:41:51 GMT"
     },
     {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "La Verde comenzará este lunes su preparación para el Sudamericano Sub-20",
+      "summary": "La Verde comenzará sus trabajos este lunes 28 de diciembre en Santa Cruz, con una preselección de 33 futbolistas. Gabriel Ramírez, asistente técnico de Óscar Villegas, confirmó a DIEZ que está todo definido para el arranque de la preparación.",
+      "url": "https://eldeber.com.bo/deportes/verde-comenzara-este-lunes-preparacion-sudamericano-sub-20_1798304796",
+      "published": "Sat, 26 Dec 2026 17:06:36 GMT"
+    },
+    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "La rareza evolutiva del hoacín, el \"pájaro apestoso\" amazónico que come como una vaca",
       "summary": "El hoatzin nace con garras en las alas, trepa a los árboles, nada antes de poder volar y digiere la comida como una vaca. Su evolución sigue siendo un enigma para los científicos.",
       "url": "https://www.bbc.com/mundo/articles/cv988dnlr1ywo?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 26 Dec 2026 17:01:53 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "¿Se va de Santos? El futuro de Miguelito genera expectativa en Brasil",
+      "summary": "El atacante boliviano no atraviesa su mejor momento en el equipo paulista y su futuro comienza a generar movimiento en el mercado de pases. Desde Brasil señalan que varios clubes siguen sus pasos y que São Paulo tomó fuerza en las últimas horas como posible destino.",
+      "url": "https://eldeber.com.bo/deportes/va-santos-futuro-miguelito-genera-expectativa-brasil_1798297505",
+      "published": "Sat, 26 Dec 2026 15:05:05 GMT"
     },
     {
       "category": "Mundo",
@@ -388,26 +404,10 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "La historia sobre un acto de bondad que se hizo viral la Navidad pasada (y cómo siguieron sus vidas)",
-      "summary": "Rob y Dianne Parsons invitaron a un hombre a su casa y vivió con ellos durante 45 años.",
-      "url": "https://www.bbc.com/mundo/articles/cmy99qd3jznxo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 25 Dec 2026 22:28:14 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
       "title": "Por qué el fenómeno de El Niño se llama así (incluso en inglés) y cuál es su vínculo con la Navidad",
       "summary": "Los cambios observados a finales de año por los pescadores peruanos los llevaron a relacionar dichas alteraciones con el nacimiento del niño Jesús.",
       "url": "https://www.bbc.com/mundo/articles/c6d00gelp2myo?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 25 Dec 2026 16:30:43 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "Chester, el superpollo cuyo origen está rodeado de misterio y que conquistó la Navidad en Brasil",
-      "summary": "Una empresa quiso competir con el pavo en Navidad y terminó creando un ave muy particular, rodeada de secretos que lleva décadas dando de qué hablar.",
-      "url": "https://www.bbc.com/mundo/articles/cqlymprzz1e9o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 25 Dec 2026 13:59:15 GMT"
     },
     {
       "category": "Mundo",
