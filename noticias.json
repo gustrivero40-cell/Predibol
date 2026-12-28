@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T10:14:39.422783+00:00",
+  "updated": "2026-12-28T21:03:04.470391+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -8,14 +8,6 @@
       "summary": "Las sequías amenazan las operaciones del Canal de Panamá, clave para el comercio mundial. Un megaproyecto busca solucionar el problema, pero podría cambiar para siempre la vida de miles de personas que ya enfrentan dificultades económicas.",
       "url": "https://www.bbc.com/mundo/watch/crd66qd5xp35o?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 23 Dec 2026 16:00:43 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "\"La guerra de todo el pueblo\": cómo Cuba lleva décadas preparándose para una operación militar de EE.UU.",
-      "summary": "Los reportes sobre una posible operación militar de EE.UU. en Cuba se suceden en las últimas semanas. Es un escenario para el que los cubanos llevan mentalizándose por generaciones.",
-      "url": "https://www.bbc.com/mundo/articles/c6n449nkvln7o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 23 Dec 2026 14:05:24 GMT"
     },
     {
       "category": "Mundo",
@@ -36,26 +28,10 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "En gráficos: cómo vapear afecta tu corazón, tus pulmones y tu cerebro",
-      "summary": "Es posible que el vapeo haya superado en popularidad al tabaquismo, pero como solo se ha utilizado ampliamente en los últimos 10 a 15 años, las investigaciones aún se están poniendo al día.",
-      "url": "https://www.bbc.com/mundo/resources/idt-b3e3a5d1-2aaf-407b-b460-e2619dcdc2f6?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 22 Dec 2026 00:00:00 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "El \"divorcio del siglo\" en Corea del Sur llega a su fin tras la confirmación judicial de un acuerdo de US$700 millones",
-      "summary": "El fallo pone fin a la batalla legal de nueve años que el presidente del Grupo SK mantenía con su exesposa.",
-      "url": "https://www.bbc.com/mundo/articles/cqz00m8npv77o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 24 Dec 2026 12:28:58 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "Francisco de Asís, el santo que quiso recrear la primera Navidad y terminó inventando el pesebre",
-      "summary": "Según los expertos, la intención del santo no era crear un adorno, sino celebrar la misa de Nochebuena de una forma distinta.",
-      "url": "https://www.bbc.com/mundo/articles/crgqq2d7k7edo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 24 Dec 2026 11:08:33 GMT"
+      "title": "Las espectaculares imágenes de la última superluna de 2026 que iluminó el cielo nocturno en todo el mundo",
+      "summary": "La superluna de diciembre, conocida como la Luna Fría, fue la más grande del año y la mayor desde 2018.",
+      "url": "https://www.bbc.com/mundo/articles/cke88yg2ld7yo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 24 Dec 2026 17:52:38 GMT"
     },
     {
       "category": "Mundo",
@@ -74,60 +50,12 @@
       "published": "Thu, 24 Dec 2026 04:43:24 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Cuba: el costo de la demagogia",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/cuba-costo-demagogia_1798413334",
-      "published": "Sun, 27 Dec 2026 23:15:34 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "¿Qué cambia realmente con la Ley de Inversiones?",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/cambia-realmente-ley-inversiones_1798413088",
-      "published": "Sun, 27 Dec 2026 23:11:28 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Los tres niveles de gestión urbana para la ciudad de Santa Cruz",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/tres-niveles-gestion-urbana-ciudad-santa-cruz_1798412317",
-      "published": "Sun, 27 Dec 2026 22:58:37 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "La riqueza que Bolivia no sabe transformar",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/riqueza-bolivia-no-sabe-transformar_1798412052",
-      "published": "Sun, 27 Dec 2026 22:54:12 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "La Constitución económica (2)",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/constitucion-economica-2_1798411890",
-      "published": "Sun, 27 Dec 2026 22:51:30 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Seis cambios en el precio del diésel reabren debate sobre un fondo de estabilización",
-      "summary": "El transporte advierte que las fluctuaciones del carburante dificultan la planificación de tarifas y pide un mecanismo que amortigüe las futuras alzas. La Cámara de Transporte propuso un fideicomiso de $us 300 millones para financiar la importación.",
-      "url": "https://eldeber.com.bo/economia/seis-cambios-precio-diesel-reabren-debate-fondo-estabilizacion_1798411676",
-      "published": "Sun, 27 Dec 2026 22:47:56 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "\"No queremos la guerra, pero no la tememos\": Díaz-Canel responde a la posible operación militar de EE.UU. en Cuba",
-      "summary": "\"Defendemos la paz y promovemos el entendimiento entre naciones, como también, nadie lo dude, defenderemos nuestra soberanía e integridad territorial si nos agreden\", escribió el presidente cubano.",
-      "url": "https://eldeber.com.bo/bbc/no-queremos-guerra-no-tememos-diaz-canel-responde-posible-operacion-militar-ee-uu-cuba_1798411639",
-      "published": "Sun, 27 Dec 2026 22:47:19 GMT"
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "\"Es una catástrofe ambiental sin precedentes en Chile\": la dimensión de la crisis por el vertido de metales en el río Mapocho",
+      "summary": "Para Eduardo Leiva, profesor de la Pontificia Universidad Católica de Chile, la restauración ecológica en el cauce del río puede tardar años",
+      "url": "https://www.bbc.com/mundo/articles/c65yy5nexkxpo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 24 Dec 2026 00:21:41 GMT"
     },
     {
       "category": "Mundo",
@@ -136,46 +64,6 @@
       "summary": "Díaz-Canel dice que Cuba no teme a la guerra y defenderá su soberanía \"hasta las últimas consecuencias\".",
       "url": "https://www.bbc.com/mundo/articles/cwvggp9e5gq0o?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 27 Dec 2026 22:47:14 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Cara a Cara",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/cara-cara_1798410720",
-      "published": "Sun, 27 Dec 2026 22:32:00 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Cancillería boliviana activa aplicación digital para trámites consulares",
-      "summary": "Desde el 11 de enero de 2027 se publicará la convocatoria para la nueva Academia Diplomática Plurinacional",
-      "url": "https://eldeber.com.bo/pais/cancilleria-boliviana-activa-aplicacion-digital-tramites-consulares_1798408424",
-      "published": "Sun, 27 Dec 2026 21:53:44 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Chile desplaza a Argentina y recibe a uno de cada tres emigrantes de Bolivia",
-      "summary": "El Censo 2024 registró 329.047 emigrantes en los últimos 12 años. La migración hacia Chile se triplicó y casi la mitad de quienes salieron de Santa Cruz eligió ese destino. El 65% tenía menos de 30 años. La crisis de los 53 días alentó esa decisión",
-      "url": "https://eldeber.com.bo/pais/chile-desplaza-argentina-recibe-uno-cada-tres-emigrantes-bolivia_1798408089",
-      "published": "Sun, 27 Dec 2026 21:48:09 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Alcaldía cruceña logra recuperar Bs 200 millones de evasión impositiva",
-      "summary": "Tras intervenir y sanear el sistema tributario, la Alcaldía captó cerca del 30% del daño económico causado por rebajas impositivas irregulares entre 2021 y abril de 2026. Además, impulsa incentivos para aumentar las recaudaciones",
-      "url": "https://eldeber.com.bo/santa-cruz/alcaldia-crucena-logra-recuperar-bs-200-millones-evasion-impositiva_1798403038",
-      "published": "Sun, 27 Dec 2026 20:23:58 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "En el hogar de Nathalia Calvimonte: Con el corazón puesto en la familia y el amor",
-      "summary": "La salud de sus hijos, el amor familiar y la fe son sus mayores motivos de agradecimiento. para Nathalia Calvimonte y Luis Vega",
-      "url": "https://eldeber.com.bo/sociales/hogar-nathalia-calvimonte-corazon-puesto-familia-amor_1798401826",
-      "published": "Sun, 27 Dec 2026 20:03:46 GMT"
     },
     {
       "category": "Mundo",
@@ -212,14 +100,6 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "La curiosa prisión en Alemania sin rejas ni muros donde una familia convive con jóvenes delincuentes",
-      "summary": "Un proyecto familiar que apuesta por dar una segunda oportunidad y creer en el prójimo. Pero que también tiene sus desafíos.",
-      "url": "https://www.bbc.com/mundo/articles/crlyy30n5zyvo?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 27 Dec 2026 10:47:53 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
       "title": "Por qué las superpotencias del mundo son más frágiles de lo que parecen",
       "summary": "¿Podría un cambio repentino producirse más rápidamente de lo que nadie piensa?, pregunta el editor de asuntos internacionales de la BBC.",
       "url": "https://www.bbc.com/mundo/articles/cw1llnn0jyqzo?at_medium=RSS&at_campaign=rss",
@@ -232,30 +112,6 @@
       "summary": "El hoatzin nace con garras en las alas, trepa a los árboles, nada antes de poder volar y digiere la comida como una vaca. Su evolución sigue siendo un enigma para los científicos.",
       "url": "https://www.bbc.com/mundo/articles/cv988dnlr1ywo?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 26 Dec 2026 17:01:53 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "Peggy Guggenheim, la heredera que escandalizó a la alta sociedad y transformó el arte moderno",
-      "summary": "Rescató valientemente obras maestras del modernismo de la confiscación nazi y apoyó a los artistas más brillantes del siglo XX al comienzo de sus carreras. Entonces, ¿por qué fue objeto de burla?",
-      "url": "https://www.bbc.com/mundo/articles/ck4gn2epe792o?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 26 Dec 2026 12:37:23 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "Al menos 17 muertos en Esmeraldas, Ecuador, tras lluvias intensas vinculadas a El Niño",
-      "summary": "Las lluvias torrenciales se han relacionado al fenómeno climático El Niño que, de acuerdo con los expertos, es el más fuerte desde que comenzaron los registros modernos.",
-      "url": "https://www.bbc.com/mundo/articles/c9622zv2yyd0o?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 26 Dec 2026 12:06:51 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "\"El hijo del oligarca\": la misteriosa muerte de un joven de 19 años que relata uno de los mejores libros de 2026",
-      "summary": "El fascinante libro del periodista y autor estadounidense Patrick Radden Keefe sobre la muerte verídica de Zac Brettler a los 19 años fue el éxito literario más aclamado del año.",
-      "url": "https://www.bbc.com/mundo/articles/cq0llgpy6g00o?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 26 Dec 2026 10:25:37 GMT"
     },
     {
       "category": "Mundo",
@@ -276,18 +132,274 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Testigos dan cuenta de al menos dos explosiones en La Habana con el ataque de EEUU",
-      "summary": "El presidente de Estados Unidos, Donald Trump, anunció horas antes que el Ejército de su país había lanzado un \"ataque de precisión\" contra Cuba para eliminar su \"programa de drones y misiles ofensivos\", en una operación que, según informó, destruyó instalaciones militares cubanas en el puerto de La Habana.",
-      "url": "https://eldeber.com.bo/mundo/testigos-dan-cuenta-menos-dos-explosiones-habana-ataque-eeuu_1798452021",
-      "published": "Mon, 28 Dec 2026 10:00:55 GMT"
+      "title": "El brent baja 0,72 %, hasta 90,15 dólares, entre dudas sobre el diálogo entre EEUU e Irán",
+      "summary": "El crudo del mar del Norte, de referencia en Europa, perdió 0,65 dólares respecto al cierre del pasado 24 de diciembre en el ICE londinense, cuando terminó en 90,80 dólares",
+      "url": "https://eldeber.com.bo/mundo/brent-baja-0-72-90-15-dolares-dudas-dialogo-eeuu-iran_1798491217",
+      "published": "Mon, 28 Dec 2026 20:53:37 GMT"
     },
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "EEUU ataca el puerto de La Habana y Trump advierte con una ofensiva mayor",
-      "summary": "Aviones de combate F-35 bombardearon instalaciones militares cubanas para destruir el programa de drones de la isla, según el Pentágono. Trump afirmó que fue una “decisión fácil” y descartó la participación de tropas terrestres. Cuba denunció una agresión.",
-      "url": "https://eldeber.com.bo/pais/eeuu-ataca-puerto-habana-trump-advierte-ofensiva-mayor_1798451340",
-      "published": "Mon, 28 Dec 2026 09:49:48 GMT"
+      "title": "YPFB Refinación aclara que las filas de cisternas no tienen relación con sus operaciones",
+      "summary": "La empresa precisó que la actividad de YPFB Refinación S.A. está orientada al procesamiento de petróleo crudo y la producción de combustibles, y que el despacho de estos productos para su distribución a las estaciones de servicio no se encuentra bajo su responsabilidad",
+      "url": "https://eldeber.com.bo/economia/ypfb-refinacion-aclara-filas-cisternas-no-tienen-relacion-operaciones_1798491018",
+      "published": "Mon, 28 Dec 2026 20:50:18 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Tilcayo figura entre los seis hallazgos científicos que marcaron 2026 en el mundo",
+      "summary": "También se destacó el hábitat del felino, ubicado en las profundidades de los bosques de la cordillera central de los Andes, así como la dificultad para distinguirlo de otros felinos atigrados",
+      "url": "https://eldeber.com.bo/pais/tilcayo-figura-seis-hallazgos-cientificos-marcaron-2026-mundo_1798490793",
+      "published": "Mon, 28 Dec 2026 20:46:33 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Por qué EE.UU atacó a Cuba y otras preguntas sobre la operación militar contra la isla",
+      "summary": "Tras meses de creciente tensión, Estados Unidos lanzó una operación militar contra instalaciones militares en La Habana. Pero ¿qué llevó a Washington a dar este paso y qué puede pasar ahora?",
+      "url": "https://www.bbc.com/mundo/watch/cv988380jre2o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 28 Dec 2026 20:34:59 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Exesposa de Carlos Spencer desiste de la denuncia y este martes se define su apelación",
+      "summary": "El documento, firmado por Spencer, su exesposa y el abogado de la víctima, Carmelo Torrico, incluye un acuerdo conciliatorio en el que ambas partes manifiestan su voluntad de alcanzar una convivencia pacífica",
+      "url": "https://eldeber.com.bo/santa-cruz/exesposa-carlos-spencer-desiste-denuncia-este-martes-define-apelacion_1798489761",
+      "published": "Mon, 28 Dec 2026 20:29:21 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "La Paz: transfieren Bs 900.000 a Irupana para atender a 240 familias damnificadas",
+      "summary": "Además, el gobernador paceño dispuso la entrega de paquetes alimenticios con fideo, arroz y frijol, entre otros productos, destinados a cerca de 240 familias damnificadas",
+      "url": "https://eldeber.com.bo/pais/paz-transfieren-bs-900-000-irupana-atender-240-familias-damnificadas_1798489440",
+      "published": "Mon, 28 Dec 2026 20:24:00 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Sedes Tarija aclara que cuatro personas murieron por golpe de calor y cinco por deshidratación",
+      "summary": "El cuadro estadístico del SEDES menciona dos mujeres de 94 y 88 años, y un adulto mayor de 94 años fallecieron en Villa Montes. Mientras la cuarta persona es una mujer, de 71 años, registrada en Bermejo.",
+      "url": "https://eldeber.com.bo/pais/sedes-tarija-aclara-cuatro-personas-murieron-golpe-calor-cinco-deshidratacion_1798489368",
+      "published": "Mon, 28 Dec 2026 20:22:52 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "\"Llegaron los Estados Unidos (...) Yo me sentía como en una película\": los testimonios de los cubanos que presenciaron el ataque estadounidense en La Habana",
+      "summary": "Varios testigos relataron el momento en que descubrieron que la isla estaba bajo ataque al escuchar el sonido de las explosiones.",
+      "url": "https://www.bbc.com/mundo/articles/c84ggpw9z1epo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 28 Dec 2026 20:20:43 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Ministerio de Defensa: pese al cese de lluvias, persiste el riesgo de desborde en los ríos Ichilo y Yapacaní",
+      "summary": "El ministro del área afirmó que la alerta naranja sigue vigente en este y otras zonas del país, por lo que pidió a las familias que viven cerca de los ríos tomar las previsiones necesarias",
+      "url": "https://eldeber.com.bo/santa-cruz/ministerio-defensa-pese-cese-lluvias-persiste-riesgo-desborde-rios-ichilo-yapacani_1798488803",
+      "published": "Mon, 28 Dec 2026 20:13:23 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Tarija: 55 pozos de agua son un medio de supervivencia ante la sequía",
+      "summary": "Según Castillo, los 55 pozos de agua aportan entre el 60% y 70% de agua potable en los vecindarios de la capital tarijeña luego de la reducción del caudal del Rincón La Victoria, considerado el principal abastecedor superficial.",
+      "url": "https://eldeber.com.bo/pais/tarija-55-pozos-agua-medio-supervivencia-sequia_1798488553",
+      "published": "Mon, 28 Dec 2026 20:09:17 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Brasil extiende hasta el miércoles su alerta máxima por la intensa ola de calor",
+      "summary": "La extensión se produjo después de que el Instituto Nacional de Meteorología (Inmet) emitiera este lunes dos nuevas alertas rojas de \"gran peligro\", una para el martes y otra para el miércoles, debido a las elevadas temperaturas que amenazan la salud de los habitantes de 16 de los 27 estados del país",
+      "url": "https://eldeber.com.bo/mundo/brasil-extiende-miercoles-alerta-maxima-intensa-ola-calor_1798488454",
+      "published": "Mon, 28 Dec 2026 20:07:34 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Gobernación de Tarija emite declaratoria de desastre departamental por sequía y riadas",
+      "summary": "El director de Medio Ambiente, Marcelo Moscoso, confirmó que la declaratoria está vigente luego que las capacidades técnicas y económicas de la entidad subnacional fueron rebasadas",
+      "url": "https://eldeber.com.bo/pais/gobernacion-tarija-emite-declaratoria-desastre-departamental-sequia-riadas_1798488285",
+      "published": "Mon, 28 Dec 2026 20:04:45 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Jhonny Fernández busca salir de la cárcel este martes en audiencia de apelación",
+      "summary": "La audiencia fue fijada para las 15:00 de este martes 29 de diciembre, mediante decreto del Tribunal Departamental de Justicia de Santa Cruz, y se desarrollará de manera virtual para el exalcalde",
+      "url": "https://eldeber.com.bo/santa-cruz/jhonny-fernandez-busca-salir-carcel-este-martes-audiencia-apelacion_1798487554",
+      "published": "Mon, 28 Dec 2026 19:52:34 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Díaz-Canel dice que Cuba \"nunca\" atacará a EEUU, pero que \"jamás\" renunciará a defenderse",
+      "summary": "\"Ratificamos una vez más que Cuba nunca atacará a Estados Unidos ni a ninguna otra nación, pero jamás vamos a renunciar a nuestro derecho soberano a defendernos\", dijo Díaz-Canel en un mensaje de video pregrabado y publicado en el canal de YouTube de la Presidencia de Cuba.",
+      "url": "https://eldeber.com.bo/mundo/diaz-canel-dice-cuba-nunca-atacara-eeuu-jamas-renunciara-defenderse_1798484038",
+      "published": "Mon, 28 Dec 2026 18:54:03 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Cívicos y gobierno acuerdan construir nueva cárcel, aumentar policías e impulsar ley contra el sicariato",
+      "summary": "El encuentro se realizó en el Comité pro Santa Cruz, donde representantes de los tres niveles de Estado participaron de la reunión en miras de reforzar las estrategias contra el crimen organizado y dar mayor seguridad a la población",
+      "url": "https://eldeber.com.bo/santa-cruz/civicos-gobierno-acuerdan-construir-nueva-carcel-aumentar-policias-impulsar-ley-sicariato_1798483782",
+      "published": "Mon, 28 Dec 2026 18:49:42 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Consejo de Europa denuncia la violación del derecho internacional en Cuba aunque critica al régimen",
+      "summary": "Berset, en un mensaje en su cuenta de X, insistió en que \"el derecho internacional no puede depender de quién lleve a cabo un ataque\", en una clara alusión a Estados Unidos aunque sin nombrarlo directamente, porque \"cada excepción facilita la siguiente\".",
+      "url": "https://eldeber.com.bo/mundo/consejo-europa-denuncia-violacion-derecho-internacional-cuba-aunque-critica-regimen_1798483253",
+      "published": "Mon, 28 Dec 2026 18:42:20 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Tras el pago de una recompensa, liberan a la mujer secuestrada en Montero",
+      "summary": "El secuestro fue registrado por cámaras de seguridad el pasado 23 de diciembre, en la localidad de Guabirá, municipio de Montero",
+      "url": "https://eldeber.com.bo/santa-cruz/pago-recompensa-liberan-mujer-secuestrada-montero_1798482088",
+      "published": "Mon, 28 Dec 2026 18:21:28 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Tras ataque de EEUU, Tuto Quiroga exige a Paz romper relaciones diplomáticas con Cuba y Nicaragua",
+      "summary": "El expresidente plantea que Bolivia adopte medidas diplomáticas concretas en respaldo a la democracia y la libertad. Calificó a ambos gobiernos de dictaduras y pidió que el Ejecutivo siga el ejemplo de Colombia.",
+      "url": "https://eldeber.com.bo/pais/ataque-eeuu-tuto-quiroga-exige-paz-romper-relaciones-diplomaticas-cuba-nicaragua_1798481687",
+      "published": "Mon, 28 Dec 2026 18:14:47 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Por qué es tan significativo el ataque de EE.UU. a Cuba más allá de los objetivos militares",
+      "summary": "Al anunciar este lunes que Estados Unidos lanzó un ataque militar en Cuba, el presidente Donald Trump dio un paso que sus antecesores evitaron durante casi siete décadas.",
+      "url": "https://eldeber.com.bo/bbc/tan-significativo-ataque-ee-uu-cuba-alla-objetivos-militares_1798481668",
+      "published": "Mon, 28 Dec 2026 18:14:28 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Por qué es tan significativo el ataque de EE.UU. a Cuba más allá de los objetivos militares",
+      "summary": "La acción anunciada por Trump es trascendente desde el punto de vista político e histórico, aunque sus consecuencias son inciertas.",
+      "url": "https://www.bbc.com/mundo/articles/c8r446ynxgnxo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 28 Dec 2026 18:14:21 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Jorge Lovera afrontará un nuevo desafío en Nacional Potosí",
+      "summary": "Cuando todo apuntaba a su regreso a Guabirá, el mediocampista fue anunciado como nuevo refuerzo del conjunto potosino para la temporada 2027. El ex capitán de Oriente Petrolero afrontará un nuevo desafío en su carrera.",
+      "url": "https://eldeber.com.bo/deportes/jorge-lovera-afrontara-nuevo-desafio-nacional-potosi_1798479594",
+      "published": "Mon, 28 Dec 2026 17:39:54 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Bolivia suma 19 fallecidos y cinco desaparecidos por emergencias climáticas",
+      "summary": "La Paz concentra 10 de las víctimas fatales. Las riadas y deslizamientos dejaron comunidades aisladas, puentes destruidos y cientos de familias damnificadas en distintas regiones del país.",
+      "url": "https://eldeber.com.bo/pais/bolivia-suma-19-fallecidos-cinco-desaparecidos-emergencias-climaticas_1798478023",
+      "published": "Mon, 28 Dec 2026 17:13:43 GMT"
+    },
+    {
+      "category": "Deportes",
+      "source": "EL DEBER",
+      "title": "Cristiano afirma que su gol 1.000 será \"mejor\" que su primera 'Champions' o Balón de Oro",
+      "summary": "El astro portugués aseguró que alcanzar los 1.000 goles sería uno de los mayores logros de su carrera, incluso por encima de su primera Champions League o el Balón de Oro. El portugués, que suma 992 tantos, habló de su objetivo durante los premios Globe Soccer en Dubái.",
+      "url": "https://eldeber.com.bo/deportes/cristiano-afirma-gol-1-000-sera-mejor-primera-champions-balon-oro_1798477888",
+      "published": "Mon, 28 Dec 2026 17:11:28 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "ABC habilita el tránsito en El Sillar y La Siberia y desplaza maquinaria a Petacas",
+      "summary": "Desde la entidad señalaron que se desplazó toda la maquinaria en los puntos críticos que fueron mapeados ante las intensas lluvias que provocaron derrumbes",
+      "url": "https://eldeber.com.bo/economia/abc-habilita-transito-sillar-siberia-desplaza-maquinaria-petacas_1798477500",
+      "published": "Mon, 28 Dec 2026 17:05:00 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Villegas desconoce el fallo del Tribunal de Ética y asegura estar tranquilo",
+      "summary": "El entrenador de la selección boliviana habló en exclusiva con DIEZ sobre el proceso que afronta por un préstamo vinculado a Oriente Petrolero. Afirmó que no recibió ninguna notificación y cuestionó las versiones que apuntan a una resolución del caso.",
+      "url": "https://eldeber.com.bo/deportes/villegas-desconoce-fallo-tribunal-etica-asegura-estar-tranquilo_1798476713",
+      "published": "Mon, 28 Dec 2026 16:51:55 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Inmueble incautado a Junior de Almeida será convertido en una escuela contra el narcoterrorismo",
+      "summary": "El centro de formación de élite de la Policía tendrá asiento en el municipio de Concepción, región donde el líder criminal conocido como 'Pablo Escobar de Goiás' cayó herido luego de un enfrentamiento armado con efectivos policiales",
+      "url": "https://eldeber.com.bo/santa-cruz/inmueble-incautado-junior-almeida-sera-convertido-escuela-narcoterrorismo_1798476704",
+      "published": "Mon, 28 Dec 2026 16:51:44 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Vuelven las filas en la refinería Guillermo Elder Bell y la Gobernación exige reformas en YPFB",
+      "summary": "Varios conductores permanecen en las afueras de la refinería desde hace dos semanas. En algunos surtidores de la capital cruceña se reportó largas filas a la espera de cargar gasolina",
+      "url": "https://eldeber.com.bo/economia/vuelven-filas-refineria-guillermo-elder-bell-gobernacion-exige-reformas-ypfb_1798475756",
+      "published": "Mon, 28 Dec 2026 16:35:56 GMT"
+    },
+    {
+      "category": "Deportes",
+      "source": "EL DEBER",
+      "title": "¿Hasta cuándo jugará? Lampe habla de su futuro en la selección boliviana",
+      "summary": "El experimentado arquero de Bolívar, que cumplirá 40 años en marzo de 2027, aseguró que atraviesa un buen momento físico y mental. En diálogo con DIEZ, expresó su deseo de seguir defendiendo el arco de la selección boliviana y dejó claro que su continuidad dependerá de cómo se sienta.",
+      "url": "https://eldeber.com.bo/deportes/cuando-jugara-lampe-habla-futuro-seleccion-boliviana_1798475358",
+      "published": "Mon, 28 Dec 2026 16:30:15 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Las imágenes de la destrucción causada por el bombardeo de EE.UU. en Cuba",
+      "summary": "Trump alega que su gobierno buscaba destruir un arsenal de drones y misiles cubanos que podía ser usado en su contra, algo que la isla niega.",
+      "url": "https://www.bbc.com/mundo/articles/cwx22k9xy1nro?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 28 Dec 2026 15:40:58 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Cuba rompe relaciones diplomáticas con EE.UU. luego del ataque \"limitado\" que causó un herido",
+      "summary": "El presidente de Estados Unidos, Donald Trump, afirmó que el \"ataque de precisión\" destruyó \"la instalación militar y el astillero naval en el puerto de La Habana\".",
+      "url": "https://www.bbc.com/mundo/articles/ck622q1qq5p5o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 28 Dec 2026 14:04:28 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Cómo responden América Latina y el mundo al ataque de EE.UU. contra  Cuba",
+      "summary": "La mayoría de los líderes de la región cuestionaron el accionar estadounidense, pero también hubo críticas contra el gobierno cubano.",
+      "url": "https://www.bbc.com/mundo/articles/c32ll0y2rqg9o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 28 Dec 2026 13:52:53 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Por qué EE.UU. atacó a Cuba ahora y otras 3 preguntas clave sobre la operación militar contra la isla",
+      "summary": "Tras meses de tensiones, que se intensificaron en los últimos días, Washington lanzó una serie de bombardeos contra instalaciones militares de la isla caribeña.",
+      "url": "https://www.bbc.com/mundo/articles/cmdxxn7lp7wno?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 28 Dec 2026 11:45:45 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Qué se sabe sobre el ataque de \"precisión\" que EE.UU. lanzó contra Cuba",
+      "summary": "El ataque de EE.UU. contra Cuba ocurre tras semanas de tensión entre ambos países y la movilización de equipos, personal y naves militares estadounidenses.",
+      "url": "https://www.bbc.com/mundo/articles/cr200pdvzd2jo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 28 Dec 2026 11:31:27 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Cómo nació la histórica rivalidad entre EE.UU. y Cuba",
+      "summary": "Washington y La Habana viven un momento límite tras el \"ataque de precisión\" lanzado por EE.UU. este 28 de diciembre. La enemistad entre ambos países acumula más de 60 años.",
+      "url": "https://www.bbc.com/mundo/articles/cq6q15rdrqeo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 28 Dec 2026 10:42:04 GMT"
     },
     {
       "category": "Mundo",
@@ -300,114 +412,10 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "Qué se sabe sobre el ataque de \"precisión\" que EE.UU. lanzó contra Cuba",
-      "summary": "El ataque de EE.UU. contra Cuba ocurre tras semanas de tensión entre ambos países y la movilización de equipos, personal y naves militares estadounidenses.",
-      "url": "https://www.bbc.com/mundo/articles/cr200pdvzd2jo?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 28 Dec 2026 08:34:01 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
       "title": "\"Quieren traumatizar a una generación\": los iraníes denuncian la escalada de torturas y ejecuciones",
       "summary": "Organizaciones de derechos humanos afirman que Irán ha intensificado el uso de la tortura contra los detenidos desde la represión de enero.",
       "url": "https://www.bbc.com/mundo/articles/c6vggd2gydndo?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 28 Dec 2026 04:56:02 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Tragedia enluta a Camiri; se reportan unos 28 decesos por efectos del Súper Niño",
-      "summary": "El fenómeno climático se cobró la vida de seis niños en cuatro departamentos de Bolivia. Los municipios afectados en Santa Cruz se declararán en desastre. El Gobierno activa una alerta sanitaria ante el riesgo del incremento de cinco enfermedades",
-      "url": "https://eldeber.com.bo/santa-cruz/tragedia-enluta-camiri-reportan-28-decesos-efectos-super-nino_1798427088",
-      "published": "Mon, 28 Dec 2026 03:04:48 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "El fin de semana navideño cierra con 5 incendios en Santa Cruz",
-      "summary": "Tres ocurrieron en Nochebuena. El domingo se desplomó el techo de una casa abandonada en la calle Boquerón.",
-      "url": "https://eldeber.com.bo/santa-cruz/fin-semana-navideno-cierra-5-incendios-santa-cruz_1798426744",
-      "published": "Mon, 28 Dec 2026 02:59:04 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Después de soportar altas temperaturas, Santa Cruz se despedirá del 2026 con lluvias",
-      "summary": "El ingreso de un sur leve provocará precipitaciones de moderadas a fuertes desde la madrugada del jueves 31 de diciembre. Antes, las temperaturas alcanzarán los 39°C y las ráfagas de viento llegarán hasta los 80 km/h.",
-      "url": "https://eldeber.com.bo/santa-cruz/despues-soportar-altas-temperaturas-santa-cruz-despedira-2026-lluvias_1798425826",
-      "published": "Mon, 28 Dec 2026 02:44:34 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Cuba acusa a EE.UU. de \"utilizar pretextos\" para una agresión militar contra la isla",
-      "summary": "El presidente estadounidense Donald Trump habló de una posible operación militar en Cuba, mientras el canciller cubano aseguró que la isla no representa una amenaza y defenderá su soberanía.",
-      "url": "https://eldeber.com.bo/mundo/cuba-acusa-ee-uu-utilizar-pretextos-agresion-militar-isla_1798424736",
-      "published": "Mon, 28 Dec 2026 02:25:36 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Las inundaciones causadas por El Niño ya afectan a casi 50.000 familias en Paraguay",
-      "summary": "La crecida del río Paraguay superó su máximo histórico de 1983 al alcanzar los 9,20 metros en Asunción. Las inundaciones obligaron a evacuar a más de 17.700 familias y mantienen en emergencia a 16 de los 17 departamentos del país.",
-      "url": "https://eldeber.com.bo/mundo/inundaciones-causadas-nino-afectan-casi-50-000-familias-paraguay_1798424273",
-      "published": "Mon, 28 Dec 2026 02:17:53 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Tarija pide activar el COED ante la sequía y la amenaza de un fenómeno de El Niño más intenso",
-      "summary": "El Comité Pro Intereses de Tarija pidió poner en funcionamiento el Comité de Operaciones de Emergencia Departamental ante la sequía y los eventos climáticos extremos.",
-      "url": "https://eldeber.com.bo/santa-cruz/tarija-pide-activar-coed-sequia-amenaza-fenomeno-nino-intenso_1798423930",
-      "published": "Mon, 28 Dec 2026 02:12:10 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Una pausa en las lluvias permitió retomar los viajes hacia Nor Yungas, Sud Yungas y Larecaja",
-      "summary": "La disminución de las precipitaciones permitió que vagonetas retomen los viajes desde la Terminal Minasa hacia Nor Yungas, Sud Yungas y Larecaja. Sin embargo, persisten los riesgos en las carreteras.",
-      "url": "https://eldeber.com.bo/pais/pausa-lluvias-permitio-retomar-viajes-nor-yungas-sud-yungas-larecaja_1798423150",
-      "published": "Mon, 28 Dec 2026 01:59:36 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "El río Ichilo alcanza los 11,60 metros e inunda comunidades de Yapacaní",
-      "summary": "El desborde ya provocó el ingreso de agua a Bananeros y la Cooperativa San Salvador, mientras se mantiene la alerta naranja en el municipio.",
-      "url": "https://eldeber.com.bo/santa-cruz/rio-ichilo-alcanza-11-60-metros-inunda-comunidades-yapacani_1798421694",
-      "published": "Mon, 28 Dec 2026 01:34:54 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Recuperan los cuerpos de una madre y sus tres hijos sepultados tras un deslizamiento en Camiri",
-      "summary": "El deslizamiento de una vivienda en el barrio San Francisco acabó con la vida de una mujer de 29 años y sus pequeños de 7, 6 y 4 años.",
-      "url": "https://eldeber.com.bo/santa-cruz/recuperan-cuerpos-madre-tres-hijos-sepultados-deslizamiento-camiri_1798419654",
-      "published": "Mon, 28 Dec 2026 01:00:54 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "¿Habrá cortes de agua en Saipina? Piden a la población guardar reservas y tomar previsiones",
-      "summary": "Emapas advirtió sobre una afectación en el sistema de agua potable que podría ocasionar inconvenientes en el servicio. La población debe tomar previsiones mientras se realizan las reparaciones.",
-      "url": "https://eldeber.com.bo/santa-cruz/habra-cortes-agua-saipina-pide-poblacion-guardar-reservas-tomar-previsiones_1798417987",
-      "published": "Mon, 28 Dec 2026 00:34:15 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Vecinos evitan que incendio por una garrafa de gas se convierta en una tragedia en Yapacaní",
-      "summary": "El fuego se desató la tarde de este domingo en el barrio Jardín del Ambaró. La rápida intervención de los residentes y propietarios impidió que las llamas se extendieran.",
-      "url": "https://eldeber.com.bo/santa-cruz/vecinos-evitan-incendio-garrafa-gas-convierta-tragedia-yapacani_1798417519",
-      "published": "Mon, 28 Dec 2026 00:25:19 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "Por qué el fenómeno de El Niño se llama así (incluso en inglés) y cuál es su vínculo con la Navidad",
-      "summary": "Los cambios observados a finales de año por los pescadores peruanos los llevaron a relacionar dichas alteraciones con el nacimiento del niño Jesús.",
-      "url": "https://www.bbc.com/mundo/articles/c6d00gelp2myo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 25 Dec 2026 16:30:43 GMT"
     },
     {
       "category": "Mundo",
@@ -420,24 +428,16 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "La niña de 8 años que hace más de un siglo logró que un diario de EE.UU. afirmara que Papá Noel existe",
-      "summary": "En 1897 un periódico de Nueva York recibió una carta con una pregunta comprometedora. La respuesta que publicó fue mucho más allá de alimentar un mito: ofreció razones para seguir creyendo.",
-      "url": "https://www.bbc.com/mundo/articles/ck987z0m3ejeo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 25 Dec 2026 12:03:36 GMT"
+      "title": "Taybeh, el último pueblo enteramente cristiano de Cisjordania que vive bajo los ataques de colonos judíos",
+      "summary": "\"Queremos permanecer en nuestra tierra y practicar nuestra fe sin miedo\", dice a BBC Mundo el sacerdote Bashar Fawadleh desde Taybeh, el pueblo en el que, según expertos bíblicos, se refugió Jesús con sus discípulos.",
+      "url": "https://www.bbc.com/mundo/articles/c6jeqjzv0k2no?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 25 Dec 2026 04:58:43 GMT"
     },
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "El abusador detenido después de que la víctima hiciera señales a un extraño mientras hacía compras",
-      "summary": "Georgiev controlaba la vida de la mujer hasta tal punto que le decía la cantidad de champú que podía usar.",
-      "url": "https://www.bbc.com/mundo/articles/cmz99xdq2dewo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 25 Dec 2026 10:10:32 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "Trump dice que EE.UU. lanzó un \"ataque de precisión\" contra Cuba y destruyó una instalación militar",
-      "summary": "Estados Unidos y Cuba están enfrentados desde que triunfó la revolución socialista de Fidel Castro, hace más de seis décadas. Tras meses de gran tensión, el gobierno de Donald Trump atacó la isla en la madrugada del lunes.",
+      "title": "Trump acusa a Cuba de tener un programa encubierto de armas y Díaz-Canel lo califica como un \"pretexto calumnioso y falso\"",
+      "summary": "Tras meses de tensión, Donald Trump realizó un \"ataque de precisión\" que destruyó una instalación militar en el puerto de La Habana en la madrugada del lunes. Miguel Díaz-Canel lo catalogó como un \"golpe limitado\" e informó que dejó un herido. Gobiernos de la región y el mundo han reaccionado al operativo.",
       "url": "https://www.bbc.co.uk/mundo/live/cmy00g5rjdent?at_medium=RSS&at_campaign=rss",
       "published": ""
     }
