@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T22:07:18.118444+00:00",
+  "updated": "2026-12-28T02:19:20.854930+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -20,6 +20,14 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
+      "title": "Una Navidad sin apetito: cómo las inyecciones para adelgazar están cambiando los banquetes de las fiestas",
+      "summary": "Sin antojos de comida, muchas de las personas que toman medicamentos para bajar de peso dicen que centran su atención en la familia, pero otras admiten que una Navidad sin excesos puede resultar extraña.",
+      "url": "https://www.bbc.com/mundo/articles/cw3dd9ggemrzo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 23 Dec 2026 11:30:18 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
       "title": "6 de los mayores descubrimientos científicos de 2026 (y una revelación exclusiva)",
       "summary": "Desde diminutas partículas hasta antiguos naufragios, este año nos ha brindado numerosos descubrimientos que celebrar.",
       "url": "https://www.bbc.com/mundo/articles/cm5yy3564j40o?at_medium=RSS&at_campaign=rss",
@@ -36,14 +44,6 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "Los bancos canadienses intentan aliviar la preocupación por la escasez de efectivo tras advertencia de un ciberataque",
-      "summary": "Algunos canadienses han reportado problemas para retirar efectivo después de que Ottawa aconsejara a los residentes que tuvieran efectivo a mano en caso de que un ciberataque afectara la banca en línea",
-      "url": "https://www.bbc.com/mundo/articles/cmkggd4x4n57o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 24 Dec 2026 23:59:07 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
       "title": "La NASA comparte una exclusiva imagen del cúmulo estelar \"Árbol de Navidad\"",
       "summary": "El Observatorio Chandra detectó las estrellas, que parecían adornos centelleantes de colores, brillando a través de una nube de gas y polvo.",
       "url": "https://www.bbc.com/mundo/articles/cm9337e67dy1o?at_medium=RSS&at_campaign=rss",
@@ -52,18 +52,10 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "\"Quizá celebremos que estamos vivos\": la Navidad en La Guaira, la zona devastada por dos terremotos en Venezuela",
-      "summary": "BBC Mundo visita La Guaira seis meses después de los devastadores terremotos que dejaron miles de muertos. En algunas zonas, todavía se recuperan cuerpos de los escombros.",
-      "url": "https://www.bbc.com/mundo/articles/cqp833lknnkmo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 24 Dec 2026 13:06:52 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "El \"divorcio del siglo\" en Corea del Sur llega a su fin tras la confirmación judicial de un acuerdo de US$700 millones",
-      "summary": "El fallo pone fin a la batalla legal de nueve años que el presidente del Grupo SK mantenía con su exesposa.",
-      "url": "https://www.bbc.com/mundo/articles/cqz00m8npv77o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 24 Dec 2026 12:28:58 GMT"
+      "title": "Los consejos de expertos para mantenerte en forma en las fiestas (incluso si cortas la dieta y el ejercicio)",
+      "summary": "El azúcar y las grasas toman el protagonismo, mientras que la fibra queda relegada a un segundo plano: dietistas y entrenadores personales explican qué suponen para nuestro organismo estas semanas de excesos.",
+      "url": "https://www.bbc.com/mundo/articles/cmx22x17z2g4o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 24 Dec 2026 09:59:46 GMT"
     },
     {
       "category": "Mundo",
@@ -80,6 +72,62 @@
       "summary": "Para Eduardo Leiva, profesor de la Pontificia Universidad Católica de Chile, la restauración ecológica en el cauce del río puede tardar años",
       "url": "https://www.bbc.com/mundo/articles/c65yy5nexkxpo?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 24 Dec 2026 00:21:41 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "La ABC despeja ruta a Comarapa afectada por derrumbes y mazamorra",
+      "summary": "Maquinaria pesada y una cuadrilla de emergencia retiraron rocas y sedimentos en el sector Catalinas, donde el material bloqueó parte de la vía La Siberia-Comarapa.",
+      "url": "https://eldeber.com.bo/santa-cruz/abc-despeja-ruta-comarapa-afectada-derrumbes-mazamorra_1798414997",
+      "published": "Sun, 27 Dec 2026 23:43:17 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Cuatro fallecidos y 4 viviendas afectadas: militares se movilizan en Camiri para retirar tierra y escombros",
+      "summary": "Militares, Defensa Civil y personal municipal trabajan en la limpieza de viviendas afectadas por los deslizamientos. Cuatro integrantes de una misma familia perdieron la vida.",
+      "url": "https://eldeber.com.bo/santa-cruz/4-fallecidos-4-viviendas-afectadas-militares-movilizan-camiri-retirar-tierra-escombros_1798413314",
+      "published": "Sun, 27 Dec 2026 23:15:14 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "De los máximos de septiembre a la caída de diciembre: así se movió el dólar en 2026",
+      "summary": "La divisa llegó a Bs 12,26 en el mercado oficial durante septiembre y cerró diciembre en Bs 11,68. La evolución de las reservas, el ingreso de dólares y la política cambiaria marcarán el próximo año.",
+      "url": "https://eldeber.com.bo/economia/maximos-septiembre-caida-diciembre-asi-movio-dolar-2026_1798412183",
+      "published": "Sun, 27 Dec 2026 22:56:23 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Seis departamentos, bajo alerta tras pronóstico de tormentas eléctricas y lluvias",
+      "summary": "Defensa Civil advierte sobre precipitaciones moderadas y temporalmente fuertes, acompañadas de descargas eléctricas, desde este domingo hasta la madrugada del lunes.",
+      "url": "https://eldeber.com.bo/pais/seis-departamentos-alerta-pronostico-tormentas-electricas-lluvias_1798412149",
+      "published": "Sun, 27 Dec 2026 22:55:49 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "\"No queremos la guerra, pero no la tememos\": Díaz-Canel responde a la posible operación militar de EE.UU. en Cuba",
+      "summary": "\"Defendemos la paz y promovemos el entendimiento entre naciones, como también, nadie lo dude, defenderemos nuestra soberanía e integridad territorial si nos agreden\", escribió el presidente cubano.",
+      "url": "https://eldeber.com.bo/bbc/no-queremos-guerra-no-tememos-diaz-canel-responde-posible-operacion-militar-ee-uu-cuba_1798411639",
+      "published": "Sun, 27 Dec 2026 22:47:19 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "\"No queremos la guerra, pero no la tememos\": Díaz-Canel responde a la posible operación militar de EE.UU. en Cuba",
+      "summary": "Díaz-Canel dice que Cuba no teme a la guerra y defenderá su soberanía \"hasta las últimas consecuencias\".",
+      "url": "https://www.bbc.com/mundo/articles/cwvggp9e5gq0o?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 27 Dec 2026 22:47:14 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Ingrid volvió de Europa después de 13 años, pero falleció tras una explosión por fuga de gas",
+      "summary": "Ingrid Drew Molina, de 31 años, soñaba con establecerse en Santa Cruz junto a su prometido. Una explosión en la casa que alquiló le provocó quemaduras en más del 90% de su cuerpo y falleció tras varios días recibiendo atención médica.",
+      "url": "https://eldeber.com.bo/santa-cruz/ingrid-volvio-europa-despues-13-anos-fallecio-explosion-fuga-gas_1798409421",
+      "published": "Sun, 27 Dec 2026 22:10:21 GMT"
     },
     {
       "category": "Bolivia",
@@ -180,30 +228,6 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Tragedia en Chuquisaca: la crecida del río Chico arrastra a un niño y a un hombre",
-      "summary": "La riada sorprendió a una familia que se bañaba en el río y a un hombre que intentaba poner a salvo a sus familiares. El hecho ocurrió el sábado en el municipio de Las Carreras",
-      "url": "https://eldeber.com.bo/pais/tragedia-chuquisaca-crecida-rio-chico-arrastra-nino-hombre_1798397858",
-      "published": "Sun, 27 Dec 2026 18:57:38 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Felcn secuestra 225 paquetes de marihuana en San Matías y San Ignacio",
-      "summary": "En uno de los operativos, un conductor fue aprehendido tras el hallazgo de 20 paquetes en una vagoneta. En el otro, se decomisaron 205 paquetes durante un control vehicular",
-      "url": "https://eldeber.com.bo/santa-cruz/felcn-secuestra-225-paquetes-marihuana-san-matias-san-ignacio_1798394134",
-      "published": "Sun, 27 Dec 2026 17:55:34 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Salud reporta 14 decesos por efectos del Súper Niño en La Paz y Tarija",
-      "summary": "El Gobierno señala que los efectos del Súper Niño apenas comienzan en Bolivia y la situación de emergencia permanecerá hasta marzo o abril, alerta el incremento de cinco enfermedades entre ellos dengue, malaria y chikunguña",
-      "url": "https://eldeber.com.bo/pais/salud-reporta-14-decesos-efectos-super-nino-paz-tarija_1798393834",
-      "published": "Sun, 27 Dec 2026 17:50:34 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
       "title": "\"Desaté una oleada de furia en internet por el simple hecho de admitir que disfruto aplaudiendo cuando aterriza el avión\"",
       "summary": "Algunos en redes sociales consideraron el ritual encantador. Otros se horrorizaron. Uno se sintió tan ofendido por mi confesión que anunció públicamente ―‍y de forma muy grosera―‍ que dejaría de seguirme.",
       "url": "https://eldeber.com.bo/bbc/desate-oleada-furia-internet-simple-hecho-admitir-disfruto-aplaudiendo-cuando-aterriza-avion_1798391839",
@@ -218,68 +242,12 @@
       "published": "Sun, 27 Dec 2026 17:17:13 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Comarapa alista declaratoria de emergencia tras el desborde de tres ríos y daños en cultivos y caminos",
-      "summary": "El alcalde Ernesto Guzmán informó que la crecida afectó cultivos de frutilla, papa y hortalizas. El municipio evalúa los daños y coordina acciones ante las pérdidas de las familias productoras",
-      "url": "https://eldeber.com.bo/santa-cruz/comarapa-alista-declaratoria-emergencia-desborde-tres-rios-danos-cultivos-caminos_1798389808",
-      "published": "Sun, 27 Dec 2026 16:43:28 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Un regreso soñado: Joao Pedro marca tres goles y devuelve al Chelsea a la pelea europea",
-      "summary": "El delantero brasileño regresó a la titularidad después de casi tres meses de ausencia y respondió con un triplete en la goleada 3-0 del Chelsea sobre el Coventry. Sin embargo, encendió las alarmas al retirarse con molestias físicas. El equipo de Xabi Alonso volvió al triunfo y quedó a dos puntos de la zona europea.",
-      "url": "https://eldeber.com.bo/deportes/regreso-sonado-joao-pedro-marca-tres-goles-devuelve-chelsea-pelea-europea_1798389405",
-      "published": "Sun, 27 Dec 2026 16:36:45 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Poblaciones de Larecaja están aisladas por deslizamientos y mazamorras",
-      "summary": "La Gobernación de La Paz declaró “estado de desastre” por la magnitud de las afectaciones provocadas por el fenómeno del Súper Niño que golpea a tres provincias del norte de La Paz",
-      "url": "https://eldeber.com.bo/pais/poblaciones-larecaja-estan-aisladas-deslizamientos-mazamorras_1798386978",
-      "published": "Sun, 27 Dec 2026 15:56:18 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "Israel mata al jefe militar de Hezbolá en un ataque aéreo cerca de Beirut",
       "summary": "Desde que iniciaron los ataques al Líbano por parte de Israel han muerto más de 4.000 personas entre civiles y militantes del grupo radical islamista.",
       "url": "https://www.bbc.com/mundo/articles/ck2003991qd9o?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 27 Dec 2026 15:54:58 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Impacto de aves obliga a BoA a suspender y ajustar sus vuelos",
-      "summary": "El vuelo OB600 cubría la ruta Cochabamba-La Paz. La aerolínea informó que no hubo pasajeros ni tripulantes afectados y que la aeronave será sometida a inspecciones técnicas",
-      "url": "https://eldeber.com.bo/la-paz/impacto-aves-obliga-boa-suspender-ajustar-vuelos_1798386820",
-      "published": "Sun, 27 Dec 2026 15:53:40 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Paraguay refuerza diques de vertedero para evitar contaminación de río crecido por El Niño",
-      "summary": "Los trabajos se centraban en elevar el muro que protege la laguna de lixiviados, un líquido oscuro y de olor fuerte que resulta de la basura en descomposición, y que podría provocar contaminar el río si llegara a filtrarse.",
-      "url": "https://eldeber.com.bo/mundo/paraguay-refuerza-diques-vertedero-evitar-contaminacion-rio-crecido-nino_1798386656",
-      "published": "Sun, 27 Dec 2026 15:51:01 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Searpi reporta rebalses de ríos en Comarapa y Los Negros y mantiene alerta por crecidas en Yapacaní y Camiri",
-      "summary": "Comarapa, Camiri y municipios de la provincia Ichilo registraron lluvias intensas. El director de Searpi advierte que las precipitaciones continuarán y pide mantener precauciones",
-      "url": "https://eldeber.com.bo/santa-cruz/searpi-reporta-rebalses-rios-comarapa-negros-mantiene-alerta-crecidas-yapacani-camiri_1798385156",
-      "published": "Sun, 27 Dec 2026 15:25:56 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Fuerte riada devasta Río Grande y arrasa con viviendas y cultivos",
-      "summary": "Los pobladores reportan que muchas familias se quedaron solo con la ropa que llevan puesta. Hay miedo y desesperación",
-      "url": "https://eldeber.com.bo/pais/fuerte-riada-devasta-rio-grande-arrasa-viviendas-cultivos_1798384540",
-      "published": "Sun, 27 Dec 2026 15:15:40 GMT"
     },
     {
       "category": "Bolivia",
@@ -292,18 +260,10 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "Ola de calor asociada al Niño deja 13 muertos en dos regiones en Bolivia mientras que en La Paz las lluvias causan la muerte de 9 personas",
+      "title": "Mueren 22 personas en Bolivia por una ola de calor y por fuertes lluvias asociadas al fenómeno de El Niño",
       "summary": "Varios países sudamericanos están sufriendo las consecuencias mortales de fenómenos meteorológicos vinculados a El Niño, entre ellos Bolivia.",
       "url": "https://www.bbc.com/mundo/articles/cq3dd58lex2go?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 27 Dec 2026 14:12:31 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Nacional Potosí apuesta por la continuidad de seis jugadores",
-      "summary": "El conjunto de la Villa Imperial continúa definiendo su plantel para la próxima temporada. Mirko Tomianovic, Kevin Bailaba, Elder Arauz, José Orellana, Luis Pavia y Óscar Baldomar llegaron a un acuerdo para continuar en el club.",
-      "url": "https://eldeber.com.bo/deportes/nacional-potosi-apuesta-continuidad-seis-jugadores_1798378246",
-      "published": "Sun, 27 Dec 2026 13:30:46 GMT"
     },
     {
       "category": "Mundo",
@@ -400,6 +360,46 @@
       "summary": "Cada 25 de diciembre, millones de personas en todo el mundo celebran el nacimiento de Jesús, pero esta fecha ya tenía un significado religioso en la antigua Roma.",
       "url": "https://www.bbc.com/mundo/watch/cm1dd3evvpx4o?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 26 Dec 2026 00:01:10 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Una pausa en las lluvias permitió retomar los viajes hacia Nor Yungas, Sud Yungas y Larecaja",
+      "summary": "La disminución de las precipitaciones permitió que vagonetas retomen los viajes desde la Terminal Minasa hacia Nor Yungas, Sud Yungas y Larecaja. Sin embargo, persisten los riesgos en las carreteras.",
+      "url": "https://eldeber.com.bo/pais/pausa-lluvias-permitio-retomar-viajes-nor-yungas-sud-yungas-larecaja_1798423150",
+      "published": "Mon, 28 Dec 2026 01:59:36 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "El río Ichilo alcanza los 11,60 metros e inunda comunidades de Yapacaní",
+      "summary": "El desborde ya provocó el ingreso de agua a Bananeros y la Cooperativa San Salvador, mientras se mantiene la alerta naranja en el municipio.",
+      "url": "https://eldeber.com.bo/santa-cruz/rio-ichilo-alcanza-11-60-metros-inunda-comunidades-yapacani_1798421694",
+      "published": "Mon, 28 Dec 2026 01:34:54 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Recuperan los cuerpos de una madre y sus tres hijos sepultados tras un deslizamiento en Camiri",
+      "summary": "El deslizamiento de una vivienda en el barrio San Francisco acabó con la vida de una mujer de 29 años y sus pequeños de 7, 6 y 4 años.",
+      "url": "https://eldeber.com.bo/santa-cruz/recuperan-cuerpos-madre-tres-hijos-sepultados-deslizamiento-camiri_1798419654",
+      "published": "Mon, 28 Dec 2026 01:00:54 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "¿Habrá cortes de agua en Saipina? Piden a la población guardar reservas y tomar previsiones",
+      "summary": "Emapas advirtió sobre una afectación en el sistema de agua potable que podría ocasionar inconvenientes en el servicio. La población debe tomar previsiones mientras se realizan las reparaciones.",
+      "url": "https://eldeber.com.bo/santa-cruz/habra-cortes-agua-saipina-pide-poblacion-guardar-reservas-tomar-previsiones_1798417987",
+      "published": "Mon, 28 Dec 2026 00:34:15 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Vecinos evitan que incendio por una garrafa de gas se convierta en una tragedia en Yapacaní",
+      "summary": "El fuego se desató la tarde de este domingo en el barrio Jardín del Ambaró. La rápida intervención de los residentes y propietarios impidió que las llamas se extendieran.",
+      "url": "https://eldeber.com.bo/santa-cruz/vecinos-evitan-incendio-garrafa-gas-convierta-tragedia-yapacani_1798417519",
+      "published": "Mon, 28 Dec 2026 00:25:19 GMT"
     },
     {
       "category": "Mundo",
