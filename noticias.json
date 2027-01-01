@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T01:34:29.987732+00:00",
+  "updated": "2027-01-01T09:35:48.513155+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -28,26 +28,10 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "Por qué la moneda de Bolivia fue la que más se depreció en el mundo en 2026 (y qué revela sobre la economía del país)",
-      "summary": "Los años de prosperidad económica de Bolivia han dado paso a una etapa de inflación, recesión e incertidumbre que pone a prueba al nuevo gobierno de Rodrigo Paz.",
-      "url": "https://www.bbc.com/mundo/articles/cq0mmznynl1lo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 30 Dec 2026 17:30:49 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
       "title": "6 teorías sobre \"Puedes verlo todo\", el documental sobre Elizabeth Holmes que se convirtió en el fenómeno cinematográfico de 2026",
       "summary": "El documental de Nathan Fielder y Lance Oppenheim sobre la estafadora convicta Elizabeth Holmes ha sido la película de la que más se ha hablado este año. Aquí tienes (casi) todo lo que necesitas saber al respecto.",
       "url": "https://www.bbc.com/mundo/articles/cm9335e50djvo?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 30 Dec 2026 11:23:58 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "Babuinos majestuosos y un elefante en duelo: las mejores fotos de naturaleza de 2026",
-      "summary": "Los editores de la BBC seleccionaron las fotografías más llamativas de este año que además revelan escenas únicas y emotivas.",
-      "url": "https://www.bbc.com/mundo/articles/cm1wwnz25wv9o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 30 Dec 2026 10:38:40 GMT"
     },
     {
       "category": "Mundo",
@@ -112,14 +96,6 @@
       "summary": "Los bombardeos del lunes por parte de EE.UU. abren una campaña de presión por una Cuba “libre” que, según analistas, puede derivar en un conflicto largo y sin salida clara.",
       "url": "https://www.bbc.com/mundo/articles/c51kkmkwz4xeo?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 29 Dec 2026 11:57:50 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "En gráficos: cómo vapear afecta tu corazón, tus pulmones y tu cerebro",
-      "summary": "Es posible que el vapeo haya superado en popularidad al tabaquismo, pero como solo se ha utilizado ampliamente en los últimos 10 a 15 años, las investigaciones aún se están poniendo al día.",
-      "url": "https://www.bbc.com/mundo/resources/idt-b3e3a5d1-2aaf-407b-b460-e2619dcdc2f6?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 22 Dec 2026 00:00:00 GMT"
     },
     {
       "category": "Bolivia",
@@ -220,6 +196,38 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
+      "title": "De cara al nuevo año",
+      "summary": "",
+      "url": "https://eldeber.com.bo/opinion/cara-nuevo-ano_1798753418",
+      "published": "Thu, 31 Dec 2026 21:43:38 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Cara a cara",
+      "summary": "",
+      "url": "https://eldeber.com.bo/opinion/cara-cara_1798753314",
+      "published": "Thu, 31 Dec 2026 21:41:54 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "La ilegalidad de funciones de la primera dama",
+      "summary": "",
+      "url": "https://eldeber.com.bo/opinion/ilegalidad-funciones-primera-dama_1798753121",
+      "published": "Thu, 31 Dec 2026 21:38:41 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "¿Precio de mercado o precio de bloqueo?",
+      "summary": "",
+      "url": "https://eldeber.com.bo/opinion/precio-mercado-precio-bloqueo_1798752943",
+      "published": "Thu, 31 Dec 2026 21:35:43 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
       "title": "Garantizan atención de emergencia y ambulancias durante el feriado en hospitales",
       "summary": "La alcaldía informó que los servicios de emergencia estarán disponibles para atender cualquier eventualidad que requiera asistencia médica, así como las ambulancias que estarán desplegadas según un cronograma de turno.",
       "url": "https://eldeber.com.bo/santa-cruz/garantizan-atencion-emergencia-ambulancias-feriado-hospitales_1798752775",
@@ -228,10 +236,26 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
+      "title": "Para que Cuba pueda progresar: ¿guerra o diplomacia?",
+      "summary": "",
+      "url": "https://eldeber.com.bo/opinion/cuba-pueda-progresar-guerra-diplomacia_1798752773",
+      "published": "Thu, 31 Dec 2026 21:32:53 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
       "title": "Blooming pierde a su capitán: Moisés Villarroel anuncia su salida",
       "summary": "El futbolista de 28 años publicó un emotivo mensaje en sus redes sociales para despedirse de la Academia cruceña. Repasá los números que dejó durante su paso por Blooming.",
       "url": "https://eldeber.com.bo/deportes/blooming-pierde-capitan-moises-villarroel-anuncia-salida_1798752717",
       "published": "Thu, 31 Dec 2026 21:31:57 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Los falsos izquierdistas defendiendo la soberanía de Cuba",
+      "summary": "",
+      "url": "https://eldeber.com.bo/opinion/falsos-izquierdistas-defendiendo-soberania-cuba_1798752510",
+      "published": "Thu, 31 Dec 2026 21:28:30 GMT"
     },
     {
       "category": "Mundo",
@@ -266,60 +290,12 @@
       "published": "Thu, 31 Dec 2026 21:04:47 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Oruro: caen 10 personas, entre extranjeros y bolivianos, implicados en préstamos “gota a gota”",
-      "summary": "El trabajo se desarrolló en coordinación entre la Fuerza Especial de Lucha Contra el Crimen y del Ministerio Público mediante allanamientos efectuados a cuatro domicilios de la ciudad de Oruro",
-      "url": "https://eldeber.com.bo/pais/oruro-caen-10-personas-extranjeros-bolivianos-implicados-prestamos-gota-gota_1798751064",
-      "published": "Thu, 31 Dec 2026 21:04:24 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "El petróleo de Texas se dispara un 5,9 % ante posibles ataques de EE. UU. a Irán",
-      "summary": "Según publicó el miércoles The New York Times, que entrevistó a funcionarios de Estados Unidos e Israel, Trump \"está considerando seriamente un regreso a los ataques militares en Irán\"",
-      "url": "https://eldeber.com.bo/mundo/petroleo-texas-dispara-5-9-posibles-ataques-ee-uu-iran_1798750251",
-      "published": "Thu, 31 Dec 2026 20:50:55 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Requisa en la cárcel de Villa Busch decomisa 21 celulares, armas artesanales y marihuana",
-      "summary": "El operativo se realizó durante la madrugada de este jueves en el penal de Pando. La Policía también secuestró parlantes, un router, dinero oculto y otros objetos prohibidos",
-      "url": "https://eldeber.com.bo/pais/requisa-carcel-villa-busch-decomisa-21-celulares-armas-artesanales-marihuana_1798748065",
-      "published": "Thu, 31 Dec 2026 20:14:25 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Operativo detecta vehículo con tanque modificado para desviar gasolina",
-      "summary": "El operativo fue encabezado por el ministro de hidrocarburos y personal de la ANH, YPFB y la Policía. El caso fue detectado tras carguíos irregulares en el historial del motorizado.",
-      "url": "https://eldeber.com.bo/santa-cruz/operativo-detecta-vehiculo-tanque-modificado-desviar-gasolina_1798747086",
-      "published": "Thu, 31 Dec 2026 19:58:06 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "El papa lamenta un mundo que se siente atraído por lo que es \"poderoso, rico y eficiente \"",
-      "summary": "En esta última celebración del año, el papa en su homilía afirmó que \"mientras que el mundo se siente atraído por lo que es poderoso, rico y eficiente, y tiende a evaluar todo según estos criterios, la Iglesia es llamada una y otra vez por la Palabra de Dios, a transformar su forma de pensar y de juzgar según la lógica de Aquel que, para revestirnos, se despojó de sí mismo, y p",
-      "url": "https://eldeber.com.bo/mundo/papa-lamenta-mundo-siente-atraido-poderoso-rico-eficiente_1798746829",
-      "published": "Thu, 31 Dec 2026 19:53:49 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "Qué es el agua gris y cómo un pueblo la está usando para evitar los peores efectos de la sequía",
       "summary": "Un revolucionario sistema de filtración permite que el agua de la cocina y los baños pueda ser reutilizada sin riesgo sanitario para la irrigación de plantas y cultivos.",
       "url": "https://www.bbc.com/mundo/articles/cm3wgzxj38wdo?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 31 Dec 2026 17:59:52 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Always Ready blinda su arco con la continuidad de Baroja",
-      "summary": "El arquero venezolano continuará defendiendo el arco del campeón boliviano. Tras una destacada temporada 2026, en la que conquistó el bicampeonato y la Copa Bolivia, seguirá siendo una de las principales figuras del equipo alteño.",
-      "url": "https://eldeber.com.bo/deportes/always-ready-blinda-arco-continuidad-baroja_1798739717",
-      "published": "Thu, 31 Dec 2026 17:55:17 GMT"
     },
     {
       "category": "Mundo",
@@ -404,14 +380,6 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "Qué dicen los expertos sobre la supuesta amenaza de los drones de Cuba a EE.UU. (y cuál es la capacidad militar de la isla)",
-      "summary": "Estados Unidos asegura haber destruido un programa de armamento ofensivo cubano, pero los expertos cuestionan el alcance de la amenaza y destacan el deterioro de las Fuerzas Armadas de la isla.",
-      "url": "https://www.bbc.com/mundo/articles/c65yyv12n15no?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 28 Dec 2026 22:58:02 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
       "title": "Por qué es tan significativo el ataque de EE.UU. a Cuba más allá de los objetivos militares",
       "summary": "La acción anunciada por Trump es trascendente desde el punto de vista político e histórico, aunque sus consecuencias son inciertas.",
       "url": "https://www.bbc.com/mundo/articles/c8r446ynxgnxo?at_medium=RSS&at_campaign=rss",
@@ -424,6 +392,38 @@
       "summary": "El mito de Nicolás y Pernelle Flamel, parisinos medievales que supuestamente fabricaron oro con una «piedra filosofal», desató una obsesión que duró siglos.",
       "url": "https://www.bbc.com/mundo/articles/c39wzq97grnjo?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 25 Dec 2026 12:31:34 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "\"Saldremos adelante y venceremos todos los obstáculos\": las primeras declaraciones de Raúl Castro tras el ataque de EE.UU. a Cuba",
+      "summary": "Castro no difundió directamente el comunicado, sino que lo hizo un presentador del informativo de la televisión estatal cubana.",
+      "url": "https://www.bbc.com/mundo/articles/cmvggqxqqld4o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 09:12:11 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Las espectaculares celebraciones en el mundo para celebrar la llegada de 2027",
+      "summary": "Desde Londres a Taipéi, los cielos de las grandes ciudades se llenaron de colorido para recibir en nuevo año.",
+      "url": "https://www.bbc.com/mundo/articles/cxlyyr2n21y6o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 08:23:53 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Mira los videos más vistos de 2026 en el canal de YouTube de BBC Mundo",
+      "summary": "Documentales y explicativos, noticias de última hora y curiosidades, en formato horizontal y vertical: estos son los videos más vistos de BBC Mundo en 2026.",
+      "url": "https://www.bbc.com/mundo/articles/cmdee277j9npo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 07:31:32 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Los expertos que se rebelan ante el pesimismo y creen que la humanidad puede evitar el fin del mundo",
+      "summary": "En 2026 surgieron predicciones apocalípticas sobre el fin del mundo. ¿Cuáles son las amenazas reales y dónde es que los expertos encuentran la esperanza?",
+      "url": "https://www.bbc.com/mundo/articles/cvx229xz670go?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 04:58:15 GMT"
     },
     {
       "category": "Bolivia",
