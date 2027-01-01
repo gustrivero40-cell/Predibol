@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T20:07:43.614652+00:00",
+  "updated": "2027-01-01T01:34:29.987732+00:00",
   "items": [
     {
       "category": "Mundo",
@@ -124,90 +124,186 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
+      "title": "Despliegan efectivos policiales en la provincia Ichilo, por las fiestas de fin de año",
+      "summary": "El operativo, encabezado por el comandante policial de Ichilo, coronel Juan José Bustillos, cuenta con el apoyo de la Defensoría y Seguridad Ciudadana de Yapacaní",
+      "url": "https://eldeber.com.bo/santa-cruz/despliegan-efectivos-policiales-provincia-ichilo-fiestas-fin-ano_1798761342",
+      "published": "Thu, 31 Dec 2026 23:55:42 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Qué esperar de EE.UU. en 2027: inicia la carrera presidencial, más poder demócrata y Cuba",
+      "summary": "El primer hito en el principio del fin de la segunda presidencia de Donald Trump será este mismo 3 de enero, cuando tomen posesión todos los miembros de la Cámara de Representantes y 35 senadores, para asumir la mayoría demócrata surgida de las más recientes elecciones de medio término, que supusieron un varapalo en el ecuador del mandato del gobernante republicano",
+      "url": "https://eldeber.com.bo/mundo/esperar-ee-uu-2027-inicia-carrera-presidencial-poder-democrata-cuba_1798760927",
+      "published": "Thu, 31 Dec 2026 23:48:47 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Noboa decreta el toque de queda nocturno anunciado para siete días de enero en Ecuador",
+      "summary": "Noboa incluyó la medida en la reforma de un decreto con el que el pasado 14 de diciembre declaró un estado de excepción en siete provincias de la costa, seis de las cuales estarán desde el lunes bajo la restricción de movilidad",
+      "url": "https://eldeber.com.bo/mundo/noboa-decreta-toque-queda-nocturno-anunciado-siete-dias-enero-ecuador_1798760741",
+      "published": "Thu, 31 Dec 2026 23:45:41 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "BBC Mundo en Cuba: \"Cómo encontré mi país luego del ataque de EE.UU.\"",
+      "summary": "José Carlos Cueto, corresponsal de BBC Mundo, llegó a Cuba poco después del ataque de EE.UU. Cuenta sus impresiones y las reacciones de cubanos en un cambio de año atípico.",
+      "url": "https://www.bbc.com/mundo/watch/crz66dz1d4g9o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 31 Dec 2026 23:32:27 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Fuegos artificiales, luces y rituales: así dieron ya la bienvenida al 2027 varios países",
+      "summary": "Las celebraciones en los distintos países estuvieron marcadas por fuegos artificiales, luces, música y rituales tradicionales.",
+      "url": "https://eldeber.com.bo/mundo/fuegos-artificiales-luces-rituales-asi-dieron-bienvenida-2027-varios-paises_1798759439",
+      "published": "Thu, 31 Dec 2026 23:23:59 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "EEUU anuncia nuevas inversiones y más cooperación en seguridad para Bolivia en 2027",
+      "summary": "La encargada de Negocios de la Embajada estadounidense, Amanda Porter, anticipó donaciones de equipamiento, capacitación para las fuerzas de seguridad y apoyo ante desastres naturales. También anunció más oportunidades de formación en inglés y proyectos para preservar el patrimonio cultural",
+      "url": "https://eldeber.com.bo/pais/eeuu-anuncia-nuevas-inversiones-cooperacion-seguridad-bolivia-2027_1798758757",
+      "published": "Thu, 31 Dec 2026 23:12:37 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Presidente Rodrigo Paz recibirá el 2027 en Tarija",
+      "summary": "\"Tengo entendido que va pasar el Año nuevo en Tarija como todos los años, su familia está en Tarija\", confirmó el ministro de Obras Públicas, Mauricio Zamora",
+      "url": "https://eldeber.com.bo/pais/presidente-rodrigo-paz-recibira-2027-tarija_1798758437",
+      "published": "Thu, 31 Dec 2026 23:07:17 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Oriente se desarma: Lovera, Vaca y Berdecio ya tienen nuevos destinos",
+      "summary": "Los tres futbolistas fueron piezas importantes del conjunto refinero durante 2026. Mientras tanto, la dirigencia sigue sin oficializar refuerzos ni confirmar a su nuevo entrenador.",
+      "url": "https://eldeber.com.bo/deportes/oriente-desarma-lovera-vaca-berdecio-tienen-nuevos-destinos_1798758110",
+      "published": "Thu, 31 Dec 2026 23:01:50 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Con honores y ascenso póstumo, dan el último adiós al suboficial Mayberg Mora",
+      "summary": "El policía, que murió durante un operativo en el Plan Tres Mil, recibió el ascenso al grado de suboficial primero. Sus restos fueron sepultados entre salvas de honor y con la presencia del ministro de Gobierno y altos mandos policiales",
+      "url": "https://eldeber.com.bo/santa-cruz/honores-ascenso-postumo-dan-ultimo-adios-suboficial-mayberg-mora_1798755890",
+      "published": "Thu, 31 Dec 2026 22:24:50 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "JP Velasco en su mensaje de fin de año: “Sueño con que desde Santa Cruz nazca una nueva forma de hacer política”",
+      "summary": "El gobernador cruceño hizo un balance positivo de su gestión, en medio de días buenos pero también difíciles. Aseguró que aún queda mucho por hacer por Santa Cruz y pidió a sus críticos dejar atrás las diferencias",
+      "url": "https://eldeber.com.bo/santa-cruz/jp-velasco-mensaje-fin-ano-sueno-santa-cruz-nazca-nueva-forma-hacer-politica_1798755317",
+      "published": "Thu, 31 Dec 2026 22:15:17 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Blooming oficializa a Gastón Rodríguez y renueva con Gustavo Almada",
+      "summary": "La Academia cruceña comienza a definir su portería para 2027 con la incorporación del arquero uruguayo, procedente de Montevideo City Torque. Por su parte, Gustavo Almada renovó su contrato con la institución.",
+      "url": "https://eldeber.com.bo/deportes/blooming-oficializa-gaston-rodriguez-renueva-gustavo-almada_1798754754",
+      "published": "Thu, 31 Dec 2026 22:05:56 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Trump dice que EE.UU. está trabajando para sacar a los estadounidenses de Cuba",
+      "summary": "\"Estamos trabajando para sacarlos\", dijo el mandatario -en una entrevista telefónica con la cadena NBC News- sin revelar más detalles.",
+      "url": "https://eldeber.com.bo/mundo/trump-dice-ee-uu-esta-trabajando-sacar-estadounidenses-cuba_1798753875",
+      "published": "Thu, 31 Dec 2026 21:51:15 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Garantizan atención de emergencia y ambulancias durante el feriado en hospitales",
+      "summary": "La alcaldía informó que los servicios de emergencia estarán disponibles para atender cualquier eventualidad que requiera asistencia médica, así como las ambulancias que estarán desplegadas según un cronograma de turno.",
+      "url": "https://eldeber.com.bo/santa-cruz/garantizan-atencion-emergencia-ambulancias-feriado-hospitales_1798752775",
+      "published": "Thu, 31 Dec 2026 21:32:55 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Blooming pierde a su capitán: Moisés Villarroel anuncia su salida",
+      "summary": "El futbolista de 28 años publicó un emotivo mensaje en sus redes sociales para despedirse de la Academia cruceña. Repasá los números que dejó durante su paso por Blooming.",
+      "url": "https://eldeber.com.bo/deportes/blooming-pierde-capitan-moises-villarroel-anuncia-salida_1798752717",
+      "published": "Thu, 31 Dec 2026 21:31:57 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Por qué Trump prohibió la venta de autos chinos en EE.UU. hasta 2042",
+      "summary": "La nueva ley cierra hasta 2042 el mercado estadounidense a los fabricantes chinos de automóviles, cuya expansión mundial preocupa cada vez más a sus competidores occidentales.",
+      "url": "https://www.bbc.com/mundo/articles/c6wyyql0yl4ro?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 31 Dec 2026 21:27:31 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Santa Cruz: ¿Cuál es la situación de las carreteras hacia Cordillera y los Valles cruceños?",
+      "summary": "En el tramo La Siberia – Comarapa – Mataral – Vallegrande rige transitabilidad con precaución tras derrumbes de pequeña a mediana magnitud y acumulación de palizada en el cauce del puente Comarapa",
+      "url": "https://eldeber.com.bo/santa-cruz/santa-cruz-cual-situacion-carreteras-cordillera-valles-crucenos_1798752333",
+      "published": "Thu, 31 Dec 2026 21:25:33 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Gobierno responde a Romer Saucedo y niega vínculos del ministro Oviedo con Capobianco",
+      "summary": "El Gobierno calificó de falsas las acusaciones del expresidente del TSJ contra el ministro Oviedo y lo instó a presentarse ante la justicia. Saucedo, declarado en el exilio, difundió sus señalamientos horas antes desde sus redes sociales",
+      "url": "https://eldeber.com.bo/la-paz/gobierno-responde-romer-saucedo-niega-vinculos-ministro-oviedo-capobianco_1798751219",
+      "published": "Thu, 31 Dec 2026 21:06:59 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Ataque armado contra una vagoneta Noah deja dos muertos en Entre Ríos",
+      "summary": "Las víctimas viajaban en los asientos delanteros del vehículo, que terminó impactando contra una vivienda tras recibir varios disparos. La Policía llegó al lugar para realizar el levantamiento de los cuerpos",
+      "url": "https://eldeber.com.bo/cochabamba/ataque-armado-vagoneta-noah-deja-dos-muertos-rios_1798751087",
+      "published": "Thu, 31 Dec 2026 21:04:47 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Oruro: caen 10 personas, entre extranjeros y bolivianos, implicados en préstamos “gota a gota”",
+      "summary": "El trabajo se desarrolló en coordinación entre la Fuerza Especial de Lucha Contra el Crimen y del Ministerio Público mediante allanamientos efectuados a cuatro domicilios de la ciudad de Oruro",
+      "url": "https://eldeber.com.bo/pais/oruro-caen-10-personas-extranjeros-bolivianos-implicados-prestamos-gota-gota_1798751064",
+      "published": "Thu, 31 Dec 2026 21:04:24 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "El petróleo de Texas se dispara un 5,9 % ante posibles ataques de EE. UU. a Irán",
+      "summary": "Según publicó el miércoles The New York Times, que entrevistó a funcionarios de Estados Unidos e Israel, Trump \"está considerando seriamente un regreso a los ataques militares en Irán\"",
+      "url": "https://eldeber.com.bo/mundo/petroleo-texas-dispara-5-9-posibles-ataques-ee-uu-iran_1798750251",
+      "published": "Thu, 31 Dec 2026 20:50:55 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Requisa en la cárcel de Villa Busch decomisa 21 celulares, armas artesanales y marihuana",
+      "summary": "El operativo se realizó durante la madrugada de este jueves en el penal de Pando. La Policía también secuestró parlantes, un router, dinero oculto y otros objetos prohibidos",
+      "url": "https://eldeber.com.bo/pais/requisa-carcel-villa-busch-decomisa-21-celulares-armas-artesanales-marihuana_1798748065",
+      "published": "Thu, 31 Dec 2026 20:14:25 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Operativo detecta vehículo con tanque modificado para desviar gasolina",
+      "summary": "El operativo fue encabezado por el ministro de hidrocarburos y personal de la ANH, YPFB y la Policía. El caso fue detectado tras carguíos irregulares en el historial del motorizado.",
+      "url": "https://eldeber.com.bo/santa-cruz/operativo-detecta-vehiculo-tanque-modificado-desviar-gasolina_1798747086",
+      "published": "Thu, 31 Dec 2026 19:58:06 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
       "title": "El papa lamenta un mundo que se siente atraído por lo que es \"poderoso, rico y eficiente \"",
       "summary": "En esta última celebración del año, el papa en su homilía afirmó que \"mientras que el mundo se siente atraído por lo que es poderoso, rico y eficiente, y tiende a evaluar todo según estos criterios, la Iglesia es llamada una y otra vez por la Palabra de Dios, a transformar su forma de pensar y de juzgar según la lógica de Aquel que, para revestirnos, se despojó de sí mismo, y p",
       "url": "https://eldeber.com.bo/mundo/papa-lamenta-mundo-siente-atraido-poderoso-rico-eficiente_1798746829",
       "published": "Thu, 31 Dec 2026 19:53:49 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Aumentan a 2.879 los desplazados por las inundaciones en Uruguay",
-      "summary": "El número de deslazados pasó de 2.548 a 2.879 en las últimas horas, consecuencia de los eventos meteorológicos que el miércoles provocaron la muerte de dos personas en el departamento (provincia) de Salto y cuyas causas están siendo investigadas por las autoridades competentes",
-      "url": "https://eldeber.com.bo/mundo/aumentan-2-879-desplazados-inundaciones-uruguay_1798746534",
-      "published": "Thu, 31 Dec 2026 19:48:54 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Mónica Teresa Ayala es la nueva embajadora de Bolivia en Uruguay",
-      "summary": "Con esta designación, Ayala asume la misión diplomática con el objetivo de fortalecer los lazos de amistad, cooperación e integración entre Bolivia y Uruguay",
-      "url": "https://eldeber.com.bo/pais/monica-teresa-ayala-nueva-embajadora-bolivia-uruguay_1798743874",
-      "published": "Thu, 31 Dec 2026 19:04:37 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Iván Arias es internado en una clínica, tras descompensarse en celdas policiales",
-      "summary": "Su abogado informó que Arias se desvaneció cuando se encontraba junto a su esposa y que un paramédico de Bomberos recomendó su traslado inmediato en camilla",
-      "url": "https://eldeber.com.bo/la-paz/ivan-arias-internado-clinica-descompensarse-celdas-policiales_1798743752",
-      "published": "Thu, 31 Dec 2026 19:02:32 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "BCB certifica el 100% de sus reservas de oro y respalda 24,4 toneladas bajo estándares internacionales",
-      "summary": "De acuerdo con el reporte del ente emisor, la totalidad de oro se encuentra depositada e invertida en el exterior, en entidades financieras internacionales de reconocido prestigio",
-      "url": "https://eldeber.com.bo/economia/bcb-certifica-100-reservas-oro-respalda-24-4-toneladas-estandares-internacionales_1798743107",
-      "published": "Thu, 31 Dec 2026 18:51:47 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Searpi mantiene vigilancia tras crecidas en los ríos Yapacaní y Surutú",
-      "summary": "Según los datos del boletín hidrológico publicado por el Searpi, el río Yapacaní alcanzó un nivel de 4,73 metros, y 2 metros el río Surutú. En la región metropolitana las crecidas fueron pequeñas",
-      "url": "https://eldeber.com.bo/santa-cruz/searpi-mantiene-vigilancia-crecidas-rios-yapacani-surutu_1798743056",
-      "published": "Thu, 31 Dec 2026 18:50:56 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Perú extiende por 60 días más el estado de emergencia en cinco de sus principales cárceles",
-      "summary": "Las cárceles bajo el estado de emergencia, declarado por el Ejecutivo de la presidenta Keiko Fujimori desde el pasado septiembre, son las de Ancón I y Miguel Castro Castro, en la capital Lima; y la prisión de El Porvenir, en la norteña ciudad de Trujillo",
-      "url": "https://eldeber.com.bo/mundo/peru-extiende-60-dias-estado-emergencia-cinco-principales-carceles_1798741609",
-      "published": "Thu, 31 Dec 2026 18:26:49 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "“Es una decisión política. Yo no he escapado”, dice Arias tras su aprehensión",
-      "summary": "El exalcalde de La Paz fue trasladado a celdas policiales. Su defensa cuestiona la orden fiscal y asegura que no existen elementos suficientes para justificar la medida",
-      "url": "https://eldeber.com.bo/pais/decision-politica-yo-no-he-escapado-dice-arias-aprehension_1798740537",
-      "published": "Thu, 31 Dec 2026 18:08:57 GMT"
-    },
-    {
-      "category": "Deportes",
-      "source": "EL DEBER",
-      "title": "Las tragedias que enlutaron al deporte americano en 2026",
-      "summary": "Accidentes de tránsito, hechos violentos y un siniestro marítimo marcaron un año de dolor para distintas disciplinas deportivas en el continente.",
-      "url": "https://eldeber.com.bo/deportes/tragedias-enlutaron-deporte-americano-2026_1798740394",
-      "published": "Thu, 31 Dec 2026 18:06:34 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Comarapa: militares inspeccionan las válvulas dañadas de la represa La Cañada",
-      "summary": "Las lluvias, desborde de ríos y deslizamientos causaron estragos en la provincia cruceña Manuel María Caballero, entre ellos, provocó el taponamiento de las válvulas en la represa, hecho que generó preocupación a las autoridades",
-      "url": "https://eldeber.com.bo/santa-cruz/comarapa-militares-inspeccionan-valvulas-danadas-represa-canada_1798740167",
-      "published": "Thu, 31 Dec 2026 18:02:47 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Qué es el agua gris y cómo un pueblo la está usando para evitar los peores efectos de la sequía",
-      "summary": "Cada gota de agua que bebes ha sido reciclada durante miles de millones de años a través de un proceso de evaporación, formación de nubes y lluvias que reabastecen los océanos, lagos, ríos y acuíferos cuyas aguas vuelven a evaporarse, reiniciando así el ciclo permanente",
-      "url": "https://eldeber.com.bo/bbc/agua-gris-pueblo-esta-usando-evitar-peores-efectos-sequia_1798739999",
-      "published": "Thu, 31 Dec 2026 17:59:59 GMT"
     },
     {
       "category": "Mundo",
@@ -220,98 +316,10 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "“Gracias, mi Blooming querido”: Menacho cerró su tercer ciclo en la academia",
-      "summary": "Un día después de ser anunciado como nuevo refuerzo del Tigre para la temporada 2027, el delantero utilizó sus redes sociales para dedicarle unas palabras de despedida a la academia cruceña, club en el que cumplió su tercer ciclo.",
-      "url": "https://eldeber.com.bo/deportes/gracias-blooming-querido-menacho-cerro-tercer-ciclo-academia_1798739609",
-      "published": "Thu, 31 Dec 2026 17:53:29 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Paniagua sigue sin resolver con Wydad y peligra  su presencia el Sudamericano",
-      "summary": "El delantero boliviano permanece en Tarija y no puede incorporarse a la selección nacional por la negativa del club marroquí. Su representante, Silvio Fontana, explicó en DIEZ que el conflicto es económico y que todavía no hay una solución.",
-      "url": "https://eldeber.com.bo/deportes/paniagua-sigue-resolver-wydad-peligra-presencia-sudamericano_1798739410",
-      "published": "Thu, 31 Dec 2026 17:50:10 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Jamir Berdecio cruza la vereda y se convierte en nuevo jugador de Blooming",
-      "summary": "El volante de 24 años estampó su firma este jueves y dejó Oriente Petrolero para incorporarse a la academia celeste. Llega con experiencia internacional, recorrido en la selección boliviana y el visto bueno del entrenador Cristian Díaz.",
-      "url": "https://eldeber.com.bo/deportes/jamir-berdecio-cruza-vereda-convierte-nuevo-jugador-blooming_1798738868",
-      "published": "Thu, 31 Dec 2026 17:41:08 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Aprehenden a Iván Arias por presuntas irregularidades en la construcción de un puente en La Paz",
-      "summary": "El exalcalde de La Paz fue trasladado a celdas de la Felcc tras acudir a declarar por presuntas irregularidades en la construcción del puente Víctor Paz Estenssoro",
-      "url": "https://eldeber.com.bo/la-paz/aprehenden-ivan-arias-presuntas-irregularidades-puente-paz_1798738786",
-      "published": "Thu, 31 Dec 2026 17:39:46 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Gobierno realiza su último gabinete ministerial y aprueba seis decretos",
-      "summary": "El Ejecutivo aseguró que la garrafa no subirá de precio durante los próximos meses. Las normas fueron aprobadas en el último gabinete ministerial de 2026, que también evaluó los avances y desafíos de la gestión",
-      "url": "https://eldeber.com.bo/pais/gobierno-realiza-ultimo-gabinete-ministerial-aprueba-seis-decretos_1798737955",
-      "published": "Thu, 31 Dec 2026 17:25:55 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Egresados de la Academia Diplomática piden reglas claras para acceder al Servicio Exterior",
-      "summary": "La directiva, presidida por Patricia Sanjinés Álvarez, informó que ya tuvo una reunión preparatoria con funcionarios de la Cancillería. Gestiona una audiencia con el canciller Héctor Huanca para proponer cambios en las normas que rigen la carrera diplomática",
-      "url": "https://eldeber.com.bo/pais/egresados-academia-diplomatica-piden-reglas-claras-acceder-servicio-exterior_1798737916",
-      "published": "Thu, 31 Dec 2026 17:25:16 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Un derrumbe corta el paso entre La Paz y Caranavi; piden maquinaria urgente a la ABC",
-      "summary": "El deslizamiento cayó sobre el puente Armas, en el kilómetro 75. El paso está completamente imposibilitado y ni siquiera se puede cruzar a pie por el riesgo de nuevos desprendimientos.",
-      "url": "https://eldeber.com.bo/pais/derrumbe-corta-paso-paz-caranavi-piden-maquinaria-urgente-abc_1798736750",
-      "published": "Thu, 31 Dec 2026 17:05:50 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Tipuani no logra contener los turbiones: el agua ingresa a La Rinconada y la emergencia no cede",
-      "summary": "Los pobladores trabajaron durante toda la noche para reforzar los defensivos, mientras más de 400 familias ya fueron afectadas por las inundaciones.",
-      "url": "https://eldeber.com.bo/pais/tipuani-no-logra-contener-turbiones-agua-ingresa-rinconada-emergencia-no-cede_1798736257",
-      "published": "Thu, 31 Dec 2026 16:57:37 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Seis canes reforzarán los controles de ingreso a Palmasola",
-      "summary": "Palmasola es la cárcel más poblada de Bolivia y enfrenta un grave problema de hacinamiento. De los casi 10.000 internos del penal, cerca de 5.000 viven en el PC-4, el sector de régimen abierto.",
-      "url": "https://eldeber.com.bo/santa-cruz/seis-canes-reforzaran-controles-ingreso-palmasola_1798736029",
-      "published": "Thu, 31 Dec 2026 16:53:49 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "\"Falta volcar la mirada a las regiones\": Santa Cruz cierra el año sin el 50/50 y exige cambios para 2027",
-      "summary": "La vicegobernadora de Santa Cruz señaló que las regiones esperaban avances en la redistribución de recursos y anunció que insistirán en el pacto fiscal durante 2027.",
-      "url": "https://eldeber.com.bo/santa-cruz/falta-volcar-mirada-regiones-santa-cruz-cierra-ano-50-50-exige-cambios-2027_1798735967",
-      "published": "Thu, 31 Dec 2026 16:52:47 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "El caso del policía herido no atendido abre paso a una reestructuración de los hospitales públicos",
-      "summary": "El Gobierno de Santa Cruz presentó una denuncia contra dos exfuncionarios del San Juan de Dios y anunció que el hecho será un punto de inflexión para una reestructuración del sistema hospitalario.",
-      "url": "https://eldeber.com.bo/santa-cruz/caso-policia-herido-no-atendido-abre-paso-reestructuracion-hospitales-publicos_1798734456",
-      "published": "Thu, 31 Dec 2026 16:27:36 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "La historia de 1.500 millones de personas: cómo es el museo más grande del mundo que inaugura India",
-      "summary": "Cuando Kulapat Yantrasast tenía 7 años, una noche se quedó dormido en su habitación y a la mañana siguiente se despertó afuera",
-      "url": "https://eldeber.com.bo/bbc/historia-1-500-millones-personas-museo-grande-mundo-inaugura-india_1798733896",
-      "published": "Thu, 31 Dec 2026 16:18:16 GMT"
+      "title": "Always Ready blinda su arco con la continuidad de Baroja",
+      "summary": "El arquero venezolano continuará defendiendo el arco del campeón boliviano. Tras una destacada temporada 2026, en la que conquistó el bicampeonato y la Copa Bolivia, seguirá siendo una de las principales figuras del equipo alteño.",
+      "url": "https://eldeber.com.bo/deportes/always-ready-blinda-arco-continuidad-baroja_1798739717",
+      "published": "Thu, 31 Dec 2026 17:55:17 GMT"
     },
     {
       "category": "Mundo",
@@ -320,22 +328,6 @@
       "summary": "En 2027 se inaugurará la primera fase del ambicioso museo \"civilizacional\" de India. El arquitecto revela cómo narrará los 5.000 años de historia del país.",
       "url": "https://www.bbc.com/mundo/articles/c6d914vv78dyo?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 31 Dec 2026 16:18:13 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Aramayo admite que la reforma judicial requiere un acuerdo nacional y apunta a desmontar redes de corrupción",
-      "summary": "El ministro de la Presidencia manifestó que la justicia arrastra décadas de problemas institucionales y anunció que el Gobierno buscará coordinar con los órganos del Estado una transformación del sistema. La propuesta será presentada el 4 de enero, durante la inauguración del año judicial.",
-      "url": "https://eldeber.com.bo/pais/aramayo-admite-reforma-judicial-requiere-acuerdo-nacional-apunta-desmontar-redes-corrupcion_1798730910",
-      "published": "Thu, 31 Dec 2026 15:28:30 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Ministro Aramayo afirma que Rodrigo Paz “llegó para quedarse” y niega disputas dentro del gabinete",
-      "summary": "El Ministro de la Presidencia aseguró que existe una buena relación entre los integrantes del Ejecutivo y rechaza tener injerencia en la Cancillería. Destacó el liderazgo del mandatario y su presencia permanente en las actividades de Gobierno.",
-      "url": "https://eldeber.com.bo/pais/ministro-aramayo-afirma-rodrigo-paz-llego-quedarse-niega-disputas-dentro-gabinete_1798729948",
-      "published": "Thu, 31 Dec 2026 15:12:28 GMT"
     },
     {
       "category": "Mundo",
@@ -370,6 +362,14 @@
       "published": "Thu, 31 Dec 2026 10:26:28 GMT"
     },
     {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Por qué Corea del Sur pasó de ser un país \"exportador de bebés\" a cerrar el año sin autorizar ninguna adopción internacional",
+      "summary": "Corea del Sur, que en su día fue conocida como el mayor \"exportador de bebés\" del mundo, está a punto de terminar el año sin haber autorizado una sola adopción internacional, según informó a la BBC el Ministerio de Salud del país asiático",
+      "url": "https://eldeber.com.bo/bbc/corea-sur-paso-ser-pais-exportador-bebes-cerrar-ano-autorizar-ninguna-adopcion-internacional_1798693086",
+      "published": "Thu, 31 Dec 2026 04:58:06 GMT"
+    },
+    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "Por qué Corea del Sur pasó de ser un país \"exportador de bebés\" a cerrar el año sin autorizar ninguna adopción internacional",
@@ -384,14 +384,6 @@
       "summary": "Además del futbolista, en el accidente también murieron su hijo, Miguel, de 11 meses; su madre, Vilma Maria Silva, y la niñera del bebé, Kátia Regina Nunes.",
       "url": "https://www.bbc.com/mundo/articles/cv0ll0w960wno?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 31 Dec 2026 00:12:17 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "Los consejos de expertos para mantenerte en forma en las fiestas (incluso si cortas la dieta y el ejercicio)",
-      "summary": "El azúcar y las grasas toman el protagonismo, mientras que la fibra queda relegada a un segundo plano: dietistas y entrenadores personales explican qué suponen para nuestro organismo estas semanas de excesos.",
-      "url": "https://www.bbc.com/mundo/articles/cmx22x17z2g4o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 24 Dec 2026 09:59:46 GMT"
     },
     {
       "category": "Mundo",
@@ -428,18 +420,26 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "Cómo responden América Latina y el mundo al ataque de EE.UU. contra  Cuba",
-      "summary": "La mayoría de los líderes de la región cuestionaron el accionar estadounidense, pero también hubo críticas contra el gobierno cubano.",
-      "url": "https://www.bbc.com/mundo/articles/c32ll0y2rqg9o?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 28 Dec 2026 13:52:53 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
       "title": "La verdadera historia de Nicolas Flamel y la piedra filosofal, una de las mayores leyendas de la química",
       "summary": "El mito de Nicolás y Pernelle Flamel, parisinos medievales que supuestamente fabricaron oro con una «piedra filosofal», desató una obsesión que duró siglos.",
       "url": "https://www.bbc.com/mundo/articles/c39wzq97grnjo?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 25 Dec 2026 12:31:34 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "\"El 2027 será un año donde empezaremos a crecer\" afirma el presidente Paz",
+      "summary": "Asimismo, el primer mandatario reconoció que \"tendremos retos varios, seguir ordenando, dando la estabilidad económica y la reactivación de la economía\"",
+      "url": "https://eldeber.com.bo/pais/2027-sera-ano-donde-empezaremos-crecer-afirma-presidente-paz_1798765699",
+      "published": "Fri, 01 Jan 2027 01:08:19 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Banco Central apuesta por la estabilidad cambiaria y la recuperación económica en Bolivia",
+      "summary": "El Banco Central respondió al artículo de BBC Mundo que situó a la moneda boliviana como la más depreciada del mundo en 2026. Sostiene que el cálculo parte del tipo de cambio oficial de Bs 6,96 y no considera la caída de valor que ya se había producido en el mercado paralelo",
+      "url": "https://eldeber.com.bo/economia/banco-central-apuesta-estabilidad-cambiaria-recuperacion-economica-bolivia_1798763185",
+      "published": "Fri, 01 Jan 2027 00:26:25 GMT"
     }
   ]
 }
