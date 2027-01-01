@@ -1,14 +1,6 @@
 {
-  "updated": "2027-01-01T09:35:48.513155+00:00",
+  "updated": "2027-01-01T18:03:23.160557+00:00",
   "items": [
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "Cómo América Latina vuelve a dividirse por EE.UU. y Cuba",
-      "summary": "El ataque de Estados Unidos a Cuba en la madrugada del pasado lunes volvió a poner de relieve una vieja división política en América Latina sobre la enemistad entre esos dos países.",
-      "url": "https://www.bbc.com/mundo/articles/crz99nlxkzp5o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 30 Dec 2026 23:53:47 GMT"
-    },
     {
       "category": "Mundo",
       "source": "BBC Mundo",
@@ -24,14 +16,6 @@
       "summary": "La empresa Kering señaló en los medios de comunicación que los comentarios de De Meo \"no reflejan el fondo ni el espíritu del debate\".",
       "url": "https://www.bbc.com/mundo/articles/cw244q57l40vo?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 30 Dec 2026 20:11:28 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "6 teorías sobre \"Puedes verlo todo\", el documental sobre Elizabeth Holmes que se convirtió en el fenómeno cinematográfico de 2026",
-      "summary": "El documental de Nathan Fielder y Lance Oppenheim sobre la estafadora convicta Elizabeth Holmes ha sido la película de la que más se ha hablado este año. Aquí tienes (casi) todo lo que necesitas saber al respecto.",
-      "url": "https://www.bbc.com/mundo/articles/cm9335e50djvo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 30 Dec 2026 11:23:58 GMT"
     },
     {
       "category": "Mundo",
@@ -60,14 +44,6 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "El niño de 11 años elegido como líder budista de Mongolia que provoca la ira de China",
-      "summary": "En 2023, el Dalái Lama reconoció públicamente al niño como el último miembro del linaje Bogd.",
-      "url": "https://www.bbc.com/mundo/articles/ckzddnqy22yeo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 29 Dec 2026 21:44:30 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
       "title": "Los momentos más tensos de la turbulenta relación entre EE.UU. y Cuba",
       "summary": "El bombardeo del 28 de diciembre es el último episodio de una turbulenta relación marcada por la tensión desde hace más de un siglo.",
       "url": "https://www.bbc.com/mundo/articles/cm3vvwz6v4wpo?at_medium=RSS&at_campaign=rss",
@@ -92,34 +68,10 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "Análisis BBC: Trump optó por un ataque limitado contra Cuba, pero lo que viene ahora es incierto",
-      "summary": "Los bombardeos del lunes por parte de EE.UU. abren una campaña de presión por una Cuba “libre” que, según analistas, puede derivar en un conflicto largo y sin salida clara.",
-      "url": "https://www.bbc.com/mundo/articles/c51kkmkwz4xeo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 29 Dec 2026 11:57:50 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Despliegan efectivos policiales en la provincia Ichilo, por las fiestas de fin de año",
-      "summary": "El operativo, encabezado por el comandante policial de Ichilo, coronel Juan José Bustillos, cuenta con el apoyo de la Defensoría y Seguridad Ciudadana de Yapacaní",
-      "url": "https://eldeber.com.bo/santa-cruz/despliegan-efectivos-policiales-provincia-ichilo-fiestas-fin-ano_1798761342",
-      "published": "Thu, 31 Dec 2026 23:55:42 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Qué esperar de EE.UU. en 2027: inicia la carrera presidencial, más poder demócrata y Cuba",
-      "summary": "El primer hito en el principio del fin de la segunda presidencia de Donald Trump será este mismo 3 de enero, cuando tomen posesión todos los miembros de la Cámara de Representantes y 35 senadores, para asumir la mayoría demócrata surgida de las más recientes elecciones de medio término, que supusieron un varapalo en el ecuador del mandato del gobernante republicano",
-      "url": "https://eldeber.com.bo/mundo/esperar-ee-uu-2027-inicia-carrera-presidencial-poder-democrata-cuba_1798760927",
-      "published": "Thu, 31 Dec 2026 23:48:47 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Noboa decreta el toque de queda nocturno anunciado para siete días de enero en Ecuador",
-      "summary": "Noboa incluyó la medida en la reforma de un decreto con el que el pasado 14 de diciembre declaró un estado de excepción en siete provincias de la costa, seis de las cuales estarán desde el lunes bajo la restricción de movilidad",
-      "url": "https://eldeber.com.bo/mundo/noboa-decreta-toque-queda-nocturno-anunciado-siete-dias-enero-ecuador_1798760741",
-      "published": "Thu, 31 Dec 2026 23:45:41 GMT"
+      "title": "En gráficos: cómo vapear afecta tu corazón, tus pulmones y tu cerebro",
+      "summary": "Es posible que el vapeo haya superado en popularidad al tabaquismo, pero como solo se ha utilizado ampliamente en los últimos 10 a 15 años, las investigaciones aún se están poniendo al día.",
+      "url": "https://www.bbc.com/mundo/resources/idt-b3e3a5d1-2aaf-407b-b460-e2619dcdc2f6?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 22 Dec 2026 00:00:00 GMT"
     },
     {
       "category": "Mundo",
@@ -132,130 +84,42 @@
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Fuegos artificiales, luces y rituales: así dieron ya la bienvenida al 2027 varios países",
-      "summary": "Las celebraciones en los distintos países estuvieron marcadas por fuegos artificiales, luces, música y rituales tradicionales.",
-      "url": "https://eldeber.com.bo/mundo/fuegos-artificiales-luces-rituales-asi-dieron-bienvenida-2027-varios-paises_1798759439",
-      "published": "Thu, 31 Dec 2026 23:23:59 GMT"
+      "title": "Nathalia Vaquero vuela alto  en el calendario EL DEBER",
+      "summary": "La protagonista del calendario 2027 cuenta cómo se animó a mostrar su faceta más atrevida y recuerda el paseo en avioneta que cerró la jornada",
+      "url": "https://eldeber.com.bo/sociales/nathalia-vaquero-vuela-alto-calendario-deber_1798756232",
+      "published": "Thu, 31 Dec 2026 22:30:32 GMT"
     },
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "EEUU anuncia nuevas inversiones y más cooperación en seguridad para Bolivia en 2027",
-      "summary": "La encargada de Negocios de la Embajada estadounidense, Amanda Porter, anticipó donaciones de equipamiento, capacitación para las fuerzas de seguridad y apoyo ante desastres naturales. También anunció más oportunidades de formación en inglés y proyectos para preservar el patrimonio cultural",
-      "url": "https://eldeber.com.bo/pais/eeuu-anuncia-nuevas-inversiones-cooperacion-seguridad-bolivia-2027_1798758757",
-      "published": "Thu, 31 Dec 2026 23:12:37 GMT"
+      "title": "En La Habana se habla en clave del ataque de EEUU por miedo al régimen",
+      "summary": "Tras el bombardeo, la periodista cubana Yoani Sánchez relató cómo sus vecinos salían a buscar comida y volvían de inmediato a sus casas. Denunció que la policía política vigiló su edificio. Cuando pudo salir, la palabra que más escuchó fue “cambio”",
+      "url": "https://eldeber.com.bo/mundo/habana-habla-clave-ataque-eeuu-miedo-regimen_1798755808",
+      "published": "Thu, 31 Dec 2026 22:23:28 GMT"
     },
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Presidente Rodrigo Paz recibirá el 2027 en Tarija",
-      "summary": "\"Tengo entendido que va pasar el Año nuevo en Tarija como todos los años, su familia está en Tarija\", confirmó el ministro de Obras Públicas, Mauricio Zamora",
-      "url": "https://eldeber.com.bo/pais/presidente-rodrigo-paz-recibira-2027-tarija_1798758437",
-      "published": "Thu, 31 Dec 2026 23:07:17 GMT"
+      "title": "Enólogo de Lionel Messi quiere contribuir a la vitivinicultura de Tarija",
+      "summary": "Silvio Alberto es el creador del vino que es marca del astro del fútbol mundial. Estuvo catalogado entre los 100 mejores enólogos del mundo en 2025 y ahora pretende impulsar la carrera con una universidad del sur de nuestro país",
+      "url": "https://eldeber.com.bo/pais/enologo-lionel-messi-quiere-contribuir-vitivinicultura-tarija_1798755291",
+      "published": "Thu, 31 Dec 2026 22:14:51 GMT"
     },
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Oriente se desarma: Lovera, Vaca y Berdecio ya tienen nuevos destinos",
-      "summary": "Los tres futbolistas fueron piezas importantes del conjunto refinero durante 2026. Mientras tanto, la dirigencia sigue sin oficializar refuerzos ni confirmar a su nuevo entrenador.",
-      "url": "https://eldeber.com.bo/deportes/oriente-desarma-lovera-vaca-berdecio-tienen-nuevos-destinos_1798758110",
-      "published": "Thu, 31 Dec 2026 23:01:50 GMT"
+      "title": "Entidades financieras apalancan la agropecuaria en la región chiquitana",
+      "summary": "Los bancos, las cooperativas de ahorro y crédito, y los fondos de desarrollo, atienden las vocaciones productivas de trabajadores y propietarios de campos ubicados en la provincia Velasco, la subregión ganadera  de la Chiquitania Norte",
+      "url": "https://eldeber.com.bo/economia/entidades-financieras-apalancan-agropecuaria-region-chiquitana_1798754936",
+      "published": "Thu, 31 Dec 2026 22:08:56 GMT"
     },
     {
       "category": "Bolivia",
       "source": "EL DEBER",
-      "title": "Con honores y ascenso póstumo, dan el último adiós al suboficial Mayberg Mora",
-      "summary": "El policía, que murió durante un operativo en el Plan Tres Mil, recibió el ascenso al grado de suboficial primero. Sus restos fueron sepultados entre salvas de honor y con la presencia del ministro de Gobierno y altos mandos policiales",
-      "url": "https://eldeber.com.bo/santa-cruz/honores-ascenso-postumo-dan-ultimo-adios-suboficial-mayberg-mora_1798755890",
-      "published": "Thu, 31 Dec 2026 22:24:50 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "JP Velasco en su mensaje de fin de año: “Sueño con que desde Santa Cruz nazca una nueva forma de hacer política”",
-      "summary": "El gobernador cruceño hizo un balance positivo de su gestión, en medio de días buenos pero también difíciles. Aseguró que aún queda mucho por hacer por Santa Cruz y pidió a sus críticos dejar atrás las diferencias",
-      "url": "https://eldeber.com.bo/santa-cruz/jp-velasco-mensaje-fin-ano-sueno-santa-cruz-nazca-nueva-forma-hacer-politica_1798755317",
-      "published": "Thu, 31 Dec 2026 22:15:17 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Blooming oficializa a Gastón Rodríguez y renueva con Gustavo Almada",
-      "summary": "La Academia cruceña comienza a definir su portería para 2027 con la incorporación del arquero uruguayo, procedente de Montevideo City Torque. Por su parte, Gustavo Almada renovó su contrato con la institución.",
-      "url": "https://eldeber.com.bo/deportes/blooming-oficializa-gaston-rodriguez-renueva-gustavo-almada_1798754754",
-      "published": "Thu, 31 Dec 2026 22:05:56 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Trump dice que EE.UU. está trabajando para sacar a los estadounidenses de Cuba",
-      "summary": "\"Estamos trabajando para sacarlos\", dijo el mandatario -en una entrevista telefónica con la cadena NBC News- sin revelar más detalles.",
-      "url": "https://eldeber.com.bo/mundo/trump-dice-ee-uu-esta-trabajando-sacar-estadounidenses-cuba_1798753875",
-      "published": "Thu, 31 Dec 2026 21:51:15 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "De cara al nuevo año",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/cara-nuevo-ano_1798753418",
-      "published": "Thu, 31 Dec 2026 21:43:38 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Cara a cara",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/cara-cara_1798753314",
-      "published": "Thu, 31 Dec 2026 21:41:54 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "La ilegalidad de funciones de la primera dama",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/ilegalidad-funciones-primera-dama_1798753121",
-      "published": "Thu, 31 Dec 2026 21:38:41 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "¿Precio de mercado o precio de bloqueo?",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/precio-mercado-precio-bloqueo_1798752943",
-      "published": "Thu, 31 Dec 2026 21:35:43 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Garantizan atención de emergencia y ambulancias durante el feriado en hospitales",
-      "summary": "La alcaldía informó que los servicios de emergencia estarán disponibles para atender cualquier eventualidad que requiera asistencia médica, así como las ambulancias que estarán desplegadas según un cronograma de turno.",
-      "url": "https://eldeber.com.bo/santa-cruz/garantizan-atencion-emergencia-ambulancias-feriado-hospitales_1798752775",
-      "published": "Thu, 31 Dec 2026 21:32:55 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Para que Cuba pueda progresar: ¿guerra o diplomacia?",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/cuba-pueda-progresar-guerra-diplomacia_1798752773",
-      "published": "Thu, 31 Dec 2026 21:32:53 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Blooming pierde a su capitán: Moisés Villarroel anuncia su salida",
-      "summary": "El futbolista de 28 años publicó un emotivo mensaje en sus redes sociales para despedirse de la Academia cruceña. Repasá los números que dejó durante su paso por Blooming.",
-      "url": "https://eldeber.com.bo/deportes/blooming-pierde-capitan-moises-villarroel-anuncia-salida_1798752717",
-      "published": "Thu, 31 Dec 2026 21:31:57 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Los falsos izquierdistas defendiendo la soberanía de Cuba",
-      "summary": "",
-      "url": "https://eldeber.com.bo/opinion/falsos-izquierdistas-defendiendo-soberania-cuba_1798752510",
-      "published": "Thu, 31 Dec 2026 21:28:30 GMT"
+      "title": "Por qué Trump prohibió la venta de autos chinos en EE.UU. hasta 2042",
+      "summary": "El presidente Donald Trump ha promulgado una de las leyes más importantes para la industria automotriz en décadas, que prohíbe la venta de automóviles chinos en Estados Unidos hasta 2042",
+      "url": "https://eldeber.com.bo/bbc/trump-prohibio-venta-autos-chinos-ee-uu-2042_1798754368",
+      "published": "Thu, 31 Dec 2026 21:59:28 GMT"
     },
     {
       "category": "Mundo",
@@ -264,30 +128,6 @@
       "summary": "La nueva ley cierra hasta 2042 el mercado estadounidense a los fabricantes chinos de automóviles, cuya expansión mundial preocupa cada vez más a sus competidores occidentales.",
       "url": "https://www.bbc.com/mundo/articles/c6wyyql0yl4ro?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 31 Dec 2026 21:27:31 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Santa Cruz: ¿Cuál es la situación de las carreteras hacia Cordillera y los Valles cruceños?",
-      "summary": "En el tramo La Siberia – Comarapa – Mataral – Vallegrande rige transitabilidad con precaución tras derrumbes de pequeña a mediana magnitud y acumulación de palizada en el cauce del puente Comarapa",
-      "url": "https://eldeber.com.bo/santa-cruz/santa-cruz-cual-situacion-carreteras-cordillera-valles-crucenos_1798752333",
-      "published": "Thu, 31 Dec 2026 21:25:33 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Gobierno responde a Romer Saucedo y niega vínculos del ministro Oviedo con Capobianco",
-      "summary": "El Gobierno calificó de falsas las acusaciones del expresidente del TSJ contra el ministro Oviedo y lo instó a presentarse ante la justicia. Saucedo, declarado en el exilio, difundió sus señalamientos horas antes desde sus redes sociales",
-      "url": "https://eldeber.com.bo/la-paz/gobierno-responde-romer-saucedo-niega-vinculos-ministro-oviedo-capobianco_1798751219",
-      "published": "Thu, 31 Dec 2026 21:06:59 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Ataque armado contra una vagoneta Noah deja dos muertos en Entre Ríos",
-      "summary": "Las víctimas viajaban en los asientos delanteros del vehículo, que terminó impactando contra una vivienda tras recibir varios disparos. La Policía llegó al lugar para realizar el levantamiento de los cuerpos",
-      "url": "https://eldeber.com.bo/cochabamba/ataque-armado-vagoneta-noah-deja-dos-muertos-rios_1798751087",
-      "published": "Thu, 31 Dec 2026 21:04:47 GMT"
     },
     {
       "category": "Mundo",
@@ -304,14 +144,6 @@
       "summary": "En 2027 se inaugurará la primera fase del ambicioso museo \"civilizacional\" de India. El arquitecto revela cómo narrará los 5.000 años de historia del país.",
       "url": "https://www.bbc.com/mundo/articles/c6d914vv78dyo?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 31 Dec 2026 16:18:13 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "De un increíble eclipse solar a un robot atleta que se desploma: 15 de las imágenes más impactantes de 2026",
-      "summary": "Te ofrecemos una guía de un historiador del arte sobre algunas de las fotografías más llamativas del año y cómo evocan obras maestras del pasado.",
-      "url": "https://www.bbc.com/mundo/articles/cm700zjyz64wo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 31 Dec 2026 14:38:28 GMT"
     },
     {
       "category": "Mundo",
@@ -338,14 +170,6 @@
       "published": "Thu, 31 Dec 2026 10:26:28 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Por qué Corea del Sur pasó de ser un país \"exportador de bebés\" a cerrar el año sin autorizar ninguna adopción internacional",
-      "summary": "Corea del Sur, que en su día fue conocida como el mayor \"exportador de bebés\" del mundo, está a punto de terminar el año sin haber autorizado una sola adopción internacional, según informó a la BBC el Ministerio de Salud del país asiático",
-      "url": "https://eldeber.com.bo/bbc/corea-sur-paso-ser-pais-exportador-bebes-cerrar-ano-autorizar-ninguna-adopcion-internacional_1798693086",
-      "published": "Thu, 31 Dec 2026 04:58:06 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "Por qué Corea del Sur pasó de ser un país \"exportador de bebés\" a cerrar el año sin autorizar ninguna adopción internacional",
@@ -356,10 +180,10 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "Muere a los 25 años Diógenes, arquero del Santos de Brasil, en un accidente de lancha junto a su madre y su hijo de 11 meses",
-      "summary": "Además del futbolista, en el accidente también murieron su hijo, Miguel, de 11 meses; su madre, Vilma Maria Silva, y la niñera del bebé, Kátia Regina Nunes.",
-      "url": "https://www.bbc.com/mundo/articles/cv0ll0w960wno?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 31 Dec 2026 00:12:17 GMT"
+      "title": "Los consejos de expertos para mantenerte en forma en las fiestas (incluso si cortas la dieta y el ejercicio)",
+      "summary": "El azúcar y las grasas toman el protagonismo, mientras que la fibra queda relegada a un segundo plano: dietistas y entrenadores personales explican qué suponen para nuestro organismo estas semanas de excesos.",
+      "url": "https://www.bbc.com/mundo/articles/cmx22x17z2g4o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 24 Dec 2026 09:59:46 GMT"
     },
     {
       "category": "Mundo",
@@ -368,14 +192,6 @@
       "summary": "El hoatzin nace con garras en las alas, trepa a los árboles, nada antes de poder volar y digiere la comida como una vaca. Su evolución sigue siendo un enigma para los científicos.",
       "url": "https://www.bbc.com/mundo/articles/cv988dnlr1ywo?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 26 Dec 2026 17:01:53 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "6 factores que explican el sorpresivo y espectacular colapso de la Unión Soviética hace 35 años (y su impacto hasta nuestros días)",
-      "summary": "La Unión de Repúblicas Socialistas Soviéticas (URSS) era un enorme y poderoso Estado integrado por 15 repúblicas, que llegó a tener una enorme influencia política, económica y tecnológica. ¿Cómo se explica su disolución tan rápida e inesperada, que se oficializó en la Navidad de 1991?",
-      "url": "https://www.bbc.com/mundo/articles/c65y178j7zx5o?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 26 Dec 2026 04:59:27 GMT"
     },
     {
       "category": "Mundo",
@@ -394,12 +210,204 @@
       "published": "Fri, 25 Dec 2026 12:31:34 GMT"
     },
     {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Ataque informático obliga a bloquear tarjetas de crédito en Argentina",
+      "summary": "Prisma, que procesa en Argentina las operaciones de las tarjetas Visa, Mastercard y American Express, notificó a los bancos del incidente",
+      "url": "https://eldeber.com.bo/mundo/ataque-informatico-obliga-bloquear-tarjetas-credito-argentina_1798823548",
+      "published": "Fri, 01 Jan 2027 17:12:28 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Ministerio Público requiere dar con el paradero de la exfiscal Delmy Guzmán vinculada al caso maletas",
+      "summary": "Es buscada tras la caída del ex fiscal general Roger Mariaca",
+      "url": "https://eldeber.com.bo/santa-cruz/ministerio-publico-requiere-dar-paradero-exfiscal-delmy-guzman-vinculada-caso-maletas_1798823297",
+      "published": "Fri, 01 Jan 2027 17:08:17 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "7 momentos clave de la turbulenta relación entre EE.UU. y Cuba",
+      "summary": "En 1898 estadounidenses y cubanos lucharon juntos para liberar a la isla de España, pero el siglo que siguió los encontró más veces enfrentados que aliados.",
+      "url": "https://www.bbc.com/mundo/watch/crz663184w99o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 16:20:48 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Millones de personas en alerta máxima por fuertes lluvias e inundaciones en California",
+      "summary": "Una masa de aire cargada de humedad procedente del Pacífico, conocida como río atmosférico, descargará con su máxima intensidad hoy viernes en el sur del territorio",
+      "url": "https://eldeber.com.bo/mundo/millones-personas-alerta-maxima-fuertes-lluvias-inundaciones-california_1798820270",
+      "published": "Fri, 01 Jan 2027 16:17:50 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Pedido de Evo por reunión: Gobierno dice que no dialoga con prófugos de la justicia",
+      "summary": "Evo Morales propuso trasladar la reunión con las Seis Federaciones del Trópico a Lauca Ñ. El Gobierno rechazó la invitación y planteó dialogar solo con dirigencias legítimas y legales",
+      "url": "https://eldeber.com.bo/pais/pedido-evo-reunion-gobierno-dice-no-dialoga-profugos-justicia_1798818709",
+      "published": "Fri, 01 Jan 2027 15:51:49 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Alud provoca 13 muertos en la Cachemira india en pleno rescate por otro con 65 fallecidos",
+      "summary": "El último desprendimiento afectó a Abdulahan, una localidad de unos 500 habitantes situada junto a la Línea de Control, la frontera de facto con Pakistán, donde los equipos de emergencia recuperaron 13 cuerpos y buscan a un desaparecido, indicó en su parte la Policía de Jammu y Cachemira",
+      "url": "https://eldeber.com.bo/mundo/alud-provoca-13-muertos-cachemira-india-pleno-rescate-otro-65-fallecidos_1798818250",
+      "published": "Fri, 01 Jan 2027 15:44:10 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Perú cierra el 2026 con una inflación de 7,10 %, la más alta desde 2022",
+      "summary": "De acuerdo a los datos difundidos este viernes por el Instituto Nacional de Estadística e Informática (INEI), la inflación en la capital Lima, donde vive un tercio de la población del país, fue todavía más alta al registrar 7,46 %, si bien hay ciudades con mayor incremento como Puerto Maldonado (11,46 %), Huancavelica (9,74%) y Cerro de pasco (9,61 %), entre otras",
+      "url": "https://eldeber.com.bo/mundo/peru-cierra-2026-inflacion-7-10-alta-2022_1798817922",
+      "published": "Fri, 01 Jan 2027 15:38:42 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Asciende a 114 el número de fallecidos por el fenómeno de El Niño en Ecuador",
+      "summary": "De acuerdo con la institución, dos personas continúan desaparecidas en la provincia costera de Manabí, mientras otras 93 han resultado heridas en diferentes eventos ocurridos en varias provincias",
+      "url": "https://eldeber.com.bo/mundo/asciende-114-numero-fallecidos-fenomeno-nino-ecuador_1798817437",
+      "published": "Fri, 01 Jan 2027 15:30:37 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "\"Una escena oscura y violenta\": el cuadro de 1927 que presagió la caída de Alemania y el surgimiento del nazismo",
+      "summary": "Una nueva exposición del pintor alemán Max Beckman incluye una obra perturbadora que plasma una escena caótica en un cabaret. ¿Qué auguraba?",
+      "url": "https://www.bbc.com/mundo/articles/c8e2dz1w30wo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 15:29:01 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Muertos y heridos de gravedad: vehículo de grupo musical cae a un barranco en La Paz",
+      "summary": "El fin de año moviliza a grupos musicales por distintas regiones del país para animar fiestas y celebraciones. En ese contexto, la agrupación Sabor Cumbiero se trasladaba a Consata cuando ocurrió el accidente",
+      "url": "https://eldeber.com.bo/pais/muertos-heridos-gravedad-vehiculo-grupo-musical-cae-barranco-paz_1798817305",
+      "published": "Fri, 01 Jan 2027 15:28:25 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Bajo Llojeta: una vivienda se desploma tras la lluvia y vecinos temen más derrumbes",
+      "summary": "La canalización se desbordó pocos minutos después de recibir 2027 y una vivienda deshabitada se desplomó. El concejal Fernando Ruiz Saldias cuestiona que la Alcaldía haya descartado riesgos un día antes y exige una intervención integral para evitar que otras casas colapsen",
+      "url": "https://eldeber.com.bo/pais/llojeta-vivienda-desploma-lluvia-vecinos-temen-derrumbes_1798816815",
+      "published": "Fri, 01 Jan 2027 15:20:15 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Este sábado arranca la agenda carnavalera en el centro cruceño",
+      "summary": "El recorrido comenzará en la calle Ingavi, continuará por la calle 24 de Septiembre y concluirá en la plaza del Estudiante, donde se realizará una verbena popular y la proclamación oficial de Ana Fabia I como soberana de los Tremendazos",
+      "url": "https://eldeber.com.bo/santa-cruz/este-sabado-arranca-agenda-carnavalera-centro-cruceno_1798815223",
+      "published": "Fri, 01 Jan 2027 14:53:43 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "La Maternidad inicia el 2027 con dos nuevos cruceños",
+      "summary": "Mientras la ciudad todavía dormía tras los festejos, en la maternidad se escuchaban los primeros llantos de 2027: dos nacimientos que marcaron el inicio de un nuevo año con nueva vida",
+      "url": "https://eldeber.com.bo/santa-cruz/maternidad-inicia-2027-dos-nuevos-crucenos_1798815080",
+      "published": "Fri, 01 Jan 2027 14:51:20 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "La Paz: reportan un deslizamiento en Bajo Llojeta, cerca de un albergue de animales",
+      "summary": "El hecho se registró en horas de la madrugada de este viernes, tras registrarse una lluvia en la noche del 31 de diciembre",
+      "url": "https://eldeber.com.bo/pais/paz-reportan-deslizamiento-llojeta-cerca-albergue-animales_1798813721",
+      "published": "Fri, 01 Jan 2027 14:28:41 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Patrulla policial choca a taxista y vecinos denuncian que hicieron escapar al conductor",
+      "summary": "El accidente ocurrió en las primeras horas de la mañana del 1 de enero, en la avenida Cumavi y séptimo anillo, y desató la indignación de vecinos, que acusan a los uniformados de actuar en estado de ebriedad",
+      "url": "https://eldeber.com.bo/santa-cruz/patrulla-policial-choca-taxista-vecinos-denuncian-hicieron-escapar-conductor_1798813680",
+      "published": "Fri, 01 Jan 2027 14:28:00 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Por qué los científicos están cambiando nuestra forma de medir el tiempo (y qué implicaciones tiene para la vida cotidiana)",
+      "summary": "Los expertos, en su mayoría físicos, acordaron poner fin al uso de los segundos intercalares debido a los desafíos que suponían para las infraestructuras digitales y al avance de relojes más precisos.",
+      "url": "https://www.bbc.com/mundo/articles/cv8e05nj2e57o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 14:16:33 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Con canes adiestrados inician controles este nuevo año en la cárcel de Palmasola",
+      "summary": "El gobernador del penal de Palmasola coronel Víctor Ponce confirmó que los controles fueron intensificados con la presencia de seis canes adiestrados en detección de metales, además de sustancias prohibidas y otros elementos",
+      "url": "https://eldeber.com.bo/santa-cruz/canes-adiestrados-inician-controles-este-nuevo-ano-carcel-palmasola_1798811548",
+      "published": "Fri, 01 Jan 2027 13:52:28 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Congelan el precio de la garrafa de GLP en Bs 22,5 hasta el 31 de diciembre del 2027",
+      "summary": "Asimismo, el ministro de la área explicó que \"se mantiene la subvención al GLP de Plantas (GLPP)\" y al GLP de Refinerías (GLPR), pero además habrá \"continuidad del mecanismo mediante NOCRES a favor de YPFB\", es decir, la emisión de Notas de Crédito Fiscal a favor de la estatal petrolera",
+      "url": "https://eldeber.com.bo/economia/congelan-precio-garrafa-glp-bs-22-5-31-diciembre-2027_1798807142",
+      "published": "Fri, 01 Jan 2027 12:39:02 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "\"No quiero bombas ni muertos, pero sí un cambio\": cómo cumplen los cubanos casi 70 años de revolución poco después del ataque de EE.UU. sobre La Habana",
+      "summary": "El corazón revolucionario de Cuba es la Plaza de la Revolución en La Habana. El conductor que me trae desde el aeropuerto evita pasarle por el lado, pese a que la avenida donde se encuentra me conecta con mi destino de forma directa.",
+      "url": "https://eldeber.com.bo/bbc/no-quiero-bombas-muertos-si-cambio-cumplen-cubanos-casi-70-anos-revolucion-poco-despues-ataque-ee-uu-habana_1798807049",
+      "published": "Fri, 01 Jan 2027 12:37:29 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "\"No quiero bombas ni muertos, pero sí un cambio\": cómo cumplen los cubanos casi 70 años de revolución días después del ataque de EE.UU. sobre La Habana",
+      "summary": "El 1 de enero los cubanos cumplen dos hitos. Entrarle a un nuevo año y vivir un año más del triunfo de la revolución, del que este enero se cumplen 68.",
+      "url": "https://www.bbc.com/mundo/articles/ck5yypej3jyqo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 12:31:12 GMT"
+    },
+    {
+      "category": "Deportes",
+      "source": "EL DEBER",
+      "title": "Cómo la arquitectura moldea a Oslo como capital mundial de la paz",
+      "summary": "Estoy sentado en un banco bastante inusual frente al Centro Nobel de la Paz, en Oslo, junto a mi amigo noruego Fredrik Kottmann, a la espera de que comience la procesión de antorchas que forma parte de las celebraciones del Premio Nobel de la Paz",
+      "url": "https://eldeber.com.bo/bbc/arquitectura-moldea-oslo-capital-mundial-paz_1798803499",
+      "published": "Fri, 01 Jan 2027 11:38:19 GMT"
+    },
+    {
+      "category": "Deportes",
+      "source": "BBC Mundo",
+      "title": "Cómo la arquitectura moldea a Oslo como capital mundial de la paz",
+      "summary": "Al cumplirse el 125º aniversario del Premio Nobel de la Paz, la capital noruega ofrece a los visitantes una lección sobre la confianza, el diálogo y la convivencia con el desacuerdo.",
+      "url": "https://www.bbc.com/mundo/articles/cm0rrzrkznyeo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 11:38:14 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "\"Saldremos adelante y venceremos todos los obstáculos\": las primeras declaraciones de Raúl Castro tras el ataque de EE.UU. a Cuba",
+      "summary": "El expresidente de Cuba Raúl Castro envió un mensaje a los habitantes de la isla en el que afirmó: \"Saldremos adelante y venceremos todos los obstáculos\"",
+      "url": "https://eldeber.com.bo/bbc/saldremos-adelante-venceremos-todos-obstaculos-primeras-declaraciones-raul-castro-ataque-ee-uu-cuba_1798794736",
+      "published": "Fri, 01 Jan 2027 09:12:16 GMT"
+    },
+    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "\"Saldremos adelante y venceremos todos los obstáculos\": las primeras declaraciones de Raúl Castro tras el ataque de EE.UU. a Cuba",
       "summary": "Castro no difundió directamente el comunicado, sino que lo hizo un presentador del informativo de la televisión estatal cubana.",
       "url": "https://www.bbc.com/mundo/articles/cmvggqxqqld4o?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 01 Jan 2027 09:12:11 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Las espectaculares celebraciones en el mundo para celebrar la llegada de 2027",
+      "summary": "Desde las espectaculares imágenes en la Ópera de Sídney, la Lotte World Tower de Seúl, el Big Ben y el London Eye, en Londres, hasta el Taipei 101 o el espectáculo en Times Square, en Nueva York.",
+      "url": "https://eldeber.com.bo/bbc/espectaculares-celebraciones-mundo-celebrar-llegada-2027_1798791838",
+      "published": "Fri, 01 Jan 2027 08:23:58 GMT"
     },
     {
       "category": "Mundo",
@@ -418,28 +426,20 @@
       "published": "Fri, 01 Jan 2027 07:31:32 GMT"
     },
     {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Los expertos que se rebelan ante el pesimismo y creen que la humanidad puede evitar el fin del mundo",
+      "summary": "Varios países, como Reino Unido, instaron a sus ciudadanos a almacenar alimentos y agua embotellada como medida de precaución ante posibles emergencias meteorológicas, cibernéticas o de otra índole",
+      "url": "https://eldeber.com.bo/bbc/expertos-rebelan-pesimismo-creen-humanidad-puede-evitar-fin-mundo_1798779502",
+      "published": "Fri, 01 Jan 2027 04:58:22 GMT"
+    },
+    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "Los expertos que se rebelan ante el pesimismo y creen que la humanidad puede evitar el fin del mundo",
       "summary": "En 2026 surgieron predicciones apocalípticas sobre el fin del mundo. ¿Cuáles son las amenazas reales y dónde es que los expertos encuentran la esperanza?",
       "url": "https://www.bbc.com/mundo/articles/cvx229xz670go?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 01 Jan 2027 04:58:15 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "\"El 2027 será un año donde empezaremos a crecer\" afirma el presidente Paz",
-      "summary": "Asimismo, el primer mandatario reconoció que \"tendremos retos varios, seguir ordenando, dando la estabilidad económica y la reactivación de la economía\"",
-      "url": "https://eldeber.com.bo/pais/2027-sera-ano-donde-empezaremos-crecer-afirma-presidente-paz_1798765699",
-      "published": "Fri, 01 Jan 2027 01:08:19 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Banco Central apuesta por la estabilidad cambiaria y la recuperación económica en Bolivia",
-      "summary": "El Banco Central respondió al artículo de BBC Mundo que situó a la moneda boliviana como la más depreciada del mundo en 2026. Sostiene que el cálculo parte del tipo de cambio oficial de Bs 6,96 y no considera la caída de valor que ya se había producido en el mercado paralelo",
-      "url": "https://eldeber.com.bo/economia/banco-central-apuesta-estabilidad-cambiaria-recuperacion-economica-bolivia_1798763185",
-      "published": "Fri, 01 Jan 2027 00:26:25 GMT"
     }
   ]
 }
