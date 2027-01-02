@@ -1,6 +1,22 @@
 {
-  "updated": "2027-01-01T23:59:55.378746+00:00",
+  "updated": "2027-01-02T05:55:11.120518+00:00",
   "items": [
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Cómo América Latina vuelve a dividirse por EE.UU. y Cuba",
+      "summary": "El ataque de Estados Unidos a Cuba en la madrugada del pasado lunes volvió a poner de relieve una vieja división política en América Latina sobre la enemistad entre esos dos países.",
+      "url": "https://www.bbc.com/mundo/articles/crz99nlxkzp5o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 30 Dec 2026 23:53:47 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "\"El agua llenaba las casas hasta el techo\": la destrucción que deja El Niño en la costa de Ecuador con decenas de muertos y miles de damnificados",
+      "summary": "La provincia ecuatoriana de Manabí ha sido una de las más afectadas por el fenómeno climatológico. En esta localidad, dos aluviones en menos de dos semanas dejaron 29 muertos.",
+      "url": "https://www.bbc.com/mundo/articles/cx1llp0peeepo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 30 Dec 2026 20:53:34 GMT"
+    },
     {
       "category": "Mundo",
       "source": "BBC Mundo",
@@ -8,6 +24,14 @@
       "summary": "La empresa Kering señaló en los medios de comunicación que los comentarios de De Meo \"no reflejan el fondo ni el espíritu del debate\".",
       "url": "https://www.bbc.com/mundo/articles/cw244q57l40vo?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 30 Dec 2026 20:11:28 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "Por qué la moneda de Bolivia fue la que más se depreció en el mundo en 2026 (y qué revela sobre la economía del país)",
+      "summary": "Los años de prosperidad económica de Bolivia han dado paso a una etapa de inflación, recesión e incertidumbre que pone a prueba al nuevo gobierno de Rodrigo Paz.",
+      "url": "https://www.bbc.com/mundo/articles/cq0mmznynl1lo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 30 Dec 2026 17:30:49 GMT"
     },
     {
       "category": "Mundo",
@@ -52,14 +76,6 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "\"A mis 14 años, mi madre firmó mi matrimonio y entregó mi vida a un hombre. Esto todavía sucede en EE.UU.\"",
-      "summary": "En 34 estados de Estados Unidos las personas menores de 18 años pueden contraer matrimonio mediante excepciones legales.",
-      "url": "https://www.bbc.com/mundo/articles/cvgk5k7vyexo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 13 Jan 2026 16:06:33 GMT"
-    },
-    {
-      "category": "Mundo",
-      "source": "BBC Mundo",
       "title": "Por qué Trump prohibió la venta de autos chinos en EE.UU. hasta 2042",
       "summary": "La nueva ley cierra hasta 2042 el mercado estadounidense a los fabricantes chinos de automóviles, cuya expansión mundial preocupa cada vez más a sus competidores occidentales.",
       "url": "https://www.bbc.com/mundo/articles/c6wyyql0yl4ro?at_medium=RSS&at_campaign=rss",
@@ -72,6 +88,14 @@
       "summary": "Un revolucionario sistema de filtración permite que el agua de la cocina y los baños pueda ser reutilizada sin riesgo sanitario para la irrigación de plantas y cultivos.",
       "url": "https://www.bbc.com/mundo/articles/cm3wgzxj38wdo?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 31 Dec 2026 17:59:52 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "La historia de 1.500 millones de personas: cómo es el museo más grande del mundo que inaugura India",
+      "summary": "En 2027 se inaugurará la primera fase del ambicioso museo \"civilizacional\" de India. El arquitecto revela cómo narrará los 5.000 años de historia del país.",
+      "url": "https://www.bbc.com/mundo/articles/c6d914vv78dyo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 31 Dec 2026 16:18:13 GMT"
     },
     {
       "category": "Mundo",
@@ -122,36 +146,52 @@
       "published": "Sat, 26 Dec 2026 17:01:53 GMT"
     },
     {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "\"Si nadie hace nada, este lugar se convertirá en tierra muerta\": las personas que regresan a Fukushima 15 años después del accidente nuclear",
-      "summary": "La BBC visita pueblos y aldeas que rodean la central nuclear que, el 11 de marzo de 2011, fue escenario del peor accidente nuclear del mundo desde Chernóbil, debido al tsunami que devastó Japón.",
-      "url": "https://www.bbc.com/mundo/articles/c62dedlx64wo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 14 Mar 2026 02:51:17 GMT"
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Medios iraníes reportan varias explosiones en Teherán y en otras ciudades",
+      "summary": "“Hace unos minutos se escucharon varias fuertes explosiones en el este y el sureste de Teherán”, informó la agencia Tasnim, vinculada a la Guardia Revolucionaria iraní",
+      "url": "https://eldeber.com.bo/mundo/medios-iranies-reportan-varias-explosiones-teheran-otras-ciudades_1798849636",
+      "published": "Sat, 02 Jan 2027 00:27:20 GMT"
     },
     {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "Por qué es tan significativo el ataque de EE.UU. a Cuba más allá de los objetivos militares",
-      "summary": "La acción anunciada por Trump es trascendente desde el punto de vista político e histórico, aunque sus consecuencias son inciertas.",
-      "url": "https://www.bbc.com/mundo/articles/c8r446ynxgnxo?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 28 Dec 2026 18:14:21 GMT"
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Defensa Civil evalúa el deslizamiento registrado en la zona Bajo Llojeta",
+      "summary": "La madrugada de este viernes, 1 de enero y después de una intensa lluvia que cayó sobre La Paz, la canalización de la zona Bajo Llojeta no soportó el incremento del caudal, se desbordó y provocó nuevos daños en el sector",
+      "url": "https://eldeber.com.bo/pais/defensa-civil-evalua-deslizamiento-registrado-zona-llojeta_1798849423",
+      "published": "Sat, 02 Jan 2027 00:23:43 GMT"
     },
     {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "\"Yo, como Bad Bunny, también he escuchado decir que mi español puertorriqueño es inentendible\"",
-      "summary": "¿Qué hace a un boricua sentirse orgulloso de Bad Bunny? Sus raíces humildes, denuncias sociales y más, como explica el periodista puertorriqueño Ronald Alexander Ávila-Claudio.",
-      "url": "https://www.bbc.com/mundo/articles/cm28374e3jxo?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 09 Feb 2026 19:24:12 GMT"
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Blooming oficializa la contratación del argentino Diego Becker",
+      "summary": "El volante ofensivo de 29 años llega procedente de Tristán Suárez, de la segunda división del fútbol argentino, donde disputó 27 partidos, anotó seis goles y brindó tres asistencias durante la pasada temporada.",
+      "url": "https://eldeber.com.bo/deportes/blooming-oficializa-contratacion-argentino-diego-becker_1798848757",
+      "published": "Sat, 02 Jan 2027 00:12:37 GMT"
     },
     {
-      "category": "Mundo",
-      "source": "BBC Mundo",
-      "title": "\"Llevamos el almuerzo al trabajo durante 10 años y pudimos jubilarnos a los 35 y 40 años\"",
-      "summary": "El movimiento FIRE (Independencia Financiera, Jubilación Anticipada) promueve que sus seguidores ahorren tanto como sea posible.",
-      "url": "https://www.bbc.com/mundo/articles/c8x29z2n5xvo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 10 Jul 2026 10:58:44 GMT"
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Se prevé que la audiencia cautelar del exalcalde Arias sea este sábado",
+      "summary": "El asesor del exalcalde paceño informó que la tutela de la acción de libertad presentada por la defensa fue denegada",
+      "url": "https://eldeber.com.bo/pais/preve-audiencia-cautelar-exalcalde-arias-sea-este-sabado_1798848530",
+      "published": "Sat, 02 Jan 2027 00:08:50 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Cristian Díaz: “Blooming tiene que volver a ser competitivo, a pelear nuevamente”",
+      "summary": "El nuevo entrenador celeste dio sus primeras declaraciones tras su llegada a Santa Cruz y dejó claras sus aspiraciones para la temporada.",
+      "url": "https://eldeber.com.bo/deportes/cristian-diaz-blooming-tiene-volver-ser-competitivo-pelear-nuevamente_1798847908",
+      "published": "Fri, 01 Jan 2027 23:58:28 GMT"
+    },
+    {
+      "category": "Bolivia",
+      "source": "EL DEBER",
+      "title": "Israel informa de una operación conjunta contra Irán para frenar su programa nuclear",
+      "summary": "Los ataques iniciales han tenido como objetivo \"instalaciones y activos militares iraníes en distintos puntos del país, entre ellos comandantes militares, plataformas de lanzamiento de misiles y sistemas de defensa aérea situados en el centro y el oeste de Irán\", según un comunicado de las Fuerzas de Defensa de Israel (FDI)",
+      "url": "https://eldeber.com.bo/mundo/israel-informa-operacion-conjunta-iran-frenar-programa-nuclear_1798847859",
+      "published": "Fri, 01 Jan 2027 23:57:39 GMT"
     },
     {
       "category": "Bolivia",
@@ -172,7 +212,7 @@
     {
       "category": "Mundo",
       "source": "BBC Mundo",
-      "title": "EE.UU. e Israel lanzan nuevos ataques contra Irán con explosiones en Teherán y otras ciudades",
+      "title": "EE.UU. e Israel lanzan nuevos ataques contra Irán y Trump dice que la operación está \"lejos\" de haber terminado",
       "summary": "Una de las explosiones se registró en Isfahan, donde Irán mantiene instalaciones nucleares.",
       "url": "https://www.bbc.com/mundo/articles/cwrkk2zzvnyzo?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 01 Jan 2027 23:31:14 GMT"
@@ -314,54 +354,6 @@
       "published": "Fri, 01 Jan 2027 18:56:39 GMT"
     },
     {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "El alcalde inspecciona los hospitales públicos y anuncia control total en el sistema de salud municipal",
-      "summary": "A partir del próximo lunes, se dará continuidad con la inspección integral de todo el sistema público de salud dependiente del municipio",
-      "url": "https://eldeber.com.bo/santa-cruz/alcalde-inspecciona-hospitales-publicos-anuncia-control-total-sistema-salud-municipal_1798828776",
-      "published": "Fri, 01 Jan 2027 18:39:36 GMT"
-    },
-    {
-      "category": "Deportes",
-      "source": "EL DEBER",
-      "title": "Moisés Villarroel cambia de camiseta y refuerza el mediocampo de The Strongest",
-      "summary": "Tras cerrar su segundo ciclo en Blooming, el volante nacional afrontará un nuevo desafío con el conjunto atigrado, que disputará la Copa Libertadores.",
-      "url": "https://eldeber.com.bo/deportes/moises-villarroel-cambia-camiseta-refuerza-mediocampo-the-strongest_1798828216",
-      "published": "Fri, 01 Jan 2027 18:30:16 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "Feriados 2027 en Bolivia: estas son las fechas para planificar viajes y descansos",
-      "summary": "El calendario de feriados nacionales de 2027 permite anticipar los descansos del año, con varias fechas que caen viernes o lunes y abren la posibilidad de viajar",
-      "url": "https://eldeber.com.bo/pais/feriados-2027-bolivia-estas-fechas-planificar-viajes-descansos_1798827759",
-      "published": "Fri, 01 Jan 2027 18:22:39 GMT"
-    },
-    {
-      "category": "Deportes",
-      "source": "EL DEBER",
-      "title": "Luto en el fútbol: fallece Arthur Sales a los 24 años tras sufrir una lesión en un entrenamiento",
-      "summary": "El Mamelodi Sundowns confirmó la muerte del delantero brasileño, quien permanecía hospitalizado desde el pasado 19 de diciembre.",
-      "url": "https://eldeber.com.bo/deportes/luto-futbol-fallece-arthur-sales-24-anos-sufrir-lesion-entrenamiento_1798827622",
-      "published": "Fri, 01 Jan 2027 18:20:22 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "La banca cuestiona la orden de la ASFI de capitalizar el 100% de sus ganancias de 2026",
-      "summary": "Asoban advierte que la medida puede desincentivar la inversión privada y debilitar la confianza en las reglas del país, mientras que Asofin cuestiona que se aplique por igual a todos los bancos y que limite el reparto de dividendos a sus accionistas.",
-      "url": "https://eldeber.com.bo/economia/banca-cuestiona-orden-asfi-capitalizar-100-ganancias-2026_1798827585",
-      "published": "Fri, 01 Jan 2027 18:19:45 GMT"
-    },
-    {
-      "category": "Bolivia",
-      "source": "EL DEBER",
-      "title": "La Alcaldía retomará este sábado la minga contra el dengue en el Distrito 10",
-      "summary": "Las lluvias obligaron a suspender la actividad prevista para mediados de diciembre, pero tras la mejoría del clima, prevén realizarla el sábado 2 de enero. Los trabajos se realizarán en la zona de El Bajío",
-      "url": "https://eldeber.com.bo/santa-cruz/alcaldia-retomara-este-sabado-minga-dengue-distrito-10_1798825525",
-      "published": "Fri, 01 Jan 2027 17:45:25 GMT"
-    },
-    {
       "category": "Mundo",
       "source": "BBC Mundo",
       "title": "7 momentos clave de la turbulenta relación entre EE.UU. y Cuba",
@@ -424,6 +416,14 @@
       "summary": "Castro no difundió directamente el comunicado, sino que lo hizo un presentador del informativo de la televisión estatal cubana.",
       "url": "https://www.bbc.com/mundo/articles/cmvggqxqqld4o?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 01 Jan 2027 09:12:11 GMT"
+    },
+    {
+      "category": "Mundo",
+      "source": "BBC Mundo",
+      "title": "En Fotos: las espectaculares celebraciones en el mundo para festejar la llegada de 2027",
+      "summary": "Desde Londres a Taipéi, los cielos de las grandes ciudades se llenaron de colorido para recibir en nuevo año.",
+      "url": "https://www.bbc.com/mundo/articles/cxlyyr2n21y6o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 08:23:53 GMT"
     },
     {
       "category": "Mundo",
